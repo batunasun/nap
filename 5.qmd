@@ -231,41 +231,45 @@ $$ {#eq-5-3}
 
 `xmin`-ээс `xmax` хүртэлх мужид `func` функцийн язгууруудыг олох алхамт хайлтыг хэрэгжүүлэх Python функц бичиж болно (@fig-5-4). Нэмэлт түлхүүр аргумент `ns` нь хэрэглэгчид уг муж дахь дэд завсрын тоог зааж өгөх боломжийг олгоно. Хэрэв `ns`-ийг орхигдуулбал анхдагч утгаараа 50 гэж авна. Дэд завсар бүрээр гүйхийн тулд `for` давталтыг ашиглана. Хэрэв тэмдгийн өөрчлөлт гарвал дээд ба доод хязгааруудыг `xb` массивт хадгална.
 
-```python
+::: {#fig-5-4}
+```{python}
 import numpy as np
-
-def incsearch(func,xmin,xmax,ns=50):
+def incsearch(func, xmin, xmax, ns=50):
     """
-    incsearch: incremental search locator
+    incsearch: алхамт хайлтын функц
       incsearch(func,xmin,xmax,ns)
-      finds brackets of x that contain sign changes in
-      a function of x on an interval
-    input:
-      func = name of the function
-      xmin, xmax = endpoints of the interval
-      ns = number of subintervals, default value = 50
-    output: a tuple containing
-      nb = number of bracket pairs found
-      xb = list of bracket pair values
-      or returns "no brackets found"
+      Өгсөн завсарт функцийн утга тэмдгээ солих
+      дэд завсруудыг олно.
+    Оролт:
+      func = шалгах функц
+      xmin, xmax = завсрын хоёр төгсгөл
+      ns = хуваалтын цэгийн тоо, анхдагч утга нь 50
+    Гаралт:
+      (nb, xb) гэсэн хос утга буцаана.
+      nb = олдсон дэд завсрын тоо
+      xb = дэд завсар бүрийн хоёр төгсгөлийг агуулсан жагсаалт
+      Дэд завсар олдоогүй бол "no brackets found" мөрийг буцаана.
     """
-    x = np.linspace(xmin,xmax,ns) # create array of x values
-    f = [] # build array of corresponding function values
-    for k in range(ns-1):
+    x = np.linspace(xmin, xmax, ns)  # x-ийн утгуудын массив үүсгэнэ
+    f = []  # Функцийн харгалзах утгуудыг жагсаалтад цуглуулна
+    for k in range(ns - 1):
         f.append(func(x[k]))
     nb = 0
     xb = []
-    for k in range(ns-2): # check adjacent pairs of function values
-        if func(x[k])*func(x[k+1])<0: # for sign change
-            nb = nb + 1 # increment the bracket counter
-            xb.append((x[k],x[k+1])) # save the bracketing pair
+    for k in range(
+        ns - 2
+    ):  # Зэргэлдээ цэгүүд дээрх функцийн утгуудыг хосоор нь шалгана
+        if func(x[k]) * func(x[k + 1]) < 0:  # Хоёр утга эсрэг тэмдэгтэй бол
+            nb = nb + 1  # Олдсон дэд завсрын тоог нэгээр нэмнэ
+            xb.append((x[k], x[k + 1]))  # Дэд завсрын хоёр төгсгөлийг хадгална
     if nb == 0:
-        return 'no brackets found'
+        return "no brackets found"
     else:
-        return nb,xb
+        return nb, xb  # Энд одоо байгаа кодоо оруулна
 ```
 
-: Алхамт хайлтыг хэрэгжүүлэх Python функц {#fig-5-4}
+Алхамт хайлтыг хэрэгжүүлэх Python функц
+:::
 
 ::: {.callout-tip title="Жишээ 5.3: Алхамт хайлт"}
 **Бодлогын өгөгдөл**
@@ -491,32 +495,37 @@ $$
 
 Эхний Python функц болох `bisect1`-ийг @fig-5-7 -д харуулав. Функцэд гурван аргумент дамжуулна: бодох функцийн нэр болон доод, дээд анхны таамгууд. `bisect1` функц эхлээд анхны таамгууд шийдийг хашиж байгаа эсэхийг шалгаж, хэрэв тийм биш бол алдааны мэдэгдэл буцаана. Хэрэв анхны таамгууд шаардлага хангавал аргыг 20 удаа давтан ажиллуулж, анхны завсрын саяны нэг хэсгийн нарийвчлалтай язгуурын үнэлгээг гарган авна.
 
+::: {#fig-5-7}
 ```python
-def bisect1(func,xl,xu,maxit=20):
+def bisect1(func, xl, xu, maxit=20):
     """
-    Uses the bisection method to estimate a root of func(x).
-    The method is iterated maxit (default = 20) times.
-    Input:
-      func = name of the function
-      xl = lower guess
-      xu = upper guess
-    Output:
-      xm = root estimate
-      or
-      error message if initial guesses do not bracket solution
+    func(x) функцийн язгуурыг таллан хуваах аргаар ойролцоолон олно.
+    Аргыг maxit удаа (анхдагч утга нь 20) давтан хэрэгжүүлнэ.
+    Оролт:
+        func  = язгуурыг нь олох функц
+        xl    = язгуурын доод хязгаарын анхны утга
+        xu    = язгуурын дээд хязгаарын анхны утга
+        maxit = давталтын хамгийн их тоо
+    Гаралт:
+        xm = язгуурын ойролцоо утга
+        эсвэл
+        Анхны хязгаарууд язгуурыг хавчаагүй бол
+        алдааны мэдээлэл буцаана.
     """
-    if func(xl)*func(xu)>0:
-        return 'initial estimates do not bracket solution'
+    if func(xl) * func(xu) > 0:
+        return 'Анхны хязгаарууд язгуурыг хавчаагүй байна'
+
     for i in range(maxit):
-        xm = (xl+xu)/2
-        if func(xm)*func(xl)>0:
+        xm = (xl + xu) / 2
+
+        if func(xm) * func(xl) > 0:
             xl = xm
         else:
             xu = xm
     return xm
 ```
-
-: Тогтмол 20 давталтаар таллан хуваах аргыг хэрэгжүүлэх Python функц {#fig-5-7}
+Таллан хуваах аргын Python хэрэгжүүлэлт
+:::
 
 @fig-5-7 дахь таллан хуваах аргын хэрэгжүүлэлт нь ердөө арван мөр код бүхий маш товч болохыг анхаарна уу. Уг кодыг доор шалгаж үзэхэд хүссэн үр дүнгээ гаргаж байна.
 
@@ -540,44 +549,52 @@ mass = 142.738 kg
 
 Эсвэл бид харьцангуй алдааны шалгуурт суурилсан бөгөөд хэт олон давталт хийхээс сэргийлсэн хамгаалалттай Python функц бичиж болно. Үүнийг @fig-5-8 -д үзүүлэв.
 
+::: {#fig-5-8}
 ```python
-def bisect(func,xl,xu,es=1.e-7,maxit=30):
+def bisect(func, xl, xu, es=1.e-7, maxit=30):
     """
-    Uses the bisection method to estimate a root of func(x).
-    The method is iterated until the relative error from
-    one iteration to the next falls below the specified
-    value or until the maximum number of iterations is
-    reached first.
-    Input:
-      func = name of the function
-      xl = lower guess
-      xu = upper guess
-      es = relative error specification (default 1.e-7)
-      maxit = maximum number of iterations allowed (default 30)
-    Output:
-      xm = root estimate
-      fm = function value at the root estimate
-      ea = actual relative error achieved
-      i+1 = number of iterations required
-      or
-      error message if initial guesses do not bracket solution
+    func(x) функцийн язгуурыг таллан хуваах аргаар ойролцоолон олно.
+    Дараалсан хоёр давталтын хоорондох харьцангуй алдаа
+    өгөгдсөн хүлцэх хэмжээнээс бага болох хүртэл,
+    эсвэл давталтын хамгийн их тоонд хүрэх хүртэл
+    тооцооллыг үргэлжлүүлнэ.
+    Оролт:
+        func  = язгуурыг нь олох функц
+        xl    = язгуурын доод хязгаарын анхны утга
+        xu    = язгуурын дээд хязгаарын анхны утга
+        es    = харьцангуй алдааны хүлцэх хэмжээ
+                (анхдагч утга 1.e-7)
+        maxit = давталтын хамгийн их тоо
+                (анхдагч утга 30)
+    Гаралт:
+        xm    = язгуурын ойролцоо утга
+        fm    = язгуурын ойролцоо утга дахь функцийн утга
+        ea    = тооцоолсон харьцангуй алдаа
+        i+1   = гүйцэтгэсэн давталтын тоо
+        эсвэл
+        Анхны хязгаарууд язгуурыг хавчаагүй бол
+        алдааны мэдээлэл буцаана.
     """
-    if func(xl)*func(xu)>0:
-        return 'initial estimates do not bracket solution'
+    if func(xl) * func(xu) > 0:
+        return 'Анхны хязгаарууд язгуурыг хавчаагүй байна'
     xmold = xl
     for i in range(maxit):
-        xm = (xl+xu)/2
-        ea = abs((xm-xmold)/xm)
-        if ea < es:  break
-        if func(xm)*func(xl)>0:
+        xm = (xl + xu) / 2
+        ea = abs((xm - xmold) / xm)
+
+        if ea < es:
+            break
+
+        if func(xm) * func(xl) > 0:
             xl = xm
         else:
             xu = xm
-        xmold = xm
-    return xm,func(xm),ea,i+1
-```
 
-: Харьцангуй алдаа болон давталтын тооны зогсоох шалгуурыг агуулсан таллан хуваах аргын хэрэгжүүлэлт {#fig-5-8}
+        xmold = xm
+    return xm, func(xm), ea, i + 1
+```
+Харьцангуй алдаа болон давталтын тооны зогсоох шалгуурыг агуулсан таллан хуваах аргын хэрэгжүүлэлт
+:::
 
 Бидний жишээ функц дээр `bisect` функцийг шалгасан үр дүн нь:
 

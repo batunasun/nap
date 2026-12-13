@@ -21,8 +21,8 @@ book:
     - 3.qmd
     - 4.qmd
     - 5.qmd
-    #- 6.qmd
-    #- 7.qmd
+    - 6.qmd
+    - 7.qmd
     #- 8.qmd
     #- 9.qmd
     #- 10.qmd
