@@ -1,0 +1,76 @@
+/* =========================================
+   QUARTO BOOK TEMPLATE
+   Custom CSS
+   ========================================= */
+
+/* 1. Номын хавтас  */
+
+.cover-img,
+.quarto-cover-image {
+  float: right;
+  max-width: 210px;
+  height: auto;
+  border-radius: 6px;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+
+  margin-left: 24px;
+  margin-bottom: 16px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* 2. Hover эффект */
+
+.cover-img:hover,
+.quarto-cover-image:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+/* 3. Dark mode */
+
+body.quarto-dark .cover-img,
+body.quarto-dark .quarto-cover-image {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+/* 4. Гар утас */
+
+@media (max-width: 768px) {
+  .cover-img,
+  .quarto-cover-image {
+    display: block;
+    float: none !important;
+
+    margin: 0 auto 20px auto;
+  }
+}
+
+/* 5. Sidebar лого */
+
+.sidebar-logo {
+  max-height: 75px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+
+  margin-bottom: 10px;
+}
+
+/* 6. Хөдөлгөөнийг багасгах тохиргоо */
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-img,
+  .quarto-cover-image {
+    transition: none;
+  }
+
+  .cover-img:hover,
+  .quarto-cover-image:hover {
+    transform: none;
+  }
+}
