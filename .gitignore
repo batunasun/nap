@@ -34,3 +34,5 @@ __pycache__/
 # GitHub Pages-ийн gh-pages салбар ашиглах үед
 # шаардлагагүй docs хавтас
 docs/
+
+/.quarto/

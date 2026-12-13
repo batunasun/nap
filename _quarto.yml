@@ -8,15 +8,17 @@ book:
   subtitle: "Номын дэд гарчиг"
   # author: "Д. Батнасан"
 
-  cover-image: images/cover.png
-  # favicon: images/must-logo.png
+  cover-image: image/cover.png
+  # favicon: image/must-logo.png
 
   sidebar:
-    logo: images/must-logo.png
+    logo: image/must-logo.png
 
   chapters:
     - index.qmd
     - 1.qmd
+    - 2.qmd
+    - 3.qmd
     # - appendix.qmd
 
 format:
