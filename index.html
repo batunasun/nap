@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Номын нэр</title>
+<title>Хэрэглээний Тоон аргууд</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,41 +25,6 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
-}
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -115,6 +80,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="custom.css">
 </head>
@@ -298,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Quarto Book Template</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Өмнөх үг</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -317,7 +311,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Номын нэр</a> 
+      <a href="./">Хэрэглээний Тоон аргууд</a> 
         <div class="sidebar-tools-main">
   <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
@@ -333,7 +327,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Quarto Book Template</span></a>
+ <span class="menu-text">Өмнөх үг</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -354,6 +348,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">4.html</span></span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -364,23 +364,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Дэд гарчиг</h2>
    
   <ul>
-  <li><a href="#quarto-book-template" id="toc-quarto-book-template" class="nav-link active" data-scroll-target="#quarto-book-template">Quarto Book Template</a>
-  <ul class="collapse">
-  <li><a href="#шинэ-ном-үүсгэх-дараалал" id="toc-шинэ-ном-үүсгэх-дараалал" class="nav-link" data-scroll-target="#шинэ-ном-үүсгэх-дараалал">Шинэ ном үүсгэх дараалал</a>
-  <ul class="collapse">
-  <li><a href="#загварыг-хуулах" id="toc-загварыг-хуулах" class="nav-link" data-scroll-target="#загварыг-хуулах">1. Загварыг хуулах</a></li>
-  <li><a href="#төслийн-нэрийг-өөрчлөх" id="toc-төслийн-нэрийг-өөрчлөх" class="nav-link" data-scroll-target="#төслийн-нэрийг-өөрчлөх">2. Төслийн нэрийг өөрчлөх</a></li>
-  <li><a href="#номын-тохиргоог-шинэчлэх" id="toc-номын-тохиргоог-шинэчлэх" class="nav-link" data-scroll-target="#номын-тохиргоог-шинэчлэх">3. Номын тохиргоог шинэчлэх</a></li>
-  <li><a href="#нүүр-хуудсыг-өөрчлөх" id="toc-нүүр-хуудсыг-өөрчлөх" class="nav-link" data-scroll-target="#нүүр-хуудсыг-өөрчлөх">4. Нүүр хуудсыг өөрчлөх</a></li>
-  <li><a href="#бүлгүүд-нэмэх" id="toc-бүлгүүд-нэмэх" class="nav-link" data-scroll-target="#бүлгүүд-нэмэх">5. Бүлгүүд нэмэх</a></li>
-  <li><a href="#номыг-бүтээх" id="toc-номыг-бүтээх" class="nav-link" data-scroll-target="#номыг-бүтээх">6. Номыг бүтээх</a></li>
-  </ul></li>
-  <li><a href="#github-pages-д-нийтлэх" id="toc-github-pages-д-нийтлэх" class="nav-link" data-scroll-target="#github-pages-д-нийтлэх">GitHub Pages-д нийтлэх</a>
-  <ul class="collapse">
-  <li><a href="#номыг-бүтээж-нийтлэх" id="toc-номыг-бүтээж-нийтлэх" class="nav-link" data-scroll-target="#номыг-бүтээж-нийтлэх">Номыг бүтээж нийтлэх</a></li>
-  <li><a href="#өмнө-нь-бүтээсэн-номыг-нийтлэх" id="toc-өмнө-нь-бүтээсэн-номыг-нийтлэх" class="nav-link" data-scroll-target="#өмнө-нь-бүтээсэн-номыг-нийтлэх">Өмнө нь бүтээсэн номыг нийтлэх</a></li>
-  </ul></li>
-  </ul></li>
+  <li><a href="#өмнөх-үг" id="toc-өмнөх-үг" class="nav-link active" data-scroll-target="#өмнөх-үг">Өмнөх үг</a></li>
   </ul>
 </nav>
     </div>
@@ -390,8 +374,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Номын нэр</h1>
-<p class="subtitle lead">Номын дэд гарчиг</p>
+<h1 class="title">Хэрэглээний Тоон аргууд</h1>
+<p class="subtitle lead">Инженер, эрдэмтдэд зориулсан Python хэл дээрх гарын авлага</p>
 </div>
 
 
@@ -409,74 +393,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<section id="quarto-book-template" class="level1 unnumbered">
-<h1 class="unnumbered">Quarto Book Template</h1><p><img src="image/cover.png" title="Номын нэр" class="quarto-cover-image nolightbox img-fluid"></p>
-<p>Энэхүү загвар нь <strong>Quarto HTML Book</strong> ашиглан цахим ном бүтээх, GitHub Pages дээр нийтлэхэд зориулагдсан.</p>
-<p>Математик, статистик, программчлал болон бусад чиглэлийн сургалтын материал, сурах бичиг боловсруулахад ашиглаж болно.</p>
-<section id="шинэ-ном-үүсгэх-дараалал" class="level2">
-<h2 class="anchored" data-anchor-id="шинэ-ном-үүсгэх-дараалал">Шинэ ном үүсгэх дараалал</h2>
-<section id="загварыг-хуулах" class="level3">
-<h3 class="anchored" data-anchor-id="загварыг-хуулах">1. Загварыг хуулах</h3>
-<p>Энэ төслийн хавтсыг хуулж шинэ номын төслийг үүсгэнэ.</p>
-<p>GitHub дээр байршуулсан бол <strong>Use this template</strong> боломжийг ашиглаж болно (репозиторыг template гэж тохируулсан үед).</p>
-</section>
-<section id="төслийн-нэрийг-өөрчлөх" class="level3">
-<h3 class="anchored" data-anchor-id="төслийн-нэрийг-өөрчлөх">2. Төслийн нэрийг өөрчлөх</h3>
-<p>Хуулсан хавтасныхаа нэрийг шинэ номын нэрээр өөрчилнө.</p>
-</section>
-<section id="номын-тохиргоог-шинэчлэх" class="level3">
-<h3 class="anchored" data-anchor-id="номын-тохиргоог-шинэчлэх">3. Номын тохиргоог шинэчлэх</h3>
-<p><code>_quarto.yml</code> файлыг нээж дараах мэдээллийг өөрчилнө.</p>
-<ul>
-<li>Номын нэр</li>
-<li>Дэд гарчиг</li>
-<li>Зохиогч</li>
-<li>Хавтасны зураг</li>
-<li>Бүлгүүдийн жагсаалт</li>
-</ul>
-</section>
-<section id="нүүр-хуудсыг-өөрчлөх" class="level3">
-<h3 class="anchored" data-anchor-id="нүүр-хуудсыг-өөрчлөх">4. Нүүр хуудсыг өөрчлөх</h3>
-<p><code>index.qmd</code> файлыг нээж шинэ номын танилцуулга, зорилго, агуулгыг бичнэ.</p>
-</section>
-<section id="бүлгүүд-нэмэх" class="level3">
-<h3 class="anchored" data-anchor-id="бүлгүүд-нэмэх">5. Бүлгүүд нэмэх</h3>
-<p>Шинэ бүлэг бүрийг <code>.qmd</code> файл болгон үүсгэнэ.</p>
-<p>Жишээлбэл:</p>
-<pre class="text"><code>index.qmd
-1.qmd
-2.qmd
-3.qmd</code></pre>
-<p>Шинэ файлуудыг <code>_quarto.yml</code>-ийн <code>book.chapters</code> хэсэгт бүртгэнэ.</p>
-</section>
-<section id="номыг-бүтээх" class="level3">
-<h3 class="anchored" data-anchor-id="номыг-бүтээх">6. Номыг бүтээх</h3>
-<p>Төслийн үндсэн хавтсанд терминал нээж:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>командыг ажиллуулна.</p>
-<p>Амжилттай бол HTML ном <code>_book/</code> хавтсанд үүснэ.</p>
-<p>Номыг хөтөч дээр урьдчилан харах:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-</section>
-<section id="github-pages-д-нийтлэх" class="level2">
-<h2 class="anchored" data-anchor-id="github-pages-д-нийтлэх">GitHub Pages-д нийтлэх</h2>
-<section id="номыг-бүтээж-нийтлэх" class="level3">
-<h3 class="anchored" data-anchor-id="номыг-бүтээж-нийтлэх">Номыг бүтээж нийтлэх</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> publish gh-pages</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="өмнө-нь-бүтээсэн-номыг-нийтлэх" class="level3">
-<h3 class="anchored" data-anchor-id="өмнө-нь-бүтээсэн-номыг-нийтлэх">Өмнө нь бүтээсэн номыг нийтлэх</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> publish gh-pages <span class="at">--no-render</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Энэ тохиолдолд <code>--no-render</code> нь номыг дахин бүтээхгүйгээр бэлэн HTML хувилбарыг нийтэлнэ.</p>
-<blockquote class="blockquote">
-<p><strong>Анхаарах зүйл:</strong> GitHub Actions ашиглан автоматаар нийтлэх бол <code>.github/workflows/publish.yml</code> файлын тохиргоог тусад нь шалгана.</p>
-</blockquote>
+<section id="өмнөх-үг" class="level1 unnumbered">
+<h1 class="unnumbered">Өмнөх үг</h1><p><img src="image/cover.png" title="Хэрэглээний Тоон аргууд" class="quarto-cover-image nolightbox img-fluid"></p>
+<p>Бид 1960-аад онд оюутан байхдаа компьютер ашиглаж анх сурах үед Fortran нь инженерчлэл болон шинжлэх ухааны тооцооллын гол сонголт болох хэл байлаа. Түүнээс хойших хагас зуун жилийн хугацаанд бидний судалгаа, сургалтад туйлын үнэ цэнтэй тоон тооцооллуудыг хэрэгжүүлэхэд өөр олон хэл ашигтай болох нь батлагдсан. Сайжирсаар ирсэн Fortran-ийн цуврал хувилбаруудын зэрэгцээ Algol, Basic, Pascal, болон C/C++ зэрэг бусад хэлнүүд бүгд бидний тооцооллын багажны хайрцагт багтсан юм.</p>
+<p>Энэхүү хувьслын нэг сул тал нь эдгээр хэлний ихэнхэд нь инженерчлэл, шинжлэх ухааны дийлэнх хэрэглээнд шаардлагатай “үйлдвэрлэлийн түвшний” (industrial strength) өргөн хүрээний алгоритмуудыг программистууд шууд ашиглах боломж олгодог бүрэн интеграцчилагдсан тоон сангууд дутагдалтай байсан явдал юм.</p>
+<p>1984 онд MathWorks, Inc.&nbsp;компани энэхүү дутагдлыг арилгаж, <span class="math inline">\(\text{MATLAB}^\circledR\)</span> (MAtrix LABoratory буюу Матрицын лаборатори) хэмээх бүрэн интеграцчилагдсан, олон парадигмтай тоон тооцооллын орчин бөгөөд дээд түвшний программчлалын хэлийг нэвтрүүлсэн. Процедурын программчлалын зэрэгцээ MATLAB нь график зурах, хэрэглэгчийн интерфэйс бүтээх, бусад хэлтэй холбогдон ажиллах боломжийг олгодог. Хамгийн чухал нь MATLAB болон түүний нэмэлт хэрэгслийн багцууд (toolboxes) нь программистад кодыг эхнээс нь бичих шаардлагагүйгээр хамгийн сүүлийн үеийн тоон аргуудыг хэрэглэх боломжийг олгодог суурилагдсан функц, хэрэгслийн асар том сантай.</p>
+<p>Хэдийгээр MATLAB нь өндөр чанартай, хүчирхэг тооцооллын орчныг бүрдүүлдэг ч харьцангуй үнэтэй гэсэн сул талтай. Энэ нь олон их сургууль зэрэг томоохон байгууллагуудын хувьд ихэвчлэн багахан асуудал байдаг ч жижиг зөвлөх компаниуд, орон нутгийн засаг захиргаа, хувь хүмүүс, тэр ч байтугай зарим томоохон корпорацууд ч энэ зардлыг дааж давшгүй гэж үздэг болохыг бид ажигласан. Иймээс илүү бага зардалтай өөр хувилбарын хэрэгцээ шаардлага бий болсон.</p>
+<p>Ийнхүү <span class="math inline">\(\text{Python}^\circledR\)</span> гарч ирлээ. Гвидо ван Россумын (Guido van Rossum) бүтээж, 1991 онд анх олон нийтэд танилцуулсан Python нь хүчирхэг тоон процедуруудад бэлэн хандалттай хэрнээ ямар ч хувь хүн, байгууллага үнэ төлбөргүй ашиглах боломжтой, олон парадигмтай, нээлттэй эхийн тооцооллын орчин юм. Түүнчлэн “үнэгүй”, нээлттэй эхийн программ хангамжуудад тэр бүр байдаггүй сайн удирдлага, байнгын арчилгаатай. Иймээс энэ нь MATLAB-ийн улам бүр түгээмэл болж буй орлох хувилбар болж байна.</p>
+<p>Инженерчлэл болон шинжлэх ухааны боловсролд Python-ийн хэрэглээ өсөн нэмэгдэж байгаатай холбогдуулан бид тоон аргуудын нэг улирлын хичээлийг дэмжих зорилгоор энэхүү сурах бичгийг бичихээр шийдсэн юм. Энэ номыг инженерчлэл, шинжлэх ухааны бодлогуудыг бодохын тулд тоон аргуудыг сурч, хэрэглэх хүсэлтэй оюутнуудад зориулан бичлээ. Иймд аргуудыг математикаас илүүтэй бодит бодлогоор сэдэлжүүлсэн болно. Гэхдээ оюутнууд арга техникийн мөн чанар болон дутагдлын талаар гүнзгий ойлголттой үлдэхэд хангалттай хэмжээний онолыг багтаасан.</p>
+<p>Python нь дээд түвшний программчлалын хэлийг хүчирхэг суурилагдсан тоон боломжуудтай гайхалтай хослуулдаг тул ийм хичээлд маш тохиромжтой орчин болдог. Үүний үр дүнд оюутнууд дунд зэргийн нарийн төвөгтэй алгоритмуудыг бүтэцлэгдсэн, уялдаатай хэв маягаар хэрэгжүүлэх боломжтой болохын зэрэгцээ түүний тоон боломжууд нь “дугуйг дахин зохион бүтээх” шаардлагагүйгээр илүү хүнд бодлогуудыг бодох чадварыг оюутнуудад олгодог.</p>
+<p>Энэхүү номын үндсэн агуулга, зохион байгуулалт болон заах арга зүй нь бидний бичсэн тоон аргуудын бусад сурах бичгүүдтэй ижил юм. Ялангуяа номыг уншихад хялбар болгох үүднээс харилцан ярианы бичлэгийн хэв маягийг зориуд хадгалсан. Энэ ном нь уншигчтай шууд харилцахыг хичээдэг бөгөөд зарим талаар бие даан суралцах хэрэгсэл байхаар бүтээгдсэн. Иймд тоон арга болон Python-ийн аль алинд нь чадваржихыг хүссэн мэргэжилтнүүдэд танхимаас гадуур ч үнэ цэнтэй хэрэглэгдэхүүн болно гэдэгт бид итгэж байна.</p>
+<p>Бид бодолттой жишээ болон инженерчлэл, шинжлэх ухааны хэрэглээг өргөнөөр ашиглах зэрэг сургалтын үр өгөөжийг нэмэгдүүлдэг онцлогуудыг хадгалахыг хичээлээ. Хамгийн чухал нь энэ номыг аль болох “оюутанд ээлтэй” болгохын тулд бүхий л хүчин чармайлтаа гаргасан. Тиймээс бид тайлбаруудаа шууд, ойлгомжтой бөгөөд практикт чиглэсэн байлгахыг эрмэлзлээ.</p>
+<p>Энэхүү сурах бичгийн үндсэн зорилго нь Python программчлалын хэлийг гүнзгийрүүлэн заах биш гэдгийг энд тодруулан хэлье, гэхдээ Python-ийн өмнөх туршлага огт шаардахгүй. Бид тоон аргуудыг хэрэгжүүлэхэд дөхөм болох хангалттай хэмжээний Python программчлалын суурь мэдлэгийг олгоно. Оюутнууд хэрэглээгээр дамжуулан Python-ийн хэсгүүдийг яг хэрэгцээтэй үед нь (“just in time”) сурч, улмаар тэдгээр туршлагаа хэлний илүү өргөн хүрээний мэдлэг болгон ерөнхийлж чаддаг индуктив хандлагыг ашиглахыг зорьсон. Оюутнуудыг хөтөлж, өөрсдийн код хөгжүүлэхэд загвар болох Python кодын олон жишээг оруулсан байгаа. Бид оюутнуудад MATLAB-тай төстэй олон боломжоор бүрэн хангагдсан, харьцангуй ээлтэй интерфэйсийг санал болгодог тул Spyder нэгдсэн хөгжүүлэлтийн орчныг (IDE) зориуд сонгосон. Үүнд командын цонх, редактор, хувьсагчийн хөтөч (variable explorer), алдаа олох хэрэгслүүд (debugging tools), болон тустай тусламжийн интерфэйс багтана. Python-д мэргэшсэн программистууд бидний орхигдуулсан зарим боломжид сэтгэл дундуур байж магадгүй ч бид STEM чиглэлийн оюутнуудад тоон аргуудыг сурах замаар хүч чадал олгох энэхүү номын үндсэн зорилгод анхаарлаа төвлөрүүлж байгаагаа онцолж байна.</p>
+<p>Бидний үндсэн зорилго нь оюутнуудад тоон бодлого бодох баттай суурь мэдлэгийг олгон чадавхжуулах явдал боловч энэхүү удиртгалыг сонирхолтой, тааламжтай болгох нэмэлт зорилготой. Инженерчлэл ба шинжлэх ухаан, бодлого бодох, математик, мөн мэдээж программчлалд дуртай, сэдэлтэй оюутнууд эцсийн дүндээ илүү сайн мэргэжилтнүүд болдог гэдэгт бид итгэдэг. Хэрэв манай ном эдгээр хичээлд шимтэн дурлах хүсэл, үнэлэмжийг төрүүлж чадвал бид хүчин чармайлтаа амжилттай болсонд тооцох болно.</p>
 
 
-</section>
-</section>
 </section>
 
 </main> <!-- /main -->
