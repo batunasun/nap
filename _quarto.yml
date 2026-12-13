@@ -4,8 +4,8 @@ project:
 lang: mn
 
 book:
-  title: "Номын нэр"
-  subtitle: "Номын дэд гарчиг"
+  title: "Хэрэглээний Тоон аргууд"
+  subtitle: "Инженер, эрдэмтдэд зориулсан Python хэл дээрх гарын авлага"
   # author: "Д. Батнасан"
 
   cover-image: image/cover.png
@@ -19,6 +19,7 @@ book:
     - 1.qmd
     - 2.qmd
     - 3.qmd
+    - 4.qmd
     # - appendix.qmd
 
 format:
