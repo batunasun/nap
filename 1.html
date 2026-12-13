@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./2.html" rel="next">
 <link href="./index.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -307,8 +308,8 @@ window.Quarto = {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
-      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Номын нэр</a> 
@@ -334,6 +335,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="./1.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
   </div>
 </li>
     </ul>
@@ -404,7 +417,7 @@ window.Quarto = {
 <p><span class="math display">\[
 \frac{dv}{dt} = g - \frac{c_d}{m}v^2
 \]</span></p>
-<p>үүнд <span class="math inline">\(v\)</span> — доош чиглэсэн босоо хурд (м/с), <span class="math inline">\(t\)</span> — хугацаа (с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(\cong 9.81\text{ м/с}^2\)</span>), <span class="math inline">\(c_d\)</span> — нэгтгэсэн эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(m\)</span> — үсрэгчийн масс (кг). Эсэргүүцлийн коэффициентыг “нэгтгэсэн” (lumped) гэж нэрлэдгийн учир нь түүний утга үсрэгчийн хөндлөн огтлолын талбай болон орчны нягт зэрэг хэд хэдэн хүчин зүйлээс хамаардаг (<span class="quarto-unresolved-ref">?sec-1-4-ийг</span> үзнэ үү).</p>
+<p>үүнд <span class="math inline">\(v\)</span> — доош чиглэсэн босоо хурд (м/с), <span class="math inline">\(t\)</span> — хугацаа (с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(\cong 9.81\text{ м/с}^2\)</span>), <span class="math inline">\(c_d\)</span> — нэгтгэсэн эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(m\)</span> — үсрэгчийн масс (кг). Эсэргүүцлийн коэффициентыг “нэгтгэсэн” (lumped) гэж нэрлэдгийн учир нь түүний утга үсрэгчийн хөндлөн огтлолын талбай болон орчны нягт зэрэг хэд хэдэн хүчин зүйлээс хамаардаг (<a href="#sec-1-4" class="quarto-xref"><span>Хэсэг 1.4</span></a> -ийг үзнэ үү).</p>
 <div id="fig-1-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-1-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -440,9 +453,9 @@ a = \frac{F}{m}
 <ul>
 <li>Энэ нь байгалийн үйл явц эсвэл системийг математик хэллэгээр дүрсэлдэг.</li>
 <li>Энэ нь бодит байдлыг хялбарчилж, хийсвэрлэсэн хэлбэр юм. Өөрөөр хэлбэл, загвар нь байгалийн үйл явцын өчүүхэн бага нарийн ширийн зүйлсийг орхигдуулж, голлох илрэлүүдэд анхаардаг. Иймээс дэлхийн гадаргуу дээр хүний нүдэнд харагдах хурд, хэмжээстэй биетүүдэд хэрэглэхэд харьцангуйн онолын нөлөө маш бага тул хоёрдугаар хуульд түүнийг тусгаагүй байдаг.</li>
-<li>Эцэст нь, энэ нь давтагдах боломжтой үр дүн өгдөг тул урьдчилан таамаглах зорилгоор ашиглагдах боломжтой. Жишээлбэл, биед үйлчлэх хүч болон түүний масс мэдэгдэж байвал <span class="quarto-unresolved-ref">?eq-1-3-ийг</span> ашиглан хурдатгалыг тооцоолж болно.</li>
+<li>Эцэст нь, энэ нь давтагдах боломжтой үр дүн өгдөг тул урьдчилан таамаглах зорилгоор ашиглагдах боломжтой. Жишээлбэл, биед үйлчлэх хүч болон түүний масс мэдэгдэж байвал <a href="#eq-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.3</span></a> -ийг ашиглан хурдатгалыг тооцоолж болно.</li>
 </ul>
-<p>Энгийн алгебрын хэлбэртэй тул <a href="#eq-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.2</span></a> тэгшитгэлийн шийдийг хялбархан гарган авсан. Гэвч физик үзэгдлүүдийн бусад математик загвар нь хамаагүй илүү төвөгтэй байж болох бөгөөд яг шийдийг нь олох боломжгүй эсвэл энгийн алгебраас илүү нарийн математик аргачлал шаарддаг. Ийм илүү төвөгтэй загварыг харуулахын тулд дэлхийн гадаргуугийн орчимд чөлөөтэй унаж буй биеийн хязгаарын хурдыг (terminal velocity) тодорхойлоход Ньютоны хоёрдугаар хуулийг ашиглая. Манай унаж буй бие нь банжи үсрэгч байх болно (<a href="#fig-1-1" class="quarto-xref">Зураг&nbsp;<span>1.1</span></a>). Энэ тохиолдолд хурдатгалыг хурдны хугацаагаарх өөрчлөлтийн хурд (<span class="math inline">\(dv/dt\)</span>) гэж илэрхийлээд <span class="quarto-unresolved-ref">?eq-1-3-т</span> орлуулан тавьснаар дараах загварыг гарган авна:</p>
+<p>Энгийн алгебрын хэлбэртэй тул <a href="#eq-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.2</span></a> тэгшитгэлийн шийдийг хялбархан гарган авсан. Гэвч физик үзэгдлүүдийн бусад математик загвар нь хамаагүй илүү төвөгтэй байж болох бөгөөд яг шийдийг нь олох боломжгүй эсвэл энгийн алгебраас илүү нарийн математик аргачлал шаарддаг. Ийм илүү төвөгтэй загварыг харуулахын тулд дэлхийн гадаргуугийн орчимд чөлөөтэй унаж буй биеийн хязгаарын хурдыг (terminal velocity) тодорхойлоход Ньютоны хоёрдугаар хуулийг ашиглая. Манай унаж буй бие нь банжи үсрэгч байх болно (<a href="#fig-1-1" class="quarto-xref">Зураг&nbsp;<span>1.1</span></a>). Энэ тохиолдолд хурдатгалыг хурдны хугацаагаарх өөрчлөлтийн хурд (<span class="math inline">\(dv/dt\)</span>) гэж илэрхийлээд <a href="#eq-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.3</span></a> -т орлуулан тавьснаар дараах загварыг гарган авна:</p>
 <p><span id="eq-1-4"><span class="math display">\[
 \frac{dv}{dt} = \frac{F}{m}
 \tag{1.4}\]</span></span></p>
@@ -461,11 +474,11 @@ F_D = mg
 F_U = -c_d v^2
 \tag{1.7}\]</span></span></p>
 <p>үүнд <span class="math inline">\(c_d\)</span> нь <em>нэгтгэсэн эсэргүүцлийн коэффициент</em> (<span class="math inline">\(\text{кг/м}\)</span>) гэж нэрлэгдэх пропорционалийн тогтмол. Иймд уналтын хурд их байх тусам агаарын эсэргүүцлийн дээш чиглэсэн хүч их байна. <span class="math inline">\(c_d\)</span> параметр нь унаж буй биеийн хэлбэр, гадаргуугийн барзгаржилт зэрэг агаарын эсэргүүцэлд нөлөөлөх шинж чанаруудыг тусгадаг. Энэ тохиолдолд <span class="math inline">\(c_d\)</span> нь үсрэгчийн хувцасны төрөл эсвэл чөлөөт уналтын үеийн биеийн байрлалаас хамаарч болно.</p>
-<p>Нийлбэр хүч нь доош болон дээш чиглэсэн хүчнүүдийн зөрүү юм. Тиймээс <span class="quarto-unresolved-ref">?eq-1-4-өөс</span> <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> хүртэлх тэгшитгэлүүдийг нэгтгэвэл дараах тэгшитгэл гарна:</p>
+<p>Нийлбэр хүч нь доош болон дээш чиглэсэн хүчнүүдийн зөрүү юм. Тиймээс <a href="#eq-1-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.4</span></a> -өөс <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> хүртэлх тэгшитгэлүүдийг нэгтгэвэл дараах тэгшитгэл гарна:</p>
 <p><span id="eq-1-8"><span class="math display">\[
 \frac{dv}{dt} = g - \frac{c_d}{m}v^2
 \tag{1.8}\]</span></span></p>
-<p><a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> тэгшитгэл нь унаж буй биеийн хурдатгалыг түүнд үйлчлэх хүчнүүдтэй холбосон загвар юм. Энэ нь бидний урьдчилан таамаглахыг хүсэж буй хувьсагчийн дифференциал өөрчлөлтийн хурд (<span class="math inline">\(dv/dt\)</span>)-аар бичигдсэн тул <em>дифференциал тэгшитгэл</em> болно. Гэвч <a href="#eq-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.3</span></a> дахь Ньютоны хоёрдугаар хуулийн шийдээс ялгаатай нь, үсрэгчийн хурдыг олох <span class="quarto-unresolved-ref">?eq-1-8-ийн</span> яг шийдийг энгийн алгебрын хувиргалтаар гарган авах боломжгүй. Харин яг буюу аналитик шийдийг олохын тулд математик анализын илүү дэвшилтэт аргуудыг ашиглах шаардлагатай. Жишээлбэл, үсрэгч анх тайван байдалд байсан (<span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(v = 0\)</span>) гэж үзвэл математик анализын аргаар <span class="quarto-unresolved-ref">?eq-1-8-ийг</span> бодож дараах шийдийг гарган авна:</p>
+<p><a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> тэгшитгэл нь унаж буй биеийн хурдатгалыг түүнд үйлчлэх хүчнүүдтэй холбосон загвар юм. Энэ нь бидний урьдчилан таамаглахыг хүсэж буй хувьсагчийн дифференциал өөрчлөлтийн хурд (<span class="math inline">\(dv/dt\)</span>)-аар бичигдсэн тул <em>дифференциал тэгшитгэл</em> болно. Гэвч <a href="#eq-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.3</span></a> дахь Ньютоны хоёрдугаар хуулийн шийдээс ялгаатай нь, үсрэгчийн хурдыг олох <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -ийн яг шийдийг энгийн алгебрын хувиргалтаар гарган авах боломжгүй. Харин яг буюу аналитик шийдийг олохын тулд математик анализын илүү дэвшилтэт аргуудыг ашиглах шаардлагатай. Жишээлбэл, үсрэгч анх тайван байдалд байсан (<span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(v = 0\)</span>) гэж үзвэл математик анализын аргаар <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -ийг бодож дараах шийдийг гарган авна:</p>
 <p><span id="eq-1-9"><span class="math display">\[
 v(t) = \sqrt{\frac{gm}{c_d}} \tanh\left(\sqrt{\frac{gc_d}{m}} t\right)
 \tag{1.9}\]</span></span></p>
@@ -473,7 +486,7 @@ v(t) = \sqrt{\frac{gm}{c_d}} \tanh\left(\sqrt{\frac{gc_d}{m}} t\right)
 <p><span id="eq-1-10"><span class="math display">\[
 \tanh x = \frac{e^x - e^{-x}}{e^x + e^{-x}}
 \tag{1.10}\]</span></span></p>
-<p><a href="#eq-1-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.9</span></a> тэгшитгэл нь <span class="quarto-unresolved-ref">?eq-1-1-ийн</span> ерөнхий хэлбэрт бичигдсэн бөгөөд үүнд <span class="math inline">\(v(t)\)</span> нь хамаарах хувьсагч, <span class="math inline">\(t\)</span> нь үл хамаарах хувьсагч, <span class="math inline">\(c_d\)</span> болон <span class="math inline">\(m\)</span> нь параметрүүд, <span class="math inline">\(g\)</span> нь гадаад үйлчлэлийн функц болж байгааг анхаарна уу.</p>
+<p><a href="#eq-1-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.9</span></a> тэгшитгэл нь <a href="#eq-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.1</span></a> -ийн ерөнхий хэлбэрт бичигдсэн бөгөөд үүнд <span class="math inline">\(v(t)\)</span> нь хамаарах хувьсагч, <span class="math inline">\(t\)</span> нь үл хамаарах хувьсагч, <span class="math inline">\(c_d\)</span> болон <span class="math inline">\(m\)</span> нь параметрүүд, <span class="math inline">\(g\)</span> нь гадаад үйлчлэлийн функц болж байгааг анхаарна уу.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -565,7 +578,7 @@ v(t) = \sqrt{\frac{9.81(68.1)}{0.25}} \tanh\left(\sqrt{\frac{9.81(0.25)}{68.1}} 
 </figcaption>
 </figure>
 </div>
-<p><a href="#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a> тэгшитгэлийг <span class="math inline">\(t_i\)</span> агшин дахь уламжлалын <em>төгсгөлөг ялгаврын ойролцоолол</em> (finite-difference approximation) гэж нэрлэдэг. Үүнийг <span class="quarto-unresolved-ref">?eq-1-8-д</span> орлуулан тавибал:</p>
+<p><a href="#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a> тэгшитгэлийг <span class="math inline">\(t_i\)</span> агшин дахь уламжлалын <em>төгсгөлөг ялгаврын ойролцоолол</em> (finite-difference approximation) гэж нэрлэдэг. Үүнийг <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -д орлуулан тавибал:</p>
 <p><span class="math display">\[
 \frac{v(t_{i+1}) - v(t_i)}{t_{i+1} - t_i} = g - \frac{c_d}{m}v(t_i)^2
 \]</span></p>
@@ -594,7 +607,7 @@ v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын нөхцөл.</strong> Жишээ 1.1-тэй ижил тооцооллыг хий, гэхдээ <a href="#eq-1-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.12</span></a> тэгшитгэлийг ашиглан Эйлерийн аргаар хурдыг тооцоол. Тооцоололд <span class="math inline">\(2\text{ с}\)</span>-ийн алхам ашигла.</p>
-<p><strong>Бодолт.</strong> Тооцооллын эхэнд (<span class="math inline">\(t_0 = 0\)</span>) үсрэгчийн хурд тэг байна. Энэхүү мэдээлэл болон Жишээ 1.1-ийн параметрүүдийг ашиглан <span class="quarto-unresolved-ref">?eq-1-12-оор</span> <span class="math inline">\(t_1 = 2\text{ с}\)</span> агшин дахь хурдыг тооцоолж болно:</p>
+<p><strong>Бодолт.</strong> Тооцооллын эхэнд (<span class="math inline">\(t_0 = 0\)</span>) үсрэгчийн хурд тэг байна. Энэхүү мэдээлэл болон Жишээ 1.1-ийн параметрүүдийг ашиглан <a href="#eq-1-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.12</span></a> -оор <span class="math inline">\(t_1 = 2\text{ с}\)</span> агшин дахь хурдыг тооцоолж болно:</p>
 <p><span class="math display">\[
 v = 0 + \left[9.81 - \frac{0.25}{68.1}(0)^2\right] \times 2 = 19.62\text{ м/с}
 \]</span></p>
@@ -655,7 +668,7 @@ v = 19.62 + \left[9.81 - \frac{0.25}{68.1}(19.62)^2\right] \times 2 = 36.4137\te
 </tr>
 </tbody>
 </table>
-<p>Үр дүнг яг шийдийн хамт <span class="quarto-unresolved-ref">?fig-1-4-т</span> графикаар үзүүлэв. Тоон арга нь яг шийдийн үндсэн шинж чанаруудыг сайн тусгаж байгааг бид харж болно. Гэвч тасралтгүй муруй функцийг ойролцоолохдоо шулуун хэрчмүүдийг ашигласан тул хоёр үр дүнгийн хооронд бага зэрэг зөрүү гарсан байна. Ийм зөрүүг багасгах нэг арга нь илүү жижиг алхам ашиглах явдал юм. Жишээлбэл, <span class="quarto-unresolved-ref">?eq-1-12-ийг</span> <span class="math inline">\(1\text{ с}\)</span>-ийн интервалтайгаар хэрэглэвэл шулуун хэрчмүүд жинхэнэ шийдэд илүү ойр дагах тул алдаа багасна. Гараар тооцоолох үед алхмыг улам жижигрүүлэхэд шаардагдах хөдөлмөр нь ийм тоон шийдийг практик бус болгодог. Харин компьютерын тусламжтайгаар асар олон тооцооллыг хялбархан гүйцэтгэж болно. Ийнхүү та дифференциал тэгшитгэлийг яг бодох шаардлагагүйгээр үсрэгчийн хурдыг нарийвчлалтай загварчилж чадна.</p>
+<p>Үр дүнг яг шийдийн хамт <a href="#fig-1-4" class="quarto-xref">Зураг&nbsp;<span>1.4</span></a> -т графикаар үзүүлэв. Тоон арга нь яг шийдийн үндсэн шинж чанаруудыг сайн тусгаж байгааг бид харж болно. Гэвч тасралтгүй муруй функцийг ойролцоолохдоо шулуун хэрчмүүдийг ашигласан тул хоёр үр дүнгийн хооронд бага зэрэг зөрүү гарсан байна. Ийм зөрүүг багасгах нэг арга нь илүү жижиг алхам ашиглах явдал юм. Жишээлбэл, <a href="#eq-1-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.12</span></a> -ийг <span class="math inline">\(1\text{ с}\)</span>-ийн интервалтайгаар хэрэглэвэл шулуун хэрчмүүд жинхэнэ шийдэд илүү ойр дагах тул алдаа багасна. Гараар тооцоолох үед алхмыг улам жижигрүүлэхэд шаардагдах хөдөлмөр нь ийм тоон шийдийг практик бус болгодог. Харин компьютерын тусламжтайгаар асар олон тооцооллыг хялбархан гүйцэтгэж болно. Ийнхүү та дифференциал тэгшитгэлийг яг бодох шаардлагагүйгээр үсрэгчийн хурдыг нарийвчлалтай загварчилж чадна.</p>
 </div>
 </div>
 <p>Жишээ 1.2-т үзсэнчлэн илүү нарийвчлалтай тоон үр дүн авахын тулд тооцооллын үнэ төлөх шаардлагатай болдог. Нарийвчлалыг нэмэгдүүлэхийн тулд алхмын хэмжээг хоёр дахин багасгах бүрд тооцооллын тоо хоёр дахин өсдөг. Ийнхүү нарийвчлал болон тооцооллын зардал хоёрын хооронд харилцан буулт (trade-off) байдгийг бид харж байна. Ийм харилцан буултууд нь тоон аргуудад голлох байр суурь эзэлдэг бөгөөд энэ номын чухал сэдэв болно.</p>
@@ -682,11 +695,11 @@ v = 19.62 + \left[9.81 - \frac{0.25}{68.1}(19.62)^2\right] \times 2 = 36.4137\te
 \text{Орох урсгал} = \text{гарах урсгал}
 \]</span></p>
 <p><a href="#fig-1-5" class="quarto-xref">Зураг&nbsp;<span>1.5</span></a> дахь уулзварын хувьд энэхүү тэнцвэрийг ашиглан дөрөв дэх хоолойгоор гарах урсгал 60 байх ёстойг тооцоолж болно.</p>
-<p>Банжи үсрэгчийн хувьд тогтворжсон горимын нөхцөл нь нийлбэр хүч тэг болох <span class="quarto-unresolved-ref">?eq-1-8-д</span> тохиолдолтой тохирно:</p>
+<p>Банжи үсрэгчийн хувьд тогтворжсон горимын нөхцөл нь нийлбэр хүч тэг болох <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> тохиолдолтой тохирно:</p>
 <p><span id="eq-1-16"><span class="math display">\[
 mg = c_d v^2
 \tag{1.16}\]</span></span></p>
-<p>Ийнхүү тогтворжсон горимд доош болон дээш чиглэсэн хүчнүүд тэнцвэржих бөгөөд <span class="quarto-unresolved-ref">?eq-1-16-г</span> бодож хязгаарын хурдыг олж болно:</p>
+<p>Ийнхүү тогтворжсон горимд доош болон дээш чиглэсэн хүчнүүд тэнцвэржих бөгөөд <a href="#eq-1-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.16</span></a> -г бодож хязгаарын хурдыг олж болно:</p>
 <p><span class="math display">\[
 v = \sqrt{\frac{gm}{c_d}}
 \]</span></p>
@@ -759,8 +772,8 @@ v = \sqrt{\frac{gm}{c_d}}
 </div>
 </figure>
 </div>
-<p>Барилга болон механикийн инженерүүд ихэвчлэн импульс хадгалагдах хууль дээр үндэслэсэн загваруудад анхаарлаа хандуулдаг. Барилгын инженерчлэлд <span class="quarto-unresolved-ref">?tbl-1-1-д</span> үзүүлсэн энгийн ферм зэрэг бүтээцэд шинжилгээ хийхэд хүчний тэнцвэрийг ашигладаг. Механик инженерчлэлийн жишээ судалгаануудад автомашины дээш доош чиглэсэн шилжилтийн хөдөлгөөн буюу чичиргээг шинжлэхэд яг энэ зарчмыг хэрэглэдэг.</p>
-<p>Эцэст нь, цахилгааны инженерчлэлийн судалгаанд цахилгаан хэлхээг загварчлахын тулд гүйдлийн болон энергийн тэнцвэрийн аль алиныг нь ашигладаг. Цэнэг хадгалагдах хуулиас гарах гүйдлийн тэнцвэр нь <span class="quarto-unresolved-ref">?fig-1-5-д</span> үзүүлсэн урсгалын тэнцвэртэй утгаараа ижил юм. Хоолойн уулзвар дээр урсгал тэнцвэржих ёстойтой адилаар цахилгаан утасны зангилаа дээр цахилгаан гүйдэл тэнцвэржих ёстой. Энергийн тэнцвэр нь хэлхээний аливаа битүү хүрээний дагуух хүчдэлийн өөрчлөлтийн нийлбэр тэг байх ёстойг тодорхойлдог.</p>
+<p>Барилга болон механикийн инженерүүд ихэвчлэн импульс хадгалагдах хууль дээр үндэслэсэн загваруудад анхаарлаа хандуулдаг. Барилгын инженерчлэлд <a href="#tbl-1-1" class="quarto-xref">Хүснэгт&nbsp;<span>1.1</span></a> -д үзүүлсэн энгийн ферм зэрэг бүтээцэд шинжилгээ хийхэд хүчний тэнцвэрийг ашигладаг. Механик инженерчлэлийн жишээ судалгаануудад автомашины дээш доош чиглэсэн шилжилтийн хөдөлгөөн буюу чичиргээг шинжлэхэд яг энэ зарчмыг хэрэглэдэг.</p>
+<p>Эцэст нь, цахилгааны инженерчлэлийн судалгаанд цахилгаан хэлхээг загварчлахын тулд гүйдлийн болон энергийн тэнцвэрийн аль алиныг нь ашигладаг. Цэнэг хадгалагдах хуулиас гарах гүйдлийн тэнцвэр нь <a href="#fig-1-5" class="quarto-xref">Зураг&nbsp;<span>1.5</span></a> -д үзүүлсэн урсгалын тэнцвэртэй утгаараа ижил юм. Хоолойн уулзвар дээр урсгал тэнцвэржих ёстойтой адилаар цахилгаан утасны зангилаа дээр цахилгаан гүйдэл тэнцвэржих ёстой. Энергийн тэнцвэр нь хэлхээний аливаа битүү хүрээний дагуух хүчдэлийн өөрчлөлтийн нийлбэр тэг байх ёстойг тодорхойлдог.</p>
 <p>Хими, барилга, цахилгаан, механикийн инженерчлэлээс гадна бусад олон салбар байдгийг тэмдэглэх нь зүйтэй. Тэдгээрийн ихэнх нь энэхүү “Их дөрвөн” салбартай холбоотой байдаг. Жишээлбэл, химийн инженерчлэлийн ур чадвар нь байгаль орчин, газрын тос, биоанагаахын инженерчлэл зэрэг салбарт өргөн ашиглагддаг. Үүнтэй адилаар агаар сансрын инженерчлэл нь механик инженерчлэлтэй олон зүйлээрээ төстэй. Би дараагийн хуудсуудад эдгээр салбараас жишээ оруулахыг хичээх болно.</p>
 <hr>
 </section>
@@ -798,7 +811,7 @@ c_d = \frac{1}{2}\rho A C_d
 \tag{1.18}\]</span></span></p>
 <p>Ийнхүү нэгтгэсэн эсэргүүцлийн коэффициент нь биеийн талбай, орчны нягт болон хэмжээсгүй эсэргүүцлийн коэффициентээс хамаардаг. Сүүлийнх нь биеийн “барзгаржилт” зэрэг агаарын эсэргүүцэлд нөлөөлөх бусад бүх хүчин зүйлийг тооцдог. Жишээлбэл, сул өргөн хувцас өмссөн үсрэгчийн <span class="math inline">\(C_d\)</span> нь бариу өмсгөлтэй үсрэгчийнхээс их байна.</p>
 <p>Хурд маш бага байх тохиолдолд биеийг тойрох урсгалын горим ламинар болж, эсэргүүцлийн хүч ба хурдны хамаарал шугаман болдгийг анхаарна уу. Үүнийг <em>Стоксын эсэргүүцэл</em> (Stokes drag) гэдэг.</p>
-<p>Банжи үсрэгчийн загвараа боловсруулахдаа бид доош чиглэсэн чиглэлийг эерэг гэж авсан. Иймд <span class="math inline">\(\vec{v} = +1\)</span> бөгөөд эсэргүүцлийн хүч сөрөг байх тул <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> нь <span class="quarto-unresolved-ref">?eq-1-17-ийн</span> зөв илэрхийлэл болж байсан. Өөрөөр хэлбэл, эсэргүүцэл нь хурдыг бууруулдаг.</p>
+<p>Банжи үсрэгчийн загвараа боловсруулахдаа бид доош чиглэсэн чиглэлийг эерэг гэж авсан. Иймд <span class="math inline">\(\vec{v} = +1\)</span> бөгөөд эсэргүүцлийн хүч сөрөг байх тул <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> нь <a href="#eq-1-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.17</span></a> -ийн зөв илэрхийлэл болж байсан. Өөрөөр хэлбэл, эсэргүүцэл нь хурдыг бууруулдаг.</p>
 <p>Гэвч хэрэв үсрэгч дээш чиглэсэн (өөрөөр хэлбэл сөрөг) хурдтай байвал яах вэ? Энэ тохиолдолд <span class="math inline">\(\vec{v} = -1\)</span> болох ба <a href="#eq-1-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.17</span></a> нь эерэг эсэргүүцлийн хүч өгнө. Энэ нь мөн л физикийн хувьд зөв бөгөөд эерэг эсэргүүцлийн хүч нь дээш чиглэсэн сөрөг хурдны эсрэг доош үйлчилнэ.</p>
 <p>Харамсалтай нь энэ тохиолдолд <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> нь чиглэл заах нэгж векторыг агуулаагүй тул сөрөг эсэргүүцлийн хүч гаргаж өгдөг. Өөрөөр хэлбэл, хурдыг квадрат зэрэгт дэвшүүлснээр түүний тэмдэг буюу чиглэл нь алдагддаг. Үүний үр дүнд агаарын эсэргүүцэл нь дээш чиглэсэн хурдыг улам хурдасгадаг гэсэн физикийн хувьд бодит бус үр дүн гарна!</p>
 <p>Энэхүү жишээ судалгаанд бид загвараа доош болон дээш чиглэсэн хурдны аль алинд нь зөв ажилладаг болгон өөрчилнө. Өөрчилсөн загвараа Жишээ 1.2-той ижил нөхцөлд, гэхдээ <span class="math inline">\(v(0) = -40\text{ м/с}\)</span> анхны утгатайгаар шалгая. Үүнээс гадна үсрэгчийн байрлалыг тодорхойлохын тулд тоон шинжилгээг хэрхэн өргөтгөж болохыг харуулна.</p>
@@ -818,7 +831,7 @@ F_d = -c_d v |v|
 <p><span id="eq-1-22"><span class="math display">\[
 \frac{dx}{dt} = -v
 \tag{1.22}\]</span></span></p>
-<p>Хурднаас ялгаатай нь энэ томьёололд дээш чиглэсэн зайг эерэг гэж үзсэн. <span class="quarto-unresolved-ref">?eq-1-12-той</span> адилаар энэ тэгшитгэлийг Эйлерийн аргаар тоон интегралчилбал:</p>
+<p>Хурднаас ялгаатай нь энэ томьёололд дээш чиглэсэн зайг эерэг гэж үзсэн. <a href="#eq-1-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.12</span></a> -той адилаар энэ тэгшитгэлийг Эйлерийн аргаар тоон интегралчилбал:</p>
 <p><span id="eq-1-23"><span class="math display">\[
 x_{i+1} = x_i - v(t_i)\Delta t
 \tag{1.23}\]</span></span></p>
@@ -838,7 +851,7 @@ v(4) = -8.6326 + \left[9.81 - \frac{0.25}{68.1}(-8.6326)(8.6326)\right]2 = 11.53
 x(4) = 80 - (-8.6326)2 = 97.2651\text{ м}
 \]</span></p>
 <p>Буруу эсэргүүцлийн томьёолол нь <span class="math inline">\(-20.0858\text{ м/с}\)</span> ба <span class="math inline">\(144.2549\text{ м}\)</span> гэсэн утга өгнө.</p>
-<p>Тооцооллыг үргэлжлүүлэн хийж, буруу эсэргүүцлийн загвараар гаргасан үр дүнтэй хамт <span class="quarto-unresolved-ref">?fig-1-7-д</span> харуулав. Эсэргүүцэл нь хурдыг үргэлж сааруулдаг тул зөв томьёолол нь илүү хурдан удааширч байгааг анхаарна уу.</p>
+<p>Тооцооллыг үргэлжлүүлэн хийж, буруу эсэргүүцлийн загвараар гаргасан үр дүнтэй хамт <a href="#fig-1-7" class="quarto-xref">Зураг&nbsp;<span>1.6</span></a> -д харуулав. Эсэргүүцэл нь хурдыг үргэлж сааруулдаг тул зөв томьёолол нь илүү хурдан удааширч байгааг анхаарна уу.</p>
 <p>Хугацаа өнгөрөх тусам хоёр хурдны шийд хоёулаа доош чиглэх бөгөөд энэ үед <a href="#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> зөв ажиллах тул ижил хязгаарын хурд руу нийлнэ. Гэвч өндрийг урьдчилан таамаглахад үзүүлэх нөлөө нь маш их бөгөөд буруу эсэргүүцлийн тохиолдолд хамаагүй өндөр траектор үүсгэж байна.</p>
 <p>Энэхүү жишээ судалгаа нь зөв физик загвартай байх нь хэр чухал болохыг харуулж байна. Зарим тохиолдолд шийд нь илт бодит бус үр дүн өгдөг. Харин энэ жишээнд буруу шийд нь буруу гэдгийг нүдээр хараад шууд таних боломжгүй, өөрөөр хэлбэл буруу шийд нь “боломжийн мэт” харагдаж байгаа нь илүү аюултай юм.</p>
 <div id="fig-1-7" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -962,7 +975,7 @@ F_U = -c' v
 \]</span></p>
 <p><strong>(a)</strong> <span class="math inline">\(k = 0.175\text{ өдөр}^{-1}\)</span> үед <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(1\text{ өдөр}\)</span> хүртэл энэ тэгшитгэлийг Эйлерийн аргаар бод. Алхмын хэмжээг <span class="math inline">\(\Delta t = 0.1\text{ өдөр}\)</span> гэж ав. <span class="math inline">\(t = 0\)</span> агшин дахь концентраци <span class="math inline">\(100\text{ Бк/л}\)</span>.<br>
 <strong>(b)</strong> Шийдийг хагас логарифм график дээр (<span class="math inline">\(\ln c\)</span>-ийг <span class="math inline">\(t\)</span>-ээс хамааруулан) байгуулж, налалтыг нь тодорхойл. Үр дүнгээ тайлбарла.</p>
-<p><strong>1.9</strong> Нөөцийн сав (<a href="#fig-p1-9" class="quarto-xref">Зураг&nbsp;<span>1.7</span></a>) нь <span class="math inline">\(y\)</span> гүнтэй шингэн агуулдаг бөгөөд сав хагас дүүрэн үед <span class="math inline">\(y = 0\)</span> байна. Хэрэгцээг хангахын тулд шингэнийг <span class="math inline">\(Q\)</span> тогтмол урсгалын хурдаар гадагш авдаг. Савыг <span class="math inline">\(3Q\sin^2(t)\)</span> синусоидаль хурдаар дахин дүүргэдэг. Энэ системийн хувьд <span class="quarto-unresolved-ref">?eq-1-14-ийг</span> дараах байдлаар бичиж болно:</p>
+<p><strong>1.9</strong> Нөөцийн сав (<a href="#fig-p1-9" class="quarto-xref">Зураг&nbsp;<span>1.7</span></a>) нь <span class="math inline">\(y\)</span> гүнтэй шингэн агуулдаг бөгөөд сав хагас дүүрэн үед <span class="math inline">\(y = 0\)</span> байна. Хэрэгцээг хангахын тулд шингэнийг <span class="math inline">\(Q\)</span> тогтмол урсгалын хурдаар гадагш авдаг. Савыг <span class="math inline">\(3Q\sin^2(t)\)</span> синусоидаль хурдаар дахин дүүргэдэг. Энэ системийн хувьд <a href="#eq-1-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.14</span></a> -ийг дараах байдлаар бичиж болно:</p>
 <p><span class="math display">\[
 \frac{d(Ay)}{dt} = 3Q\sin^2(t) - Q
 \]</span></p>
@@ -1016,7 +1029,7 @@ Q = m \int_{T_1}^{T_2} C_v dT = m C_v (T_2 - T_1)
 PV = \frac{m}{\text{Mwt}} RT
 \]</span></p>
 <p>үүнд <span class="math inline">\(P\)</span> — хийн даралт, <span class="math inline">\(V\)</span> — хийн эзлэхүүн, <span class="math inline">\(\text{Mwt}\)</span> — хийн молекул масс (агаарын хувьд <span class="math inline">\(28.97\text{ кг/кмоль}\)</span>), <span class="math inline">\(R\)</span> — идеал хийн тогтмол [<span class="math inline">\(8.314\text{ кПа}\cdot\text{м}^3/(\text{кмоль}\cdot\text{К})\)</span>].</p>
-<p><strong>1.13</strong> <span class="quarto-unresolved-ref">?fig-p1-13-д</span> дундаж эрэгтэй хүн нэг өдрийн дотор ус авах болон алдах янз бүрийн замуудыг харуулав. Хоолоор <span class="math inline">\(1\text{ л}\)</span> ус орж, биеийн бодисын солилцоогоор <span class="math inline">\(0.3\text{ л}\)</span> ус үүсдэг. Нэг өдрийн турш амьсгалах үед амьсгал авахад <span class="math inline">\(0.05\text{ л}\)</span>, гаргахад <span class="math inline">\(0.4\text{ л}\)</span> ус солилцогддог. Бие мөн хөлс, шээс, өтгөн болон арьсаар дамжуулан харгалзан <span class="math inline">\(0.3\)</span>, <span class="math inline">\(1.4\)</span>, <span class="math inline">\(0.2\)</span> ба <span class="math inline">\(0.35\text{ л}\)</span> ус алддаг. Тогтворжсон төлөвийг хадгалахын тулд өдөрт хэдий хэмжээний ус уух шаардлагатай вэ?</p>
+<p><strong>1.13</strong> <a href="#fig-p1-13" class="quarto-xref">Зураг&nbsp;<span>1.9</span></a> -д дундаж эрэгтэй хүн нэг өдрийн дотор ус авах болон алдах янз бүрийн замуудыг харуулав. Хоолоор <span class="math inline">\(1\text{ л}\)</span> ус орж, биеийн бодисын солилцоогоор <span class="math inline">\(0.3\text{ л}\)</span> ус үүсдэг. Нэг өдрийн турш амьсгалах үед амьсгал авахад <span class="math inline">\(0.05\text{ л}\)</span>, гаргахад <span class="math inline">\(0.4\text{ л}\)</span> ус солилцогддог. Бие мөн хөлс, шээс, өтгөн болон арьсаар дамжуулан харгалзан <span class="math inline">\(0.3\)</span>, <span class="math inline">\(1.4\)</span>, <span class="math inline">\(0.2\)</span> ба <span class="math inline">\(0.35\text{ л}\)</span> ус алддаг. Тогтворжсон төлөвийг хадгалахын тулд өдөрт хэдий хэмжээний ус уух шаардлагатай вэ?</p>
 <div id="fig-p1-13" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p1-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1032,7 +1045,7 @@ PV = \frac{m}{\text{Mwt}} RT
 g(x) = g(0)\frac{R^2}{(R + x)^2}
 \]</span></p>
 <p>үүнд <span class="math inline">\(g(x)\)</span> — дэлхийн гадаргуугаас дээш <span class="math inline">\(x\)</span> (<span class="math inline">\(\text{м}\)</span>) өндөрт байх чөлөөт уналтын хурдатгал (<span class="math inline">\(\text{м/с}^2\)</span>), <span class="math inline">\(g(0)\)</span> — дэлхийн гадаргуу дээрх чөлөөт уналтын хурдатгал (<span class="math inline">\(\cong 9.81\text{ м/с}^2\)</span>), <span class="math inline">\(R\)</span> — дэлхийн радиус (<span class="math inline">\(\cong 6.37 \times 10^6\text{ м}\)</span>).</p>
-<p><strong>(a)</strong> <span class="quarto-unresolved-ref">?eq-1-8-ийг</span> гаргасантай ижил аргаар, таталцлын энэхүү илүү бүрэн илэрхийллийг ашиглан хурд хугацаанаас хамаарах дифференциал тэгшитгэлийг хүчний тэнцвэрээр гарга. Гэхдээ энэ гаргалгаанд дээш чиглэсэн хурдыг эерэг гэж үз.<br>
+<p><strong>(a)</strong> <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -ийг гаргасантай ижил аргаар, таталцлын энэхүү илүү бүрэн илэрхийллийг ашиглан хурд хугацаанаас хамаарах дифференциал тэгшитгэлийг хүчний тэнцвэрээр гарга. Гэхдээ энэ гаргалгаанд дээш чиглэсэн хурдыг эерэг гэж үз.<br>
 <strong>(b)</strong> Агаарын эсэргүүцэл маш бага (орхиж болохуйц) үед давхар функцийн уламжлалын дүрмийг ашиглан дифференциал тэгшитгэлийг хугацаанаас бус өндрөөс хамаарсан хэлбэрт шилжүүл. Давхар функцийн уламжлалын дүрмийг саная:</p>
 <p><span class="math display">\[
 \frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt}
@@ -1044,7 +1057,7 @@ g(x) = g(0)\frac{R^2}{(R + x)^2}
 \frac{dV}{dt} = -kA
 \]</span></p>
 <p>үүнд <span class="math inline">\(V\)</span> — эзлэхүүн (<span class="math inline">\(\text{мм}^3\)</span>), <span class="math inline">\(t\)</span> — хугацаа (<span class="math inline">\(\text{мин}\)</span>), <span class="math inline">\(k\)</span> — ууршилтын хурд (<span class="math inline">\(\text{мм/мин}\)</span>), <span class="math inline">\(A\)</span> — гадаргуугийн талбай (<span class="math inline">\(\text{мм}^2\)</span>). <span class="math inline">\(0.25\text{ мин}\)</span> алхамтай Эйлерийн аргыг ашиглан <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(10\text{ мин}\)</span> хүртэл дуслын эзлэхүүнийг тооцоол. <span class="math inline">\(k = 0.08\text{ мм/мин}\)</span> бөгөөд дусал анх <span class="math inline">\(2.5\text{ мм}\)</span> радиустай байсан гэж үз. Эцсийн тооцоолсон эзлэхүүнээсээ радиусыг нь олж, ууршилтын хурдтай нийцэж байгаа эсэхийг шалган үр дүнгийнхээ үнэн зөвийг үнэл.</p>
-<p><strong>1.16</strong> <span class="quarto-unresolved-ref">?fig-p1-16-д</span> үзүүлсэн сүлжээ рүү шингэн шахдаг. Хэрэв <span class="math inline">\(Q_2 = 0.7\)</span>, <span class="math inline">\(Q_3 = 0.5\)</span>, <span class="math inline">\(Q_7 = 0.1\)</span> ба <span class="math inline">\(Q_8 = 0.3\text{ м}^3/\text{с}\)</span> бол бусад урсгалуудыг тодорхойл.</p>
+<p><strong>1.16</strong> <a href="#fig-p1-16" class="quarto-xref">Зураг&nbsp;<span>1.10</span></a> -д үзүүлсэн сүлжээ рүү шингэн шахдаг. Хэрэв <span class="math inline">\(Q_2 = 0.7\)</span>, <span class="math inline">\(Q_3 = 0.5\)</span>, <span class="math inline">\(Q_7 = 0.1\)</span> ба <span class="math inline">\(Q_8 = 0.3\text{ м}^3/\text{с}\)</span> бол бусад урсгалуудыг тодорхойл.</p>
 <div id="fig-p1-16" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p1-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1069,12 +1082,12 @@ g(x) = g(0)\frac{R^2}{(R + x)^2}
 \frac{dx}{dt} = v(t)
 \tag{1.24}\]</span></span></p>
 <p>Жишээ 1.2-той ижил параметр болон нөхцөлүүдийг ашиглан чөлөөт уналтын эхний 10 секундийн хугацаан дахь хурд болон унасан зайг хоёуланг нь тодорхойлохын тулд <a href="#eq-p1-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.24</span></a> болон <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> тэгшитгэлүүдийг Эйлерийн аргаар тоон интегралчил. Үр дүнгийнхээ графикийг байгуул.</p>
-<p><strong>1.20</strong> Шингэн дундуур унаж буй биетэд доош татах хүндийн хүч (жин) болон эсэргүүцлийн хүчнээс гадна түрэгдсэн эзлэхүүнд пропорциональ өргөх хүч (<em>Архимедын хууль</em>) үйлчилдэг. Жишээлбэл, <span class="math inline">\(d\)</span> (<span class="math inline">\(\text{м}\)</span>) диаметртэй бөмбөрцгийн эзлэхүүн <span class="math inline">\(V = \pi d^3/6\)</span>, нүүрэн талбай нь <span class="math inline">\(A = \pi d^2/4\)</span> байдаг. Тэгвэл өргөх хүчийг <span class="math inline">\(F_b = -\rho V g\)</span> гэж тооцоолж болно. Агаар дундуур хөдөлж буй банжи үсрэгчийн хувьд өргөх хүч харьцангуй бага тул бид <span class="quarto-unresolved-ref">?eq-1-8-ийг</span> гаргахдаа үүнийг орхисон. Гэвч ус зэрэг илүү нягт шингэнд энэ хүч мэдэгдэхүйц болдог.</p>
-<p><strong>(a)</strong> <span class="quarto-unresolved-ref">?eq-1-8-ийг</span> гаргасантай ижил аргаар өргөх хүчийг оруулж, эсэргүүцлийн хүчийг <span class="quarto-unresolved-ref">?sec-1-4-т</span> тайлбарласнаар илэрхийлэн дифференциал тэгшитгэл гарга.<br>
+<p><strong>1.20</strong> Шингэн дундуур унаж буй биетэд доош татах хүндийн хүч (жин) болон эсэргүүцлийн хүчнээс гадна түрэгдсэн эзлэхүүнд пропорциональ өргөх хүч (<em>Архимедын хууль</em>) үйлчилдэг. Жишээлбэл, <span class="math inline">\(d\)</span> (<span class="math inline">\(\text{м}\)</span>) диаметртэй бөмбөрцгийн эзлэхүүн <span class="math inline">\(V = \pi d^3/6\)</span>, нүүрэн талбай нь <span class="math inline">\(A = \pi d^2/4\)</span> байдаг. Тэгвэл өргөх хүчийг <span class="math inline">\(F_b = -\rho V g\)</span> гэж тооцоолж болно. Агаар дундуур хөдөлж буй банжи үсрэгчийн хувьд өргөх хүч харьцангуй бага тул бид <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -ийг гаргахдаа үүнийг орхисон. Гэвч ус зэрэг илүү нягт шингэнд энэ хүч мэдэгдэхүйц болдог.</p>
+<p><strong>(a)</strong> <a href="#eq-1-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.8</span></a> -ийг гаргасантай ижил аргаар өргөх хүчийг оруулж, эсэргүүцлийн хүчийг <a href="#sec-1-4" class="quarto-xref"><span>Хэсэг 1.4</span></a> -т тайлбарласнаар илэрхийлэн дифференциал тэгшитгэл гарга.<br>
 <strong>(b)</strong> (a)-д гаргасан дифференциал тэгшитгэлийг бөмбөрцгийн тусгай тохиолдолд дахин бич.<br>
 <strong>(c)</strong> (b)-д гаргасан тэгшитгэлийг ашиглан хязгаарын хурдыг (өөрөөр хэлбэл тогтворжсон горимын тохиолдол) тооцоол. Ус дундуур унаж буй бөмбөрцгийн хувьд дараах параметрүүдийг ашигла: бөмбөрцгийн диаметр <span class="math inline">\(= 1\text{ см}\)</span>, бөмбөрцгийн нягт <span class="math inline">\(= 2700\text{ кг/м}^3\)</span>, усны нягт <span class="math inline">\(= 1000\text{ кг/м}^3\)</span>, <span class="math inline">\(C_d = 0.47\)</span>.<br>
 <strong>(d)</strong> <span class="math inline">\(\Delta t = 0.03125\text{ с}\)</span> алхамтай Эйлерийн аргыг ашиглан анхны хурд тэг байх үед <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.25\text{ с}\)</span> хүртэлх хурдыг тоон аргаар бод.</p>
-<p><strong>1.21</strong> <span class="quarto-unresolved-ref">?sec-1-4-т</span> дурдсанчлан турбулент нөхцөлд (Рейнольдсын тоо өндөр үед) эсэргүүцлийн хүчний суурь илэрхийллийг дараах байдлаар томьёолж болно:</p>
+<p><strong>1.21</strong> <a href="#sec-1-4" class="quarto-xref"><span>Хэсэг 1.4</span></a> -т дурдсанчлан турбулент нөхцөлд (Рейнольдсын тоо өндөр үед) эсэргүүцлийн хүчний суурь илэрхийллийг дараах байдлаар томьёолж болно:</p>
 <p><span class="math display">\[
 F_d = -\frac{1}{2}\rho A C_d v |v|
 \]</span></p>
@@ -1083,7 +1096,7 @@ F_d = -\frac{1}{2}\rho A C_d v |v|
 <strong>(b)</strong> <span class="math inline">\(\Delta t = 2\text{ с}\)</span> алхамтай Эйлерийн аргыг ашиглан эхний 14 секундийн турш дахь бөмбөрцгийн байрлал болон хурдыг тооцоол. Тооцоололд дараах параметрүүдийг ашигла: <span class="math inline">\(d = 120\text{ см}\)</span>, <span class="math inline">\(\rho = 1.3\text{ кг/м}^3\)</span>, <span class="math inline">\(\rho_s = 2700\text{ кг/м}^3\)</span>, <span class="math inline">\(C_d = 0.47\)</span>. Бөмбөрцөг <span class="math inline">\(x(0) = 100\text{ м}\)</span> ба <span class="math inline">\(v(0) = -40\text{ м/с}\)</span> анхны нөхцөлтэй гэж үз.<br>
 <strong>(c)</strong> Үр дүнгийнхээ графикийг (<span class="math inline">\(x\)</span> болон <span class="math inline">\(v\)</span>-г <span class="math inline">\(t\)</span>-ээс хамааруулан) байгуулж, бөмбөрцөг газарт хэзээ унахыг графикаас ойролцоогоор тооцоол.<br>
 <strong>(d)</strong> Нийлбэр хоёрдугаар эрэмбийн эсэргүүцлийн коэффициент <span class="math inline">\(c_d'\)</span> (<span class="math inline">\(\text{кг/м}\)</span>)-ийн утгыг тооцоол. Нийлбэр хоёрдугаар эрэмбийн эсэргүүцлийн коэффициент гэдэг нь хурдны эцсийн дифференциал тэгшитгэлд <span class="math inline">\(v|v|\)</span>-г үржүүлж буй гишүүн гэдгийг анхаарна уу.</p>
-<p><strong>1.22</strong> <span class="quarto-unresolved-ref">?fig-p1-22-т</span> үзүүлснээр тайван шингэн дотор тунаж буй бөмбөрцөг хэлбэртэй жижиг хэсэгт гурван хүч үйлчилдэг: доош татах хүндийн хүч (<span class="math inline">\(F_G\)</span>), дээш чиглэсэн өргөх хүч (<span class="math inline">\(F_B\)</span>) болон эсэргүүцлийн хүч (<span class="math inline">\(F_D\)</span>). Хүндийн болон өргөх хүчийг Ньютоны хоёрдугаар хуулиар тооцоолж болох ба сүүлийнх нь түрэгдсэн шингэний жинтэй тэнцүү байна. Ламинар урсгалын хувьд эсэргүүцлийн хүчийг <em>Стоксын хуулиар</em> тооцоолж болно:</p>
+<p><strong>1.22</strong> <a href="#fig-p1-22" class="quarto-xref">Зураг&nbsp;<span>1.11</span></a> -т үзүүлснээр тайван шингэн дотор тунаж буй бөмбөрцөг хэлбэртэй жижиг хэсэгт гурван хүч үйлчилдэг: доош татах хүндийн хүч (<span class="math inline">\(F_G\)</span>), дээш чиглэсэн өргөх хүч (<span class="math inline">\(F_B\)</span>) болон эсэргүүцлийн хүч (<span class="math inline">\(F_D\)</span>). Хүндийн болон өргөх хүчийг Ньютоны хоёрдугаар хуулиар тооцоолж болох ба сүүлийнх нь түрэгдсэн шингэний жинтэй тэнцүү байна. Ламинар урсгалын хувьд эсэргүүцлийн хүчийг <em>Стоксын хуулиар</em> тооцоолж болно:</p>
 <p><span class="math display">\[
 F_D = 3\pi\mu d v
 \]</span></p>
@@ -1103,7 +1116,7 @@ F_D = 3\pi\mu d v
 <strong>(c)</strong> (b)-ийн үр дүнг ашиглан усанд тунаж буй бөмбөрцөг хэлбэртэй лагийн жижиг хэсгийн хязгаарын хурдыг <span class="math inline">\(\text{м/с}\)</span>-ээр тооцоол: <span class="math inline">\(d = 10\ \mu\text{м}\)</span>, <span class="math inline">\(\rho = 1\text{ г/см}^3\)</span>, <span class="math inline">\(\rho_s = 2.65\text{ г/см}^3\)</span>, <span class="math inline">\(\mu = 0.014\text{ г/(см}\cdot\text{с)}\)</span>.<br>
 <strong>(d)</strong> Урсгал ламинар эсэхийг шалга.<br>
 <strong>(e)</strong> <span class="math inline">\(v(0) = 0\)</span> анхны нөхцөлтэй үед <span class="math inline">\(\Delta t = 2^{-18}\text{ с}\)</span> алхамтай Эйлерийн аргыг ашиглан <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(2^{-15}\text{ с}\)</span> хүртэлх хурдыг тооцоол.</p>
-<p><strong>1.23</strong> <span class="quarto-unresolved-ref">?fig-p1-23-т</span> үзүүлснээр жигд ачаалалтай (<span class="math inline">\(w = 10{,}000\text{ кг/м}\)</span>) консоль дамнурууны доош чиглэсэн хотойлт <span class="math inline">\(y\)</span> (<span class="math inline">\(\text{м}\)</span>)-ийг дараах томьёогоор тооцоолж болно:</p>
+<p><strong>1.23</strong> <a href="#fig-p1-23" class="quarto-xref">Зураг&nbsp;<span>1.12</span></a> -т үзүүлснээр жигд ачаалалтай (<span class="math inline">\(w = 10{,}000\text{ кг/м}\)</span>) консоль дамнурууны доош чиглэсэн хотойлт <span class="math inline">\(y\)</span> (<span class="math inline">\(\text{м}\)</span>)-ийг дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
 y = \frac{w}{24EI}\left(x^4 - 4Lx^3 + 6L^2x^2\right)
 \]</span></p>
@@ -1133,7 +1146,7 @@ y = \frac{w}{24EI}\left(x^4 - 4Lx^3 + 6L^2x^2\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>1.25</strong> Шингэнээс гадна <em>Архимедын хууль</em> нь дэлхийн царцдас дахь хатуу биетүүдэд хэрэглэгдэхдээ геологийн шинжлэх ухаанд тустай болох нь батлагдсан. <span class="quarto-unresolved-ref">?fig-p1-25-д</span> дэлхийн гадаргуу дээр илүү нягт базальт давхарга дээр хөнгөн, конус хэлбэртэй боржин уул “хөвж буй” тохиолдлыг харуулав. Гадаргуугаас доош орших конусын хэсгийг албан ёсоор <em>огтлогдсон конус</em> (frustum) гэж нэрлэдгийг анхаарна уу. Базальтын нягт (<span class="math inline">\(\rho_b\)</span>), боржингийн нягт (<span class="math inline">\(\rho_g\)</span>), конусын суурийн радиус (<span class="math inline">\(r\)</span>), мөн дэлхийн гадаргуугаас дээш (<span class="math inline">\(h_1\)</span>) болон доош (<span class="math inline">\(h_2\)</span>) орших өндрүүдээр энэ тохиолдлын тогтворжсон горимын хүчний тэнцвэрийг гарга.</p>
+<p><strong>1.25</strong> Шингэнээс гадна <em>Архимедын хууль</em> нь дэлхийн царцдас дахь хатуу биетүүдэд хэрэглэгдэхдээ геологийн шинжлэх ухаанд тустай болох нь батлагдсан. <a href="#fig-p1-25" class="quarto-xref">Зураг&nbsp;<span>1.14</span></a> -д дэлхийн гадаргуу дээр илүү нягт базальт давхарга дээр хөнгөн, конус хэлбэртэй боржин уул “хөвж буй” тохиолдлыг харуулав. Гадаргуугаас доош орших конусын хэсгийг албан ёсоор <em>огтлогдсон конус</em> (frustum) гэж нэрлэдгийг анхаарна уу. Базальтын нягт (<span class="math inline">\(\rho_b\)</span>), боржингийн нягт (<span class="math inline">\(\rho_g\)</span>), конусын суурийн радиус (<span class="math inline">\(r\)</span>), мөн дэлхийн гадаргуугаас дээш (<span class="math inline">\(h_1\)</span>) болон доош (<span class="math inline">\(h_2\)</span>) орших өндрүүдээр энэ тохиолдлын тогтворжсон горимын хүчний тэнцвэрийг гарга.</p>
 <div id="fig-p1-25" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p1-25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1144,7 +1157,7 @@ y = \frac{w}{24EI}\left(x^4 - 4Lx^3 + 6L^2x^2\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>1.26</strong> <span class="quarto-unresolved-ref">?fig-p1-26-д</span> үзүүлснээр <em>RLC хэлхээ</em> нь эсэргүүцэл (<span class="math inline">\(R\)</span>), ороомог (<span class="math inline">\(L\)</span>) болон конденсатор (<span class="math inline">\(C\)</span>) гэсэн гурван элементээс бүрдэнэ. Элемент бүрээр гүйдэл гүйхэд хүчдэлийн уналт үүсдэг. Кирхгофын хүчдэлийн хоёрдугаар хуулиар битүү хэлхээний дагуух эдгээр хүчдэлийн уналтын алгебрын нийлбэр тэгтэй тэнцүү байна:</p>
+<p><strong>1.26</strong> <a href="#fig-p1-26" class="quarto-xref">Зураг&nbsp;<span>1.15</span></a> -д үзүүлснээр <em>RLC хэлхээ</em> нь эсэргүүцэл (<span class="math inline">\(R\)</span>), ороомог (<span class="math inline">\(L\)</span>) болон конденсатор (<span class="math inline">\(C\)</span>) гэсэн гурван элементээс бүрдэнэ. Элемент бүрээр гүйдэл гүйхэд хүчдэлийн уналт үүсдэг. Кирхгофын хүчдэлийн хоёрдугаар хуулиар битүү хэлхээний дагуух эдгээр хүчдэлийн уналтын алгебрын нийлбэр тэгтэй тэнцүү байна:</p>
 <p><span class="math display">\[
 iR + L\frac{di}{dt} + \frac{q}{C} = 0
 \]</span></p>
@@ -1168,7 +1181,7 @@ iR + L\frac{di}{dt} + \frac{q}{C} = 0
 <p><strong>(a)</strong> <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>, <span class="math inline">\(v_x = dx/dt\)</span> болон <span class="math inline">\(v_y = dy/dt\)</span>-ийн дөрвөн дифференциал тэгшитгэлийн системийг бич.<br>
 <strong>(b)</strong> Хэрэв анхны хэвтээ байрлалыг <span class="math inline">\(x = 0\)</span> гэж авбал <span class="math inline">\(\Delta t = 1\text{ с}\)</span> алхамтай Эйлерийн аргыг ашиглан эхний 10 секундийн турш дахь шүхэрчний байрлалыг тооцоол.<br>
 <strong>(c)</strong> <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(t\)</span>-ээс болон <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(x\)</span>-ээс хамааруулан графикууд байгуул. Хэрэв шүхэр нээгдэхгүй бол шүхэрчин хэзээ, хаана газарт унахыг графикаас ойролцоогоор тодорхойл.</p>
-<p><strong>1.28</strong> <span class="quarto-unresolved-ref">?fig-p1-28-д</span> халуун агаарын бөмбөлгийн системд үйлчлэх хүчнүүдийг харуулав.</p>
+<p><strong>1.28</strong> <a href="#fig-p1-28" class="quarto-xref">Зураг&nbsp;<span>1.16</span></a> -д халуун агаарын бөмбөлгийн системд үйлчлэх хүчнүүдийг харуулав.</p>
 <div id="fig-p1-28" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p1-28-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1740,6 +1753,9 @@ m = m_G + m_P
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="./2.html" class="pagination-link" aria-label="Python хэлний үндэс">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->

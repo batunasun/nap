@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Python хэлний үндэс – Номын нэр</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./3.html" rel="next">
+<link href="./1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Номын нэр</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quarto Book Template</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#эхлэх-бодлогын-санаа" id="toc-эхлэх-бодлогын-санаа" class="nav-link active" data-scroll-target="#эхлэх-бодлогын-санаа">Эхлэх бодлогын санаа</a></li>
+  <li><a href="#sec-2-1" id="toc-sec-2-1" class="nav-link" data-scroll-target="#sec-2-1"><span class="header-section-number">2.1</span> 2.1 Spyder ба IPython орчин</a></li>
+  <li><a href="#sec-2-2" id="toc-sec-2-2" class="nav-link" data-scroll-target="#sec-2-2"><span class="header-section-number">2.2</span> 2.2 Утга оноох (Assignment)</a>
+  <ul class="collapse">
+  <li><a href="#sec-2-2-1" id="toc-sec-2-2-1" class="nav-link" data-scroll-target="#sec-2-2-1"><span class="header-section-number">2.2.1</span> 2.2.1 Скаляр хэмжигдэхүүнүүд</a></li>
+  <li><a href="#sec-2-2-2" id="toc-sec-2-2-2" class="nav-link" data-scroll-target="#sec-2-2-2"><span class="header-section-number">2.2.2</span> 2.2.2 Массив, вектор ба матрицууд</a></li>
+  <li><a href="#sec-2-2-3" id="toc-sec-2-2-3" class="nav-link" data-scroll-target="#sec-2-2-3"><span class="header-section-number">2.2.3</span> 2.2.3 Тодорхойлох цэг (<code>:</code>) ба индексийн муж</a></li>
+  <li><a href="#sec-2-2-4" id="toc-sec-2-2-4" class="nav-link" data-scroll-target="#sec-2-2-4"><span class="header-section-number">2.2.4</span> 2.2.4 <code>arange</code>, <code>linspace</code> ба <code>logspace</code> функцүүд</a></li>
+  <li><a href="#sec-2-2-5" id="toc-sec-2-2-5" class="nav-link" data-scroll-target="#sec-2-2-5"><span class="header-section-number">2.2.5</span> 2.2.5 Тэмдэгт мөрүүд (Character Strings)</a></li>
+  </ul></li>
+  <li><a href="#sec-2-3" id="toc-sec-2-3" class="nav-link" data-scroll-target="#sec-2-3"><span class="header-section-number">2.3</span> 2.3 Математик үйлдлүүд</a>
+  <ul class="collapse">
+  <li><a href="#арифметик-операторууд-ба-үйлдлийн-дараалал" id="toc-арифметик-операторууд-ба-үйлдлийн-дараалал" class="nav-link" data-scroll-target="#арифметик-операторууд-ба-үйлдлийн-дараалал"><span class="header-section-number">2.3.1</span> Арифметик операторууд ба үйлдлийн дараалал</a></li>
+  <li><a href="#матриц-ба-массивын-үйлдлүүд" id="toc-матриц-ба-массивын-үйлдлүүд" class="nav-link" data-scroll-target="#матриц-ба-массивын-үйлдлүүд"><span class="header-section-number">2.3.2</span> Матриц ба массивын үйлдлүүд</a></li>
+  </ul></li>
+  <li><a href="#sec-2-4" id="toc-sec-2-4" class="nav-link" data-scroll-target="#sec-2-4"><span class="header-section-number">2.4</span> 2.4 Суурилуулсан функцүүдийг ашиглах</a>
+  <ul class="collapse">
+  <li><a href="#хэрэглэгчийн-функц-ба-векторчлал-vectorization" id="toc-хэрэглэгчийн-функц-ба-векторчлал-vectorization" class="nav-link" data-scroll-target="#хэрэглэгчийн-функц-ба-векторчлал-vectorization"><span class="header-section-number">2.4.1</span> Хэрэглэгчийн функц ба векторчлал (Vectorization)</a></li>
+  </ul></li>
+  <li><a href="#sec-2-5" id="toc-sec-2-5" class="nav-link" data-scroll-target="#sec-2-5"><span class="header-section-number">2.5</span> 2.5 График байгуулах</a>
+  <ul class="collapse">
+  <li><a href="#цэгэн-график-ба-тэмдэглэгээ-markers" id="toc-цэгэн-график-ба-тэмдэглэгээ-markers" class="nav-link" data-scroll-target="#цэгэн-график-ба-тэмдэглэгээ-markers"><span class="header-section-number">2.5.1</span> Цэгэн график ба тэмдэглэгээ (Markers)</a></li>
+  <li><a href="#олон-муруй-давхарлах-ба-тайлбар-legend" id="toc-олон-муруй-давхарлах-ба-тайлбар-legend" class="nav-link" data-scroll-target="#олон-муруй-давхарлах-ба-тайлбар-legend"><span class="header-section-number">2.5.2</span> Олон муруй давхарлах ба тайлбар (Legend)</a></li>
+  <li><a href="#гистограмм-histogram" id="toc-гистограмм-histogram" class="nav-link" data-scroll-target="#гистограмм-histogram"><span class="header-section-number">2.5.3</span> Гистограмм (Histogram)</a></li>
+  </ul></li>
+  <li><a href="#sec-2-6" id="toc-sec-2-6" class="nav-link" data-scroll-target="#sec-2-6"><span class="header-section-number">2.6</span> 2.6 Бусад эх сурвалж ба тусламж</a></li>
+  <li><a href="#sec-2-7" id="toc-sec-2-7" class="nav-link" data-scroll-target="#sec-2-7"><span class="header-section-number">2.7</span> 2.7 Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</a>
+  <ul class="collapse">
+  <li><a href="#таамаглал-ба-зүй-тогтлын-шинжилгээ" id="toc-таамаглал-ба-зүй-тогтлын-шинжилгээ" class="nav-link" data-scroll-target="#таамаглал-ба-зүй-тогтлын-шинжилгээ"><span class="header-section-number">2.7.1</span> Таамаглал ба зүй тогтлын шинжилгээ</a></li>
+  </ul></li>
+  <li><a href="#sec-ch2-problems" id="toc-sec-ch2-problems" class="nav-link" data-scroll-target="#sec-ch2-problems"><span class="header-section-number">2.8</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch2" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Бүлгийн үндсэн зорилго
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэ бүлэг нь тоон тооцоололд Python хэлийг хэрхэн ашиглах суурь мэдлэгийг олгоно. Үүнд:</p>
+<ul>
+<li>Spyder болон IPython орчинд интерактив болон скрипт хэлбэрээр ажиллах.</li>
+<li>Бодит болон комплекс тоо, мөн NumPy ашиглан вектор, матриц үүсгэх (<code>arange</code>, <code>linspace</code>, <code>logspace</code>).</li>
+<li>Математик илэрхийлэл бичих, үйлдлийн дарааллыг ойлгох.</li>
+<li><code>math</code>, <code>numpy</code>, <code>pylab</code> зэрэг үндсэн модулиудыг ашиглан тооцоолол хийх, энгийн график байгуулах.</li>
+</ul>
+</div>
+</div>
+<section id="эхлэх-бодлогын-санаа" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="эхлэх-бодлогын-санаа">Эхлэх бодлогын санаа</h2>
+<p>1-р бүлэгт гаргасан чөлөөтэй унаж буй биеийн хязгаарын хурдны томьёог (<span class="math inline">\(v_t = \sqrt{mg/c_d}\)</span>) хувирган бичвэл эсэргүүцлийн коэффициентыг дараах байдлаар тооцоолж болно:</p>
+<p><span id="eq-2-1"><span class="math display">\[
+c_d = \frac{mg}{v_t^2}
+\tag{2.1}\]</span></span></p>
+<p>Хэд хэдэн үсрэгчийн масс (<span class="math inline">\(m\)</span>) болон хязгаарын хурдны (<span class="math inline">\(v_t\)</span>) хэмжилтийн өгөгдлийг <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> хүснэгтэд үзүүлэв. Python болон <code>pylab</code> модулиар эдгээр өгөгдлийг хэрхэн боловсруулж, дүн шинжилгээ хийхийг энэ бүлэгт судална.</p>
+<div id="tbl-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;2.1: Хэд хэдэн үсрэгчийн масс болон харгалзах хязгаарын хурдны хэмжилтийн өгөгдөл.
+</figcaption>
+<div aria-describedby="tbl-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Үзүүлэлт</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong><span class="math inline">\(m\)</span>, кг</strong></td>
+<td style="text-align: center;">83.6</td>
+<td style="text-align: center;">60.2</td>
+<td style="text-align: center;">72.1</td>
+<td style="text-align: center;">91.1</td>
+<td style="text-align: center;">92.9</td>
+<td style="text-align: center;">65.3</td>
+<td style="text-align: center;">80.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong><span class="math inline">\(v_t\)</span>, м/с</strong></td>
+<td style="text-align: center;">53.4</td>
+<td style="text-align: center;">48.5</td>
+<td style="text-align: center;">50.9</td>
+<td style="text-align: center;">55.7</td>
+<td style="text-align: center;">54.0</td>
+<td style="text-align: center;">47.7</td>
+<td style="text-align: center;">51.1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<hr>
+</section>
+<section id="sec-2-1" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="sec-2-1"><span class="header-section-number">2.1</span> 2.1 Spyder ба IPython орчин</h2>
+<p>Python нь нээлттэй эхийн, үнэ төлбөргүй програмчлалын хэл бөгөөд ихэнх хэрэглэгч код бичихдээ тусгай хөгжүүлэлтийн орчин (IDE) ашигладаг. Шинжлэх ухааны тооцоололд <strong>Anaconda</strong> багцад багтдаг <strong>Spyder</strong> орчин өргөн хэрэглэгддэг бөгөөд дараах үндсэн цонхнуудаас бүрдэнэ (<a href="#fig-2-1" class="quarto-xref">Зураг&nbsp;<span>2.1</span></a>):</p>
+<ul>
+<li><strong>Редактор цонх (Editor Window):</strong> Кодын блок, скрипт бичиж ажиллуулах хэсэг.</li>
+<li><strong>Explorer цонх (Explorer Window):</strong> Хувьсагчдын утга (<code>Variable Explorer</code>), файл болон тусламжийн мэдээлэл харах хэсэг.</li>
+<li><strong>IPython Console цонх:</strong> Командыг мөр мөрөөр нь бичиж, тооны машин шиг шууд үр дүнг нь харах хэсэг.</li>
+</ul>
+<div id="fig-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.1: Spyder хөгжүүлэлтийн орчны үндсэн бүтэц.
+</figcaption>
+</figure>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тооны машины горимоор ашиглах жишээ:</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dv">55</span> <span class="op">-</span> <span class="dv">16</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 39</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+<section id="sec-2-2" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sec-2-2"><span class="header-section-number">2.2</span> 2.2 Утга оноох (Assignment)</h2>
+<section id="sec-2-2-1" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="sec-2-2-1"><span class="header-section-number">2.2.1</span> 2.2.1 Скаляр хэмжигдэхүүнүүд</h3>
+<p>Хувьсагчид утга оноохдоо <code>=</code> тэмдгийг ашиглана. Python хэлний гол онцлогууд:</p>
+<ul>
+<li><strong>Том, жижиг үсэг ялгана:</strong> <code>a = 4</code> болон <code>A = 6</code> нь хоёр тусдаа хувьсагч болно.</li>
+<li><strong>Нэг мөрөнд олон утга оноох:</strong> Цэгтэй таслал (<code>;</code>) ашиглан тусгаарлана (жишээ нь: <code>y = -3; z = 25</code>).</li>
+<li><strong>Комплекс тоо:</strong> Хуурмаг нэгжийг (<span class="math inline">\(\sqrt{-1}\)</span>) <code>j</code> үсгээр тэмдэглэнэ (жишээ нь: <code>c = 2 + 4j</code>).</li>
+<li><strong>Тогтмолууд:</strong> <code>math</code> модулиас <span class="math inline">\(\pi\)</span> (<code>math.pi</code>), Эйлерийн тоо <span class="math inline">\(e\)</span> (<code>math.e</code>), харин <code>scipy.constants</code> модулиас Планкийн тогтмол зэрэг физикийн тогтмолуудыг дуудаж ашиглана.</li>
+<li><strong>Гаралт форматлах:</strong> Тоог хүссэн оронгийн нарийвчлалтайгаар тэмдэгт мөр болгон хэвлэхдээ <code>.format()</code> аргыг ашиглаж болно:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.constants <span class="im">as</span> pc</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">'{0:7.4f}'</span>.<span class="bu">format</span>(math.pi)   <span class="co"># Таслалаас хойш 4 оронтой: ' 3.1416'</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">'{0:12.4e}'</span>.<span class="bu">format</span>(pc.h)     <span class="co"># Экспоненциал хэлбэр: '  6.6261e-34'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-2-2-2" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2" class="anchored" data-anchor-id="sec-2-2-2"><span class="header-section-number">2.2.2</span> 2.2.2 Массив, вектор ба матрицууд</h3>
+<p>Python-д өгөгдлийн цуглуулга хадгалах үндсэн төрлүүд:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Төрөл</th>
+<th style="text-align: left;">Товч тайлбар</th>
+<th style="text-align: left;">Жишээ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;">Янз бүрийн төрлийн өгөгдөл агуулж болох өөрчлөгдөх жагсаалт</td>
+<td style="text-align: left;"><code>[2, False, 'oats', 0.618]</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>tuple</code></td>
+<td style="text-align: left;">Элементийг нь өөрчлөх боломжгүй жагсаалт</td>
+<td style="text-align: left;"><code>(2, False, 'oats', 0.618)</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>set</code></td>
+<td style="text-align: left;">Давхардалгүй, эрэмбэгүй олонлог</td>
+<td style="text-align: left;"><code>{2, False, 'oats', 0.618}</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>dict</code></td>
+<td style="text-align: left;">Түлхүүр–утгын хослол бүхий толь бичиг</td>
+<td style="text-align: left;"><code>{'Elbert': 4401.2}</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>array</code></td>
+<td style="text-align: left;">Тоон тооцоололд зориулсан ижил төрлийн өгөгдлийн NumPy массив</td>
+<td style="text-align: left;"><code>np.array([1.2, 3.4])</code></td>
+</tr>
+</tbody>
+</table>
+<p>Тоон шинжилгээнд <strong>NumPy</strong> модулийн <code>np.array</code> болон шугаман алгебрын үйлдэлд тохиромжтой <code>np.matrix</code> объектуудыг түлхүү ашиглана. <code>np.matrix</code> нь мөр болон баганан векторыг ялгаж хадгалдаг.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1 ба 2 хэмжээст массив үүсгэх</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.array([<span class="fl">12.2</span>, <span class="fl">10.9</span>, <span class="fl">13.6</span>, <span class="fl">8.4</span>, <span class="fl">11.1</span>])</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.array([[<span class="dv">2</span>, <span class="dv">4</span>], [<span class="dv">1</span>, <span class="dv">3</span>]])</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Матриц үүсгэх (MATLAB маягийн бичиглэл)</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>M <span class="op">=</span> np.matrix(<span class="st">'2 4; 1 3'</span>)</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>col_vec <span class="op">=</span> np.matrix(<span class="st">'12.2; 10.9; 13.6; 8.4; 11.1'</span>)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Тусгай массивууд: тэг, нэгж болон нэгж диагональ матриц</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>Z <span class="op">=</span> np.zeros((<span class="dv">5</span>, <span class="dv">3</span>))</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>O <span class="op">=</span> np.ones((<span class="dv">2</span>, <span class="dv">3</span>))</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>I <span class="op">=</span> np.eye(<span class="dv">3</span>, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Индекслэл 0-ээс эхэлдэг
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Математикийн тэмдэглэгээ болон MATLAB-аас ялгаатай нь Python-д массив, матрицын индекс <strong>0-ээс</strong> эхэлдэг. Жишээлбэл, <code>A[0, 1]</code> нь 1-р мөр, 2-р баганын элементийг заана.</p>
+</div>
+</div>
+</section>
+<section id="sec-2-2-3" class="level3" data-number="2.2.3">
+<h3 data-number="2.2.3" class="anchored" data-anchor-id="sec-2-2-3"><span class="header-section-number">2.2.3</span> 2.2.3 Тодорхойлох цэг (<code>:</code>) ба индексийн муж</h3>
+<p>Матрицын бүх мөр, багана эсвэл тодорхой хэсгийг сонгохдоо <code>:</code> тэмдгийг ашиглана:</p>
+<ul>
+<li><code>A[0, :]</code> — эхний мөрийн бүх багана.</li>
+<li><code>A[:, 1]</code> — бүх мөрийн хоёр дахь багана.</li>
+<li><code>x[0, 0:2]</code> — эхний мөрийн 0 болон 1-р индекс бүхий эхний 2 элемент.</li>
+</ul>
+<p><em>Анхаарах зүйл:</em> <code>0:2</code> гэх мэт мужийг заахад <strong>дээд хязгаар болох <code>2</code> нь өөрөө орохгүй</strong> (зөвхөн <code>0</code> ба <code>1</code> орно).</p>
+</section>
+<section id="sec-2-2-4" class="level3" data-number="2.2.4">
+<h3 data-number="2.2.4" class="anchored" data-anchor-id="sec-2-2-4"><span class="header-section-number">2.2.4</span> 2.2.4 <code>arange</code>, <code>linspace</code> ба <code>logspace</code> функцүүд</h3>
+<p>Тоон дараалал бүхий массив үүсгэхэд NumPy-ийн дараах гурван функц хамгийн өргөн хэрэглэгдэнэ:</p>
+<ul>
+<li><strong><code>np.arange(x1, x2, dx)</code></strong>: <code>x1</code>-ээс эхлэн <code>dx</code> алхмаар <code>x2</code> хүртэл (гэхдээ <code>x2</code>-ыг оруулахгүйгээр) дараалал үүсгэнэ. Хязгаарыг оруулахын тулд <code>x2 + dx</code> гэж бичиж болно.</li>
+<li><strong><code>np.linspace(x1, x2, n)</code></strong>: <code>x1</code>-ээс <code>x2</code> хүртэл ижил зайтай <code>n</code> ширхэг цэг үүсгэнэ (<code>n</code>-ийг орхивол анхдагчаар 50 байна).</li>
+<li><strong><code>np.logspace(logx1, logx2, n)</code></strong>: Логарифм масштабаар ижил зайтай <code>n</code> ширхэг цэг үүсгэнэ. Анхдагч суурь нь 10 байдаг ч <code>base=2.0</code> гэх мэтээр өөрчилж болно.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>np.arange(<span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">0.1</span>)           <span class="co"># 0.0-ээс 0.9 хүртэл</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>np.linspace(<span class="dv">1</span>, <span class="dv">100</span>, <span class="dv">8</span>)         <span class="co"># 1-ээс 100 хүртэл 8 цэг</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>)          <span class="co"># [0.1, 1., 10., 100.]</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="dv">1</span>, <span class="dv">6</span>, <span class="dv">6</span>, base<span class="op">=</span><span class="fl">2.0</span>) <span class="co"># [2., 4., 8., 16., 32., 64.]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-2-2-5" class="level3" data-number="2.2.5">
+<h3 data-number="2.2.5" class="anchored" data-anchor-id="sec-2-2-5"><span class="header-section-number">2.2.5</span> 2.2.5 Тэмдэгт мөрүүд (Character Strings)</h3>
+<p>Текст өгөгдлийг дан (<code>'...'</code>) эсвэл давхар (<code>"..."</code>) хашилтад бичиж тэмдэгт мөр үүсгэнэ.</p>
+<ul>
+<li><strong>Индекслэх:</strong> Тэмдэгт мөр нь тэмдэгтүүдийн массив тул <code>s[2]</code> гэж 3 дахь тэмдэгтийг авч болно.</li>
+<li><strong>Залгах:</strong> Хоёр мөрийг <code>+</code> тэмдгээр холбоно (жишээ нь: <code>f + ' ' + s</code>).</li>
+<li><strong>Урт мөр хуваах:</strong> Урт код эсвэл урт тэмдэгт мөрийг олон мөрөнд хувааж бичихдээ мөрийн төгсгөлд <code>\</code> тэмдэг тавих эсвэл бүхэлд нь дугуй хаалтад <code>(...)</code> хийж бичнэ.</li>
+</ul>
+<p>Тэмдэгт мөртэй ажиллахад Python-д суурилуулсан функцүүд болон <code>s.аргын_нэр()</code> хэлбэрээр дуудагддаг аргууд (methods) ашиглагддаг (<a href="#tbl-2-2" class="quarto-xref">Хүснэгт&nbsp;<span>2.2</span></a>):</p>
+<div id="tbl-2-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;2.2: Тэмдэгт мөрийн түгээмэл функц ба аргууд.
+</figcaption>
+<div aria-describedby="tbl-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Ангилал</th>
+<th style="text-align: left;">Функц / Арга</th>
+<th style="text-align: left;">Тайлбар</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Функц</strong></td>
+<td style="text-align: left;"><code>len(s)</code></td>
+<td style="text-align: left;"><code>s</code> тэмдэгт мөрийн тэмдэгтийн тоо (урт)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>str(x)</code></td>
+<td style="text-align: left;"><code>x</code> тоог тэмдэгт мөр болгон хувиргах</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>int(s)</code></td>
+<td style="text-align: left;"><code>s</code> тэмдэгт мөрийг бүхэл тоо болгох</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>float(s)</code></td>
+<td style="text-align: left;"><code>s</code> тэмдэгт мөрийг бодит (аравтын) тоо болгох</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Арга</strong></td>
+<td style="text-align: left;"><code>startswith(prefix)</code> / <code>endswith(suffix)</code></td>
+<td style="text-align: left;">Тухайн угтвар/дагавраар эхэлж эсвэл төгсөж байвал <code>True</code> буцаана</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>index(substring)</code></td>
+<td style="text-align: left;">Дэд мөр анх тааралдсан индексийг буцаана</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>upper()</code> / <code>lower()</code></td>
+<td style="text-align: left;">Бүх үсгийг том эсвэл жижиг болгоно</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><code>isdigit()</code> / <code>isalpha()</code></td>
+<td style="text-align: left;">Бүх тэмдэгт нь тоо эсвэл үсэг эсэхийг шалгана (<code>True</code>/<code>False</code>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Тэмдэгт мөрийг хашилтгүйгээр хэвлэхдээ <code>print()</code> командыг ашиглах ба шинэ мөрөнд шилжүүлэхийн тулд <code>\n</code> тусгай тэмдэгтийг оруулна.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">len</span>(<span class="st">'How long is this string?'</span>)  <span class="co"># 24</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">float</span>(<span class="st">'3.14159'</span>)                 <span class="co"># 3.14159</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co">'abcde'</span>.upper()                  <span class="co"># 'ABCDE'</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Шинэ мөрөнд шилжүүлэн хэвлэх</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>pres <span class="op">=</span> <span class="st">'Washington</span><span class="ch">\n</span><span class="st">Adams</span><span class="ch">\n</span><span class="st">Jefferson</span><span class="ch">\n</span><span class="st">Madison'</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(pres)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-2-3" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="sec-2-3"><span class="header-section-number">2.3</span> 2.3 Математик үйлдлүүд</h2>
+<section id="арифметик-операторууд-ба-үйлдлийн-дараалал" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="арифметик-операторууд-ба-үйлдлийн-дараалал"><span class="header-section-number">2.3.1</span> Арифметик операторууд ба үйлдлийн дараалал</h3>
+<p>Python-ийн үндсэн арифметик операторууд болон тэдгээрийн гүйцэтгэгдэх дараалал (өндрөөс бага руу, <a href="#tbl-2-3" class="quarto-xref">Хүснэгт&nbsp;<span>2.3</span></a>):</p>
+<div id="tbl-2-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;2.3: Python-ийн арифметик операторууд ба үйлдлийн дараалал.
+</figcaption>
+<div aria-describedby="tbl-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 38%">
+<col style="width: 30%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Эрэмбэ</th>
+<th style="text-align: left;">Оператор</th>
+<th style="text-align: left;">Утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1 (хамгийн өндөр)</td>
+<td style="text-align: left;"><code>**</code></td>
+<td style="text-align: left;">Зэрэгт дэвшүүлэх (давхар зэрэг нь баруунаас зүүн тийш бодогдоно)</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><code>-</code> (унар)</td>
+<td style="text-align: left;">Тэмдэг өөрчлөх (сөрөг болгох)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><code>*</code>, <code>/</code>, <code>//</code>, <code>%</code></td>
+<td style="text-align: left;">Үржих, бодит хуваах, бүхэл хуваах, үлдэгдэл олох</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4 (хамгийн бага)</td>
+<td style="text-align: left;"><code>+</code>, <code>-</code></td>
+<td style="text-align: left;">Нэмэх, хасах</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">3</span><span class="op">;</span> y <span class="op">=</span> <span class="dv">2</span><span class="op">;</span> z <span class="op">=</span> <span class="fl">1.5</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="op">-</span>x <span class="op">**</span> y        <span class="co"># -9  (эхлээд 3**2, дараа нь сөрөг тэмдэг)</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>(<span class="op">-</span>x) <span class="op">**</span> y      <span class="co"># 9   (хаалтаар дарааллыг өөрчлөв)</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">**</span> y <span class="op">**</span> z    <span class="co"># 22.3616 (баруунаас зүүн тийш: x ** (y ** z))</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>(x <span class="op">**</span> y) <span class="op">**</span> z  <span class="co"># 27.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Комплекс тоон дээрх арифметик үйлдлүүд (үржих, хуваах, зэрэгт дэвшүүлэх) мөн автоматаар гүйцэтгэгдэж, үр дүн нь хаалт дотор харагдана (жишээ нь <code>(2+4j)**2</code> нь <code>(-12+16j)</code> өгнө).</p>
+</section>
+<section id="матриц-ба-массивын-үйлдлүүд" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="матриц-ба-массивын-үйлдлүүд"><span class="header-section-number">2.3.2</span> Матриц ба массивын үйлдлүүд</h3>
+<ul>
+<li><strong><code>np.matrix</code> объект:</strong> <code>*</code> оператор нь шугаман алгебрын <strong>матрицын үржвэр</strong> гүйцэтгэнэ. Мөр болон баганан векторын хувьд <code>a * b</code> нь дотоод үржвэр (скаляр), <code>b * a</code> нь гадаад үржвэр (квадрат матриц) болно. Хэмжээс нь тохирохгүй бол <code>ValueError</code> алдаа заана.
+<ul>
+<li>Матрицыг квадрат дэвшүүлэх: <code>A ** 2</code> (нь <code>A * A</code>-тэй ижил)</li>
+<li>Хөрвүүлэх (транспоз): <code>A.transpose()</code></li>
+<li>Элемент бүрээр үржүүлэх: <code>np.multiply(A, A)</code></li>
+</ul></li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын дотоод ба гадаад үржвэр</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>a_row <span class="op">=</span> np.matrix(<span class="st">'1 2 3 4 5'</span>)</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>b_col <span class="op">=</span> np.matrix(<span class="st">'2 ; 4 ; 6 ; 8 ; 10'</span>)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(a_row <span class="op">*</span> b_col)  <span class="co"># [[110]] — дотоод үржвэр (1x1)</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(b_col <span class="op">*</span> a_row)  <span class="co"># 5x5 гадаад үржвэрийн матриц</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 3x3 матриц дээрх үйлдлүүд</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1 2 3 ; 4 5 6 ; 7 8 9'</span>)</span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> A                 <span class="co"># Матрицын үржвэр (A ** 2-той ижил)</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>A.transpose()         <span class="co"># Хөрвүүлсэн матриц</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>np.multiply(A, A)     <span class="co"># Элемент бүрээр үржүүлэх</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><strong><code>np.array</code> объект:</strong> <code>*</code> оператор нь <strong>элемент бүрээр үржүүлэх</strong> үйлдэл хийнэ.
+<ul>
+<li>Скаляр (дотоод) үржвэр: <code>a.dot(b)</code></li>
+<li>Вектор үржвэр: <code>np.cross(a, b)</code> — математик тодорхойлолт нь:</li>
+</ul></li>
+</ul>
+<p><span class="math display">\[
+\mathbf{a} \times \mathbf{b} = \begin{vmatrix} \mathbf{i} &amp; \mathbf{j} &amp; \mathbf{k} \\ a_1 &amp; a_2 &amp; a_3 \\ b_1 &amp; b_2 &amp; b_3 \end{vmatrix} = (a_2 b_3 - a_3 b_2)\mathbf{i} + (a_3 b_1 - a_1 b_3)\mathbf{j} + (a_1 b_2 - b_1 a_2)\mathbf{k}
+\]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>])</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.array([<span class="dv">4</span>, <span class="dv">5</span>, <span class="dv">6</span>])</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>a <span class="op">*</span> b            <span class="co"># array([4, 10, 18]) — элемент бүрээр</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>a.dot(b)         <span class="co"># 32 — скаляр үржвэр</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>np.cross(a, b)   <span class="co"># array([-3, 6, -3]) — вектор үржвэр</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>IPython Console-ийн ашигтай боломжууд
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Дээш сум (<code>↑</code>) дарж өмнөх командуудыг дуудан засварлаж болно.</li>
+<li><code>help(функцийн_нэр)</code> командаар (жишээ нь <code>help(int)</code>) аливаа функцийн тайлбарыг шууд харна.</li>
+</ul>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="sec-2-4" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-2-4"><span class="header-section-number">2.4</span> 2.4 Суурилуулсан функцүүдийг ашиглах</h2>
+<p>Python-ийн үндсэн хэлэнд тоон тооцоололд түгээмэл хэрэглэгддэг цөөн хэдэн функц байдаг:</p>
+<ul>
+<li><code>abs(x)</code> — бодит тооны модул, комплекс тооны хувьд <span class="math inline">\(\sqrt{a^2 + b^2}\)</span> уртыг олно.</li>
+<li><code>round(x)</code> — хамгийн ойрын бүхэл тоо руу тоймлоно (яг дунд нь байвал тэгш тоо руу, жишээ нь <code>round(4.5)</code> нь <code>4</code> болно).</li>
+<li><code>min()</code>, <code>max()</code> — хамгийн бага ба их утгыг олно.</li>
+</ul>
+<p>Шинжлэх ухааны тооцооллын ихэнх функц <strong><code>math</code></strong> (бодит тоонд) болон <strong><code>cmath</code></strong> (комплекс тоонд) модулиудад байрладаг (<a href="#tbl-2-4" class="quarto-xref">Хүснэгт&nbsp;<span>2.4</span></a>):</p>
+<div id="tbl-2-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;2.4: <code>math</code> модулийн үндсэн функцүүд.
+</figcaption>
+<div aria-describedby="tbl-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Функц (<code>math.</code> угтвартай)</th>
+<th style="text-align: left;">Математик утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>sqrt(x)</code>, <code>exp(x)</code></td>
+<td style="text-align: left;"><span class="math inline">\(\sqrt{x}\)</span>, <span class="math inline">\(e^x\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>log(x)</code>, <code>log10(x)</code>, <code>log(x, b)</code></td>
+<td style="text-align: left;"><span class="math inline">\(\ln(x)\)</span>, <span class="math inline">\(\log_{10}(x)\)</span>, <span class="math inline">\(\log_b(x)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>sin(x)</code>, <code>cos(x)</code>, <code>tan(x)</code></td>
+<td style="text-align: left;">Тригонометр функцүүд (радианаар)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>asin(x)</code>, <code>acos(x)</code>, <code>atan(x)</code>, <code>atan2(y, x)</code></td>
+<td style="text-align: left;">Урвуу тригонометр функцүүд (<code>atan2</code> нь бүх 4 мөчийг ялгана)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>sinh(x)</code>, <code>cosh(x)</code>, <code>tanh(x)</code></td>
+<td style="text-align: left;">Гипербол функцүүд</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>degrees(x)</code>, <code>radians(x)</code></td>
+<td style="text-align: left;">Радиан <span class="math inline">\(\leftrightarrow\)</span> градус хөрвүүлэлт</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>math.log10(<span class="dv">100</span>)                 <span class="co"># 2.0</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>)                   <span class="co"># 4.605170185988092 (натурал логарифм)</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>, <span class="dv">10</span>)               <span class="co"># 2.0</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>math.exp(math.log(<span class="dv">1</span>))           <span class="co"># 1.0</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>math.sin(math.radians(<span class="dv">45</span>))      <span class="co"># 0.7071067811865476</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>math.atan(<span class="dv">3</span> <span class="op">/</span> (<span class="op">-</span><span class="dv">2</span>))             <span class="co"># -0.982793723247329 (IV мөч)</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>math.atan2(<span class="dv">3</span>, <span class="op">-</span><span class="dv">2</span>)               <span class="co"># 2.158798930342464  (II мөч)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="хэрэглэгчийн-функц-ба-векторчлал-vectorization" class="level3" data-number="2.4.1">
+<h3 data-number="2.4.1" class="anchored" data-anchor-id="хэрэглэгчийн-функц-ба-векторчлал-vectorization"><span class="header-section-number">2.4.1</span> Хэрэглэгчийн функц ба векторчлал (Vectorization)</h3>
+<p>Инженерийн томьёог (жишээ нь банжи үсрэгчийн хурд <span class="math inline">\(v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}t\right)\)</span>) олон удаа ашиглах бол Spyder Editor цонхонд <code>def</code> түлхүүр үгээр хэрэглэгчийн функц болгон бичээд <code>F5</code> товчоор ажиллуулах нь тохиромжтой:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bungee(t):</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> math.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>bungee(<span class="dv">10</span>)  <span class="co"># 49.42136691869133</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Харин хугацааны олон утга дээр нэгэн зэрэг тооцоолол хийхийн тулд <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг ашиглан томьёог <strong>векторчилж</strong> (vectorization) болно. Энэ нь 1 хэмжээст массив болон мөр/баганан матриц (<code>np.matrix</code>, <code>.transpose()</code>) дээр бүгдэд нь шууд ажиллана:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)  <span class="co"># 0-ээс 20 хүртэл 2 алхамтай 11 цэг</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Векторчилсон тооцоолол</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Баганан вектор хэлбэрээр бодох</span></span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>tmmt <span class="op">=</span> np.matrix(tm).transpose()</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>v_col <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tmmt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-2-5" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="sec-2-5"><span class="header-section-number">2.5</span> 2.5 График байгуулах</h2>
+<p>Python нь Matplotlib сангийн <code>pylab</code> интерфэйсээр дамжуулан хурдан бөгөөд хялбар график байгуулах боломжийг олгодог. Энгийн шугаман график байгуулах, гарчиг, тэнхлэгийн нэр болон тор (grid) нэмэхдээ дараах командуудыг ашиглана (<a href="#fig-2-2" class="quarto-xref">Зураг&nbsp;<span>2.2</span></a>):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-2-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.2: Банжи үсрэгчийн хурд ба хугацааны тасархай шугам, ромбо тэмдэглэгээтэй график.
+</figcaption>
+</figure>
+</div>
+<section id="цэгэн-график-ба-тэмдэглэгээ-markers" class="level3" data-number="2.5.1">
+<h3 data-number="2.5.1" class="anchored" data-anchor-id="цэгэн-график-ба-тэмдэглэгээ-markers"><span class="header-section-number">2.5.1</span> Цэгэн график ба тэмдэглэгээ (Markers)</h3>
+<ul>
+<li><strong><code>pylab.scatter(tm, v)</code></strong>: Цэг бүрийг дан тэмдэглэгээгээр дүрсэлнэ (ихэвчлэн туршилтын өгөгдөл харуулахад ашиглана).</li>
+<li><strong><code>pylab.plot(tm, v, marker='o')</code></strong>: Шугаман график дээр цэгийн тэмдэглэгээг давхар харуулна.</li>
+</ul>
+<p>Графикийн тэмдэглэгээ (<code>marker</code>), өнгө (<code>color</code> эсвэл <code>c</code>) болон шугамын хэв маягийг (<code>linestyle</code> эсвэл <code>ls</code>) <a href="#tbl-2-5" class="quarto-xref">Хүснэгт&nbsp;<span>2.5</span></a> дахь кодуудаар тохируулна:</p>
+<div id="tbl-2-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;2.5: <code>pylab.plot</code> функцийн тэмдэглэгээ, өнгө болон шугамын хэв маягийн кодууд.
+</figcaption>
+<div aria-describedby="tbl-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 18%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Тэмдэглэгээ (<code>marker</code>)</th>
+<th style="text-align: left;">Утга</th>
+<th style="text-align: center;">Өнгө (<code>c</code>)</th>
+<th style="text-align: left;">Утга</th>
+<th style="text-align: center;">Шугам (<code>ls</code>)</th>
+<th style="text-align: left;">Утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><code>.</code></td>
+<td style="text-align: left;">Цэг</td>
+<td style="text-align: center;"><code>k</code></td>
+<td style="text-align: left;">Хар</td>
+<td style="text-align: center;"><code>-</code></td>
+<td style="text-align: left;">Үргэлжилсэн</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>o</code></td>
+<td style="text-align: left;">Тойрог</td>
+<td style="text-align: center;"><code>b</code></td>
+<td style="text-align: left;">Хөх</td>
+<td style="text-align: center;"><code>--</code></td>
+<td style="text-align: left;">Тасархай</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>+</code></td>
+<td style="text-align: left;">Нэмэх</td>
+<td style="text-align: center;"><code>g</code></td>
+<td style="text-align: left;">Ногоон</td>
+<td style="text-align: center;"><code>:</code></td>
+<td style="text-align: left;">Цэгэн</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>x</code></td>
+<td style="text-align: left;">Хэрээс</td>
+<td style="text-align: center;"><code>r</code></td>
+<td style="text-align: left;">Улаан</td>
+<td style="text-align: center;"><code>-.</code></td>
+<td style="text-align: left;">Зураас-цэг</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>D</code></td>
+<td style="text-align: left;">Ромбо</td>
+<td style="text-align: center;"><code>c</code></td>
+<td style="text-align: left;">Цэнхэр</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><code>v</code> / <code>^</code></td>
+<td style="text-align: left;">Доош / дээш гурвалжин</td>
+<td style="text-align: center;"><code>m</code></td>
+<td style="text-align: left;">Ягаан</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><code>s</code></td>
+<td style="text-align: left;">Дөрвөлжин</td>
+<td style="text-align: center;"><code>y</code> / <code>w</code></td>
+<td style="text-align: left;">Шар / Цагаан</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="олон-муруй-давхарлах-ба-тайлбар-legend" class="level3" data-number="2.5.2">
+<h3 data-number="2.5.2" class="anchored" data-anchor-id="олон-муруй-давхарлах-ба-тайлбар-legend"><span class="header-section-number">2.5.2</span> Олон муруй давхарлах ба тайлбар (Legend)</h3>
+<p>Нэг график дээр хоёр ба түүнээс дээш муруйг харьцуулан зурахдаа <code>plot()</code> командыг дараалан дуудаж, тус бүрд нь <code>label</code> өгөөд <code>pylab.legend()</code>-ээр тайлбар харуулна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Жишээ нь <span class="math inline">\(c_d = 0.25\)</span> ба <span class="math inline">\(c_d = 0.30\)</span> тохиолдлыг харьцуулахад эсэргүүцэл 20% өсөхөд хязгаарын хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурдаг:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>cd1 <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>v1 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd1) <span class="op">*</span> np.tanh(math.sqrt(cd1 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>cd2 <span class="op">=</span> <span class="fl">0.30</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>v2 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd2) <span class="op">*</span> np.tanh(math.sqrt(cd2 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v1, ls<span class="op">=</span><span class="st">'-'</span>,  c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>, label<span class="op">=</span><span class="st">'cd=0.25'</span>)</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v2, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, label<span class="op">=</span><span class="st">'cd=0.30'</span>)</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>pylab.legend(loc<span class="op">=</span><span class="st">'lower right'</span>)</span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-2-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.3: Хоёр өөр эсэргүүцлийн коэффициенттэй үеийн хурдны муруйнуудын харьцуулалт.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="гистограмм-histogram" class="level3" data-number="2.5.3">
+<h3 data-number="2.5.3" class="anchored" data-anchor-id="гистограмм-histogram"><span class="header-section-number">2.5.3</span> Гистограмм (Histogram)</h3>
+<p>Их хэмжээний туршилтын болон санамсаргүй өгөгдлийн тархалтыг харахад <code>pylab.hist()</code> ашиглана (<a href="#fig-2-4" class="quarto-xref">Зураг&nbsp;<span>2.4</span></a>). Доорх жишээнд <code>random</code> модуль, <code>for</code> давталт, <code>append()</code> арга болон <code>#</code> тайлбарыг ашиглан хэвийн тархалттай 1000 тоо үүсгэж гистограмм байгуулжээ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>testdata <span class="op">=</span> []  <span class="co"># Хоосон жагсаалт үүсгэх</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1000</span>):  <span class="co"># 0-ээс 999 хүртэл 1000 удаа давтана</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Дундаж=100, стандарт хазайлт=15 хэвийн тархалттай тоо нэмэх</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    testdata.append(random.normalvariate(<span class="dv">100</span>, <span class="dv">15</span>))</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>pylab.hist(testdata, bins<span class="op">=</span><span class="dv">20</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-2-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-4.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.4: Хэвийн тархалттай 1000 санамсаргүй утгын гистограмм.
+</figcaption>
+</figure>
+</div>
+<p><em>Тэмдэглэл:</em> Spyder-т үүссэн графикийг <code>Ctrl-C</code> эсвэл баруун товч даран <em>Copy Image</em> сонголтоор хуулж авч болно. Мөн олон мөр код бичих үед Editor цонхонд <code>Ctrl-S</code> дарж тогтмол хадгалж хэвших нь зүйтэй.</p>
+<hr>
+</section>
+</section>
+<section id="sec-2-6" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="sec-2-6"><span class="header-section-number">2.6</span> 2.6 Бусад эх сурвалж ба тусламж</h2>
+<p>Python болон түүний модулиудын талаар нэмэлт мэдээлэл авах үндсэн аргууд:</p>
+<ul>
+<li><strong><code>help()</code> функц:</strong> IPython Console дээр функцийн нэрийг оруулж шууд тайлбар харах.</li>
+<li><strong><code>Ctrl-I</code> товчны хослол:</strong> Spyder Editor дээр курсороо функц эсвэл аргын нэр дээр (жишээ нь <code>append</code>) байрлуулаад <code>Ctrl-I</code> дарахад баруун дээд цонхонд тодорхойлолт нь гарч ирнэ.</li>
+<li><strong>Онлайн баримт бичиг:</strong> Spyder-ийн <em>Help</em> цэснээс Python 3, NumPy, SciPy, Matplotlib-ийн албан ёсны гарын авлагыг нээх.</li>
+<li><strong>Интернэт хайлт:</strong> Тодорхой бодлого эсвэл графикийн төрөл (жишээ нь <em>log-log plot</em>) хэрхэн хийх талаар хайлтын системээс жишээ код хайж ашиглах.</li>
+</ul>
+<hr>
+</section>
+<section id="sec-2-7" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="sec-2-7"><span class="header-section-number">2.7</span> 2.7 Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Үндэслэл ба эхний тооцоолол
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Үндэслэл.</strong> Инженер, эрдэмтэд эцсийн загвар гаргахаасаа өмнө цуглуулсан өгөгдлөө тооцоолж, графикаар дүрслэн нуугдмал зүй тогтлыг нь судалдаг (<em>Exploratory Data Analysis</em>). Энэ жишээнд <a href="#eq-2-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>2.1</span></a> томьёо болон <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> өгөгдөл дээр үндэслэн чөлөөтэй унаж буй үсрэгчдийн эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span>-г тооцоолж шинжилнэ.</p>
+<p><strong>Бодолт.</strong> Өгөгдлийг <code>np.matrix</code> хэлбэрээр оруулж <span class="math inline">\(c_d\)</span> болон үндсэн статистик үзүүлэлтүүдийг (дундаж, минимум, максимум) бодох код:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="co">Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> np.matrix(<span class="st">'83.6, 60.2, 72.1, 91.1, 92.9, 65.3, 80.9'</span>)</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>vt <span class="op">=</span> np.matrix(<span class="st">'53.4, 48.5, 50.9, 55.7, 54.0, 47.7, 51.1'</span>)</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын элемент бүрийг квадрат дэвшүүлэхэд ** бус np.power ашиглана</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> g <span class="op">*</span> m <span class="op">/</span> np.power(vt, <span class="dv">2</span>)</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cd)</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Статистик үзүүлэлтүүд</span></span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>cdavg <span class="op">=</span> np.average(cd)</span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>cdmin <span class="op">=</span> np.<span class="bu">min</span>(cd)</span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>cdmax <span class="op">=</span> np.<span class="bu">max</span>(cd)</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cd statistics'</span>)</span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'average ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdavg))</span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'minimum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmin))</span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'maximum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmax))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><em>Анхаарах зүйл:</em> <code>np.matrix</code> объект дээр <code>**</code> оператор нь матрицын үржвэр гүйцэтгэдэг тул элемент бүрээр нь квадрат зэрэгт дэвшүүлэхийн тулд <code>np.power(vt, 2)</code> функцийг ашигласан байна. Харин <code>/</code> оператор нь элемент бүрээр хуваах үйлдлийг шууд гүйцэтгэнэ.</p>
+</div>
+</div>
+<section id="таамаглал-ба-зүй-тогтлын-шинжилгээ" class="level3" data-number="2.7.1">
+<h3 data-number="2.7.1" class="anchored" data-anchor-id="таамаглал-ба-зүй-тогтлын-шинжилгээ"><span class="header-section-number">2.7.1</span> Таамаглал ба зүй тогтлын шинжилгээ</h3>
+<p>Өмнөх тооцооллоор эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\text{ кг/м}\)</span> (хамгийн бага нь <span class="math inline">\(0.251\)</span>, хамгийн их нь <span class="math inline">\(0.313\text{ кг/м}\)</span>) гарна. Энэхүү дундаж утгыг ашиглан хязгаарын хурдыг урьдчилан тооцоолж (<code>vpred</code>), бодит хэмжилтийн утгатай (<code>vt</code>) <span class="math inline">\(45^\circ\)</span>-ийн (1:1) тасархай шулууны хамт харьцуулан зурж үзье (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>vpred <span class="op">=</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cdavg)</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(vt, vpred, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>pylab.plot([<span class="dv">48</span>, <span class="dv">56</span>], [<span class="dv">48</span>, <span class="dv">56</span>], ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, lw<span class="op">=</span><span class="fl">1.0</span>)</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн хязгаарын хурдны харьцуулалт'</span>)</span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хэмжсэн утга (м/с)'</span>)</span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Таамагласан утга (м/с)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><em>(Тайлбар: <code>mfc</code> нь тэмдэглэгээний дотор өнгө, <code>mec</code> нь хүрээний өнгө, <code>lw</code> нь шугамын өргөнийг заана.)</em></p>
+<div id="fig-2-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-5.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.5: Таамагласан болон хэмжсэн хязгаарын хурдны харьцуулалт.
+</figcaption>
+</figure>
+</div>
+<p>Графикаас харахад бага хурдтай үед таамаглал доогуур, их хурдтай үед дээгүүр гарч байгаа тул <span class="math inline">\(c_d\)</span> нь тогтмол бус, харин массаас хамаарах хандлагатай байж болзошгүй. Үүнийг шалгахын тулд <span class="math inline">\(c_d\)</span>-г масс <span class="math inline">\(m\)</span>-ээс хамааруулан зурна (<a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>pylab.plot(m, cd, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Масс (кг)'</span>)</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Тооцоолсон эсэргүүцлийн коэффициент (кг/м)'</span>)</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Эсэргүүцлийн коэффициент ба массын хамаарал'</span>)</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-2-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-2-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-2-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.6: Эсэргүүцлийн коэффициент ба массын хамаарал.
+</figcaption>
+</figure>
+</div>
+<p>Үсрэгчийн масс өсөх тусам <span class="math inline">\(c_d\)</span> нэмэгдэж буй хандлага ажиглагдана. Шингэний механикийн онолоор нэгтгэсэн эсэргүүцлийн коэффициент нь:</p>
+<p><span id="eq-2-2"><span class="math display">\[
+c_d = \frac{C_D \rho A}{2}
+\tag{2.2}\]</span></span></p>
+<p>үүнд <span class="math inline">\(C_D\)</span> — хэмжээсгүй эсэргүүцлийн коэффициент, <span class="math inline">\(\rho\)</span> — агаарын нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(A\)</span> — хөдөлгөөний чиглэлд перпендикуляр нүүрэн талбай (<span class="math inline">\(\text{м}^2\)</span>). Агаарын нягт тогтмол гэж үзвэл илүү хүнд жинтэй үсрэгчдийн нүүрэн талбай <span class="math inline">\(A\)</span> том байгаагаас <span class="math inline">\(c_d\)</span> өсөж байж болох бөгөөд үүнийг цаашдын хэмжилтээр баталгаажуулах шаардлагатай.</p>
+<hr>
+</section>
+</section>
+<section id="sec-ch2-problems" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="sec-ch2-problems"><span class="header-section-number">2.8</span> Бодлогууд</h2>
+<p><strong>2.1</strong> Дараах Python командуудыг ажиллуулахад ямар үр дүн гарахыг урьдчилан таамаглаад, шалгаж тайлбарла:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1,2,3 ; 2,4,6 ; 3,2,1'</span>)</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(A)</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>At <span class="op">=</span> A.transpose()<span class="op">;</span> <span class="bu">print</span>(At)</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>A1 <span class="op">=</span> A[:, <span class="dv">2</span>]<span class="op">;</span> <span class="bu">print</span>(A1)</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>nm <span class="op">=</span> np.<span class="bu">sum</span>(np.diag(A))<span class="op">;</span> <span class="bu">print</span>(nm)</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>Ad <span class="op">=</span> np.delete(A, <span class="dv">1</span>, <span class="dv">0</span>)<span class="op">;</span> <span class="bu">print</span>(Ad)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>2.2</strong> Өгөгдсөн мужид <span class="math inline">\(t\)</span>-ийн 10 утга үүсгэн дараах томьёонуудаар <span class="math inline">\(y\)</span> векторыг бодож, тус бүрийн <span class="math inline">\(y(t)\)</span> графикийг байгуул:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(y = \dfrac{6t^3 - 3t - 4}{8\sin(5t)}, \quad 0.1 \le t \le 0.25\)</span></li>
+<li><strong>(b)</strong> <span class="math inline">\(y = \dfrac{3t - 2}{4t} - \dfrac{\pi}{2}t, \quad 1 \le t \le 5\)</span></li>
+</ul>
+<p><strong>2.3</strong> <span class="math inline">\(x = \dfrac{y(a + bz)^{1.8}}{z(1 - y)}\)</span> томьёогоор <span class="math inline">\(x\)</span> векторыг бодох Python код бич (<span class="math inline">\(y, z\)</span> нь ижил урттай векторууд). <span class="math inline">\(a, b\)</span>-ийн янз бүрийн утга болон <span class="math inline">\(y, z\)</span>-ийн өөр өөр мужуудаар туршиж, гарах онцлог/асуудлыг тайлбарла.</p>
+<p><strong>2.4</strong> Дараах Python командуудын гаралтыг тодорхойл:</p>
+<ul>
+<li><strong>(a)</strong> <code>A = np.matrix([[1,2],[3,4],[5,6]])</code>; <code>A2 = A[2,:].transpose()</code></li>
+<li><strong>(b)</strong> <code>y = np.array(np.arange(0,7,1.5)).transpose()</code></li>
+<li><strong>(c)</strong> <code>a = 2; b = 8; c = 4</code> үед <code>a/b*c</code>, <code>a/b/c</code>, <code>a/(b*c)</code></li>
+</ul>
+<p><strong>2.5</strong> <span class="math inline">\(0 \le x \le 2\)</span> мужид <span class="math inline">\(x\)</span>-ийн 100 утгаар дараах хоёр оройтой (“humps”) функцийг тооцоолж график байгуул:</p>
+<p><span class="math display">\[
+f(x) = \frac{1}{(x - 0.3)^2 + 0.01} + \frac{1}{(x - 0.9)^2 + 0.04} - 6
+\]</span></p>
+<p><strong>2.6</strong> <code>np.linspace</code> ашиглан <strong>(a)</strong> <code>np.arange(4,35,6)</code> болон <strong>(b)</strong> <code>np.arange(-4,2)</code>-тэй ижил вектор үүсгэ.</p>
+<p><strong>2.7</strong> <code>np.arange</code> ашиглан <strong>(a)</strong> <code>np.linspace(-2,1.5,8)</code> болон <strong>(b)</strong> <code>np.linspace(8,4.5,8)</code>-тэй ижил вектор үүсгэ.</p>
+<p><strong>2.8</strong> <code>np.linspace(a, b, n)</code>-тэй ижил үр дүн өгөх <code>np.arange</code>-ийн ерөнхий томьёоллыг бичээд <span class="math inline">\(a = -3, b = 5, n = 6\)</span> утгаар шалга.</p>
+<p><strong>2.9</strong> <code>a1 = np.matrix('3 2 1')</code>, <code>a2 = np.matrix(np.arange(0,1.1,.5))</code>, <code>a3 = np.matrix(np.linspace(6,8,3))</code>, <code>A = np.vstack((a1,a2,a3))</code> командуудаар үүсэх <code>A</code> матрицыг бич. <strong>(a)</strong> Матрицыг буулгаж бич. <strong>(b)</strong> <code>A</code>-ийн 2-р мөрийг 3-р баганаар үржүүлэх хоёр өөр Python команд бичиж, ижил скаляр утга гарахыг батал.</p>
+<p><strong>2.10</strong> <span class="math inline">\(y = b e^{-ax}\sin(bx)(0.0012x^4 - 0.15x^3 + 0.075x^2 + 2.5x)\)</span> тэгшитгэлийн хувьд:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(a = 2, b = 5\)</span> үед <span class="math inline">\(x \in [0, \pi/2]\)</span> мужид <span class="math inline">\(\Delta x = \pi/40\)</span> алхмаар <span class="math inline">\(y\)</span>-г бод.</li>
+<li><strong>(b)</strong> Элемент бүрээр <span class="math inline">\(z = y^2\)</span> векторыг ол.</li>
+<li><strong>(c)</strong> <span class="math inline">\(x, y, z\)</span>-ийг 3 баганатай <span class="math inline">\(W\)</span> матриц болгон нэгтгэж <code>precision=3</code> нарийвчлалтай хэвлэ.</li>
+<li><strong>(d)</strong> <span class="math inline">\(y(x)\)</span> (цэнхэр үргэлжилсэн шугам) болон <span class="math inline">\(z(x)\)</span> (ягаан тасархай шугам) графикийг гарчиг, тэнхлэгийн нэр, тайлбар, тортойгоор зур.</li>
+</ul>
+<p><strong>2.11</strong> <a href="#fig-p2-11" class="quarto-xref">Зураг&nbsp;<span>2.7</span></a> -д үзүүлсэн RLC хэлхээний унтраалгыг залгахад конденсатор дээрх хүчдэл:</p>
+<p><span class="math display">\[
+V(t) = V_0 e^{-(R/2L)t}\cos\left(\sqrt{\frac{1}{LC} - \left(\frac{R}{2L}\right)^2}\,t\right)
+\]</span></p>
+<p><span class="math inline">\(V_0 = 10\text{ В}\)</span>, <span class="math inline">\(R = 60\ \Omega\)</span>, <span class="math inline">\(L = 9\text{ Гн}\)</span>, <span class="math inline">\(C = 50\ \mu\text{Ф}\)</span> үед <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.8\text{ с}\)</span> хүртэлх <span class="math inline">\(V(t)\)</span> графикийг Python-оор байгуул.</p>
+<div id="fig-p2-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p2-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p2-11.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.7: Бодлого 2.11-ийн RLC хэлхээний бүдүүвч.
+</figcaption>
+</figure>
+</div>
+<p><strong>2.12</strong> Стандарт хэвийн тархалтын нягтын функц <span class="math inline">\(f(z) = \dfrac{1}{\sqrt{2\pi}}e^{-z^2/2}\)</span>-ийг <span class="math inline">\(z \in [-4, 4]\)</span> мужид гөлгөр муруй болгон зур. Босоо тэнхлэгийг давтамж, хэвтээ тэнхлэгийг <span class="math inline">\(z\)</span> гэж нэрлэ. <span class="math inline">\(f(z)\)</span>-ийн максимум утга болон түүний байрлалыг ол.</p>
+<p><strong>2.13</strong> Гукийн хуулиар (<span class="math inline">\(F = kx\)</span>) пүршний хатуулаг <span class="math inline">\(k\)</span> болон потенциал энерги <span class="math inline">\(U = \frac{1}{2}kx^2\)</span>-ийг дараах 5 пүршний өгөгдлөөс Python-оор тооцоолж, <code>np.max</code>-аар хамгийн их потенциал энергийг ол:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(F\)</span>, Н</th>
+<th style="text-align: center;">14</th>
+<th style="text-align: center;">18</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">13</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(x\)</span>, м</td>
+<td style="text-align: center;">0.013</td>
+<td style="text-align: center;">0.020</td>
+<td style="text-align: center;">0.009</td>
+<td style="text-align: center;">0.010</td>
+<td style="text-align: center;">0.012</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.14</strong> Цэвэр усны нягт <span class="math inline">\(\rho\)</span> (<span class="math inline">\(\text{кг/м}^3\)</span>) нь <span class="math inline">\(0^\circ\text{C}\)</span>–<span class="math inline">\(100^\circ\text{C}\)</span> хооронд дараах 4-р эрэмбийн олон гишүүнтээр илэрхийлэгдэнэ:</p>
+<p><span class="math display">\[
+\rho = 999.904 + 0.0508007T - 0.00748423T^2 + 4.11472\times 10^{-5}T^3 - 1.2329\times 10^{-7}T^4
+\]</span></p>
+<p><span class="math inline">\(32^\circ\text{F}\)</span>-ээс <span class="math inline">\(212^\circ\text{F}\)</span> хүртэл <span class="math inline">\(3.6^\circ\text{F}\)</span> алхамтай <code>TF</code> вектор үүсгээд, <span class="math inline">\(T[^\circ\text{C}] = (T[^\circ\text{F}] - 32)/1.8\)</span> томьёогоор <code>TC</code> болгон хөрвүүл. <span class="math inline">\(\rho(TC)\)</span> графикийг байгуулж, нягт хамгийн их байх температурыг ол.</p>
+<p><strong>2.15</strong> Тэгш өнцөгт задгай сувгийн усны хурдыг Маннингийн тэгшитгэлээр бодно:</p>
+<p><span class="math display">\[
+U = \frac{\sqrt{S}}{n}\left(\frac{BH}{B + 2H}\right)^{2/3}
+\]</span></p>
+<p>Дараах 5 сувгийн параметрүүдийг <span class="math inline">\(P\)</span> матрицад (мөр бүр нь нэг суваг) хадгалж, хурдны баганан вектор <span class="math inline">\(U\)</span>-г тооцоолон хэвлэ:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(S\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(B\)</span> (м)</th>
+<th style="text-align: center;"><span class="math inline">\(H\)</span> (м)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.035</td>
+<td style="text-align: center;">0.0001</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">2.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.020</td>
+<td style="text-align: center;">0.0002</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">1.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.015</td>
+<td style="text-align: center;">0.0010</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">1.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.030</td>
+<td style="text-align: center;">0.0007</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">3.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.022</td>
+<td style="text-align: center;">0.0003</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">2.5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.16</strong> Бромын уусмалын фото задралын туршилтын өгөгдөл (<span class="math inline">\(t = [10, 20, 30, 40, 50, 60]\text{ мин}\)</span>, <span class="math inline">\(c = [3.4, 2.6, 1.6, 1.3, 1.0, 0.5]\text{ ppm}\)</span>) болон загвар функц <span class="math inline">\(c = 4.84 e^{-0.034t}\)</span>-ийг <span class="math inline">\(0 \le t \le 70\)</span> мужид нэг график дээр зур (өгөгдлийг хар хүрээтэй ногоон ромбоор, функцийг ногоон тасархай шугамаар, тортой).</p>
+<p><strong>2.17</strong> Бодлого 2.16-ийн кодыг <code>pylab.semilogy</code> ашиглан хагас логарифм график болгон өөрчилж, онцлогийг нь тайлбарла.</p>
+<p><strong>2.18</strong> Аэродинамик хоолойн өгөгдөл (<span class="math inline">\(v = [10, 20, 30, 40, 50, 60, 70, 80]\text{ м/с}\)</span>, <span class="math inline">\(F = [25, 75, 380, 550, 610, 1220, 830, 1450]\text{ Н}\)</span>) болон загвар <span class="math inline">\(F = 0.274 v^{1.984}\)</span>-ийг <span class="math inline">\(0 \le v \le 100\)</span> мужид зур (өгөгдлийг ягаан тойргоор, функцийг нарийн хар цэгэн шугамаар).</p>
+<p><strong>2.19</strong> Бодлого 2.18-ийн өгөгдөл ба функцийг <code>pylab.loglog</code> ашиглан давхар логарифм график дээр зурж дүгнэлт хий.</p>
+<p><strong>2.20</strong> Косинусын Маклорены цуваа <span class="math inline">\(\cos(x) = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \frac{x^8}{8!} - \cdots\)</span>-ийг <span class="math inline">\(x^8/8!\)</span> гишүүн хүртэл (<code>math.factorial</code> ашиглан, хар тасархай шугамаар) болон <code>np.cos(x)</code>-ийг (хар үргэлжилсэн шугамаар) <span class="math inline">\(0 \le x \le 3\pi/2\)</span> мужид тайлбартайгаар зур.</p>
+<p><strong>2.21</strong> <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> -ийн үсрэгчдийн нүүрэн талбай <span class="math inline">\(A = [0.455, 0.402, 0.452, 0.486, 0.531, 0.475, 0.487]\text{ м}^2\)</span> ба агаарын нягт <span class="math inline">\(\rho = 1.223\text{ кг/м}^3\)</span> үед: <strong>(a)</strong> <span class="math inline">\(C_D\)</span>-г тооцоол; <strong>(b)</strong> дундаж, минимум, максимумыг ол; <strong>(c)</strong> <span class="math inline">\(A(m)\)</span> болон <span class="math inline">\(C_D(m)\)</span> хоёр график байгуул.</p>
+<p><strong>2.22</strong> Вейбуллын тархалтын нягтын функц (<span class="math inline">\(\beta = 1\)</span> үед <span class="math inline">\(f(x) = \alpha x^{\alpha - 1}e^{-x^\alpha}, \ x \ge 0\)</span>): <strong>(a)</strong> <span class="math inline">\(0 \le x \le 3\)</span> мужид <span class="math inline">\(\alpha = 5\)</span> ба <span class="math inline">\(\alpha = 2\)</span> муруйнуудыг зур; <strong>(b)</strong> <code>np.random.weibull(alpha, 1000)</code>-аар хоёр тохиолдолд 1000 санамсаргүй тоо үүсгэж гистограмм байгуулан ялгааг нь тайлбарла.</p>
+<p><strong>2.23</strong> Дараах командуудын үр дүнг урьдчилан таамаглаж, Console дээр шалга: <strong>(a)</strong> <code>np.arange(6)</code>, <strong>(b)</strong> <code>np.arange(6,1,-1)</code>, <strong>(c)</strong> <code>np.linspace(1,6,6)</code>, <strong>(d)</strong> <code>np.linspace(6,1,6)</code>, <strong>(e)</strong> <code>np.logspace(-2,2,5)</code>.</p>
+<p><strong>2.24</strong> Шидэгдсэн биеийн траектор <span class="math inline">\(y = \tan(\theta_0)x - \dfrac{g}{2v_0^2\cos^2(\theta_0)}x^2 + y_0\)</span> томьёогоор <span class="math inline">\(y_0 = 0\text{ м}\)</span>, <span class="math inline">\(v_0 = 28\text{ м/с}\)</span> үед <span class="math inline">\(\theta_0 \in [15^\circ, 75^\circ]\)</span> (<span class="math inline">\(15^\circ\)</span> алхамтай), <span class="math inline">\(x \in [0, 80]\text{ м}\)</span> (<span class="math inline">\(5\text{ м}\)</span> алхамтай) утгуудаар матриц үүсгэж, өнцөг тус бүрийн <span class="math inline">\(y(x)\)</span> муруйг (<span class="math inline">\(y \ge 0\)</span>) ялгаатай хэв маягаар зур.</p>
+<p><strong>2.25</strong> Аррениусын тэгшитгэл <span class="math inline">\(k = k_0 e^{-E/(RT)}\)</span>-д <span class="math inline">\(k_0 = 7\times 10^{16}\text{ с}^{-1}\)</span>, <span class="math inline">\(E = 1\times 10^5\text{ Ж/моль}\)</span>, <span class="math inline">\(R = 8.314\text{ Ж/(моль}\cdot\text{К)}\)</span> үед <span class="math inline">\(253 \le T \le 325\text{ К}\)</span> мужид <span class="math inline">\(k(T)\)</span> болон <code>pylab.semilogy</code>-оор <span class="math inline">\(\log_{10}k\)</span>-ийг <span class="math inline">\(1/T\)</span>-ээс хамааруулан зурж дүгнэлт хий.</p>
+<p><strong>2.26</strong> <a href="#fig-p2-26" class="quarto-xref">Зураг&nbsp;<span>2.8</span></a> -д үзүүлсэн шугаман өсөх ачаалалтай дамнурууны хотойлт <span class="math inline">\(y = \dfrac{w_0}{120EIL}(-x^5 + 2L^2x^3 - L^4x)\)</span> өгөгджээ. <span class="math inline">\(L = 600\text{ см}\)</span>, <span class="math inline">\(E = 50{,}000\text{ кН/см}^2\)</span>, <span class="math inline">\(I = 30{,}000\text{ см}^4\)</span>, <span class="math inline">\(w_0 = 2.5\text{ кН/см}\)</span>, <span class="math inline">\(\Delta x = 10\text{ см}\)</span> үед нэгжүүдийг СИ системд шилжүүлэн <strong>(a)</strong> хотойлт <span class="math inline">\(y\)</span>, <strong>(b)</strong> налалт <span class="math inline">\(\theta(x) = dy/dx\)</span>, <strong>(c)</strong> момент <span class="math inline">\(M(x) = EI\,d^2y/dx^2\)</span>, <strong>(d)</strong> хөндлөн хүч <span class="math inline">\(V(x) = EI\,d^3y/dx^3\)</span>, <strong>(e)</strong> ачаалал <span class="math inline">\(w(x) = -EI\,d^4y/dx^4\)</span>-ийн графикуудыг байгуул.</p>
+<div id="fig-p2-26" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p2-26-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p2-26.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-26-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2.8: Бодлого 2.26-ийн шугаман өсөх ачаалалтай дамнуруу.
+</figcaption>
+</figure>
+</div>
+<p><strong>2.27</strong> Эрвээхий муруй (butterfly curve) дараах параметрийн тэгшитгэлээр өгөгдөнө:</p>
+<p><span class="math display">\[
+x = \sin(t)\left(e^{\cos(t)} - 2\cos(4t) - \sin^5\left(\frac{t}{12}\right)\right), \quad y = \cos(t)\left(e^{\cos(t)} - 2\cos(4t) - \sin^5\left(\frac{t}{12}\right)\right)
+\]</span></p>
+<p><span class="math inline">\(0 \le t \le 100\)</span> мужид <span class="math inline">\(\Delta t = 1/16\)</span> алхмаар <span class="math inline">\(x, y\)</span>-ийг бодож <code>pylab</code>-аар дараах графикуудыг байгуул:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(x\)</span> болон <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(t\)</span>-ээс хамааруулан зур (ялгаатай хар шугамын хэв маяг, тайлбартай).</li>
+<li><strong>(b)</strong> <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(x\)</span>-ээс хамааруулан зур (<span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> тэнхлэгийн масштаб ижил байх квадрат хэлбэртэй). Хоёр графикт гарчиг, тэнхлэгийн нэр болон тор нэм.</li>
+</ul>
+<p><strong>2.28</strong> Бодлого 2.27-ийн эрвээхий муруйг туйлын координатад дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+r = e^{\sin(\theta)} - 2\cos(4\theta) - \sin^5\left(\frac{2\theta - \pi}{24}\right)
+\]</span></p>
+<p><span class="math inline">\(0 \le \theta \le 8\pi\)</span> мужид <span class="math inline">\(\Delta\theta = \pi/32\)</span> алхмаар <span class="math inline">\(r\)</span>-ийг тооцоолж, <code>pylab.polar</code> функцээр цэнхэр тасархай шугамаар, тортойгоор туйлын график байгуул (<code>help</code> ашиглан <code>polar</code> функцийн боломжуудыг судал).</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./1.html" class="pagination-link" aria-label="Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./3.html" class="pagination-link" aria-label="Python хэл дээр програмчлах">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

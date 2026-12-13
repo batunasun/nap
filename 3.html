@@ -1,0 +1,2373 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Python хэл дээр програмчлах – Номын нэр</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./2.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Номын нэр</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quarto Book Template</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#эхлэх-бодлогын-санаа" id="toc-эхлэх-бодлогын-санаа" class="nav-link active" data-scroll-target="#эхлэх-бодлогын-санаа">Эхлэх бодлогын санаа</a></li>
+  <li><a href="#sec-3-1" id="toc-sec-3-1" class="nav-link" data-scroll-target="#sec-3-1"><span class="header-section-number">3.1</span> 3.1 Python скрипт файлууд</a>
+  <ul class="collapse">
+  <li><a href="#sec-3-1-1" id="toc-sec-3-1-1" class="nav-link" data-scroll-target="#sec-3-1-1"><span class="header-section-number">3.1.1</span> 3.1.1 Python скриптүүд</a></li>
+  <li><a href="#sec-3-1-2" id="toc-sec-3-1-2" class="nav-link" data-scroll-target="#sec-3-1-2"><span class="header-section-number">3.1.2</span> 3.1.2 Python функцүүд</a></li>
+  <li><a href="#sec-3-1-3" id="toc-sec-3-1-3" class="nav-link" data-scroll-target="#sec-3-1-3"><span class="header-section-number">3.1.3</span> 3.1.3 Хувьсагчийн үйлчлэх хүрээ (Variable Scope)</a></li>
+  </ul></li>
+  <li><a href="#sec-3-2" id="toc-sec-3-2" class="nav-link" data-scroll-target="#sec-3-2"><span class="header-section-number">3.2</span> 3.2 Оролт ба гаралт (Input–Output)</a>
+  <ul class="collapse">
+  <li><a href="#input-функц" id="toc-input-функц" class="nav-link" data-scroll-target="#input-функц"><span class="header-section-number">3.2.1</span> <code>input</code> функц</a></li>
+  <li><a href="#өгөгдлийн-файл-унших" id="toc-өгөгдлийн-файл-унших" class="nav-link" data-scroll-target="#өгөгдлийн-файл-унших"><span class="header-section-number">3.2.2</span> Өгөгдлийн файл унших</a></li>
+  <li><a href="#өгөгдлийн-файл-бичих" id="toc-өгөгдлийн-файл-бичих" class="nav-link" data-scroll-target="#өгөгдлийн-файл-бичих"><span class="header-section-number">3.2.3</span> Өгөгдлийн файл бичих</a></li>
+  <li><a href="#массивыг-хоёртын-форматаар-хадгалах-ба-унших" id="toc-массивыг-хоёртын-форматаар-хадгалах-ба-унших" class="nav-link" data-scroll-target="#массивыг-хоёртын-форматаар-хадгалах-ба-унших"><span class="header-section-number">3.2.4</span> Массивыг хоёртын форматаар хадгалах ба унших</a></li>
+  </ul></li>
+  <li><a href="#sec-3-3" id="toc-sec-3-3" class="nav-link" data-scroll-target="#sec-3-3"><span class="header-section-number">3.3</span> 3.3 Бүтэцлэгдсэн програмчлал</a>
+  <ul class="collapse">
+  <li><a href="#sec-3-3-1" id="toc-sec-3-3-1" class="nav-link" data-scroll-target="#sec-3-3-1"><span class="header-section-number">3.3.1</span> 3.3.1 Шийдвэр гаргах бүтцүүд</a></li>
+  <li><a href="#sec-3-3-2" id="toc-sec-3-3-2" class="nav-link" data-scroll-target="#sec-3-3-2"><span class="header-section-number">3.3.2</span> 3.3.2 Аргументуудын тухай нэмэлт ойлголт</a></li>
+  <li><a href="#sec-3-3-3" id="toc-sec-3-3-3" class="nav-link" data-scroll-target="#sec-3-3-3"><span class="header-section-number">3.3.3</span> 3.3.3 Давталтууд (Loops)</a></li>
+  </ul></li>
+  <li><a href="#sec-3-4" id="toc-sec-3-4" class="nav-link" data-scroll-target="#sec-3-4"><span class="header-section-number">3.4</span> 3.4 Давхарлагдсан бүтэц ба догол мөр (Nesting and Indentation)</a></li>
+  <li><a href="#sec-3-5" id="toc-sec-3-5" class="nav-link" data-scroll-target="#sec-3-5"><span class="header-section-number">3.5</span> 3.5 Функцийн нэрийг аргумент болгон авдаг функцүүд</a>
+  <ul class="collapse">
+  <li><a href="#sec-3-5-1" id="toc-sec-3-5-1" class="nav-link" data-scroll-target="#sec-3-5-1"><span class="header-section-number">3.5.1</span> 3.5.1 Lambda функцүүд</a></li>
+  <li><a href="#sec-3-5-2" id="toc-sec-3-5-2" class="nav-link" data-scroll-target="#sec-3-5-2"><span class="header-section-number">3.5.2</span> 3.5.2 Функц хүлээн авдаг функцүүд (Function Functions)</a></li>
+  <li><a href="#sec-3-5-3" id="toc-sec-3-5-3" class="nav-link" data-scroll-target="#sec-3-5-3"><span class="header-section-number">3.5.3</span> 3.5.3 Параметр дамжуулах (<code>*args</code> ба <code>**kwargs</code>)</a></li>
+  </ul></li>
+  <li><a href="#sec-3-6" id="toc-sec-3-6" class="nav-link" data-scroll-target="#sec-3-6"><span class="header-section-number">3.6</span> 3.6 Жишээ судалгаа: Банжи үсрэгчийн хурд</a></li>
+  <li><a href="#sec-ch3-problems" id="toc-sec-ch3-problems" class="nav-link" data-scroll-target="#sec-ch3-problems"><span class="header-section-number">3.7</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch3" class="quarto-section-identifier"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Бүлгийн үндсэн зорилго
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэ бүлгийн гол зорилго нь тоон аргуудыг хэрэгжүүлэх Python скрипт бичих чадварыг эзэмшүүлэхэд оршино. Үүнд:</p>
+<ul>
+<li>Spyder Editor цонхонд баримтжуулалт сайтай Python скрипт болон энгийн функц бичиж ажиллуулах.</li>
+<li>Скрипт болон функцийн ялгаа, хувьсагчийн үйлчлэх хүрээг (scope) ойлгох.</li>
+<li>Скриптийн толгой хэсэг, мөр хоорондын болон мөрийн төгсгөлийн тайлбар бичих сайн дадал эзэмших.</li>
+<li>Хэрэглэгчээс оролт авах, үр дүн хэвлэх, мөн өгөгдлийн файл унших ба бичих.</li>
+<li>Бүтэцлэгдсэн програмчлалын сонголт (selection) ба давталт (iteration) бүтцийг хэрэгжүүлэх.</li>
+<li>Векторчлалын давуу тал болон функцийг өөр функц рүү аргумент болгон дамжуулах аргыг сурах.</li>
+</ul>
+</div>
+</div>
+<section id="эхлэх-бодлогын-санаа" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="эхлэх-бодлогын-санаа">Эхлэх бодлогын санаа</h2>
+<p><a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> -д бид банжи үсрэгчийн уналтын хурдыг тодорхойлох дифференциал тэгшитгэл:</p>
+<p><span class="math display">\[
+\frac{dv}{dt} = g - \frac{c_d}{m}v|v|
+\]</span></p>
+<p>болон түүнийг Эйлерийн аргаар ойролцоо бодох томьёог гаргасан билээ:</p>
+<p><span class="math display">\[
+v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
+\]</span></p>
+<p>Өндөр нарийвчлалтай үр дүн авахын тулд маш олон жижиг <span class="math inline">\(\Delta t\)</span> алхам хийх шаардлагатай бөгөөд үүнийг гараар бодох нь нүсэр. Харин Python скрипт ашигласнаар ийм давтагдах тооцооллыг хялбархан автоматжуулж болно.</p>
+<hr>
+</section>
+<section id="sec-3-1" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-3-1"><span class="header-section-number">3.1</span> 3.1 Python скрипт файлууд</h2>
+<p>IPython Console дээр командыг нэг бүрчлэн бичихийн оронд олон командыг нэгтгэн <code>.py</code> өргөтгөлтэй файлд хадгалж, нэг дор ажиллуулах нь тоон тооцоололд хамаагүй үр ашигтай байдаг.</p>
+<section id="sec-3-1-1" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="sec-3-1-1"><span class="header-section-number">3.1.1</span> 3.1.1 Python скриптүүд</h3>
+<p><strong>Скрипт</strong> нь дараалсан Python командуудыг хадгалсан файл бөгөөд алдаа гарвал засварлаад <code>F5</code> товч эсвэл <strong>Run</strong> товчоор дахин ажиллуулахад хялбар байдаг.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.1: Скрипт файл үүсгэх
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> Анхны хурд тэг байх чөлөөтэй унаж буй банжи үсрэгчийн хурдыг тооцоолох скрипт бичих.</p>
+<p><strong>Бодолт.</strong> Spyder Editor дээр шинэ файл нээж (<code>Ctrl-N</code>), эхэнд нь <code>""" ... """</code> дотор скриптийн зорилгыг бичээд кодоо оруулна. Мөр бүрийн ард <code>#</code> тэмдгээр нэгжийг нь тайлбарлаж бичих нь сайн дадал юм:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">Чөлөөтэй унаж буй банжи үсрэгчийн хурдыг тооцоолох скрипт</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span>   <span class="co"># м/с^2</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="fl">68.1</span>   <span class="co"># кг</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">12</span>     <span class="co"># с</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.25</span>  <span class="co"># кг/м</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> math.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'velocity ='</span>, v, <span class="st">'m/s'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Файлыг <code>scriptdemo.py</code> нэрээр хадгалж (<code>Ctrl-S</code>) ажиллуулахад (<code>F5</code>) Console дээр <code>velocity = 50.61747935192882 m/s</code> гэж гарна. Скрипт дотор тодорхойлсон <code>g</code> зэрэг хувьсагчид ажилласны дараа ч Console болон <em>Variable Explorer</em> цонхонд хадгалагдаж үлддэг.</p>
+</div>
+</div>
+</section>
+<section id="sec-3-1-2" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="sec-3-1-2"><span class="header-section-number">3.1.2</span> 3.1.2 Python функцүүд</h3>
+<p><strong>Функц</strong> нь оролтын аргумент хүлээн авч тооцоолол хийгээд үр дүн буцаадаг бие даасан кодын блок юм. Ерөнхий бичиглэл:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> function_name(arguments):</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">""" docstring: функцийн тайлбар """</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># тооцооллын командууд (4 зайгаар догол мөр авна)</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> output_results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><code>def</code> мөрийн төгсгөлд заавал <code>:</code> тавина, доторх командуудыг догол мөр (4 хоосон зай буюу Tab) авч бичнэ.</li>
+<li><code>docstring</code> тайлбарыг дараа нь <code>function_name.__doc__</code> гэж дуудан харж болно.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.2: Python функц бичих
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> Жишээ 3.1-ийн тооцооллыг дахин ашиглах боломжтой функц болгон бичих.</p>
+<p><strong>Бодолт.</strong> <code>freefall.py</code> файлд дараах функцийг бичиж <code>F5</code>-аар ажиллуулна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.constants <span class="im">as</span> pc</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> freefall(t, m, cd):</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Банжи үсрэгчийн хурдыг хоёрдугаар эрэмбийн эсэргүүцэлтэйгээр бодно.</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт: t - хугацаа (с), m - масс (кг), cd - эсэргүүцлийн коэф. (кг/м)</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт: хурд (м/с)</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> pc.g  <span class="co"># SciPy-аас стандарт чөлөөт уналтын хурдатгал авах</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> math.tanh(math.sqrt(g <span class="op">*</span> cd <span class="op">/</span> m) <span class="op">*</span> t)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Console дээр дуудах жишээ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>freefall(<span class="dv">12</span>, <span class="fl">68.1</span>, <span class="fl">0.25</span>)                               <span class="co"># 50.608007473466444</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">'velocity = {0:g} m/s'</span>.<span class="bu">format</span>(freefall(<span class="dv">8</span>, <span class="dv">100</span>, <span class="fl">0.25</span>))  <span class="co"># 'velocity = 53.1749 m/s'</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(freefall.__doc__)                                <span class="co"># Функцийн тайлбарыг хэвлэх</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><em>(Тайлбар: <code>{0:g}</code> нь анхдагчаар 6 утгатай оронгийн нарийвчлалтай ерөнхий формат бөгөөд <span class="math inline">\(10^{-4}\)</span>-өөс <span class="math inline">\(10^6\)</span> хооронд <code>f</code>, гадна нь <code>e</code> формат ашигладаг.)</em></p>
+</div>
+</div>
+<p><strong>Олон утга буцаах:</strong> Функц <code>return</code> командаар хэд хэдэн утгыг таслалаар тусгаарлан нэг дор <strong>tuple</strong> хэлбэрээр буцааж чадна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> stats(x):</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(x)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    avg <span class="op">=</span> np.average(x)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> np.std(x)</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> n, avg, s</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> [<span class="dv">8</span>, <span class="dv">5</span>, <span class="dv">10</span>, <span class="dv">12</span>, <span class="dv">6</span>, <span class="dv">7</span>, <span class="dv">5</span>, <span class="dv">4</span>]</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>stats(y)  <span class="co"># (8, 7.125, 2.5708704751503917)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-3-1-3" class="level3" data-number="3.1.3">
+<h3 data-number="3.1.3" class="anchored" data-anchor-id="sec-3-1-3"><span class="header-section-number">3.1.3</span> 3.1.3 Хувьсагчийн үйлчлэх хүрээ (Variable Scope)</h3>
+<p>Хувьсагчийн <strong>үйлчлэх хүрээ (scope)</strong> гэдэг нь тухайн хувьсагч програмын аль хэсэгт танигдаж ашиглагдахыг тодорхойлно:</p>
+<ul>
+<li><strong>Орон нутгийн хувьсагч (Local):</strong> Функц дотор үүссэн хувьсагчид (жишээ нь <code>freefall</code> доторх <code>g</code>, эсвэл <code>adder</code> доторх <code>s</code>) зөвхөн тухайн функц дотроо л оршин тогтнох бөгөөд функц ажиллаж дуусахад устана. Гаднаас эсвэл өөр функцээс хандахыг оролдвол <code>NameError</code> алдаа гарна.</li>
+<li><strong>Глобал хувьсагч (Global / Workspace):</strong> Скриптийн үндсэн хэсэг эсвэл Console дээр тодорхойлсон хувьсагчийг функц дотроос уншиж харж болно (дээшээ харж болно, доошоо харж болохгүй).</li>
+<li><strong><code>global</code> түлхүүр үг:</strong> Функц дотор үүсгэсэн хувьсагчийг гаднах ажлын талбарт хүртээмжтэй болгох шаардлагатай бол <code>global x</code> гэж зарлаж болно.</li>
+<li><strong>Давхарлагдсан функц (Nested functions):</strong> Нэг функц (<code>fun1</code>) дотор өөр функц (<code>fun2</code>) тодорхойлсон бол доторх <code>fun2</code> функц нь зөвхөн <code>fun1</code> дотроо л дуудагдах боломжтой.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> adder(a, b):</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">global</span> x</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> <span class="dv">88</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> a <span class="op">+</span> b</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'sum ='</span>, adder(<span class="dv">1</span>, <span class="dv">5</span>))  <span class="co"># sum = 6</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'x ='</span>, x)              <span class="co"># x = 88 (global зарласан тул гадна харагдана)</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Олон функцийн орон нутгийн хувьсагчид бие биедээ харагдахгүй:</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sgnsqr(x):</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>    x1 <span class="op">=</span> x <span class="op">*</span> <span class="bu">abs</span>(x)</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x1</span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sgnsqrt(x):</span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># print('x1 =', x1) -&gt; АЛДАА: x1 нь зөвхөн sgnsqr дотор хүчинтэй</span></span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>    x2 <span class="op">=</span> np.sqrt(<span class="bu">abs</span>(x)) <span class="op">*</span> np.sign(x)</span>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x2</span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="op">-</span><span class="fl">2.0</span></span>
+<span id="cb6-23"><a href="#cb6-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'x squared with sign ='</span>, sgnsqr(x))          <span class="co"># -4.0</span></span>
+<span id="cb6-24"><a href="#cb6-24" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'square root of x with sign ='</span>, sgnsqrt(x))  <span class="co"># -1.4142135623730951</span></span>
+<span id="cb6-25"><a href="#cb6-25" aria-hidden="true" tabindex="-1"></a><span class="co"># print('x2 =', x2) -&gt; АЛДАА: x2 нь гаднах ажлын талбарт харагдахгүй</span></span>
+<span id="cb6-26"><a href="#cb6-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-27"><a href="#cb6-27" aria-hidden="true" tabindex="-1"></a><span class="co"># Давхарлагдсан функцийн жишээ:</span></span>
+<span id="cb6-28"><a href="#cb6-28" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> fun1(x):</span>
+<span id="cb6-29"><a href="#cb6-29" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> <span class="op">-</span><span class="dv">1</span></span>
+<span id="cb6-30"><a href="#cb6-30" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> fun2(a, x):</span>
+<span id="cb6-31"><a href="#cb6-31" aria-hidden="true" tabindex="-1"></a>        b <span class="op">=</span> a <span class="op">*</span> x<span class="op">**</span><span class="dv">5</span></span>
+<span id="cb6-32"><a href="#cb6-32" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> b</span>
+<span id="cb6-33"><a href="#cb6-33" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> fun2(b, x)</span>
+<span id="cb6-34"><a href="#cb6-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-35"><a href="#cb6-35" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'fun1 result ='</span>, fun1(<span class="dv">2</span>))  <span class="co"># -32</span></span>
+<span id="cb6-36"><a href="#cb6-36" aria-hidden="true" tabindex="-1"></a><span class="co"># fun2(2, -1) -&gt; АЛДАА: fun2 нь зөвхөн fun1 дотроос дуудагдана</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-3-2" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-3-2"><span class="header-section-number">3.2</span> 3.2 Оролт ба гаралт (Input–Output)</h2>
+<section id="input-функц" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="input-функц"><span class="header-section-number">3.2.1</span> <code>input</code> функц</h3>
+<p>Хэрэглэгчээс гараас утга авахдаа <code>input()</code> функцийг ашиглана. Энэ функц үргэлж <strong>тэмдэгт мөр (<code>str</code>)</strong> буцаадаг тул тоон тооцоололд ашиглахын тулд <code>float()</code> эсвэл <code>int()</code> функцээр хөрвүүлэх шаардлагатай:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>Tin <span class="op">=</span> <span class="bu">float</span>(<span class="bu">input</span>(<span class="st">'Температурыг Цельсээр оруулна уу: '</span>))</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Фаренгейтээр:'</span>, <span class="st">'</span><span class="sc">{0:6.1f}</span><span class="st">'</span>.<span class="bu">format</span>(Tin <span class="op">*</span> <span class="fl">1.8</span> <span class="op">+</span> <span class="dv">32</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="өгөгдлийн-файл-унших" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="өгөгдлийн-файл-унших"><span class="header-section-number">3.2.2</span> Өгөгдлийн файл унших</h3>
+<p>Инженерчлэлд гаднын текст (<code>.txt</code>) эсвэл таслалаар тусгаарлагдсан (<code>.csv</code>) файлаас их хэмжээний өгөгдөл уншихдаа NumPy-ийн <strong><code>np.loadtxt()</code></strong> функцийг түгээмэл хэрэглэнэ. Жишээ болгон Tab-аар тусгаарлагдсан <code>testdata.txt</code> файлын өгөгдлийг авч үзье (CSV хэлбэр болох <code>testdata.csv</code> нь багануудыг таслалаар тусгаарлана):</p>
+<pre class="text"><code>0    -0.109   53.8
+9     0       53.6
+18    0.178   53.5
+27    0.339   53.5
+36    0.373   53.4
+45    0.441   53.1
+54    0.461   52.7
+63    0.348   52.4
+72    0.127   52.2
+81   -0.18    52
+90   -0.588   52</code></pre>
+<ul>
+<li><strong><code>unpack=True</code></strong>: Өгөгдлийн багана бүрийг тусдаа хувьсагч (массив) болгон задалж авна.</li>
+<li><strong><code>delimiter=','</code></strong>: CSV файл шиг таслалаар тусгаарлагдсан өгөгдөл уншихад тусгаарлагчийг зааж өгнө (анхдагчаар хоосон зай эсвэл Tab байна).</li>
+<li><strong><code>pylab.twinx()</code></strong>: Хэмжээсийн хувьд их ялгаатай хоёр хувьсагчийг нэг график дээр зүүн болон баруун босоо тэнхлэг ашиглан зэрэг зурахад хэрэглэнэ (<a href="#fig-3-1" class="quarto-xref">Зураг&nbsp;<span>3.1</span></a>).</li>
+<li><strong><code>np.genfromtxt()</code></strong>: Алдагдсан өгөгдөл бүхий илүү төвөгтэй текст файл уншихад ашиглаж болно.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Tab эсвэл зайгаар тусгаарлагдсан файл унших</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>time, x, y <span class="op">=</span> np.loadtxt(<span class="st">'testdata.txt'</span>, unpack<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>pylab.plot(time, x, c<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>pylab.twinx()</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>pylab.plot(time, y, c<span class="op">=</span><span class="st">'k'</span>, ls<span class="op">=</span><span class="st">'--'</span>)</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="co"># CSV (таслалаар тусгаарлагдсан) файл унших</span></span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>time, x, y <span class="op">=</span> np.loadtxt(<span class="st">'testdata.csv'</span>, unpack<span class="op">=</span><span class="va">True</span>, delimiter<span class="op">=</span><span class="st">','</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-3-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-3-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.1: <code>testdata.txt</code> файлаас уншсан өгөгдлийн хоёр босоо тэнхлэгтэй график.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="өгөгдлийн-файл-бичих" class="level3" data-number="3.2.3">
+<h3 data-number="3.2.3" class="anchored" data-anchor-id="өгөгдлийн-файл-бичих"><span class="header-section-number">3.2.3</span> Өгөгдлийн файл бичих</h3>
+<p>Тооцооллын үр дүнг гаднын текст файлд хадгалахдаа <strong><code>np.savetxt()</code></strong> функцийг ашиглана. Багануудыг анхны хүснэгт хэлбэрээр нь хадгалахын тулд массивыг хөрвүүлж (<code>.transpose()</code>), <code>fmt</code> параметрээр багана бүрийн тоон форматыг зааж өгнө:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>time, x, y <span class="op">=</span> np.loadtxt(<span class="st">'testdata.csv'</span>, unpack<span class="op">=</span><span class="va">True</span>, delimiter<span class="op">=</span><span class="st">','</span>)</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>np.savetxt(<span class="st">'testdata1.txt'</span>, np.array([time, x, y]).transpose(),</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>           fmt<span class="op">=</span>[<span class="st">'</span><span class="sc">%5d</span><span class="st">'</span>, <span class="st">'</span><span class="sc">%7.3f</span><span class="st">'</span>, <span class="st">'</span><span class="sc">%5.1f</span><span class="st">'</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="массивыг-хоёртын-форматаар-хадгалах-ба-унших" class="level3" data-number="3.2.4">
+<h3 data-number="3.2.4" class="anchored" data-anchor-id="массивыг-хоёртын-форматаар-хадгалах-ба-унших"><span class="header-section-number">3.2.4</span> Массивыг хоёртын форматаар хадгалах ба унших</h3>
+<p>Нэг Python програмын үр дүн болох массивыг өөр програм руу хурдан дамжуулахын тулд NumPy-ийн <strong><code>np.save()</code></strong> болон <strong><code>np.load()</code></strong> функцүүдээр <code>.npy</code> өргөтгөлтэй хоёртын (binary) файл болгон хадгалж, уншиж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>X <span class="op">=</span> np.array([time, x, y]).transpose()</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>np.save(<span class="st">'Xdata.npy'</span>, X)   <span class="co"># Хадгалах</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>X2 <span class="op">=</span> np.load(<span class="st">'Xdata.npy'</span>) <span class="co"># Буцаан унших</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(X2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-3-3" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-3-3"><span class="header-section-number">3.3</span> 3.3 Бүтэцлэгдсэн програмчлал</h2>
+<p>Энгийн скриптүүд командуудыг дээрээс доош дараалан гүйцэтгэдэг. Илүү нарийн алгоритм бичихийн тулд програмын урсгалыг удирдах хоёр үндсэн бүтцийг ашигладаг:</p>
+<ul>
+<li><strong>Шийдвэр гаргах буюу сонголт (Decisions / Selection):</strong> Нөхцөлөөс хамааран програмын урсгалыг салбарлуулах.</li>
+<li><strong>Давталт (Loops / Repetition):</strong> Тодорхой командуудыг олон удаа давтан гүйцэтгэх.</li>
+</ul>
+<section id="sec-3-3-1" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="sec-3-3-1"><span class="header-section-number">3.3.1</span> 3.3.1 Шийдвэр гаргах бүтцүүд</h3>
+<section id="if-бүтэц" class="level4" data-number="3.3.1.1">
+<h4 data-number="3.3.1.1" class="anchored" data-anchor-id="if-бүтэц"><span class="header-section-number">3.3.1.1</span> <code>if</code> бүтэц</h4>
+<p>Логик нөхцөл үнэн (<code>True</code>) үед доторх командуудыг гүйцэтгэнэ. <code>if</code> мөрийн төгсгөлд <code>:</code> тавих ба доторх командуудыг заавал догол мөр (4 зай буюу Tab) авч бичнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> grader(grade):</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Оюутны дүн тэнцсэн эсэхийг шалгана (0–100)."""</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> grade <span class="op">&gt;=</span> <span class="dv">60</span>:</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">'passing grade'</span>)</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>grader(<span class="fl">85.6</span>)  <span class="co"># passing grade</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><em>(Ганцхан командтай үед <code>if grade &gt;= 60: print('passing grade')</code> гэж нэг мөрөнд бичиж болох ч олон командтай үед догол мөр ашиглах нь илүү ойлгомжтой.)</em></p>
+</section>
+<section id="логик-нөхцөл-ба-операторууд" class="level4" data-number="3.3.1.2">
+<h4 data-number="3.3.1.2" class="anchored" data-anchor-id="логик-нөхцөл-ба-операторууд"><span class="header-section-number">3.3.1.2</span> Логик нөхцөл ба операторууд</h4>
+<p>Логик нөхцөл нь <code>True</code>/<code>False</code> утгатай Boolean хувьсагч эсвэл хоёр утгыг харьцуулсан илэрхийлэл байна (<a href="#tbl-3-1" class="quarto-xref">Хүснэгт&nbsp;<span>3.1</span></a>):</p>
+<div id="tbl-3-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;3.1: Python-ийн харьцуулах операторууд.
+</figcaption>
+<div aria-describedby="tbl-3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Жишээ</th>
+<th style="text-align: center;">Оператор</th>
+<th style="text-align: left;">Утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>x == 0</code></td>
+<td style="text-align: center;"><code>==</code></td>
+<td style="text-align: left;">Тэнцүү</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>unit != 'm'</code></td>
+<td style="text-align: center;"><code>!=</code></td>
+<td style="text-align: left;">Тэнцүү биш</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>a &gt; 0</code></td>
+<td style="text-align: center;"><code>&gt;</code></td>
+<td style="text-align: left;">Их</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>s &lt; t</code></td>
+<td style="text-align: center;"><code>&lt;</code></td>
+<td style="text-align: left;">Бага</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>3.9 &gt;= a/3</code></td>
+<td style="text-align: center;"><code>&gt;=</code></td>
+<td style="text-align: left;">Их буюу тэнцүү</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>r &lt;= 0</code></td>
+<td style="text-align: center;"><code>&lt;=</code></td>
+<td style="text-align: left;">Бага буюу тэнцүү</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Олон нөхцөлийг нэгтгэн шалгахад <strong><code>not</code></strong> (үгүйсгэл), <strong><code>and</code></strong> (хоёулаа үнэн үед үнэн), <strong><code>or</code></strong> (аль нэг нь үнэн үед үнэн) логик операторуудыг ашиглана. Тэдгээрийн гүйцэтгэгдэх эрэмбэ нь өндрөөс бага руу: <code>not</code> <span class="math inline">\(\rightarrow\)</span> <code>and</code> <span class="math inline">\(\rightarrow\)</span> <code>or</code> (<a href="#tbl-3-2" class="quarto-xref">Хүснэгт&nbsp;<span>3.2</span></a>).</p>
+<div id="tbl-3-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;3.2: Логик операторуудын үнэний хүснэгт.
+</figcaption>
+<div aria-describedby="tbl-3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;"><code>x</code></th>
+<th style="text-align: center;"><code>y</code></th>
+<th style="text-align: center;"><code>not x</code> (хамгийн өндөр)</th>
+<th style="text-align: center;"><code>x and y</code></th>
+<th style="text-align: center;"><code>x or y</code> (хамгийн бага)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Нийлмэл логик илэрхийллийг бодохдоо Python эхлээд арифметик үйлдлүүдийг, дараа нь харьцуулах операторуудыг, эцэст нь логик операторуудыг эрэмбийн дагуу (<code>not</code>, <code>and</code>, <code>or</code>) гүйцэтгэнэ (<a href="#fig-3-2" class="quarto-xref">Зураг&nbsp;<span>3.2</span></a>).</p>
+<div id="fig-3-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-3-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.2: Нийлмэл логик илэрхийллийг алхамчлан бодох дараалал.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="if...else-ба-if...elif...else-бүтцүүд" class="level4" data-number="3.3.1.3">
+<h4 data-number="3.3.1.3" class="anchored" data-anchor-id="if...else-ба-if...elif...else-бүтцүүд"><span class="header-section-number">3.3.1.3</span> <code>if...else</code> ба <code>if...elif...else</code> бүтцүүд</h4>
+<p>Хоёр сонголттой үед <code>if...else</code>, харин олон нөхцөлийг дараалан шалгах шаардлагатай үед <code>if...elif...else</code> бүтцийг ашиглана. Аль нэг нөхцөл үнэн болоход түүнд харгалзах блок ажиллаад бүтцээс шууд гардаг (Python-д <code>switch</code>/<code>select case</code> бүтэц байхгүй тул нөхцөлийн дараалал чухал).</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.3: Тооны тэмдгийг олох <code>sgn(x)</code> функц
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> NumPy-ийн <code>np.sign</code> функцтэй адилаар эерэг тоонд <code>1</code>, сөрөг тоонд <code>-1</code>, тэг тоонд <code>0</code> буцаах функц бичих.</p>
+<p><strong>Бодолт.</strong> Зөвхөн <code>if</code> эсвэл <code>if...else</code> ашиглахад <code>0</code> утга дээр алдаа гардаг тул гурван тохиолдлыг бүрэн шалгахын тулд <code>if...elif...else</code> ашиглана:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sgn(x):</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> x <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="dv">1</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> x <span class="op">&lt;</span> <span class="dv">0</span>:</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="op">-</span><span class="dv">1</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="dv">0</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>sgn(<span class="fl">25.6</span>)    <span class="co"># 1</span></span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>sgn(<span class="op">-</span><span class="fl">1.776</span>)  <span class="co"># -1</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>sgn(<span class="dv">0</span>)       <span class="co"># 0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-3-3-2" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="sec-3-3-2"><span class="header-section-number">3.3.2</span> 3.3.2 Аргументуудын тухай нэмэлт ойлголт</h3>
+<p>Функцийн аргументууд нь <strong>байрлалын (positional)</strong> болон анхдагч утгатай <strong>түлхүүр үгийн (keyword)</strong> аргумент байж болно. Түлхүүр үгийн аргументыг дуудах үедээ орхивол анхдагч утгаа авна, мөн нэрийг нь зааж дуудвал дарааллыг нь өөрчилж болно (гэхдээ <code>def</code> дотор байрлалын аргументууд эхэнд нь бичигдэх ёстой):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> tempconvert(tempin, units<span class="op">=</span><span class="st">'degF'</span>):</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> units <span class="op">==</span> <span class="st">'degF'</span>:</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> (tempin <span class="op">-</span> <span class="dv">32</span>) <span class="op">/</span> <span class="fl">1.8</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> tempin <span class="op">*</span> <span class="fl">1.8</span> <span class="op">+</span> <span class="dv">32</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>tempconvert(<span class="fl">98.6</span>)                       <span class="co"># 37.0 (анхдагч 'degF' -&gt; 'degC')</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>tempconvert(<span class="dv">37</span>, units<span class="op">=</span><span class="st">'degC'</span>)           <span class="co"># 98.6</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>tempconvert(units<span class="op">=</span><span class="st">'degF'</span>, tempin<span class="op">=-</span><span class="dv">40</span>)   <span class="co"># -40.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-3-3-3" class="level3" data-number="3.3.3">
+<h3 data-number="3.3.3" class="anchored" data-anchor-id="sec-3-3-3"><span class="header-section-number">3.3.3</span> 3.3.3 Давталтууд (Loops)</h3>
+<p>Python-д давталтын хоёр үндсэн төрөл бий: тодорхой тооны удаа давтах <strong><code>for</code></strong> давталт болон нөхцөл биелж байгаа хугацаанд давтах <strong><code>while</code></strong> давталт.</p>
+<section id="for-бүтэц-ба-range" class="level4" data-number="3.3.3.1">
+<h4 data-number="3.3.3.1" class="anchored" data-anchor-id="for-бүтэц-ба-range"><span class="header-section-number">3.3.3.1</span> <code>for</code> бүтэц ба <code>range</code></h4>
+<p><code>for</code> давталт нь жагсаалт эсвэл <code>range(start, end, step)</code> дарааллын элемент бүрээр гүйж доторх командуудыг гүйцэтгэнэ:</p>
+<ul>
+<li><code>range(4)</code> <span class="math inline">\(\rightarrow\)</span> <code>0, 1, 2, 3</code> (анхдагчаар <code>start=0</code>, <code>end</code> утга өөрөө орохгүй).</li>
+<li><code>range(1, 10, 3)</code> <span class="math inline">\(\rightarrow\)</span> <code>1, 4, 7</code>.</li>
+</ul>
+<p>1-ээс <span class="math inline">\(n\)</span> хүртэлх бүхэл тоонуудын нийлбэрийг (<span class="math inline">\(\sum_{i=1}^n i = \frac{n(n+1)}{2}\)</span>) <code>for</code> давталтаар олох жишээ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sumint(n):</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>        s <span class="op">=</span> s <span class="op">+</span> (i <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Давталт дуусахад i ='</span>, i)</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(sumint(<span class="dv">10</span>))  <span class="co"># i = 9, нийлбэр = 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><em>(Анхаарах зүйл: <code>for</code> давталт дууссаны дараа давталтын хувьсагч <code>i</code> нь өөрийн хамгийн сүүлийн утгаа буюу <code>9</code>-ийг хадгалж үлддэг.)</em></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.4: <code>for</code> давталтаар факториал бодох
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> <span class="math inline">\(n!\)</span> факториалыг (<span class="math inline">\(0! = 1\)</span>, <span class="math inline">\(n! = 1 \times 2 \times \dots \times n\)</span>) тооцоолох Python функц бичих.</p>
+<p><strong>Бодолт.</strong></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> factor(n):</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""1-ээс n хүртэлх бүхэл тоонуудын үржвэрийг (n!) бодно. Тусгай тохиолдол: 0! = 1"""</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>        x <span class="op">=</span> x <span class="op">*</span> (i <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>factor(<span class="dv">0</span>)   <span class="co"># 1 (range(0) хоосон тул давталт ажиллахгүй, x=1 хэвээр үлдэнэ)</span></span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>factor(<span class="dv">5</span>)   <span class="co"># 120</span></span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>factor(<span class="dv">20</span>)  <span class="co"># 2432902008176640000</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section>
+<section id="векторчлал-ба-санах-ой-урьдчилан-хуваарилах-preallocation" class="level4" data-number="3.3.3.2">
+<h4 data-number="3.3.3.2" class="anchored" data-anchor-id="векторчлал-ба-санах-ой-урьдчилан-хуваарилах-preallocation"><span class="header-section-number">3.3.3.2</span> Векторчлал ба санах ой урьдчилан хуваарилах (Preallocation)</h4>
+<p>NumPy массив дээр <code>for</code> давталт ашиглахын оронд <strong>векторчлал</strong> ашиглах нь кодыг илүү товч бөгөөд хурдан болгодог:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. for давталт ба санах ой урьдчилан хуваарилах (np.zeros)</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.zeros(<span class="dv">251</span>)</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">251</span>):</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> i <span class="op">*</span> <span class="fl">0.02</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>    y[i] <span class="op">=</span> np.cos(t)</span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Векторчилсон илүү үр ашигтай хэлбэр</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.arange(<span class="fl">0.0</span>, <span class="fl">50.02</span>, <span class="fl">0.02</span>)</span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.cos(t)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Python массивын хэмжээг автоматаар сунгадаггүй тул <code>for</code> давталт дотор <code>y[i]</code> гэж утга оноохын өмнө <code>np.zeros()</code>-оор хэмжээг нь урьдчилан зарлах шаардлагатай. Хэрэв эцсийн хэмжээ нь урьдчилан мэдэгдэхгүй бол <code>y = np.append(y, утга)</code> аргыг ашиглаж болно.</p>
+</section>
+<section id="while-бүтэц-ба-давталтын-нэмэлт-командууд" class="level4" data-number="3.3.3.3">
+<h4 data-number="3.3.3.3" class="anchored" data-anchor-id="while-бүтэц-ба-давталтын-нэмэлт-командууд"><span class="header-section-number">3.3.3.3</span> <code>while</code> бүтэц ба давталтын нэмэлт командууд</h4>
+<p><strong><code>while</code></strong> давталт нь логик нөхцөл үнэн (<code>True</code>) байх хугацаанд доторх командуудыг давтан гүйцэтгэнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">8</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> x <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> x <span class="op">-</span> <span class="dv">3</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(x)</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 5, 2, -1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Давталтыг илүү уян хатан удирдахын тулд дараах командуудыг ашигладаг:</p>
+<ul>
+<li><strong><code>break</code></strong>: Давталтыг нөхцөл биелмэгц шууд зогсоож гарна. <code>while True:</code> бүтэц дотор <code>if нөхцөл: break</code> командыг эхэнд нь тавибал <em>урьдчилсан шалгалттай (pretest)</em>, дунд нь тавибал <em>дунд шалгалттай (midtest)</em>, төгсгөлд нь тавибал <em>төгсгөлийн шалгалттай (posttest)</em> давталт болно.</li>
+<li><strong><code>continue</code></strong>: Тухайн алхмын үлдсэн командуудыг алгасаад давталтын дараагийн алхам руу шууд шилжинэ.</li>
+<li><strong>Төгсгөлгүй давталт (Infinite loop):</strong> Гарах нөхцөл нь хэзээ ч биелэхгүй бол програм гацах бөгөөд Spyder Console-ийн баруун дээд буланд байх улаан дөрвөлжин товчоор зогсооно.</li>
+<li><strong>Давталтын <code>else</code> хэсэг:</strong> <code>for</code> эсвэл <code>while</code> давталт <code>break</code>-ээр таслагдалгүйгээр <strong>хэвийн дууссан</strong> үед л <code>else:</code> блок ажиллана.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Дундаж нь 100, стандарт хазайлт нь 20 хэвийн тархалтаас</span></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="co"># зөвхөн 100-аас багагүй 10 тооны дунджийг олох жишээ</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> s <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> random.normalvariate(<span class="dv">100</span>, <span class="dv">20</span>)</span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> x <span class="op">&lt;</span> <span class="dv">100</span>: <span class="cf">continue</span>   <span class="co"># 100-аас бага бол алгасна</span></span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>    i <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> s <span class="op">+</span> x</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> i <span class="op">&gt;=</span> <span class="dv">10</span>: <span class="cf">break</span>      <span class="co"># 10 тоо цугларахад гарна</span></span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(s <span class="op">/</span> i)</span>
+<span id="cb19-14"><a href="#cb19-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-15"><a href="#cb19-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Урьдчилсан шалгалттай (pretest) давталт:</span></span>
+<span id="cb19-16"><a href="#cb19-16" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">100</span></span>
+<span id="cb19-17"><a href="#cb19-17" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb19-18"><a href="#cb19-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> x <span class="op">&lt;</span> <span class="dv">0</span>: <span class="cf">break</span></span>
+<span id="cb19-19"><a href="#cb19-19" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> x <span class="op">-</span> <span class="dv">5</span></span>
+<span id="cb19-20"><a href="#cb19-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)  <span class="co"># -5</span></span>
+<span id="cb19-21"><a href="#cb19-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-22"><a href="#cb19-22" aria-hidden="true" tabindex="-1"></a><span class="co"># Төгсгөлийн шалгалттай (posttest) давталт (1 алхам цөөн давтана):</span></span>
+<span id="cb19-23"><a href="#cb19-23" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">100</span></span>
+<span id="cb19-24"><a href="#cb19-24" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> x <span class="op">-</span> <span class="dv">5</span></span>
+<span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> x <span class="op">&lt;</span> <span class="dv">0</span>: <span class="cf">break</span></span>
+<span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)  <span class="co"># -5</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Давталтын <code>else</code> бүтцийн ерөнхий бичиглэл (<code>break</code>-ээр таслагдалгүй хэвийн дууссан үед л <code>statements_3</code> ажиллана):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> item <span class="kw">in</span> iterable_object:</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>    statements_1</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> condition: <span class="cf">break</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>    statements_2</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a><span class="cf">else</span>:</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>    statements_3</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+</section>
+<section id="sec-3-4" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-3-4"><span class="header-section-number">3.4</span> 3.4 Давхарлагдсан бүтэц ба догол мөр (Nesting and Indentation)</h2>
+<p>Шийдвэр гаргах болон давталтын бүтцүүдийг бие биенийх нь дотор давхарлан бичиж болно. Python-д догол мөр (indentation) нь зөвхөн уншихад эвтэйхэн болгох төдийгүй кодын логик бүтцийг тодорхойлох заавал биелүүлэх дүрэм юм.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.5: Квадрат тэгшитгэлийн язгуур олох давхарлагдсан бүтэц
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> <span class="math inline">\(f(x) = ax^2 + bx + c = 0\)</span> квадрат тэгшитгэлийн бодит болон комплекс язгуурыг <span class="math inline">\(x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)</span> томьёогоор (мөн <span class="math inline">\(a=0\)</span> тусгай тохиолдлыг оролцуулан) олох функц бичих.</p>
+<p><strong>Бодолт.</strong> Дээрээс доош загварчлах (top-down design) аргаар эхлээд ерөнхий бүтцийг гаргаж, дараа нь тусгай болон ерөнхий тохиолдлуудыг дотор нь нарийвчлан бичнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> quadroots(a, b, c):</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Квадрат тэгшитгэлийн бодит болон комплекс язгуурыг олно.</span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт: a, b, c коэффициентүүд</span></span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт: r1, i1, r2, i2 (1 ба 2-р язгуурын бодит ба хуурмаг хэсэг)</span></span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> math</span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> a <span class="op">==</span> <span class="dv">0</span>:</span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Тусгай тохиолдлууд</span></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> b <span class="op">!=</span> <span class="dv">0</span>:</span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>            r1 <span class="op">=</span> <span class="op">-</span>c <span class="op">/</span> b</span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> r1</span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">'Тривиаль шийд. Дахин оролдоно уу.'</span>)</span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Квадрат тэгшитгэлийн томьёо</span></span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>        d <span class="op">=</span> b<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> <span class="dv">4</span> <span class="op">*</span> a <span class="op">*</span> c</span>
+<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> d <span class="op">&gt;=</span> <span class="dv">0</span>:</span>
+<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Бодит язгуурууд</span></span>
+<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a>            r1 <span class="op">=</span> (<span class="op">-</span>b <span class="op">+</span> math.sqrt(d)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> a)</span>
+<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a>            r2 <span class="op">=</span> (<span class="op">-</span>b <span class="op">-</span> math.sqrt(d)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> a)</span>
+<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a>            i1 <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb21-23"><a href="#cb21-23" aria-hidden="true" tabindex="-1"></a>            i2 <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb21-24"><a href="#cb21-24" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb21-25"><a href="#cb21-25" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Комплекс язгуурууд</span></span>
+<span id="cb21-26"><a href="#cb21-26" aria-hidden="true" tabindex="-1"></a>            r1 <span class="op">=</span> <span class="op">-</span>b <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> a)</span>
+<span id="cb21-27"><a href="#cb21-27" aria-hidden="true" tabindex="-1"></a>            i1 <span class="op">=</span> math.sqrt(<span class="bu">abs</span>(d)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> a)</span>
+<span id="cb21-28"><a href="#cb21-28" aria-hidden="true" tabindex="-1"></a>            r2 <span class="op">=</span> r1</span>
+<span id="cb21-29"><a href="#cb21-29" aria-hidden="true" tabindex="-1"></a>            i2 <span class="op">=</span> <span class="op">-</span>i1</span>
+<span id="cb21-30"><a href="#cb21-30" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> r1, i1, r2, i2</span>
+<span id="cb21-31"><a href="#cb21-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-32"><a href="#cb21-32" aria-hidden="true" tabindex="-1"></a><span class="co"># Шалгах жишээнүүд:</span></span>
+<span id="cb21-33"><a href="#cb21-33" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">1</span>)  <span class="co"># (-0.5, 0.8660..., -0.5, -0.8660...)</span></span>
+<span id="cb21-34"><a href="#cb21-34" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">1</span>)  <span class="co"># (-0.2087..., 0, -4.7912..., 0)</span></span>
+<span id="cb21-35"><a href="#cb21-35" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">0</span>, <span class="dv">5</span>, <span class="dv">1</span>)  <span class="co"># -0.2</span></span>
+<span id="cb21-36"><a href="#cb21-36" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)  <span class="co"># Тривиаль шийд. Дахин оролдоно уу.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<hr>
+</section>
+<section id="sec-3-5" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-3-5"><span class="header-section-number">3.5</span> 3.5 Функцийн нэрийг аргумент болгон авдаг функцүүд</h2>
+<p>Тоон аргуудад тэгшитгэл бүрд шинэ код бичихийн оронд дурын функцийг аргумент болгон хүлээн авч боловсруулдаг ерөнхий функц (<em>function-function</em>) бичих нь хамгийн тохиромжтой байдаг.</p>
+<section id="sec-3-5-1" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="sec-3-5-1"><span class="header-section-number">3.5.1</span> 3.5.1 Lambda функцүүд</h3>
+<p><strong><code>lambda</code></strong> (нэргүй функц) нь <code>def</code> ашиглалгүйгээр нэг мөрөнд энгийн функц тодорхойлох боломжийг олгоно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Ерөнхий хэлбэр: function_name = lambda arglist: expression</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>f1 <span class="op">=</span> <span class="kw">lambda</span> x, y: x<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> y<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>f1(<span class="dv">3</span>, <span class="dv">4</span>)  <span class="co"># 25</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Глобал хувьсагч ашиглах жишээ</span></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> <span class="dv">4</span><span class="op">;</span> b <span class="op">=</span> <span class="dv">2</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>f2 <span class="op">=</span> <span class="kw">lambda</span> x: a <span class="op">*</span> x<span class="op">**</span>b</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>f2(<span class="dv">3</span>)     <span class="co"># 36 (хэрэв a = 3 болговол f2(3) нь 27 болно)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-3-5-2" class="level3" data-number="3.5.2">
+<h3 data-number="3.5.2" class="anchored" data-anchor-id="sec-3-5-2"><span class="header-section-number">3.5.2</span> 3.5.2 Функц хүлээн авдаг функцүүд (Function Functions)</h3>
+<p>Өгөгдсөн <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span> цэгүүдийн дундаж цэг дээр дурын <span class="math inline">\(f(x)\)</span> функцийн утгыг боддог <code>midpoint(f, x1, x2)</code> функцийн жишээг авч үзье:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> midpoint(f, x1, x2):</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""x1 болон x2-ийн дундаж цэг дээр f(x)-ийн утгыг бодно."""</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>    xmid <span class="op">=</span> (x1 <span class="op">+</span> x2) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> f(xmid)</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. def функц дамжуулах: f(x) = sin(x)cosh(x) - 5</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f(w):</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.sin(w) <span class="op">*</span> np.cosh(w) <span class="op">-</span> <span class="dv">5</span></span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(midpoint(f, <span class="dv">0</span>, <span class="dv">3</span>))  <span class="co"># -2.6534832023556882</span></span>
+<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. lambda функц дамжуулах: g(x) = pi * x^2 / 4</span></span>
+<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="kw">lambda</span> x: np.pi <span class="op">*</span> x<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">4</span></span>
+<span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(midpoint(g, <span class="fl">1.5</span>, <span class="fl">2.78</span>))  <span class="co"># 3.596809429094953</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 3.6: Функц хүлээн авдаг ерөнхий функц (<code>funcavg</code>)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Зорилго.</strong> Өгөгдсөн <span class="math inline">\([a, b]\)</span> завсарт дурын функцийн дундаж утгыг тооцоолох функц бичиж, банжи үсрэгчийн хурдны <span class="math inline">\(v(t) = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}t\right)\)</span> томьёон дээр (<span class="math inline">\(g=9.81\)</span>, <span class="math inline">\(m=68.1\)</span>, <span class="math inline">\(c_d=0.25\)</span>, <span class="math inline">\(t \in [0, 12]\)</span>) турших.</p>
+<p><strong>Бодолт.</strong> Эхлээд энгийн аргаар <code>np.linspace(0, 12, 100)</code> болон <code>np.average(v)</code> ашиглан бодоход дундаж хурд <span class="math inline">\(36.087\text{ м/с}\)</span> гарна (<a href="#fig-3-3" class="quarto-xref">Зураг&nbsp;<span>3.3</span></a>). Харин үүнийг дурын <code>f</code> функц хүлээн авдаг ерөнхий функц болговол:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> funcavg(f, a, b, n):</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""[a, b] завсарт n цэгээр f функцийн дундаж утгыг бодно."""</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.linspace(a, b, n)</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> f(x)</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.average(y)</span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. lambda функц дамжуулах</span></span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>vel <span class="op">=</span> <span class="kw">lambda</span> t: np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(np.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>funcavg(vel, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">60</span>)  <span class="co"># 36.01273277768904</span></span>
+<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. def функц дамжуулах</span></span>
+<span id="cb24-15"><a href="#cb24-15" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f2(x):</span>
+<span id="cb24-16"><a href="#cb24-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.sin(x) <span class="op">*</span> np.cosh(x) <span class="op">-</span> <span class="dv">5</span></span>
+<span id="cb24-17"><a href="#cb24-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-18"><a href="#cb24-18" aria-hidden="true" tabindex="-1"></a>funcavg(f2, <span class="dv">0</span>, <span class="dv">3</span>, <span class="dv">50</span>)    <span class="co"># -2.9645972090434975</span></span>
+<span id="cb24-19"><a href="#cb24-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-20"><a href="#cb24-20" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. lambda-г шууд аргумент дотор бичих</span></span>
+<span id="cb24-21"><a href="#cb24-21" aria-hidden="true" tabindex="-1"></a>funcavg(<span class="kw">lambda</span> x: np.sin(x), <span class="dv">0</span>, <span class="dv">2</span> <span class="op">*</span> np.pi, <span class="dv">180</span>)  <span class="co"># 0.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-3-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-3-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-3-3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-3-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.3: Жишээ 3.6-ийн банжи үсрэгчийн хурдны график (<span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(12\text{ с}\)</span>).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="sec-3-5-3" class="level3" data-number="3.5.3">
+<h3 data-number="3.5.3" class="anchored" data-anchor-id="sec-3-5-3"><span class="header-section-number">3.5.3</span> 3.5.3 Параметр дамжуулах (<code>*args</code> ба <code>**kwargs</code>)</h3>
+<p>Загварын параметрүүдийг (жишээ нь <span class="math inline">\(m\)</span>, <span class="math inline">\(c_d\)</span>) өөрчлөн шинжлэхдээ тэдгээрийг ерөнхий функцээр (<code>funcavg</code>) дамжуулан доторх <code>f</code> функц рүү өгөх хоёр үндсэн арга байдаг:</p>
+<ul>
+<li><strong><code>*args</code></strong>: Тодорхойгүй тооны байрлалын аргументуудыг дамжуулна.</li>
+<li><strong><code>**kwargs</code></strong>: Тодорхойгүй тооны түлхүүр үгийн (нэрлэсэн) аргументуудыг дамжуулна.</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. *args ашиглах хувилбар</span></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> funcavg_args(f, a, b, n, <span class="op">*</span>args):</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.linspace(a, b, n)</span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> f(x, <span class="op">*</span>args)</span>
+<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.average(y)</span>
+<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> func1(t, m, cd):</span>
+<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span></span>
+<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(np.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:7.3f}</span><span class="st">'</span>.<span class="bu">format</span>(funcavg_args(func1, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">60</span>, <span class="fl">68.1</span>, <span class="fl">0.25</span>)))  <span class="co"># 36.013</span></span>
+<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. **kwargs ашиглах хувилбар</span></span>
+<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> funcavg_kwargs(f, a, b, n, <span class="op">**</span>kwargs):</span>
+<span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.linspace(a, b, n)</span>
+<span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> f(x, <span class="op">**</span>kwargs)</span>
+<span id="cb25-19"><a href="#cb25-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.average(y)</span>
+<span id="cb25-20"><a href="#cb25-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-21"><a href="#cb25-21" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> func2(t, m<span class="op">=</span><span class="fl">70.0</span>, cd<span class="op">=</span><span class="fl">0.25</span>):</span>
+<span id="cb25-22"><a href="#cb25-22" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span></span>
+<span id="cb25-23"><a href="#cb25-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(np.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb25-24"><a href="#cb25-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb25-25"><a href="#cb25-25" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:7.3f}</span><span class="st">'</span>.<span class="bu">format</span>(funcavg_kwargs(func2, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">60</span>, cd<span class="op">=</span><span class="fl">0.3</span>)))    <span class="co"># 34.322</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-3-6" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-3-6"><span class="header-section-number">3.6</span> 3.6 Жишээ судалгаа: Банжи үсрэгчийн хурд</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Эйлерийн аргыг Python функцээр алхамчлан сайжруулах
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Үндэслэл.</strong> Дифференциал тэгшитгэл <span class="math inline">\(\frac{dv}{dt} = g - \frac{c_d}{m}v|v|\)</span>-ийг Эйлерийн аргаар (<span class="math inline">\(v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t\)</span>) <span class="math inline">\(t_i\)</span>-ээс <span class="math inline">\(t_f\)</span> хүртэл давталтаар бодно.</p>
+<p><strong>1-р алхам (<code>for</code> давталттай <code>velocity1</code>):</strong> Хэрэв алхмын тоо <span class="math inline">\(n = (t_f - t_i)/\Delta t\)</span> бүхэл тоо бол (жишээ нь <span class="math inline">\(12 / 0.5 = 24\)</span>) <code>for</code> давталт ашиглаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> deriv(v):</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> g <span class="op">-</span> (cd <span class="op">/</span> m) <span class="op">*</span> v <span class="op">*</span> <span class="bu">abs</span>(v)</span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> velocity1(dt, ti, tf, vi):</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> v <span class="op">=</span> vi</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">int</span>((tf <span class="op">-</span> ti) <span class="op">/</span> dt)</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>        dvdt <span class="op">=</span> deriv(v)</span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>        v <span class="op">=</span> v <span class="op">+</span> dvdt <span class="op">*</span> dt</span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> t <span class="op">+</span> dt</span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
+<span id="cb26-13"><a href="#cb26-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-14"><a href="#cb26-14" aria-hidden="true" tabindex="-1"></a>velocity1(<span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)    <span class="co"># 50.9259...</span></span>
+<span id="cb26-15"><a href="#cb26-15" aria-hidden="true" tabindex="-1"></a>velocity1(<span class="fl">0.001</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)  <span class="co"># 50.6181... (яг шийд 50.6175-д маш ойр)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>2-р алхам (<code>while</code> давталттай <code>velocity2</code>):</strong> <span class="math inline">\((t_f - t_i)/\Delta t\)</span> бүхэл тоонд хуваагдахгүй үед (жишээ нь <span class="math inline">\(\Delta t = 0.35\)</span>) сүүлийн алхмыг автоматаар богиносгож <span class="math inline">\(t_f\)</span> цэгт яг хүргэнэ (анхны <code>dt</code>-г өөрчлөхгүйн тулд <code>h = dt</code> хувьсагч ашиглана):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> velocity2(dt, ti, tf, vi):</span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> v <span class="op">=</span> vi<span class="op">;</span> h <span class="op">=</span> dt</span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">+</span> dt <span class="op">&gt;</span> tf:</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>            h <span class="op">=</span> tf <span class="op">-</span> t</span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>        dvdt <span class="op">=</span> deriv(v)</span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>        v <span class="op">=</span> v <span class="op">+</span> dvdt <span class="op">*</span> h</span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> t <span class="op">+</span> h</span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">&gt;=</span> tf:</span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a>velocity2(<span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)   <span class="co"># 50.92590783030664</span></span>
+<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>velocity2(<span class="fl">0.35</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)  <span class="co"># 50.83478844076012</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>3-р алхам (Ерөнхий <code>odesimp</code>):</strong> Зөвхөн банжи үсрэгчид бус, дурын нэгдүгээр эрэмбийн дифференциал тэгшитгэл бодож чадах ерөнхий функц болгоё. Жишээлбэл, <span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(y = 10\)</span> байх <span class="math inline">\(\frac{dy}{dt} = -0.1y\)</span> тэгшитгэлийн яг шийд нь <span class="math inline">\(y(5) = 10e^{-0.1(5)} = 6.0653\)</span> бөгөөд <code>odesimp</code>-ээр шууд бодож болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> odesimp(dydt, dt, ti, tf, yi):</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> y <span class="op">=</span> yi<span class="op">;</span> h <span class="op">=</span> dt</span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">+</span> dt <span class="op">&gt;</span> tf:</span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>            h <span class="op">=</span> tf <span class="op">-</span> t</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>        y <span class="op">=</span> y <span class="op">+</span> dydt(y) <span class="op">*</span> h</span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> t <span class="op">+</span> h</span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">&gt;=</span> tf:</span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> y</span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a><span class="co"># dy/dt = -0.1y тэгшитгэлийг бодох:</span></span>
+<span id="cb28-13"><a href="#cb28-13" aria-hidden="true" tabindex="-1"></a>odesimp(<span class="kw">lambda</span> y: <span class="op">-</span><span class="fl">0.1</span> <span class="op">*</span> y, <span class="fl">0.005</span>, <span class="dv">0</span>, <span class="dv">5</span>, <span class="dv">10</span>)  <span class="co"># 6.064548228400564</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>4-р алхам (Параметр дамжуулдаг <code>odesimp2</code>):</strong> <code>*args</code> (эсвэл <code>**kwargs</code>) нэмснээр <code>cd</code>, <code>m</code> зэрэг параметрүүдийг шууд дамжуулах боломжтой болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> odesimp2(dydt, dt, ti, tf, yi, <span class="op">*</span>args):</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Эйлерийн аргаар дурын нэгдүгээр эрэмбийн ОДТ бодох ерөнхий функц."""</span></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> y <span class="op">=</span> yi<span class="op">;</span> h <span class="op">=</span> dt</span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">+</span> dt <span class="op">&gt;</span> tf:</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>            h <span class="op">=</span> tf <span class="op">-</span> t</span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>        y <span class="op">=</span> y <span class="op">+</span> dydt(y, <span class="op">*</span>args) <span class="op">*</span> h</span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> t <span class="op">+</span> h</span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">&gt;=</span> tf:</span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
+<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> y</span>
+<span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-13"><a href="#cb29-13" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> dvdt(v, cd, m):</span>
+<span id="cb29-14"><a href="#cb29-14" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span></span>
+<span id="cb29-15"><a href="#cb29-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> g <span class="op">-</span> (cd <span class="op">/</span> m) <span class="op">*</span> v <span class="op">*</span> <span class="bu">abs</span>(v)</span>
+<span id="cb29-16"><a href="#cb29-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-17"><a href="#cb29-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:7.3f}</span><span class="st">'</span>.<span class="bu">format</span>(odesimp2(dvdt, <span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>, <span class="fl">0.25</span>, <span class="fl">68.1</span>)))  <span class="co"># 50.926</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<hr>
+</section>
+<section id="sec-ch3-problems" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="sec-ch3-problems"><span class="header-section-number">3.7</span> Бодлогууд</h2>
+<p><strong>3.1</strong> <a href="#fig-p3-1" class="quarto-xref">Зураг&nbsp;<span>3.4</span></a> -д конус ёроолтой цилиндр савыг харуулав (конус хэсгийн өндөр <span class="math inline">\(R\)</span>, цилиндр хэсгийн өндөр <span class="math inline">\(2R\)</span>). Савны радиус <span class="math inline">\(R\)</span> болон шингэний гүн <span class="math inline">\(d\)</span> өгөгдсөн үед шийдвэр гаргах бүтэц ашиглан шингэний эзлэхүүнийг бодох Python функц бич. Хэрэв <span class="math inline">\(d &gt; 3R\)</span> бол <code>"Overtop"</code> гэсэн алдааны мэдээлэл буцаана. Дараах утгуудаар функцээ шалга:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(R\)</span></th>
+<th style="text-align: center;">0.9</th>
+<th style="text-align: center;">1.5</th>
+<th style="text-align: center;">1.3</th>
+<th style="text-align: center;">1.3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(d\)</span></td>
+<td style="text-align: center;">1.0</td>
+<td style="text-align: center;">1.25</td>
+<td style="text-align: center;">3.8</td>
+<td style="text-align: center;">4.0</td>
+</tr>
+</tbody>
+</table>
+<div id="fig-p3-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p3-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.4: Бодлого 3.1-ийн конус ёроолтой цилиндр сав.
+</figcaption>
+</figure>
+</div>
+<p><strong>3.2</strong> <span class="math inline">\(P\)</span> хэмжээний мөнгийг <span class="math inline">\(i\)</span> хүүтэйгээр <span class="math inline">\(n\)</span> үеийн турш хадгалахад ирээдүйн үнэ цэнэ нь <span class="math inline">\(F = P(1 + i)^n\)</span> томьёогоор бодогдоно. Анхны хөрөнгө <span class="math inline">\(P\)</span>, хүүгийн хувь <span class="math inline">\(i\)</span> (аравтын бутархайгаар), хугацаа <span class="math inline">\(n\)</span>-ийг оролт болгон авч 1-ээс <span class="math inline">\(n\)</span> жил бүрийн ирээдүйн үнэ цэнийг гарчигтай хүснэгт хэлбэрээр хэвлэх Python функц бич. <span class="math inline">\(P = 100{,}000\)</span>, <span class="math inline">\(i = 0.05\)</span>, <span class="math inline">\(n = 10\)</span> жил утгаар шалга.</p>
+<p><strong>3.3</strong> <span class="math inline">\(P\)</span> хэмжээний зээлийг сарын <span class="math inline">\(i\)</span> хүүтэйгээр (аравтын бутархайгаар) <span class="math inline">\(n\)</span> сарын турш тэнцүү төлөлтөөр буцаан төлөхөд сар бүрийн төлбөр <span class="math inline">\(A\)</span> нь:</p>
+<p><span class="math display">\[
+A = P\frac{i(1 + i)^n}{(1 + i)^n - 1}, \qquad i = \frac{\text{APR}/100}{12}
+\]</span></p>
+<p>үүнд <span class="math inline">\(\text{APR}\)</span> нь жилийн хүүгийн хувь (%). Зээлийн дүн <span class="math inline">\(P\)</span>, хугацаа (жилээр) болон <span class="math inline">\(\text{APR}\)</span> (%)-ийг оролт болгон авч сарын төлбөрийг бодох Python функц бич. <span class="math inline">\(\$40{,}000\)</span> машины зээлийг <span class="math inline">\(5.3\%\)</span> хүүтэй авахад 3, 4, 5, 6 жилийн хугацаатай үеийн сарын төлбөрийн хүснэгт хэвлэх скрипт бич.</p>
+<p><strong>3.4</strong> Тухайн бүс нутгийн өдрийн дундаж температур <span class="math inline">\(T\)</span>-г дараах томьёогоор ойролцоолон бодно:</p>
+<p><span class="math display">\[
+T = T_{\text{mean}} + (T_{\text{peak}} - T_{\text{mean}})\cos\big(\omega(t - t_{\text{peak}})\big)
+\]</span></p>
+<p>үүнд <span class="math inline">\(t \in [0, 364]\)</span> — жилийн өдөр, <span class="math inline">\(\omega = 2\pi/365\)</span>, <span class="math inline">\(t_{\text{peak}} \cong 205\)</span> өдөр. Дараах хотуудын өгөгдлийг ашиглан хоёр өдрийн хоорондох дундаж температурыг бодох Python функц бичээд <strong>(a)</strong> Юма хотын 1–2 сар (<span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(59\)</span>) болон <strong>(b)</strong> Сиэтл хотын 7–8 сар (<span class="math inline">\(t = 180\)</span>-аас <span class="math inline">\(242\)</span>)-ын хувьд шалга:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 35%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Хот</th>
+<th style="text-align: center;"><span class="math inline">\(T_{\text{mean}}\ (^\circ\text{C})\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(T_{\text{peak}}\ (^\circ\text{C})\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Miami</td>
+<td style="text-align: center;">24.9</td>
+<td style="text-align: center;">37.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yuma</td>
+<td style="text-align: center;">31.7</td>
+<td style="text-align: center;">42.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bismarck</td>
+<td style="text-align: center;">12.8</td>
+<td style="text-align: center;">29.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Seattle</td>
+<td style="text-align: center;">11.3</td>
+<td style="text-align: center;">22.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Boston</td>
+<td style="text-align: center;">10.9</td>
+<td style="text-align: center;">27.2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.5</strong> Синусын төгсгөлгүй цуваа <span class="math inline">\(\sin(x) = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots\)</span> ашиглан гишүүн бүрийг нэмэх тусам ойролцоо утга болон харьцангуй алдааг (<span class="math inline">\(\text{\%алдаа} = \frac{\text{жинхэнэ утга} - \text{ойролцоо утга}}{\text{жинхэнэ утга}}\times 100\)</span>) тооцоолж хэвлэх Python скрипт бич. <span class="math inline">\(\sin(0.9)\)</span>-ийг эхний 8 гишүүн хүртэл (<span class="math inline">\(x^{15}/15!\)</span>) бодож шалга.</p>
+<p><strong>3.6</strong> Хавтгайн Декартын <span class="math inline">\((x, y)\)</span> координатаас туйлын <span class="math inline">\((r, \theta)\)</span> координат руу шилжүүлэхдээ (<a href="#fig-p3-6" class="quarto-xref">Зураг&nbsp;<span>3.5</span></a>) <span class="math inline">\(r = \sqrt{x^2 + y^2}\)</span> ба <span class="math inline">\(x &gt; 0\)</span> үед <span class="math inline">\(\theta = \tan^{-1}(y/x)\)</span> байна. Бусад мөчүүдэд:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\theta\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(&lt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&gt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\tan^{-1}(y/x) + \pi\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(&lt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\tan^{-1}(y/x) - \pi\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(&lt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(= 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\pi\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(= 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&gt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\pi/2\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(= 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt; 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(-\pi/2\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(= 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(= 0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+</tr>
+</tbody>
+</table>
+<div id="fig-p3-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p3-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p3-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p3-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.5: Бодлого 3.6-ийн Декарт ба туйлын координат.
+</figcaption>
+</figure>
+</div>
+<p><code>if...elif</code> бүтэц ашиглан бүх дөрвөн мөчид <span class="math inline">\(r, \theta\)</span>-г олох Python функц бичиж, <span class="math inline">\((2,0)\)</span>, <span class="math inline">\((2,1)\)</span>, <span class="math inline">\((0,3)\)</span>, <span class="math inline">\((-3,1)\)</span>, <span class="math inline">\((-2,0)\)</span>, <span class="math inline">\((-1,-2)\)</span>, <span class="math inline">\((0,0)\)</span>, <span class="math inline">\((0,-2)\)</span>, <span class="math inline">\((2,2)\)</span> цэгүүд дээр шалгаад <code>math.atan2(y, x)</code> функцтэй харьцуул.</p>
+<p><strong>3.7</strong> Бодлого 3.6-ийн функцийг нэг цэг бус <span class="math inline">\(x\)</span> болон <span class="math inline">\(y\)</span> векторууд хүлээн авч, <span class="math inline">\(x, y, r, \theta\)</span> баганатай хүснэгт хэвлэдэг байдлаар өргөтгөж бич.</p>
+<p><strong>3.8</strong> 0–100 оноог үсгэн дүн рүү шилжүүлэх <code>def lettergrade(score):</code> функц бич: A (<span class="math inline">\(90 \le s \le 100\)</span>), B (<span class="math inline">\(80 \le s &lt; 90\)</span>), C (<span class="math inline">\(70 \le s &lt; 80\)</span>), D (<span class="math inline">\(60 \le s &lt; 70\)</span>), F (<span class="math inline">\(0 \le s &lt; 60\)</span>). Хэрэв оноо <span class="math inline">\(0\)</span>-ээс бага эсвэл <span class="math inline">\(100\)</span>-аас их бол алдааны мэдээлэл хэвлэнэ. <code>89.9999</code>, <code>90</code>, <code>45</code>, <code>120</code> утгуудаар шалга.</p>
+<p><strong>3.9</strong> Маннингийн тэгшитгэлээр <span class="math inline">\(U = \frac{\sqrt{S}}{n}\left(\frac{BH}{B+2H}\right)^{2/3}\)</span> дараах 5 сувгийн усны хурдыг нэг векторчилсон Python командаар бодож, 5 баганатай хүснэгтээр хэвлэ:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(S\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(B\)</span> (м)</th>
+<th style="text-align: center;"><span class="math inline">\(H\)</span> (м)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.036</td>
+<td style="text-align: center;">0.0001</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">2.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.020</td>
+<td style="text-align: center;">0.0002</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">1.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.015</td>
+<td style="text-align: center;">0.0012</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">1.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.030</td>
+<td style="text-align: center;">0.0007</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">3.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.022</td>
+<td style="text-align: center;">0.0003</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">2.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3.10</strong> <a href="#fig-p3-10" class="quarto-xref">Зураг&nbsp;<span>3.6</span></a> -д үзүүлсэн ачаалалтай дамнурууны шилжилтийг онцгой функцээр (singularity function) бичвэл:</p>
+<p><span class="math display">\[
+u_y(x) = -\frac{5}{6}\left[\langle x - 0\rangle^4 - \langle x - 5\rangle^4\right] + \frac{15}{6}\langle x - 8\rangle^3 + 75\langle x - 7\rangle^2 + \frac{57}{6}x^3 - 238.25x
+\]</span></p>
+<p>үүнд <span class="math inline">\(x &gt; a\)</span> үед <span class="math inline">\(\langle x - a\rangle^n = (x - a)^n\)</span>, харин <span class="math inline">\(x \le a\)</span> үед <span class="math inline">\(0\)</span> байна. Дамнурууны дагуух шилжилтийг хар тасархай шугамаар зурах Python скрипт бич (1 кип <span class="math inline">\(= 1{,}000\)</span> фунт-хүч).</p>
+<div id="fig-p3-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p3-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p3-10.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p3-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3.6: Бодлого 3.10-ын ачаалалтай дамнуруу.
+</figcaption>
+</figure>
+</div>
+<p><strong>3.11</strong> Хэвтээ цилиндр савны (<span class="math inline">\(r\)</span> радиустай, <span class="math inline">\(L\)</span> урттай) шингэний эзлэхүүн нь <span class="math inline">\(h\)</span> гүнээс:</p>
+<p><span class="math display">\[
+V = \left[r^2\cos^{-1}\left(\frac{r - h}{r}\right) - (r - h)\sqrt{2rh - h^2}\right]L
+\]</span></p>
+<p>томьёогоор хамаарна. Хоосноос дүүрэн хүртэлх эзлэхүүний графикийг байгуулах <code>def cyltank(r, L, plot_title):</code> функц бичиж, <code>cyltank(3, 5, 'Volume vs. Depth for Horizontal Cylindrical Tank')</code> дуудалтаар шалга.</p>
+<p><strong>3.12</strong> Дараах давталттай кодын векторчилсон хувилбарыг бич:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>tstart <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> tend <span class="op">=</span> <span class="dv">20</span><span class="op">;</span> ni <span class="op">=</span> <span class="dv">8</span></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.zeros(ni <span class="op">+</span> <span class="dv">1</span>)<span class="op">;</span> y <span class="op">=</span> np.zeros(ni <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>t[<span class="dv">0</span>] <span class="op">=</span> tstart</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>y[<span class="dv">0</span>] <span class="op">=</span> <span class="dv">12</span> <span class="op">+</span> <span class="dv">6</span> <span class="op">*</span> np.cos(<span class="dv">2</span> <span class="op">*</span> np.pi <span class="op">*</span> t[<span class="dv">0</span>] <span class="op">/</span> (tend <span class="op">-</span> tstart))</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, ni <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>    t[i] <span class="op">=</span> t[i <span class="op">-</span> <span class="dv">1</span>] <span class="op">+</span> (tend <span class="op">-</span> tstart) <span class="op">/</span> ni</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>    y[i] <span class="op">=</span> <span class="dv">12</span> <span class="op">+</span> <span class="dv">6</span> <span class="op">*</span> np.cos(<span class="dv">2</span> <span class="op">*</span> np.pi <span class="op">*</span> t[i] <span class="op">/</span> (tend <span class="op">-</span> tstart))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>3.13</strong> Квадрат язгуур олох эртний “хувааж дундажлах” давталтын арга: <span class="math inline">\(x_{i+1} = \dfrac{x_i + a/x_i}{2}\)</span>, харьцангуй өөрчлөлт <span class="math inline">\(\varepsilon_{i+1} = \left|\dfrac{x_{i+1} - x_i}{x_{i+1}}\right|\times 100\%\)</span>. <code>while...break</code> ашиглан харьцангуй өөрчлөлт өгөгдсөн нарийвчлалаас (<span class="math inline">\(0.0001\%\)</span>) бага болтол давтах Python функц бич. <span class="math inline">\(a &lt; 0\)</span> үед хуурмаг тоо буцаана (жишээ нь <span class="math inline">\(-4 \to 2j\)</span>). <span class="math inline">\(a = 2, 10, -3\)</span> утгуудаар шалга.</p>
+<p><strong>3.14</strong> Пуужингийн хурд дараах хэсэгчилсэн функцээр өгөгдөнө:</p>
+<p><span class="math display">\[
+v(t) = \begin{cases}
+10t^2 - 5t, &amp; 0 \le t \le 8 \\
+624 - 3t, &amp; 8 &lt; t \le 16 \\
+36t + 12(t - 16)^2, &amp; 16 &lt; t \le 26 \\
+2136 e^{-0.1(t - 26)}, &amp; t &gt; 26 \\
+0, &amp; \text{бусад үед}
+\end{cases}
+\]</span></p>
+<p><span class="math inline">\(v(t)\)</span>-г бодох Python функц бичиж, <span class="math inline">\(t = -5\)</span>-аас <span class="math inline">\(50\)</span> хүртэл график байгуул.</p>
+<p><strong>3.15</strong> <span class="math inline">\(x\)</span> тоог таслалаас хойш <span class="math inline">\(n\)</span> оронд тоймлох <code>def rounder(x, n):</code> функц бич (<span class="math inline">\(n &lt; 0\)</span> үед таслалаас зүүн тийш, жишээ нь <span class="math inline">\(n = -1\)</span> бол аравтын оронд тоймлоно). <code>(477.9587, 2)</code>, <code>(-477.9587, 2)</code>, <code>(0.125, 2)</code>, <code>(0.362945, 4)</code>, <code>(8192, -1)</code>, <code>(-135782, -3)</code> утгуудаар шалга.</p>
+<p><strong>3.16</strong> Жилийн эхнээс өнгөрсөн хоногийн тоог олох <code>def days(mo, da, leap):</code> функц бич (<code>mo</code> — сар 1–12, <code>da</code> — өдөр 1–31, <code>leap</code> — өндөр жил бол <code>True</code>).</p>
+<p><strong>3.17</strong> Орчин үеийн Григорийн тоололд 4-т хуваагддаг жил бүрийг өндөр жил гэх боловч зууны зааг (100-д хуваагддаг) жилүүдийн хувьд зөвхөн 400-д хуваагддаг нь өндөр жил байна (жишээ нь 1900 он өндөр жил биш, харин 2000 он өндөр жил юм; <em>тэмдэглэл: анхны сурах бичгийн текстэд 1900/2000-ын жишээ эсрэгээрээ хэвлэгдсэн алдаа байдгийг анхаарна уу</em>). Өгөгдсөн оныг оролт болгон авч өндөр жил мөн бол <code>True</code>, биш бол <code>False</code> буцаах Python функц бичиж, янз бүрийн онууд дээр шалга.</p>
+<p><strong>3.18</strong> Өгөгдсөн мужид функцийн максимум ба минимум утгын зөрүүг буцааж, графикийг нь зурдаг ерөнхий <em>function-function</em> бич. Дараах функцүүд дээр шалга:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(f(t) = 8e^{-0.25t}, \quad 0 \le t \le 6\pi\)</span></li>
+<li><strong>(b)</strong> <span class="math inline">\(f(x) = e^{4x}\sin(1/x), \quad 0.01 \le x \le 0.2\)</span></li>
+<li><strong>(c)</strong> <span class="math inline">\(f(x) = \dfrac{1}{(x-0.3)^2 + 0.01} + \dfrac{1}{(x-0.9)^2 + 0.04} - 6, \quad 0 \le x \le 2\)</span></li>
+</ul>
+<p><strong>3.19</strong> <a href="#sec-3-6" class="quarto-xref"><span>Хэсэг 3.6</span></a> -ийн төгсгөлд бичсэн <code>odesimp</code> функцийг нэмэлт аргумент дамжуулдаг болгон өөрчилж, <code>dvdt = lambda v, m, cd: g - (cd/m)*v*abs(v)</code> функц дээр <code>odesimp(dvdt, 0.5, 0, 12, -10, 70, 0.23)</code> дуудалтаар шалга.</p>
+<p><strong>3.20</strong> Бодлого 1.28-ын халуун агаарын бөмбөлгийн хурд <span class="math inline">\(v\)</span> болон өндөр <span class="math inline">\(z\)</span>-ийг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(60\text{ с}\)</span> хүртэл <span class="math inline">\(\Delta t = 1.6\text{ с}\)</span> алхамтай Эйлерийн аргаар бодох скрипт бич (<span class="math inline">\(z = 200\text{ м}\)</span> өндөрт <span class="math inline">\(100\text{ кг}\)</span> ачаа хаяна). Дараах бүтцийг суурь болгон гүйцээж, үр дүнг хүснэгтээр хэвлэж хоёр босоо тэнхлэгтэй (<code>twinx</code>) графикаар зур:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Халуун агаарын бөмбөлгийн скрипт</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span>  <span class="co"># м/с**2</span></span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-7"><a href="#cb31-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Параметрүүд</span></span>
+<span id="cb31-8"><a href="#cb31-8" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> <span class="fl">8.65</span>       <span class="co"># бөмбөлгийн радиус, м</span></span>
+<span id="cb31-9"><a href="#cb31-9" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.47</span>      <span class="co"># хэмжээсгүй эсэргүүцлийн коэффициент</span></span>
+<span id="cb31-10"><a href="#cb31-10" aria-hidden="true" tabindex="-1"></a>mp <span class="op">=</span> <span class="dv">265</span>       <span class="co"># бөмбөлөг ба ачааны анхны масс, кг</span></span>
+<span id="cb31-11"><a href="#cb31-11" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> <span class="dv">101325</span>     <span class="co"># далайн түвшин дэх атмосферийн даралт, Па</span></span>
+<span id="cb31-12"><a href="#cb31-12" aria-hidden="true" tabindex="-1"></a>rgas <span class="op">=</span> <span class="dv">287</span>     <span class="co"># хуурай агаарын хийн тогтмол, Па*м**3/(кг*К)</span></span>
+<span id="cb31-13"><a href="#cb31-13" aria-hidden="true" tabindex="-1"></a>tg <span class="op">=</span> <span class="dv">100</span>       <span class="co"># хийн температур, degC</span></span>
+<span id="cb31-14"><a href="#cb31-14" aria-hidden="true" tabindex="-1"></a>tamb <span class="op">=</span> <span class="dv">10</span>      <span class="co"># орчны агаарын температур, degC</span></span>
+<span id="cb31-15"><a href="#cb31-15" aria-hidden="true" tabindex="-1"></a>zd <span class="op">=</span> <span class="dv">200</span>       <span class="co"># ачаа хаях өндөр, м</span></span>
+<span id="cb31-16"><a href="#cb31-16" aria-hidden="true" tabindex="-1"></a>md <span class="op">=</span> <span class="dv">100</span>       <span class="co"># хаях ачааны масс, кг</span></span>
+<span id="cb31-17"><a href="#cb31-17" aria-hidden="true" tabindex="-1"></a>ti <span class="op">=</span> <span class="dv">0</span>         <span class="co"># эхлэх хугацаа, с</span></span>
+<span id="cb31-18"><a href="#cb31-18" aria-hidden="true" tabindex="-1"></a>tf <span class="op">=</span> <span class="dv">60</span>        <span class="co"># дуусах хугацаа, с</span></span>
+<span id="cb31-19"><a href="#cb31-19" aria-hidden="true" tabindex="-1"></a>vi <span class="op">=</span> <span class="dv">0</span>         <span class="co"># анхны хурд, м/с</span></span>
+<span id="cb31-20"><a href="#cb31-20" aria-hidden="true" tabindex="-1"></a>zi <span class="op">=</span> <span class="dv">0</span>         <span class="co"># анхны өндөр, м</span></span>
+<span id="cb31-21"><a href="#cb31-21" aria-hidden="true" tabindex="-1"></a>dt <span class="op">=</span> <span class="fl">1.6</span>       <span class="co"># интегралчлалын алхам, с</span></span>
+<span id="cb31-22"><a href="#cb31-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-23"><a href="#cb31-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Урьдчилсан тооцооллууд</span></span>
+<span id="cb31-24"><a href="#cb31-24" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> r</span>
+<span id="cb31-25"><a href="#cb31-25" aria-hidden="true" tabindex="-1"></a>tgabs <span class="op">=</span> tg <span class="op">+</span> <span class="fl">273.15</span></span>
+<span id="cb31-26"><a href="#cb31-26" aria-hidden="true" tabindex="-1"></a>tambabs <span class="op">=</span> tamb <span class="op">+</span> <span class="fl">273.15</span></span>
+<span id="cb31-27"><a href="#cb31-27" aria-hidden="true" tabindex="-1"></a>ab <span class="op">=</span> np.pi <span class="op">*</span> d<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">4</span></span>
+<span id="cb31-28"><a href="#cb31-28" aria-hidden="true" tabindex="-1"></a>vb <span class="op">=</span> <span class="dv">4</span> <span class="op">/</span> <span class="dv">3</span> <span class="op">*</span> np.pi <span class="op">*</span> r<span class="op">**</span><span class="dv">3</span></span>
+<span id="cb31-29"><a href="#cb31-29" aria-hidden="true" tabindex="-1"></a>rhog <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tgabs</span>
+<span id="cb31-30"><a href="#cb31-30" aria-hidden="true" tabindex="-1"></a>rhoa <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tambabs</span>
+<span id="cb31-31"><a href="#cb31-31" aria-hidden="true" tabindex="-1"></a>mg <span class="op">=</span> rhog <span class="op">*</span> vb</span>
+<span id="cb31-32"><a href="#cb31-32" aria-hidden="true" tabindex="-1"></a>cdd <span class="op">=</span> rhoa <span class="op">*</span> ab <span class="op">*</span> cd <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb31-33"><a href="#cb31-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-34"><a href="#cb31-34" aria-hidden="true" tabindex="-1"></a><span class="co"># Шаардлагатай алхмын тоог бодож, хугацаа, хурд, өндрийн векторууд үүсгэж эхлүүлнэ</span></span>
+<span id="cb31-35"><a href="#cb31-35" aria-hidden="true" tabindex="-1"></a><span class="co"># while давталтаар Эйлерийн интегралчлал хийнэ (dv/dt -&gt; v, v -&gt; z, t += dt)</span></span>
+<span id="cb31-36"><a href="#cb31-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Сүүлийн алхмыг tf-д яг тааруулна</span></span>
+<span id="cb31-37"><a href="#cb31-37" aria-hidden="true" tabindex="-1"></a><span class="co"># Хугацаа, өндөр, хурдны хүснэгт хэвлэж, хоёр тэнхлэгтэй график байгуулна</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>3.21</strong> Ерөнхий синусоид <span class="math inline">\(y(t) = \bar{y} + \Delta y\sin(2\pi f t - \phi)\)</span>-ийн параметрүүдийн нөлөөг судлахын тулд <span class="math inline">\(0 \le t \le 2\pi\)</span> мужид суурь муруй <span class="math inline">\(y(t) = \sin(2\pi t)\)</span>-тэй харьцуулсан 4 график (<span class="math inline">\(\sin(3\pi t)\)</span>, <span class="math inline">\(\sin(2\pi t - \pi/4)\)</span>, <span class="math inline">\(0.5 + 1.2\sin(2\pi t)\)</span>, <span class="math inline">\(\cos(2\pi t - \pi/2)\)</span>) болон суурь муруйн туйлын графикийг байгуул.</p>
+<p><strong>3.22</strong> Фрактал (өөрөө өөртэйгөө төстэй бүтэцтэй геометр дүрс) үүсгэх Devaney-ийн (1990) алгоритмыг <code>for</code> болон <code>if</code> бүтэц ашиглан програмчил:</p>
+<ol type="1">
+<li><span class="math inline">\(m\)</span> ба <span class="math inline">\(n\)</span> хувьсагчдад анхны утга онооно.</li>
+<li><span class="math inline">\(i\)</span>-ээр 10,000 удаа давтах <code>for</code> давталт эхлүүлнэ.</li>
+<li><span class="math inline">\([0, 3]\)</span> завсраас жигд тархалттай санамсаргүй <span class="math inline">\(q\)</span> тоо гарган авна.</li>
+<li>Хэрэв <span class="math inline">\(q &lt; 1\)</span> бол 5-р алхам руу, үгүй бол 6-р алхам руу очно.</li>
+<li><span class="math inline">\(m = m/2\)</span>, <span class="math inline">\(n = n/2\)</span> гэж шинэчлээд 9-р алхам руу очно.</li>
+<li>Хэрэв <span class="math inline">\(q &lt; 2\)</span> бол 7-р алхам руу, үгүй бол 8-р алхам руу очно.</li>
+<li><span class="math inline">\(m = m/2\)</span>, <span class="math inline">\(n = (300 + n)/2\)</span> гэж шинэчлээд 9-р алхам руу очно.</li>
+<li><span class="math inline">\(m = (300 + m)/2\)</span>, <span class="math inline">\(n = (300 + n)/2\)</span> гэж шинэчилнэ.</li>
+<li>Хэрэв <span class="math inline">\(i &lt; 1000\)</span> бол 10-р алхам руу, үгүй бол 11-р алхам руу очно.</li>
+<li><span class="math inline">\((m, n)\)</span> цэгийг координатын хавтгайд зурна.</li>
+<li><span class="math inline">\(i\)</span>-р давталтыг дуусгана.</li>
+</ol>
+<p><strong>(a)</strong> <span class="math inline">\(m = 2, n = 1\)</span> ба <strong>(b)</strong> <span class="math inline">\(m = 100, n = 200\)</span> анхны утгуудаар ажиллуулж шалга.</p>
+<p><strong>3.23</strong> <span class="math inline">\(m \times n\)</span> матрицын Фробениусын норм <span class="math inline">\(\|A\|_f = \sqrt{\sum_{i=1}^m\sum_{j=1}^n a_{ij}^2}\)</span>-ийг бодох <code>fnorm</code> функц бичиж, <code>A = np.matrix('5 7 9 ; 1 8 4 ; 7 6 2')</code> дээр шалга.</p>
+<p><strong>3.24</strong> Олон улсын стандарт атмосферийн (ISA) давхаргуудын өгөгдөл:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Индекс <span class="math inline">\(i\)</span></th>
+<th style="text-align: left;">Давхарга</th>
+<th style="text-align: center;">Суурь өндөр <span class="math inline">\(h\)</span> (км)</th>
+<th style="text-align: center;">Градиент <span class="math inline">\(\gamma\)</span> (<span class="math inline">\(^\circ\text{C/км}\)</span>)</th>
+<th style="text-align: center;">Суурь темп. <span class="math inline">\(T\)</span> (<span class="math inline">\(^\circ\text{C}\)</span>)</th>
+<th style="text-align: center;">Суурь даралт <span class="math inline">\(P\)</span> (Па)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Тропосфер</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="math inline">\(-6.5\)</span></td>
+<td style="text-align: center;">15.0</td>
+<td style="text-align: center;">101325</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">Тропопауз</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="math inline">\(-56.5\)</span></td>
+<td style="text-align: center;">22632</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Стратосфер</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><span class="math inline">\(-56.5\)</span></td>
+<td style="text-align: center;">5474.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Стратосфер</td>
+<td style="text-align: center;">32</td>
+<td style="text-align: center;">2.8</td>
+<td style="text-align: center;"><span class="math inline">\(-44.5\)</span></td>
+<td style="text-align: center;">868.02</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Стратопауз</td>
+<td style="text-align: center;">47</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="math inline">\(-2.5\)</span></td>
+<td style="text-align: center;">110.91</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">Мезосфер</td>
+<td style="text-align: center;">51</td>
+<td style="text-align: center;"><span class="math inline">\(-2.8\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(-2.5\)</span></td>
+<td style="text-align: center;">66.939</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;">Мезосфер</td>
+<td style="text-align: center;">71</td>
+<td style="text-align: center;"><span class="math inline">\(-2.0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(-58.5\)</span></td>
+<td style="text-align: center;">3.9564</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;">Мезопауз</td>
+<td style="text-align: center;">84.852</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><span class="math inline">\(-86.28\)</span></td>
+<td style="text-align: center;">0.3734</td>
+</tr>
+</tbody>
+</table>
+<p>Өндөр <span class="math inline">\(h\)</span> дэх температур <span class="math inline">\(T(h) = T_i + \gamma_i(h - h_i)\)</span>, даралт <span class="math inline">\(p(h) = p_i + \frac{P_{i+1} - P_i}{h_{i+1} - h_i}(h - h_i)\)</span> болон нягт <span class="math inline">\(\rho = \frac{MW \cdot p}{R T_a}\)</span> (<span class="math inline">\(MW = 28.96\text{ кг/кмоль}\)</span>, <span class="math inline">\(R = 8314.5\text{ Па}\cdot\text{м}^3/(\text{кмоль}\cdot\text{К})\)</span>) утгуудыг буцаадаг <code>stdatm</code> функц бич. Хүснэгтийн мужаас гаднах өндөр оруулбал алдааны мэдээлэл буцаана. Дараах суурь скриптийг гүйцээж температур, даралт, нягтын графикуудыг (өндрийг босоо тэнхлэгт байрлуулан) байгуул:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb32"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>h <span class="op">=</span> np.array([<span class="dv">0</span>, <span class="dv">11</span>, <span class="dv">20</span>, <span class="dv">32</span>, <span class="dv">47</span>, <span class="dv">51</span>, <span class="dv">71</span>, <span class="fl">84.852</span>])</span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>gamma <span class="op">=</span> np.array([<span class="op">-</span><span class="fl">6.5</span>, <span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">2.8</span>, <span class="dv">0</span>, <span class="op">-</span><span class="fl">2.8</span>, <span class="op">-</span><span class="dv">2</span>])</span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.array([<span class="dv">15</span>, <span class="op">-</span><span class="fl">56.5</span>, <span class="op">-</span><span class="fl">56.5</span>, <span class="op">-</span><span class="fl">44.5</span>, <span class="op">-</span><span class="fl">2.5</span>, <span class="op">-</span><span class="fl">2.5</span>, <span class="op">-</span><span class="fl">58.5</span>, <span class="op">-</span><span class="fl">86.28</span>])</span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> np.array([<span class="dv">101325</span>, <span class="dv">22632</span>, <span class="fl">5474.9</span>, <span class="fl">868.02</span>, <span class="fl">110.91</span>, <span class="fl">66.939</span>, <span class="fl">3.9564</span>, <span class="fl">0.3734</span>])</span>
+<span id="cb32-8"><a href="#cb32-8" aria-hidden="true" tabindex="-1"></a>hint <span class="op">=</span> np.arange(<span class="dv">0</span>, <span class="fl">84.852</span>, <span class="fl">0.1</span>)</span>
+<span id="cb32-9"><a href="#cb32-9" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(hint)</span>
+<span id="cb32-10"><a href="#cb32-10" aria-hidden="true" tabindex="-1"></a>tint <span class="op">=</span> np.zeros(n)<span class="op">;</span> pint <span class="op">=</span> np.zeros(n)<span class="op">;</span> rhoint <span class="op">=</span> np.zeros(n)</span>
+<span id="cb32-11"><a href="#cb32-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
+<span id="cb32-12"><a href="#cb32-12" aria-hidden="true" tabindex="-1"></a>    tint[i], pint[i], rhoint[i] <span class="op">=</span> stdatm(h, t, p, gamma, hint[i])</span>
+<span id="cb32-13"><a href="#cb32-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb32-14"><a href="#cb32-14" aria-hidden="true" tabindex="-1"></a><span class="co"># График байгуулах кодоо энд нэмнэ</span></span>
+<span id="cb32-15"><a href="#cb32-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Алдаа шалгах тест:</span></span>
+<span id="cb32-16"><a href="#cb32-16" aria-hidden="true" tabindex="-1"></a>ttest, ptest, rhotest <span class="op">=</span> stdatm(h, t, p, gamma, <span class="dv">85</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>3.25</strong> Температурын векторыг Цельсээс Фаренгейт руу болон эсрэгээр хөрвүүлдэг <code>tempconv(tempin, scalecode)</code> Python функц бич (<code>scalecode</code> нь <code>'C'</code> эсвэл <code>'F'</code>; хэрэв өөр тэмдэгт оруулбал хэрэглэгчид засах боломж олгоно). Калифорнийн Үхлийн хөндий (Death Valley) болон Өмнөд туйлын (South Pole) сарын дундаж температурын өгөгдлөөр шалгаж, хоёр байршлыг хамт харуулсан хоёр график (<span class="math inline">\(^\circ\text{F}\)</span> болон <span class="math inline">\(^\circ\text{C}\)</span> нэгжээр) байгуул:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Өдөр</th>
+<th style="text-align: center;">Death Valley (<span class="math inline">\(^\circ\text{F}\)</span>)</th>
+<th style="text-align: center;">South Pole (<span class="math inline">\(^\circ\text{C}\)</span>)</th>
+<th style="text-align: center;">Өдөр</th>
+<th style="text-align: center;">Death Valley (<span class="math inline">\(^\circ\text{F}\)</span>)</th>
+<th style="text-align: center;">South Pole (<span class="math inline">\(^\circ\text{C}\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">54</td>
+<td style="text-align: center;"><span class="math inline">\(-27\)</span></td>
+<td style="text-align: center;">195</td>
+<td style="text-align: center;">102</td>
+<td style="text-align: center;"><span class="math inline">\(-59\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">45</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;"><span class="math inline">\(-40\)</span></td>
+<td style="text-align: center;">225</td>
+<td style="text-align: center;">101</td>
+<td style="text-align: center;"><span class="math inline">\(-59\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">69</td>
+<td style="text-align: center;"><span class="math inline">\(-53\)</span></td>
+<td style="text-align: center;">255</td>
+<td style="text-align: center;">92</td>
+<td style="text-align: center;"><span class="math inline">\(-59\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">105</td>
+<td style="text-align: center;">77</td>
+<td style="text-align: center;"><span class="math inline">\(-56\)</span></td>
+<td style="text-align: center;">285</td>
+<td style="text-align: center;">78</td>
+<td style="text-align: center;"><span class="math inline">\(-50\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">135</td>
+<td style="text-align: center;">87</td>
+<td style="text-align: center;"><span class="math inline">\(-57\)</span></td>
+<td style="text-align: center;">315</td>
+<td style="text-align: center;">63</td>
+<td style="text-align: center;"><span class="math inline">\(-38\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">165</td>
+<td style="text-align: center;">96</td>
+<td style="text-align: center;"><span class="math inline">\(-57\)</span></td>
+<td style="text-align: center;">345</td>
+<td style="text-align: center;">52</td>
+<td style="text-align: center;"><span class="math inline">\(-27\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Эхлэх суурь скрипт:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a><span class="co"># tempconv(tempin, scalecode) функцээ энд бичнэ</span></span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a>day <span class="op">=</span> np.array([<span class="dv">15</span>, <span class="dv">45</span>, <span class="dv">75</span>, <span class="dv">105</span>, <span class="dv">135</span>, <span class="dv">165</span>, <span class="dv">195</span>, <span class="dv">225</span>, <span class="dv">255</span>, <span class="dv">285</span>, <span class="dv">315</span>, <span class="dv">345</span>])</span>
+<span id="cb33-6"><a href="#cb33-6" aria-hidden="true" tabindex="-1"></a>tfdv <span class="op">=</span> np.array([<span class="dv">54</span>, <span class="dv">60</span>, <span class="dv">69</span>, <span class="dv">77</span>, <span class="dv">87</span>, <span class="dv">96</span>, <span class="dv">102</span>, <span class="dv">101</span>, <span class="dv">92</span>, <span class="dv">78</span>, <span class="dv">63</span>, <span class="dv">52</span>])</span>
+<span id="cb33-7"><a href="#cb33-7" aria-hidden="true" tabindex="-1"></a>tcsp <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">27</span>, <span class="op">-</span><span class="dv">40</span>, <span class="op">-</span><span class="dv">53</span>, <span class="op">-</span><span class="dv">56</span>, <span class="op">-</span><span class="dv">57</span>, <span class="op">-</span><span class="dv">57</span>, <span class="op">-</span><span class="dv">59</span>, <span class="op">-</span><span class="dv">59</span>, <span class="op">-</span><span class="dv">59</span>, <span class="op">-</span><span class="dv">50</span>, <span class="op">-</span><span class="dv">38</span>, <span class="op">-</span><span class="dv">27</span>])</span>
+<span id="cb33-8"><a href="#cb33-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-9"><a href="#cb33-9" aria-hidden="true" tabindex="-1"></a>tcdv <span class="op">=</span> tempconv(tfdv, <span class="st">'C'</span>)</span>
+<span id="cb33-10"><a href="#cb33-10" aria-hidden="true" tabindex="-1"></a>tfsp <span class="op">=</span> tempconv(tcsp, <span class="st">'F'</span>)</span>
+<span id="cb33-11"><a href="#cb33-11" aria-hidden="true" tabindex="-1"></a><span class="co"># График байгуулах кодоо энд нэмнэ</span></span>
+<span id="cb33-12"><a href="#cb33-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb33-13"><a href="#cb33-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Алдаа шалгах тест:</span></span>
+<span id="cb33-14"><a href="#cb33-14" aria-hidden="true" tabindex="-1"></a>testtemp <span class="op">=</span> tempconv(<span class="dv">1200</span>, <span class="st">'K'</span>)</span>
+<span id="cb33-15"><a href="#cb33-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:6.1f}</span><span class="st">'</span>.<span class="bu">format</span>(testtemp))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>3.26</strong> Даралтын түгээмэл 12 нэгж болон тэдгээрийн Паскаль (<span class="math inline">\(\text{Па}\)</span>) руу шилжүүлэх коэффициентүүд:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Индекс <span class="math inline">\(i\)</span></th>
+<th style="text-align: left;">Нэгж <span class="math inline">\(U_i\)</span></th>
+<th style="text-align: left;">Түгээмэл хэрэглээ</th>
+<th style="text-align: center;">Па руу хөрвүүлэх <span class="math inline">\(C_i\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><code>psi</code></td>
+<td style="text-align: left;">АНУ-д өргөн хэрэглэгддэг, дугуйны даралт</td>
+<td style="text-align: center;">6894.76</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><code>atm</code></td>
+<td style="text-align: left;">Өндөр даралт, шинжлэх ухаан</td>
+<td style="text-align: center;">101325</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><code>inHg</code></td>
+<td style="text-align: left;">Цаг уур, барометрийн даралт</td>
+<td style="text-align: center;">3376.85</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><code>kg/cm^2</code></td>
+<td style="text-align: left;">Европт өргөн хэрэглэгддэг</td>
+<td style="text-align: center;">98066.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><code>inH2O</code></td>
+<td style="text-align: left;">АНУ-д халаалт, агааржуулалт (HVAC)</td>
+<td style="text-align: center;">248.843</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><code>Pa</code></td>
+<td style="text-align: left;">СИ стандарт, <span class="math inline">\(\text{Н/м}^2\)</span></td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;"><code>bar</code></td>
+<td style="text-align: left;">Шинжлэх ухаанд өргөн хэрэглэгддэг</td>
+<td style="text-align: center;">100000</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;"><code>dyne/cm^2</code></td>
+<td style="text-align: left;">СГС нэгж</td>
+<td style="text-align: center;">0.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><code>ftH2O</code></td>
+<td style="text-align: left;">Гидравлик, түрэлтийн хэмжилт</td>
+<td style="text-align: center;">2988.98</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><code>mmHg</code></td>
+<td style="text-align: left;">Барометр, анагаах ухаан</td>
+<td style="text-align: center;">133.322</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: left;"><code>torr</code></td>
+<td style="text-align: left;">Вакуум хэмжилт (<code>mmHg</code>-тэй ижил)</td>
+<td style="text-align: center;">133.322</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: left;"><code>ksi</code></td>
+<td style="text-align: left;">Барилгын инженерчлэл (АНУ)</td>
+<td style="text-align: center;">6894.76</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Тэмдэглэл: Бодит хэмжилтэд хэмжүүрийн даралт буюу gauge pressure <code>psig</code> нь орчны даралтаас дээшх зөрүүг, харин үнэмлэхүй даралт <code>psia</code> нь орчны даралтыг нэмсэн нийт утгыг заадаг: <span class="math inline">\(\text{psia} = \text{psig} + 14.696\)</span>. Энэ бодлогод бүх даралтыг энэ ялгааг тооцохгүйгээр шууд нэгж шилжүүлнэ.)</em></p>
+<p>Өгөгдсөн <span class="math inline">\(i\)</span>-р нэгж дэх <span class="math inline">\(P_g\)</span> даралтыг хүссэн <span class="math inline">\(j\)</span>-р нэгж рүү шилжүүлэх ерөнхий томьёо:</p>
+<p><span class="math display">\[
+P_d = \frac{C_i}{C_j} P_g
+\]</span></p>
+<p>Жишээ нь <span class="math inline">\(28.6\text{ psi}\)</span>-ийг <span class="math inline">\(\text{atm}\)</span> болговол <span class="math inline">\(P_d = \frac{6894.76}{101325}\times 28.6 = 1.95\text{ atm}\)</span> болно. Шийдвэр гаргах болон давталтын бүтэц ашиглан дараах алгоритмыг хэрэгжүүлэх Python скрипт бич:</p>
+<ol type="1">
+<li>Нэгж <span class="math inline">\(U\)</span> болон коэффициент <span class="math inline">\(C\)</span> массивуудыг үүсгэнэ.</li>
+<li>Хэрэглэгчээс оролтын нэгжийн индекс <span class="math inline">\(i\)</span>-г (<span class="math inline">\(1\text{–}12\)</span>) авна; мужийн гадна бол алдаа хэвлэж давтан асууна.</li>
+<li>Оролтын даралт <span class="math inline">\(P_g\)</span>-ийн утгыг авна.</li>
+<li>Гаралтын нэгжийн индекс <span class="math inline">\(j\)</span>-г (<span class="math inline">\(1\text{–}12\)</span>) авна; буруу бол давтан асууна.</li>
+<li><span class="math inline">\(i\)</span> ба <span class="math inline">\(j\)</span> индекс болон томьёог ашиглан оролтын даралтыг хүссэн нэгж рүү шилжүүлнэ.</li>
+<li>Анхны даралт ба түүний нэгж, мөн хөрвүүлсэн даралт ба хүссэн нэгжийг хэвлэнэ.</li>
+<li>Ижил оролтын даралтыг өөр нэгж рүү хөрвүүлэх үү гэж асууна (<code>y</code>/<code>n</code>); тийм бол 4-р алхам руу буцна, үгүй бол 8-р алхам руу шилжинэ.</li>
+<li>Шинэ даралт болон нэгжээр дахин хөрвүүлэлт хийх үү гэж асууна (<code>y</code>/<code>n</code>); тийм бол 2-р алхам руу буцна, үгүй бол алгоритмыг дуусгана.</li>
+</ol>
+<p>Скриптээ дараах тохиолдлуудаар шалга:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(28.6\text{ psi} \rightarrow 1.95\text{ atm}\)</span> жишээг давтан баталгаажуул.</li>
+<li><strong>(b)</strong> <span class="math inline">\(i = 13\)</span> болон <span class="math inline">\(i = \text{'Q'}\)</span> оруулахад алдааг зөв барьж засуулж байгаа эсэхийг шалга.</li>
+<li><strong>(c)</strong> <code>y</code>/<code>n</code> асуултад өөр үсэг, том <code>Y</code>, тоо (<code>1.3</code>) эсвэл хоосон Enter дарахад хэрхэн ажиллахыг шалгаж, шаардлагатай бол сайжруул.</li>
+<li><strong>(d)</strong> Дараах хөрвүүлэлтүүдийг гүйцэтгэ: <span class="math inline">\(20\text{ bar} \rightarrow \text{psi}\)</span>, <span class="math inline">\(75\text{ ftH}_2\text{O} \rightarrow \text{atm}\)</span>, <span class="math inline">\(1 \times 10^{-4}\text{ torr} \rightarrow \text{Pa}\)</span>.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./2.html" class="pagination-link" aria-label="Python хэлний үндэс">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
