@@ -1,0 +1,36 @@
+# ==========================================
+# QUARTO BOOK TEMPLATE
+# ==========================================
+
+# Quarto-ийн түр файлууд
+.quarto/
+**/*.quarto_ipynb
+
+# Номыг бүтээх үед үүсэх HTML файлууд
+_book/
+
+# Үйлдлийн системийн түр файлууд
+.DS_Store
+Thumbs.db
+
+# RStudio-ийн хувийн тохиргоо
+.Rproj.user/
+
+# R-ийн ажлын орчны файлууд
+.Rhistory
+.RData
+
+# Python-ийн түр файлууд
+__pycache__/
+.ipynb_checkpoints/
+
+# Positron болон VS Code-ийн хувийн тохиргоо
+.vscode/
+.positron/
+
+# Quarto нийтлэх үед үүсэх түр хавтаснууд
+.quarto-publish-worktree-*/
+
+# GitHub Pages-ийн gh-pages салбар ашиглах үед
+# шаардлагагүй docs хавтас
+docs/

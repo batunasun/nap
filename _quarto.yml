@@ -1,0 +1,43 @@
+project:
+  type: book
+
+lang: mn
+
+book:
+  title: "Номын нэр"
+  subtitle: "Номын дэд гарчиг"
+  # author: "Д. Батнасан"
+
+  cover-image: images/cover.png
+  # favicon: images/must-logo.png
+
+  sidebar:
+    logo: images/must-logo.png
+
+  chapters:
+    - index.qmd
+    - 1.qmd
+    # - appendix.qmd
+
+format:
+  html:
+    toc-title: "Дэд гарчиг"
+
+    theme:
+      light: cosmo
+      dark: darkly
+
+    css: custom.css
+
+    toc: true
+    number-sections: true
+    code-copy: true
+
+language:
+  crossref-fig-title: "Зураг"
+  crossref-tbl-title: "Хүснэгт"
+  crossref-eq-prefix: "Тэгшитгэл"
+  crossref-fig-prefix: "Зураг"
+  crossref-tbl-prefix: "Хүснэгт"
+  crossref-sec-prefix: "Хэсэг"
+  crossref-exm-prefix: "Жишээ"
