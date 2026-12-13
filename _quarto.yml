@@ -5,7 +5,7 @@ lang: mn
 
 book:
   title: "Хэрэглээний Тоон аргууд"
-  subtitle: "Инженер, эрдэмтдэд зориулсан Python хэл дээрх гарын авлага"
+  subtitle: "Инженер, судлаачдад зориулсан Python хэл дээрх гарын авлага"
   # author: "Д. Батнасан"
 
   cover-image: image/cover.png
@@ -25,7 +25,7 @@ book:
     - 7.qmd
     - 8.qmd
     - 9.qmd
-    #- 10.qmd
+    - 10.qmd
     #- 11.qmd
     #- 12.qmd
     # - appendix.qmd
