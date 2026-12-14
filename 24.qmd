@@ -470,12 +470,12 @@ def res(za,hp,sigp,L,Tinf,T0,TL):
 ```python
 from scipy.optimize import brentq
 
-L = 10 # m
-hp = 0.05 # 1/m2
-sigp = 2.7e-9 # 1/(K3*m2)
-Tinf = 200. # K
-TL = 400. # K
-T0 = 300. # K
+L = 10 # м
+hp = 0.05 # 1/м2
+sigp = 2.7e-9 # 1/(К3*м2)
+Tinf = 200. # К
+TL = 400. # К
+T0 = 300. # К
 
 za_soln = brentq(res,-10.,-100.,args=(hp,sigp,L,Tinf,T0,TL))
 print('za = {0:7.2f} K/m'.format(za_soln))

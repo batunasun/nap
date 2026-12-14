@@ -294,18 +294,18 @@ import numpy as np
 
 def goldmin(f,xl,xu,Ea=1.e-7,maxit=30):
     """
-    use the golden-section search to find the minimum of f(x)
-    input:
-      f = name of the function
-      xl = lower initial guess
-      xu = upper initial guess
-      Ea = absolute relative error criterion (default = 1.e-7)
-      maxit = maximum number of iterations (default = 30)
-    output:
-      xopt = location of the minimum
-      f(xopt) = function value at the minimum
-      ea = absolute relative error achieved
-      i+1 = number of iterations required
+    f(x)-ийн минимумыг алтан огтлолын хайлтаар олно
+    оролт:
+      f = функцийн нэр
+      xl = доод анхны таамаг
+      xu = дээд анхны таамаг
+      Ea = абсолют харьцангуй алдааны шалгуур (анхдагч = 1.e-7)
+      maxit = давталтын хамгийн их тоо (анхдагч = 30)
+    гаралт:
+      xopt = минимумын байрлал
+      f(xopt) = минимум дахь функцийн утга
+      ea = хүрсэн абсолют харьцангуй алдаа
+      i+1 = шаардагдсан давталтын тоо
     """
     phi = (1+np.sqrt(5))/2
     d = (phi - 1)*(xu-xl)
@@ -338,11 +338,11 @@ def goldmin(f,xl,xu,Ea=1.e-7,maxit=30):
 `goldmin` функцийг дараах Python кодын хамт ашиглан Жишээ 7.1-ийн бодлогыг бодож болно:
 
 ```python
-g = 9.81 # m/s2
-v0 = 55 # m/s
-m = 80 # kg
-c = 15 # kg/s
-z0 = 100 # m
+g = 9.81 # м/с2
+v0 = 55 # м/с
+m = 80 # кг
+c = 15 # кг/с
+z0 = 100 # м
 
 def f(t):
     return -(z0+m/c*(v0+m*g/c)*(1-np.exp(-t/(m/c)))-m*g/c*t)
@@ -490,11 +490,11 @@ xmin = minimize_scalar(funx,bracket=(x1,x2),method='golden')
 import numpy as np
 from scipy.optimize import minimize_scalar
 
-g = 9.81 # m/s2
-v0 = 55 # m/s
-m = 80 # kg
-c = 15 # kg/s
-z0 = 100 # m
+g = 9.81 # м/с2
+v0 = 55 # м/с
+m = 80 # кг
+c = 15 # кг/с
+z0 = 100 # м
 
 def f(t):
     return -(z0+m/c*(v0+m*g/c)*(1-np.exp(-t/(m/c)))-m*g/c*t)
@@ -685,10 +685,10 @@ def PE(x,ka,kb,La,Lb,F1,F2):
 
 ```python
 from scipy.optimize import minimize
-ka = 9 ; kb = 2 # N/cm
-La = 10 ; Lb = 10 # cm
-F1 = 2 ; F2 = 4 # N
-x0 = [-0.5, 0.5] # cm
+ka = 9 ; kb = 2 # Н/см
+La = 10 ; Lb = 10 # см
+F1 = 2 ; F2 = 4 # Н
+x0 = [-0.5, 0.5] # см
 res = minimize(lambda x: PE(x,ka,kb,La,Lb,F1,F2),x0,method='Nelder-Mead')
 xmin = res.x
 print('Displacements are x1 ={0:5.2f} and x2 ={1:5.2f} cm'.format(xmin[0],xmin[1]))

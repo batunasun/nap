@@ -455,12 +455,12 @@ $$
 ```python
 def gaussnaive(A,b):
     """
-    gaussnaive: naive Gauss elimination
-    input:
-      A = coefficient matrix
-      b = constant vector
-    output:
-      x = solution vector
+    gaussnaive: энгийн Гауссын зайлуулах арга
+    оролт:
+      A = коэффициентийн матриц
+      b = тогтмол вектор
+    гаралт:
+      x = шийдийн вектор
     """
     (n,m) = A.shape
     #n = nm[0]
@@ -468,16 +468,16 @@ def gaussnaive(A,b):
     if n != m:
         return 'Coefficient matrix A must be square'
     nb = n+1
-    # build augmented matrix
+    # өргөтгөсөн матриц байгуулах
     Aug = np.hstack((A,b))
-    # forward elimination
+    # шууд зайлуулалт
     for k in range(n-1):
         for i in range(k+1,n):
             factor = Aug[i,k]/Aug[k,k]
             Aug[i,k:nb]=Aug[i,k:nb]-factor*Aug[k,k:nb]
-    # back substitution
-    x = np.zeros([n,1]) # create empty x array
-    x = np.matrix(x) # convert to matrix type
+    # буцаан орлуулалт
+    x = np.zeros([n,1]) # хоосон x массив үүсгэх
+    x = np.matrix(x) # matrix төрөлд хөрвүүлэх
     x[n-1]=Aug[n-1,nb-1]/Aug[n-1,n-1]
     for i in range(n-2,-1,-1):
         x[i]=(Aug[i,nb-1]-Aug[i,i+1:n]*x[i+1:n,0])/Aug[i,i]
@@ -709,43 +709,43 @@ $$
 ```python
 def gausspivot(A,b):
     """
-    gausspivot: Gauss elimination with partial pivoting
-    input:
-      A = coefficient matrix
-      b = constant vector
-    output:
-      x = solution vector
+    gausspivot: гол элементийг хэсэгчлэн сонгох Гауссын зайлуулах арга
+    оролт:
+      A = коэффициентийн матриц
+      b = тогтмол вектор
+    гаралт:
+      x = шийдийн вектор
     """
     (n,m) = A.shape
     if n != m:
         return 'Coefficient matrix A must be square'
     nb = n+1
-    # build augmented matrix
+    # өргөтгөсөн матриц байгуулах
     Aug = np.hstack((A,b))
-    # forward elimination
+    # шууд зайлуулалт
     for k in range(n-1):
-        # partial pivoting
+        # гол элементийг хэсэгчлэн сонгох
         imax = maxrow(Aug[k:n,k])
         ipr = imax + k
-        if ipr != k: # no row swap if pivot is max
-            for j in range(k,nb): # swap rows k and ipr
+        if ipr != k: # гол элемент хамгийн их бол мөр солихгүй
+            for j in range(k,nb): # k ба ipr мөрийг солих
                 temp = Aug[k,j]
                 Aug[k,j] = Aug[ipr,j]
                 Aug[ipr,j] = temp
         for i in range(k+1,n):
             factor = Aug[i,k]/Aug[k,k]
             Aug[i,k:nb]=Aug[i,k:nb]-factor*Aug[k,k:nb]
-    # back substitution
-    x = np.zeros([n,1]) # create empty x array
-    x = np.matrix(x) # convert to matrix type
+    # буцаан орлуулалт
+    x = np.zeros([n,1]) # хоосон x массив үүсгэх
+    x = np.matrix(x) # matrix төрөлд хөрвүүлэх
     x[n-1]=Aug[n-1,nb-1]/Aug[n-1,n-1]
     for i in range(n-2,-1,-1):
         x[i]=(Aug[i,nb-1]-Aug[i,i+1:n]*x[i+1:n,0])/Aug[i,i]
     return x
 
 def maxrow(avec):
-    # function to determine the row index of the
-    # maximum value in a column vector
+    # баганан векторын хамгийн их утгын
+    # мөрийн индексийг тодорхойлох функц
     maxrowind = 0
     n = len(avec)
     amax = abs(avec[0])
@@ -892,24 +892,24 @@ $$
 ```python
 def tridiag(e,f,g,r):
     """
-    tridiag: solves a set of n linear algebraic equations with a tridiagonal-banded
-    coefficient matrix
-    input:
-      e = subdiagonal vector of length n, first element = 0
-      f = diagonal vector of length n
-      g = superdiagonal vector of length n, last element = 0
-      r = constant vector of length n
-    output:
-      x = solution vector of length n
+    tridiag: гурван диагональ коэффициентийн матрицтай n шугаман
+    алгебрын тэгшитгэлийн системийг бодно
+    оролт:
+      e = n урттай доод диагоналийн вектор, эхний элемент = 0
+      f = n урттай диагоналийн вектор
+      g = n урттай дээд диагоналийн вектор, сүүлийн элемент = 0
+      r = n урттай тогтмол вектор
+    гаралт:
+      x = n урттай шийдийн вектор
     """
     n = len(f)
-    # forward elimination
+    # шууд зайлуулалт
     x = np.zeros([n])
     for k in range(1,n):
         factor = e[k]/f[k-1]
         f[k] = f[k] - factor*g[k-1]
         r[k] = r[k] - factor*r[k-1]
-    # back substitution
+    # буцаан орлуулалт
     x[n-1] = r[n-1]/f[n-1]
     for k in range(n-2,-1,-1):
         x[k] = ( r[k] - g[k]*x[k+1] )/f[k]

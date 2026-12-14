@@ -147,15 +147,15 @@ TableData = np.array([[1400., 865., 39.2, 3.61, 1.07],
 ```python
 def TableLookup2(Row,Col,RowNames,ColNames,TableData):
     """
-    Function for lookup in a two-dimensional table.
-    Input:
-        Row = name in row array
-        Col = name in column array
-        RowNames = row array
-        ColNames = column array
-        TableData = two-dimensional array of data in table
-    Output:
-        TableValue = value extracted from table
+    Хоёр хэмжээст хүснэгтээс утга хайх функц.
+    Оролт:
+        Row = мөрийн массив дахь нэр
+        Col = баганын массив дахь нэр
+        RowNames = мөрийн нэрсийн массив
+        ColNames = баганын нэрсийн массив
+        TableData = хүснэгтийн өгөгдлийн хоёр хэмжээст массив
+    Гаралт:
+        TableValue = хүснэгтээс авсан утга
     """
     n = len(RowNames) ; m = len(ColNames)
     nt = np.size(TableData,0)
@@ -231,9 +231,9 @@ def TableLookup(x,y,xx):
     if xx < x[0] or xx > x[n-1]:
         return 'input value out of range of table'
     for i in range(n):
-        if xx == x[i]: # check for an exact match
+        if xx == x[i]: # яг тэнцүү эсэхийг шалгах
             return y[i]
-        elif x[i] > xx: # check for upper interval
+        elif x[i] > xx: # завсрын дээд хязгаарыг шалгах
             i2 = i
             break
     xint = (xx-x[i2-1])/(x[i2]-x[i2-1])*(y[i2]-y[i2-1])+y[i2-1]
@@ -288,11 +288,11 @@ def TableLookupBin(x,y,xx):
         return 'input value out of range of table'
     iL = 0 ; iU = n-1
     while True:
-        if iU - iL <= 1: break # exit when the subscript index is 1
-        iM = int((iL+iU)/2) # compute the midpoint index
-        if x[iM] == xx: # check for an exact match
+        if iU - iL <= 1: break # индексийн зөрүү 1 болоход гарах
+        iM = int((iL+iU)/2) # дундаж цэгийн индексийг тооцоолох
+        if x[iM] == xx: # яг тэнцүү эсэхийг шалгах
             return y[iM]
-        elif x[iM] < xx: # adjust upper or lower index
+        elif x[iM] < xx: # дээд эсвэл доод индексийг өөрчлөх
             iL = iM
         else:
             iU = iM
@@ -755,24 +755,24 @@ import numpy as np
 
 def cspline(x,y,xx):
     """
-    Cubic Spline Interpolation with Natural End Conditions
-    input:
-        x = array of independent variable values
-        y = array of dependent variable values
-        xx = input value for interpolation
-    output:
-        yy = interpolated value of y
+    Натурал захын нөхцөлтэй куб сплайн интерполяци
+    оролт:
+        x = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
+        xx = интерполяци хийх оролтын утга
+    гаралт:
+        yy = y-ийн интерполяцилсан утга
     """
     n = len(x)
     if len(y) != n: return 'input arrays must be the same length'
     if xx < x[0] or xx > x[n-1]: return 'input value out of range of table'
-    h = np.zeros((n-1)) # x interval widths
+    h = np.zeros((n-1)) # x завсруудын өргөн
     for i in range(n-1):
         h[i] = x[i+1] - x[i]
-    df = np.zeros((n-1)) # y over h finite differences
+    df = np.zeros((n-1)) # y/h төгсгөлөг ялгаврууд
     for i in range(n-1):
         df[i] = (y[i+1]-y[i])/h[i]
-    e = np.zeros((n)) # diagonals of coefficient matrix
+    e = np.zeros((n)) # коэффициентийн матрицын диагоналиуд
     f = np.zeros((n))
     f[0] = 1 ; f[n-1] = 1
     g = np.zeros((n))
@@ -780,20 +780,20 @@ def cspline(x,y,xx):
         e[i] = h[i-1]
         f[i] = 2*(h[i-1] + h[i])
         g[i] = h[i]
-    const = np.zeros((n)) # constant vector
+    const = np.zeros((n)) # тогтмол вектор
     for i in range(1,n-1):
         const[i] = 3*(df[i]-df[i-1])
-    c = tridiag(e,f,g,const) # solve tridiagonal system
-    b = np.zeros((n-1)) # calculate b coefficients
+    c = tridiag(e,f,g,const) # гурван диагональ системийг бодох
+    b = np.zeros((n-1)) # b коэффициентүүдийг тооцоолох
     for i in range(n-1):
         b[i] = (y[i+1]-y[i])/h[i]-h[i]/3*(2*c[i]+c[i+1])
-    d = np.zeros((n-1)) # calculate d coefficients
+    d = np.zeros((n-1)) # d коэффициентүүдийг тооцоолох
     for i in range(n-1):
         d[i] = (c[i+1]-c[i])/3/h[i]
-    for i in range(n): # calculate interpolation
-        if xx == x[i]: # check for an exact match
+    for i in range(n): # интерполяцийг тооцоолох
+        if xx == x[i]: # яг тэнцүү эсэхийг шалгах
             return y[i]
-        elif x[i] > xx: # check for upper interval
+        elif x[i] > xx: # завсрын дээд хязгаарыг шалгах
             i2 = i-1
             break
     yy = y[i2] + b[i2]*(xx-x[i2]) + c[i2]*(xx-x[i2])**2 + d[i2]*(xx-x[i2])**3
@@ -913,13 +913,13 @@ pylab.legend()
 Одоо зангилаагүй ба хавчсан захын нөхцөлд үндэслэсэн интерполяцийг нэмж, гурван төрлийн интерполяцийн нэг график үүсгэнэ.
 
 ```python
-# not-a-knot
+# зангилаагүй захын нөхцөл
 csk = CubicSpline(x,y,bc_type='not-a-knot')
 yyk = csk(xx)
-# clamped with derivatives spec'd
+# уламжлалыг нь өгсөн хавчсан захын нөхцөл
 csc = CubicSpline(x,y,bc_type=((1,1.),(1,-4.)))
 yyc = csc(xx)
-# plot natural, not-a-knot, and clamped
+# натурал, зангилаагүй, хавчсан сплайнуудыг зурах
 pylab.figure()
 pylab.plot(xx,yy,c='k',label='natural')
 pylab.plot(xx,yyk,c='k',ls='--',label='not-a-knot')
@@ -1224,10 +1224,10 @@ def csplinesm(x,y,xx,lam,sdest):
     m = len(x)
     if len(y) != m: return 'x and y arrays must be the same length'
     n = m - 1
-    h = np.zeros((n)) # compute x intervals
+    h = np.zeros((n)) # x завсруудыг тооцоолох
     for i in range(n):
         h[i] = x[i+1] - x[i]
-    # compute elements for R and Q' matrices
+    # R ба Q' матрицын элементүүдийг тооцоолох
     p = np.zeros((n))
     for i in range(1,n):
         p[i] = 2*(h[i]+h[i-1])
@@ -1237,7 +1237,7 @@ def csplinesm(x,y,xx,lam,sdest):
     f = np.zeros((n))
     for i in range(1,n):
         f[i] = -3*(1/h[i-1]+1/h[i])
-    # compose R matrix
+    # R матрицыг байгуулах
     R = np.zeros((n-1,n-1))
     for i in range(n-2):
         R[i,i] = p[i+1]
@@ -1252,25 +1252,25 @@ def csplinesm(x,y,xx,lam,sdest):
     Qp[n-2,n-1] = f[n-1]
     Qp[n-2,n-2] = r[n-2]
     Qp[n-2,n] = r[n-1]
-    # Q from Q'
+    # Q'-ээс Q-г гаргах
     Q = np.transpose(Qp)
-    # diagonal matrix of sigma estimates
+    # сигмагийн үнэлгээний диагональ матриц
     SigMat = np.zeros((n+1,n+1))
     for i in range(n+1):
         SigMat[i,i] = sdest
-    # set up linear equations to solve for c
+    # c-г олох шугаман тэгшитгэлүүдийг байгуулах
     Qt = np.dot(Qp,SigMat)
     Qcoef = np.dot(Qt,Q)
     Qcoef = Qcoef*mu + R
     const = np.dot(Qp,y)
-    # solve for c
+    # c-г бодож олох
     c = np.linalg.solve(Qcoef,const)
-    # solve for a
+    # a-г бодож олох
     SigQ = np.dot(SigMat,Q)
     yc = np.dot(SigQ,c)
     yc = yc*mu
     a = y - yc
-    # solve for d and b
+    # d ба b-г бодож олох
     d = np.zeros((n))
     b = np.zeros((n))
     cx = np.zeros((n+1))
@@ -1279,14 +1279,14 @@ def csplinesm(x,y,xx,lam,sdest):
     for i in range(n):
         d[i] = (cx[i+1]-cx[i])/3/h[i]
         b[i] = (a[i+1]-a[i])/h[i] - (cx[i+1]+2*cx[i])*h[i]/3
-    # compute interpolation
+    # интерполяцийг тооцоолох
     i2 = n-1
-    for i in range(1,m): # find the interval containing xx
+    for i in range(1,m): # xx-ийг агуулсан завсрыг олох
         if x[i] > xx:
             i2 = i-1
             break
     yy = a[i2] + b[i2]*(xx-x[i2]) + cx[i2]*(xx-x[i2])**2 + d[i2]*(xx-x[i2])**3
-    # return interpolated value and spline coefficient arrays
+    # интерполяцилсан утга ба сплайны коэффициентийн массивуудыг буцаах
     return yy,a,b,cx,d
 ```
 
@@ -1377,39 +1377,39 @@ import numpy as np
 
 def loess(x0,x,y,alpha):
     """
-    loess smoothing applied to the series {x,y}
-    Input:
-        x0 = independent variable value for interpolation
-        x = independent variable series
-        y = dependent variable series
-        alpha = smoothing parameter between 0 and 1
-    Output:
-        ys = smoothed values of y
+    {x,y} цуваанд loess гөлгөршүүлэлт хийнэ
+    Оролт:
+        x0 = интерполяци хийх үл хамаарах хувьсагчийн утга
+        x = үл хамаарах хувьсагчийн цуваа
+        y = хамаарах хувьсагчийн цуваа
+        alpha = 0-ээс 1-ийн хоорондох гөлгөршүүлэх параметр
+    Гаралт:
+        ys = y-ийн гөлгөршүүлсэн утгууд
     """
     n = len(x)
     if n != len(y): return 'x and y series must be of same length'
-    k = int(alpha*n) # how many data for loess?
-    # compute distance array
+    k = int(alpha*n) # loess-д хэдэн өгөгдөл ашиглах вэ?
+    # зайн массивыг тооцоолох
     dist = np.zeros((n))
     for i in range(n):
         dist[i] = abs(x0-x[i])
-    # sort the distance array
-    # with an accompanying index array
+    # зайн массивыг дагалдах индексийн
+    # массивын хамт эрэмбэлэх
     sdist,ind = sortdist(dist,n)
-    # extract nearest x and y data to x0
+    # x0-д хамгийн ойр x ба y өгөгдлийг ялгаж авах
     Nx = np.zeros((k))
     Ny = np.zeros((k))
     for i in range(k):
         Nx[i] = x[ind[i]]
         Ny[i] = y[ind[i]]
-    # set value for weight calculation
-    # based on farthest distance
+    # жин тооцоолох утгыг хамгийн
+    # хол зайд үндэслэн оноох
     delx0 = sdist[k]
-    # zero out the rest of the sdist array
+    # sdist массивын үлдсэн хэсгийг тэглэх
     for i in range(k,n):
         sdist[i] = 0
-    # compute the weights and the diagonal
-    # weight matrix
+    # жингүүд ба жингийн диагональ
+    # матрицыг тооцоолох
     z = np.zeros((k))
     w = np.zeros((k))
     for i in range(k):
@@ -1418,30 +1418,30 @@ def loess(x0,x,y,alpha):
     W = np.zeros((k,k))
     for i in range((k)):
         W[i,i] = w[i]
-    # build the X matrix
+    # X матрицыг байгуулах
     X = np.zeros((k,3))
     for i in range(k):
         X[i,0] = Nx[i]**2
         X[i,1] = Nx[i]
         X[i,2] = 1
-    # formulate the coefficient matrix
-    # and constant vector
-    # for the normal equations
+    # нормаль тэгшитгэлүүдийн
+    # коэффициентийн матриц ба
+    # тогтмол векторыг зохиох
     Xt = np.transpose(X)
     XtW = np.dot(Xt,W)
     Xcoef = np.dot(XtW,X)
     const = np.dot(XtW,Ny)
-    # solve the normal equations
+    # нормаль тэгшитгэлүүдийг бодох
     b = np.linalg.solve(Xcoef,const)
-    # use the coefficients for the interpolation
+    # коэффициентүүдийг интерполяцид ашиглах
     yhat0 = b[0]*x0**2 + b[1]*x0 + b[2]
     return yhat0
 
 def sortdist(dist,n):
     """
-    function to sort the dist array into the sdist array
-    using an insertion sort
-    the original indices of the distances are retained in ind
+    dist массивыг оруулан эрэмбэлэх аргаар (insertion sort)
+    эрэмбэлж sdist массивт хийх функц;
+    зайнуудын анхны индексүүд ind-д хадгалагдана
     """
     pos = np.zeros((n),dtype=bool)
     ind = np.zeros((n),dtype=np.int16)
@@ -1569,7 +1569,7 @@ Tplot = np.zeros((n))
 dTplot = np.zeros((n))
 d2Tplot = np.zeros((n))
 for i in range(n):
-    j2 = m-2 # last interval
+    j2 = m-2 # сүүлийн завсар
     for j in range(1,m):
         if z[j] > zplot[i]:
             j2 = j-1

@@ -271,33 +271,33 @@ import numpy as np
 
 def eulode(dydt,tspan,y0,h,*args):
     """
-    solve initial-value single ODEs with the Euler method
-    input:
-        dydt = function name that evaluates the derivative
-        tspan = array of [ti,tf] where
-                ti and tf are the initial and final values
-                of the independent variable
-        y0 = initial value of the dependent variable
-        h = step size
-        *args = additional argument to be passed to dydt
-    output:
-        t = an array of independent variable values
-        y = an array of dependent variable values
+    анхны утгын нэг ердийн дифференциал тэгшитгэлийг Эйлерийн аргаар бодно
+    оролт:
+        dydt = уламжлалыг тооцоолох функцийн нэр
+        tspan = [ti,tf] массив; энд ti ба tf нь
+                үл хамаарах хувьсагчийн
+                анхны ба эцсийн утга
+        y0 = хамаарах хувьсагчийн анхны утга
+        h = алхмын хэмжээ
+        *args = dydt-д дамжуулах нэмэлт аргумент
+    гаралт:
+        t = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
     """
     ti = tspan[0] ; tf = tspan[1]
     if not(tf>ti+h): return 'upper limit must be greater than lower limit'
     t = []
-    t.append(ti) # start the t array with ti
+    t.append(ti) # t массивыг ti-ээр эхлүүлэх
     nsteps = int((tf-ti)/h)
-    for i in range(nsteps): # add the rest of the t values
+    for i in range(nsteps): # t-ийн үлдсэн утгуудыг нэмэх
         t.append(ti+(i+1)*h)
     n = len(t)
-    if t[n-1] < tf: # check if t array is short of tf
+    if t[n-1] < tf: # t массив tf-д хүрээгүй эсэхийг шалгах
         t.append(tf)
         n = n+1
-    y = np.zeros((n)) ; y[0] = y0 # initialize y array
+    y = np.zeros((n)) ; y[0] = y0 # y массивт анхны утга оноох
     for i in range(n-1):
-        y[i+1] = y[i] + dydt(t[i],y[i],*args)*(t[i+1]-t[i]) # Euler step
+        y[i+1] = y[i] + dydt(t[i],y[i],*args)*(t[i+1]-t[i]) # Эйлерийн алхам
     return t,y
 ```
 
@@ -1045,39 +1045,39 @@ import numpy as np
 
 def rk4sys(dydt,tspan,y0,h=-1.,*args):
     """
-    fourth-order Runge-Kutta method
-    for solving a system of ODEs
-    input:
-        dydt = function name that evaluates the derivatives
-        tspan = array of independent variable
-        y0 = initial value of the dependent variable
-        h = step size (optional)
-        *args = additional argument to be passed to dydt
-    output:
-        t = array of independent variable values
-        y = array of dependent variable values
+    ердийн дифференциал тэгшитгэлийн системийг бодох
+    дөрөвдүгээр эрэмбийн Рунге-Куттын арга
+    оролт:
+        dydt = уламжлалуудыг тооцоолох функцийн нэр
+        tspan = үл хамаарах хувьсагчийн массив
+        y0 = хамаарах хувьсагчийн анхны утга
+        h = алхмын хэмжээ (заавал биш)
+        *args = dydt-д дамжуулах нэмэлт аргумент
+    гаралт:
+        t = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
     """
     if np.any(np.diff(tspan) < 0): return 'tspan times must be ascending'
-    # check if only ti and tf spec'd and no value for h
+    # зөвхөн ti ба tf өгөгдсөн эсэх, h-ийн утгыг шалгах
     if len(tspan) == 2 and h != -1.:
         ti = tspan[0] ; tf = tspan[1]
         nsteps = int((tf-ti)/h)
         t = []
         t.append(ti)
-        for i in range(nsteps):  # add the rest of the t values
+        for i in range(nsteps):  # t-ийн үлдсэн утгуудыг нэмэх
             t.append(ti+(i+1)*h)
         n = len(t)
-        if t[n-1] < tf:  # check if t array is short of tf
+        if t[n-1] < tf:  # t массив tf-д хүрээгүй эсэхийг шалгах
             t.append(tf)
             n = n+1
     else:
-        n = len(tspan)  # here if tspan contains step times
+        n = len(tspan)  # tspan алхмын хугацаануудыг агуулсан бол энд
         t = tspan
     neq = len(y0)
-    y = np.zeros((n,neq))  # set up 2-D array for dependent variables
+    y = np.zeros((n,neq))  # хамаарах хувьсагчдын 2 хэмжээст массив байгуулах
     for j in range(neq):
-        y[0,j] = y0[j]  # set first elements to initial conditions
-    for i in range(n-1):  # 4th order RK
+        y[0,j] = y0[j]  # эхний элементүүдэд анхны нөхцөлийг оноох
+    for i in range(n-1):  # 4-р эрэмбийн РК
         hh = t[i+1] - t[i]
         k1 = dydt(t[i],y[i,:],*args)
         ymid = y[i,:] + k1*hh/2.

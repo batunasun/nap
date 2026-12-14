@@ -548,10 +548,10 @@ $$
 ```python
 import numpy as np
 
-Qa = 200 ; Qb = 50 ; Qc = 150 ; Qd = 100 # m3/hr
-E13 = 25 ; E24 = 25 ; E34 = 50 # m3/hr
-Wsm = 1000 ; Wgr = 2000 # mg/hr
-ca = 2 ; cb = 2 # mg/m3
+Qa = 200 ; Qb = 50 ; Qc = 150 ; Qd = 100 # м3/цаг
+E13 = 25 ; E24 = 25 ; E34 = 50 # м3/цаг
+Wsm = 1000 ; Wgr = 2000 # мг/цаг
+ca = 2 ; cb = 2 # мг/м3
 
 A = np.matrix([[Qa+E13, 0, -E13, 0],
                [0, Qc+E24, 0, -(Qa-Qd+E24)],
@@ -635,10 +635,10 @@ $$
 ```python
 import numpy as np
 
-Qa = 200 ; Qb = 50 ; Qc = 150 ; Qd = 100 # m3/hr
-E13 = 25 ; E24 = 5 ; E34 = 50 # m3/hr
-Wsm = 1000 ; Wgr = 2000 # mg/hr
-ca = 2 ; cb = 2 # mg/m3
+Qa = 200 ; Qb = 50 ; Qc = 150 ; Qd = 100 # м3/цаг
+E13 = 25 ; E24 = 5 ; E34 = 50 # м3/цаг
+Wsm = 1000 ; Wgr = 2000 # мг/цаг
+ca = 2 ; cb = 2 # мг/м3
 
 A = np.matrix([[Qa+E13, 0, -E13, 0],
                [0, Qc+E24, 0, -(Qa-Qd+E24)],

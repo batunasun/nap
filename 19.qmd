@@ -355,13 +355,13 @@ $$
 ```python
 def trap(func,a,b,n=100):
     """
-    Composite trapezoidal rule quadrature
-    Input:
-    func = name of function to be integrated
-    a,b = integration limits
-    n = number of segments (default = 100)
-    Output:
-    I = estimate of integral
+    Нийлмэл трапецын дүрмийн квадратур
+    Оролт:
+    func = интегралчлах функцийн нэр
+    a,b = интегралчлалын хязгаарууд
+    n = хэрчмийн тоо (анхдагч = 100)
+    Гаралт:
+    I = интегралын үнэлгээ
     """
     if b <= a: return 'upper bound must be greater than lower bound'
     x = a
@@ -742,12 +742,12 @@ $$
 ```python
 def trapuneq(x,y):
     """
-    trapezoidal rule for unequally spaced data
-    Input:
-    x = array of independent variable values
-    y = array of dependent variable values
-    Output:
-    s = estimate of integral
+    тэгш бус зайтай өгөгдөлд зориулсан трапецын дүрэм
+    Оролт:
+    x = үл хамаарах хувьсагчийн утгуудын массив
+    y = хамаарах хувьсагчийн утгуудын массив
+    Гаралт:
+    s = интегралын үнэлгээ
     """
     n = len(x)
     if len(y) != n: return 'x and y arrays must be of equal length'
@@ -811,12 +811,12 @@ NumPy 2.0-оос эхлэн `np.trapz` функцийг `np.trapezoid` нэрэ�
 ```python
 def trap_cumulative(x,y):
     """
-    trapezoidal rule for unequally spaced data returns an array of cumulative sums
-    Input:
-    x = array of independent variable values
-    y = array of dependent variable values
-    Output:
-    s = array of sums
+    тэгш бус зайтай өгөгдлийн трапецын дүрэм; хуримтлагдсан нийлбэрүүдийн массив буцаана
+    Оролт:
+    x = үл хамаарах хувьсагчийн утгуудын массив
+    y = хамаарах хувьсагчийн утгуудын массив
+    Гаралт:
+    s = нийлбэрүүдийн массив
     """
     n = len(x)
     if len(y) != n: return 'x and y arrays must be of equal length'

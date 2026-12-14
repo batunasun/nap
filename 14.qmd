@@ -488,9 +488,9 @@ Sample std dev = 0.0144
 1,000 $c_d$ утгыг аналитик шийдэд ашиглан $t = 4\ \text{с}$ дахь хурдны үр дүнгийн тархалтыг тооцоолж болно.
 
 ```python
-g = 9.81 # m/s2
-m = 68.1 # kg
-t = 4 # s
+g = 9.81 # м/с2
+m = 68.1 # кг
+t = 4 # с
 vrand = np.sqrt(m*g/cdrand)*np.tanh(np.sqrt(g*cdrand/m)*t)
 pylab.figure()
 pylab.hist(vrand,bins=10,range=[33.11,33.62],color='w',edgecolor='k',linewidth=2.)
@@ -553,9 +553,9 @@ pylab.hist(cdnorm,bins=10,range=[lowlim,hilim],color='w',
            edgecolor='k',linewidth=2.)
 pylab.xlabel('Drag Coefficient - kg/m')
 pylab.title('a) Distribution of Drag Coefficient')
-g = 9.81 # m/s2
-m = 68.1 # kg
-t = 4 # s
+g = 9.81 # м/с2
+m = 68.1 # кг
+t = 4 # с
 vnorm = np.sqrt(m*g/cdnorm)*np.tanh(np.sqrt(g*cdnorm/m)*t)
 vmin = np.min(vnorm)
 vmax = np.max(vnorm)

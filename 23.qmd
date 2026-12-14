@@ -116,21 +116,21 @@ import numpy as np
 
 def rkf45(dydx,xspan,y0,es=1.e-6,maxit=50,hmin=1.e-15,*args):
     """
-    Runge-Kutta-Fehlberg 4/5 algorithm for the
-    solution of one or more ODEs
-    input:
-        dydx = function name that evaluates the derivatives
-        xspan = an array of independent variable values
-                where the solution will be returned
-        y0 = an array initial values of the dependent variable(s)
-        es = local relative error tolerance
-        *args = additional arguments to be passed to dydx
-    output:
-        x = array of independent variable values
-        y = array of dependent variable values
-        cd = exit code
+    Нэг буюу хэд хэдэн ердийн дифференциал тэгшитгэлийг
+    бодох Рунге-Кутта-Фельбергийн 4/5 алгоритм
+    оролт:
+        dydx = уламжлалуудыг тооцоолох функцийн нэр
+        xspan = шийдийг буцаах үл хамаарах
+                хувьсагчийн утгуудын массив
+        y0 = хамаарах хувьсагч(ууд)-ын анхны утгуудын массив
+        es = локал харьцангуй алдааны хүлцэх хэмжээ
+        *args = dydx-д дамжуулах нэмэлт аргументууд
+    гаралт:
+        x = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
+        cd = гаралтын код
     """
-    # compute all coefficients
+    # бүх коэффициентийг тооцоолох
     a2 = 0.25 ; a3 = 0.375 ; a4 = 12./13. ; a5 = 1.; a6 = 0.5
     b21 = 0.25 ;
     b31 = 3./32. ; b32 = 9./32.
@@ -142,53 +142,53 @@ def rkf45(dydx,xspan,y0,es=1.e-6,maxit=50,hmin=1.e-15,*args):
     d1 = 16./135. ; d3 = 6656./12825. ; d4 = 28561./56430.
     d5 = -9./50. ; d6 = 2./55.
 
-    n = len(xspan) # here if tspan contains step times
+    n = len(xspan) # tspan алхмын хугацаануудыг агуулсан бол энд
     x = xspan
-    neq = np.size(y0) # determine no. of ODEs
-    y = np.zeros((n,neq)) # set up 2-D array for dependent variables
-    if neq > 1: # set initial conditions
+    neq = np.size(y0) # дифференциал тэгшитгэлийн тоог тодорхойлох
+    y = np.zeros((n,neq)) # хамаарах хувьсагчдын 2 хэмжээст массив байгуулах
+    if neq > 1: # анхны нөхцөлийг оноох
         y[0,:] = y0[:]
     else:
         y[0] = y0
-    cd = -1 # set code to h < hmin exit
+    cd = -1 # кодод h < hmin үеийн гаралтын утга оноох
     hnew = x[1]-x[0]
-    for i in range(n-1): # integrate steps given in tspan
+    for i in range(n-1): # tspan-д өгсөн алхмуудаар интегралчлах
         h = hnew
         xk = x[i] ; yk = y[i,:]
-        while True: # while loop until next x[i+1] met
-            for k in range(maxit): # for loop to meet tolerance
-                if xk + h > x[i+1]: # if necessary, reduce h to
-                    h = x[i+1] - xk # meet x[i+1]
-                k1 = h*dydx(xk,yk,*args) # compute k factors
+        while True: # дараагийн x[i+1]-д хүртэл while давталт
+            for k in range(maxit): # хүлцэх алдааг хангах for давталт
+                if xk + h > x[i+1]: # шаардлагатай бол x[i+1]-д
+                    h = x[i+1] - xk # таарахаар h-г багасгах
+                k1 = h*dydx(xk,yk,*args) # k коэффициентүүдийг тооцоолох
                 k2 = h*dydx(xk+a2*h,yk+b21*k1,*args)
                 k3 = h*dydx(xk+a3*h,yk+b31*k1+b32*k2,*args)
                 k4 = h*dydx(xk+a4*h,yk+b41*k1+b42*k2+b43*k3,*args)
                 k5 = h*dydx(xk+a5*h,yk+b51*k1+b52*k2+b53*k3+b54*k4,*args)
                 k6 = h*dydx(xk+a6*h,yk+b61*k1+b62*k2+b63*k3+b64*k4+b65*k5,*args)
-                y4 = yk + c1*k1 + c3*k3 + c4*k4 + c5*k5 # 4th order
-                y5 = yk + d1*k1 + d3*k3 + d4*k4 + d5*k5 + d6*k6 # 5th order
+                y4 = yk + c1*k1 + c3*k3 + c4*k4 + c5*k5 # 4-р эрэмбэ
+                y5 = yk + d1*k1 + d3*k3 + d4*k4 + d5*k5 + d6*k6 # 5-р эрэмбэ
                 yerr = y5 - y4
                 ynorm = np.linalg.norm(y4)
-                # error, perhaps array of errors
-                yerrm = np.linalg.norm(yerr)/ynorm # normed error
+                # алдаа, магадгүй алдаануудын массив
+                yerrm = np.linalg.norm(yerr)/ynorm # нормчилсон алдаа
                 s = 1.
                 if yerrm != 0:
-                    s = 0.84 * (es/yerrm)**0.25 # s factor
-                if s < 0.125: # clamp s factor, if necessary
+                    s = 0.84 * (es/yerrm)**0.25 # s коэффициент
+                if s < 0.125: # шаардлагатай бол s коэффициентийг хязгаарлах
                     s = 0.125
                 elif s > 4.0:
                     s = 4.0
-                hnew = s*h # adjust h for next iteration
-                if yerrm < es: break # check if tolerance met
-                if hnew < hmin: return x,y,cd # bail out if hnew < hmin
-                h = hnew # set h for next iteration
-                if k == maxit-1: # check iteration limit
-                    cd = 0 # exit with this code if limit reached
+                hnew = s*h # дараагийн давталтад h-г тохируулах
+                if yerrm < es: break # хүлцэх алдаа хангагдсан эсэхийг шалгах
+                if hnew < hmin: return x,y,cd # hnew < hmin бол зогсоож гарах
+                h = hnew # дараагийн давталтын h-г оноох
+                if k == maxit-1: # давталтын хязгаарыг шалгах
+                    cd = 0 # хязгаарт хүрвэл энэ кодоор гарах
                     return x,y,cd
-            if abs(xk + h - x[i+1]) < hmin: break # check if at x[i+1]
-            xk = xk + h ; yk = y4 ; h = hnew # update for next step
-        y[i+1,:] = y4 # store y
-    cd = 1 # set success code value
+            if abs(xk + h - x[i+1]) < hmin: break # x[i+1]-д хүрсэн эсэхийг шалгах
+            xk = xk + h ; yk = y4 ; h = hnew # дараагийн алхамд зориулж шинэчлэх
+        y[i+1,:] = y4 # y-г хадгалах
+    cd = 1 # амжилттай дууссан кодын утгыг оноох
     return x,y,cd
 ```
 
@@ -932,7 +932,7 @@ ti = 0. ; tf = 20.
 tspan = np.linspace(ti,tf,100)
 y0 = np.array([1.,1.])
 soln = solve_ivp(dydt,(ti,tf),y0,t_eval=tspan,args=(mu,))
-# method RK45 is the default
+# RK45 нь анхдагч арга
 
 t = soln.t
 y = soln.y
@@ -1025,14 +1025,14 @@ import numpy as np
 from scipy.integrate import solve_ivp
 import pylab
 
-g = 9.81 # m/s2
-L = 30. # m
-m = 68.1 # kg
-cd = 0.25 # kg/m
-k = 40. # N/m
-gamma = 8. # N*s/m
+g = 9.81 # м/с2
+L = 30. # м
+m = 68.1 # кг
+cd = 0.25 # кг/м
+k = 40. # Н/м
+gamma = 8. # Н*с/м
 
-ti = 0. ; tf = 50. # s
+ti = 0. ; tf = 50. # с
 y0 = np.array([0.,0.])
 tspan = np.linspace(ti,tf,100)
 

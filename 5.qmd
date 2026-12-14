@@ -71,8 +71,8 @@ $f(x) = 0$ тэгшитгэлийн язгуурын ойролцоо үнэлг
 
 ```python
 """
-Example 5.1
-Graphical Approach
+Жишээ 5.1
+График арга
 """
 
 import numpy as np
@@ -127,8 +127,8 @@ abs(np.sqrt(m*g/cd)*np.tanh(np.sqrt(cd*g/m)*t)-v)/v*100
 
 ```python
 """
-Example 5.2
-Function for trial-and-error method
+Жишээ 5.2
+Туршиж шалгах аргын функц
 """
 
 import numpy as np
@@ -827,17 +827,17 @@ def f(pH,pCO2):
 ```python
 def bisect1(func,xl,xu,maxit=30):
     """
-    Uses the bisection method to estimate a root of func(x).
-    The method is iterated maxit times.
-    Input:
-      func = name of the function
-      xl = lower guess
-      xu = upper guess
-      maxit = number of iterations
-    Output:
-      xm = root estimate
-      or
-      error message if initial guesses do not bracket solution
+    func(x) функцийн язгуурыг таллан хуваах аргаар ойролцоолон олно.
+    Аргыг maxit удаа давтан хэрэгжүүлнэ.
+    Оролт:
+      func = функцийн нэр
+      xl = доод таамаг
+      xu = дээд таамаг
+      maxit = давталтын тоо
+    Гаралт:
+      xm = язгуурын ойролцоо утга
+      эсвэл
+      анхны таамгууд шийдийг хашаагүй бол алдааны мэдээлэл
     """
     if func(xl)*func(xu)>0:
         return 'initial estimates do not bracket solution'

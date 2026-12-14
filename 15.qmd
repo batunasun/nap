@@ -632,7 +632,7 @@ $$
 ```python
 import numpy as np
 import pylab
-# set table data
+# хүснэгтийн өгөгдлийг оруулах
 x = np.array([0., 4.44, 10., 15.56, 21.11, 26.67, 32.22, 37.78, 48.89,
               60., 71.11, 82.22, 93.33])
 y = np.array([1.794, 1.546, 1.310, 1.129, 0.982, 0.862, 0.764, 0.682,
@@ -641,48 +641,48 @@ xbar = np.mean(x)
 sx = np.std(x)
 z = (x-xbar)/sx
 n = len(x)
-m = 2  # order of polynomial
-# calculate the X matrix
+m = 2  # олон гишүүнтийн эрэмбэ
+# X матрицыг тооцоолох
 X = np.zeros((n,m+1))
 for i in range(n):
     for j in range(m+1):
         X[i,j] = z[i]**j
-# formulate and solve the normal equations
+# нормаль тэгшитгэлүүдийг зохиож бодох
 Xt = np.transpose(X)
 A = np.dot(Xt,X)
 const = np.dot(Xt,np.transpose(y))
 b = np.linalg.solve(A,const)
 print('Estimated model parameters are:\n',b)
-# compute model predictions and residuals
+# загварын таамаглал ба үлдэгдлүүдийг тооцоолох
 yhat = np.zeros((n))
 e = np.zeros((n))
 for i in range(n):
     for j in range(m+1):
         yhat[i] = yhat[i] + b[j]*z[i]**j
     e[i] = y[i] - yhat[i]
-# compute the sum of squares
-SSE = np.dot(e,e)         # residuals
-SST = np.var(y)*n         # total corrected
-SSR = SST - SSE           # regression
+# квадратуудын нийлбэрийг тооцоолох
+SSE = np.dot(e,e)         # үлдэгдэл
+SST = np.var(y)*n         # залруулсан нийт
+SSR = SST - SSE           # регресс
 print('SSE = ',SSE)
 print('SST = ',SST)
 print('SSR = ',SSR)
-# R2 and the standard error
+# R2 ба стандарт алдаа
 R2 = SSR/SST
 se2 = SSE/(n-(m+1))
 se = np.sqrt(se2)
 print('R-squared = ',R2)
 print('Standard error of the estimate = ',se)
-# adjusted R2
+# залруулсан R2
 R2adj = 1 - (SSE/(n-(m+1)))/(SST/(n-1))
 print('Adjusted R-squared = ',R2adj)
-# standard errors of the parameters
+# параметрүүдийн стандарт алдаа
 XtXinv = np.linalg.inv(A)
 seb = np.zeros((m+1))
 for j in range(m+1):
     seb[j] = np.sqrt(se2*XtXinv[j,j])
 print('Standard errors of the parameter estimates:\n',seb)
-# hat matrix, PRESS and predicted R2
+# малгайн матриц (hat matrix), PRESS ба таамаглалын R2
 H = np.dot(np.dot(X,XtXinv),Xt)
 PRESS = 0
 for i in range(n):
@@ -690,7 +690,7 @@ for i in range(n):
 R2pred = 1 - PRESS/SST
 print('PRESS = ',PRESS)
 print('Predicted R-squared = ',R2pred)
-# plots
+# графикууд
 def ypred(x,xavg,xstd,b,m):
     yp = 0
     zvar = (x-xavg)/xstd
@@ -844,22 +844,22 @@ $$ {#eq-15-15}
 ```python
 import numpy as np
 import pylab
-# read data from text file
+# текст файлаас өгөгдөл унших
 T,VP = np.loadtxt(fname='H2SO4_VaporPressureData.csv',delimiter=',',unpack=True)
 pylab.scatter(T,VP,c='k',marker='.',label='data')
 pylab.grid()
 pylab.xlabel('Temperature - degC')
 pylab.ylabel('Vapor Pressure - torr')
-# initial parameter guesses
+# параметрүүдийн анхны таамаг
 A = 10
 B = 3500
 C = 300
-# plot model curve
+# загварын муруйг зурах
 Tplot = np.linspace(30.,300.,100)
 VPplot = 10**(A-B/(C+Tplot))
 pylab.plot(Tplot,VPplot,c='k',ls=':',label='model')
 pylab.legend()
-# log-transform VP data and generate similar plot
+# VP өгөгдлийг логарифмчилж, ижил төстэй график байгуулах
 logVP = np.log10(VP)
 pylab.figure()
 pylab.scatter(T,logVP,c='k',marker='.',label='data')
@@ -886,7 +886,7 @@ from scipy.optimize import minimize
 result = minimize(SSE,(A,B,C))
 print(result.x)
 
-# plot data
+# өгөгдлийг зурах
 pylab.figure()
 pylab.scatter(T,VP,c='k',marker='.',label='data')
 pylab.grid()
@@ -895,7 +895,7 @@ pylab.ylabel('Vapor Pressure - torr')
 A = result.x[0]
 B = result.x[1]
 C = result.x[2]
-# plot model curve
+# загварын муруйг зурах
 Tplot = np.linspace(30.,300.,100)
 VPplot = 10**(A-B/(C+Tplot))
 pylab.plot(Tplot,VPplot,c='k',ls=':',label='model')
@@ -909,7 +909,7 @@ pylab.xlabel('Temperature - degC')
 pylab.ylabel('log10(VP)')
 pylab.title('Nonlinear Regression')
 
-# regression statistics
+# регрессийн статистик үзүүлэлтүүд
 SSe = SSE(result.x)
 n = len(T)
 SST = np.var(logVP)*n
@@ -964,13 +964,13 @@ $$
 Параметрүүдийн ковариацын матрицын үнэлгээ $s_e^2[\mathbf{X}'\mathbf{X}]^{-1}$ бөгөөд параметрийн стандарт алдааг энэ матрицын диагональ элементүүдийн квадрат язгуураар авдгийг сана. Стандарт алдааг тооцоолж харуулах кодыг энд нэмнэ.
 
 ```python
-# formulate the X matrix
+# X матрицыг зохиох
 X = np.zeros((n,3))
 for i in range(n):
     X[i,0] = 1
     X[i,1] = -1/(C+T[i])
     X[i,2] = B/(C+T[i])**2
-# compute the covariance matrix
+# ковариацийн матрицыг тооцоолох
 XtXinv = np.linalg.inv(np.dot(np.transpose(X),X))
 cov = se**2*XtXinv
 seA = np.sqrt(cov[0,0])
@@ -994,7 +994,7 @@ C:  0.96942
 Эдгээр үр дүн тус бүрийн вариацийн коэффициентийг (%) үнэлэх нь сонирхолтой.
 
 ```python
-# coefficients of variation
+# вариацийн коэффициентүүд
 print('Coefficients of variation (%):')
 print('A: {0:7.3g}'.format(seA/A*100))
 print('B: {0:7.3g}'.format(seB/B*100))
@@ -1065,7 +1065,7 @@ $$ {#eq-15-19}
 ```python
 import numpy as np
 import pylab
-# create the data arrays
+# өгөгдлийн массивуудыг үүсгэх
 U = np.array([0.5, 2., 10., 0.5, 2., 10., 0.5, 2., 10.])
 H = np.array([0.15, 0.15, 0.15, 0.3, 0.3, 0.3, 0.5, 0.5, 0.5])
 KL = np.array([0.48, 3.9, 57., 0.85, 5., 77., 0.8, 9., 92.])
@@ -1073,13 +1073,13 @@ logU = np.log10(U)
 logH = np.log10(H)
 logKL = np.log10(KL)
 n = len(U)
-# calculate the X matrix
+# X матрицыг тооцоолох
 X = np.zeros((n,3))
 for i in range(n):
     X[i,0] = 1
     X[i,1] = logU[i]
     X[i,2] = logH[i]
-# formulate and solve the normal equations
+# нормаль тэгшитгэлүүдийг зохиож бодох
 Xt = np.transpose(X)
 A = np.dot(Xt,X)
 const = np.dot(Xt,np.transpose(logKL))
@@ -1111,15 +1111,15 @@ $$
 Ёсоороо тааруулалттай холбоотой статистикуудыг мөн Python кодоор тооцоолж болно:
 
 ```python
-# model predictions
+# загварын таамаглал
 logKLpred = b[0] + b[1]*logU + b[2]*logH
-# residuals and SSE
+# үлдэгдэл ба SSE
 e = logKL - logKLpred
 SSE = np.dot(e,e)
 print('SSE = ',SSE)
 # SST
 SST = np.var(logKL)*n
-# R2 and se
+# R2 ба se
 R2 = 1 - SSE/SST
 se = np.sqrt(SSE/(n-3))
 print('R-squared = ',R2)
@@ -1143,7 +1143,7 @@ Standard error =  0.06347090756751052
 Тааруулалтын үр дүнг хоёр хэмжээст графикаар үзүүлэхийг хүсвэл олон гишүүнтэд хэрэглэдэг хэлбэрийг ашиглаж чадахгүй, учир нь оролтын хүчин зүйл нэгээс олон. Ийм нөхцөлд таамагласан хариуг бодит хэмжилтийн эсрэг зурдаг заншилтай бөгөөд төгс нийцэл $45^\circ$ шугамын дагуу байрлана. Хувиргасан болон анхны өгөгдөл, загварын таамаглалын графикийн Python код:
 
 ```python
-# performance plots
+# загварын гүйцэтгэлийн графикууд
 pylab.figure()
 pylab.scatter(logKL,logKLpred,c='k',marker='o')
 pylab.plot([-0.4,2.1],[-0.4,2.1],c='k',ls='--')

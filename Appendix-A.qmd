@@ -452,12 +452,12 @@ Matplotlib 3.8-аас хойш `use_line_collection` параметр хасаг
 Эрдэмтэд, инженерүүд нэг эсвэл хоёр хувьсагчийг нь логарифмаар нь харахад илүү дөхөм график байнга байгуулдаг. Нэг арга нь логарифм утгуудыг тооцоолоод энгийн масштабаар дүрслэх явдал. Гэхдээ эх өгөгдлийг логарифм масштабтай тэнхлэгт дүрслэх нь илүү түгээмэл. Matplotlib нь $x$, $y$ тэнхлэгийн аль нэгийг эсвэл хоёуланг нь масштаблах тохиромжтой хэрэгсэлтэй. Дараах жишээнд системийн давтамжийн хариуг илэрхийлэх хос *Бодегийн график* (Bode plots) байгуулна. Эхний график хоёр тэнхлэгтээ, хоёр дахь нь зөвхөн $x$ тэнхлэгтээ логарифм масштабтай.
 
 ```python
-w = np.logspace(-2,2,200) # frequency from 0.01 to 100
+w = np.logspace(-2,2,200) # 0.01-ээс 100 хүртэлх давтамж
 wc = 0. + w*1j # jw
 wn = 1 ; zeta = 0.3
-G = 1/(wc**2+2*zeta/wn*wc+1/wn**2) # transfer function G(jw)
-M = abs(G) # magnitude
-phi = np.arctan2(np.imag(G),np.real(G))*180/np.pi # phase shift
+G = 1/(wc**2+2*zeta/wn*wc+1/wn**2) # G(jw) дамжуулах функц
+M = abs(G) # далайц
+phi = np.arctan2(np.imag(G),np.real(G))*180/np.pi # фазын шилжилт
 
 plt.figure()
 plt.loglog(w,M,c='k')
@@ -483,11 +483,11 @@ plt.title('Bode phase plot')
 Сүүлчийн жишээн дээр далайцыг (`M`) фазын өнцгийн (`phi`) эсрэг дүрслэхийг хүсвэл яах вэ? Үүнд *туйлын координат*-ын (polar coordinates) график байгалиасаа тохирно. Дээрх скриптэд дараах мөрүүдийг нэмж туршъя.
 
 ```python
-phir = np.arctan2(np.imag(G),np.real(G)) # angles in radians
+phir = np.arctan2(np.imag(G),np.real(G)) # радианаар илэрхийлсэн өнцөг
 plt.figure()
 plt.polar(phir,M, 'k-')
-plt.axes(polar=True) # add grid of polar axes
-yt = np.array([0.,0.5,1.0,1.5]) # specify ticks
+plt.axes(polar=True) # туйлын тэнхлэгийн тор нэмэх
+yt = np.array([0.,0.5,1.0,1.5]) # тэнхлэгийн хуваарийг заах
 plt.yticks(yt)
 ```
 
@@ -498,8 +498,8 @@ plt.yticks(yt)
 Matplotlib-ээр байгуулах графикаа илүү нарийн удирдаж, илүү олон сонголт, уян хатан байдалтай болгохын тулд зургийн хүрээн дотор тэнхлэгийн объект (axes object) ашиглахад шилжинэ. Тэнхлэгийн объект үүсгэх үндсэн хоёр мөр:
 
 ```python
-fig = plt.figure() # name a figure object
-ax = fig.add_subplot(111) # create axes object for a single plot
+fig = plt.figure() # зургийн объектод нэр өгөх
+ax = fig.add_subplot(111) # нэг графикийн тэнхлэгийн объект үүсгэх
 ```
 
 Тэнхлэгийн объект үүсгэсний дараа график байгуулах бүх команд уг объектод харьяалагдах аргууд (methods) болно. Жишээ нь:
@@ -518,9 +518,9 @@ ax.set_ylabel('y')
 Зарим ялгаа байгааг анзаараарай. Өмнө нь бид `plt.xlabel('x')` хэрэглэж байсан бол одоо `set_xlabel` аргыг ашиглаж байна. Энэ хандлага нь нэг зурагт хэд хэдэн график байрлуулах боломжийг нээдэг. Үүний тулд `add_subplot` командад графикуудын мөр, баганын байрлалыг зааж өгнө. Жишээ нь:
 
 ```python
-fig = plt.figure() # name a figure object
-ax1 = fig.add_subplot(121) # create axes object for one row, two columns
-# the last 1 signifies the first plot in the arrangement
+fig = plt.figure() # зургийн объектод нэр өгөх
+ax1 = fig.add_subplot(121) # нэг мөр, хоёр баганатай байрлалын тэнхлэгийн объект үүсгэх
+# сүүлийн 1 нь байрлалын эхний графикийг заана
 x = np.linspace(0,10)
 y = np.exp(-x/2.5)*np.sin(2*np.pi/5*x)
 ax1.plot(x,y,c='k')
@@ -528,7 +528,7 @@ ax1.grid()
 ax1.set_xlabel('x')
 ax1.set_ylabel('y')
 
-ax2 = fig.add_subplot(122) # for the 2nd plot in the arrangement
+ax2 = fig.add_subplot(122) # байрлалын 2 дахь графикт зориулсан
 y2 = np.sin(2*np.pi/5*x)
 ax2.plot(x,y2,c='k')
 ax2.grid()

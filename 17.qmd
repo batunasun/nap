@@ -445,31 +445,31 @@ import numpy as np
 
 def Newtint(x,y,xx):
     """
-    Newtint: Newton interpolating polynomial
-    Uses an (n-1)th-order Newton interpolating polynomial
-    based on n data pairs to return a value of the
-    dependent variable, yint, at a given value of the
-    independent variable, xx.
-    Input:
-        x = array of independent variable values
-        y = array of dependent variable values
-        xx = value of independent variable at which
-             the interpolation is calculated
-    Output:
-        yint = interpolated value of the dependent variable
+    Newtint: Ньютоны интерполяцийн олон гишүүнт
+    n хос өгөгдөлд үндэслэсэн (n-1)-р эрэмбийн Ньютоны
+    интерполяцийн олон гишүүнт ашиглан үл хамаарах
+    хувьсагчийн өгсөн xx утга дахь хамаарах
+    хувьсагчийн утга yint-ийг буцаана.
+    Оролт:
+        x = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
+        xx = интерполяцийг тооцоолох үл хамаарах
+             хувьсагчийн утга
+    Гаралт:
+        yint = хамаарах хувьсагчийн интерполяцилсан утга
     """
-    # compute the finite divided differences in the
-    # form of a difference table
+    # төгсгөлөг хуваагдсан ялгавруудыг
+    # ялгаврын хүснэгт хэлбэрээр тооцоолох
     n = len(x)
     if len(y) != n:
         return 'x and y must be of same length'
     b = np.zeros((n,n))
-    # assign the dependent variables to the first column of b
+    # хамаарах хувьсагчийн утгуудыг b-ийн эхний баганад оноох
     b[:,0] = np.transpose(y)
     for j in range(1,n):
         for i in range(n-j):
             b[i,j] = (b[i+1,j-1]-b[i,j-1])/(x[i+j]-x[i])
-    # use the finite divided differences to interpolate
+    # төгсгөлөг хуваагдсан ялгавруудыг ашиглан интерполяцлах
     xt = 1
     yint = b[0,0]
     for j in range(n-1):
@@ -586,18 +586,18 @@ $$
 ```python
 def Lagrange(x,y,xx):
     """
-    Lagrange interpolating polynomial
-    Uses an (n-1)th-order Lagrange interpolating polynomial
-    based on n data pairs to return a value of the
-    dependent variable, yint, at a given value of the
-    independent variable, xx.
-    Input:
-        x = array of independent variable values
-        y = array of dependent variable values
-        xx = value of independent variable at which
-             the interpolation is calculated
-    Output:
-        yint = interpolated value of the dependent variable
+    Лагранжийн интерполяцийн олон гишүүнт
+    n хос өгөгдөлд үндэслэсэн (n-1)-р эрэмбийн Лагранжийн
+    интерполяцийн олон гишүүнт ашиглан үл хамаарах
+    хувьсагчийн өгсөн xx утга дахь хамаарах
+    хувьсагчийн утга yint-ийг буцаана.
+    Оролт:
+        x = үл хамаарах хувьсагчийн утгуудын массив
+        y = хамаарах хувьсагчийн утгуудын массив
+        xx = интерполяцийг тооцоолох үл хамаарах
+             хувьсагчийн утга
+    Гаралт:
+        yint = хамаарах хувьсагчийн интерполяцилсан утга
     """
     n = len(x)
     if len(y) != n:
@@ -792,18 +792,18 @@ $$ {#eq-17-24}
 ```python
 import numpy as np
 import pylab
-# generate 5 equally-spaced points and function values
+# ижил зайтай 5 цэг ба функцийн утгуудыг үүсгэх
 x = np.linspace(-1.,1.,5)
 y = 1./(1.+25.*x**2)
-# 50 interpolation points
+# интерполяцийн 50 цэг
 xx = np.linspace(-1.,1.)
-# fit 4th-order polynomial
+# 4-р эрэмбийн олон гишүүнт тааруулах
 coef = np.polyfit(x,y,4)
-# use polynomial to interpolate
+# олон гишүүнтээр интерполяцлах
 y4 = np.polyval(coef,xx)
-# Runge's function values
+# Рунгегийн функцийн утгууд
 yr = 1./(1.+25.*xx**2)
-# generate plot
+# график байгуулах
 pylab.scatter(x,y,c='k',marker='o')
 pylab.plot(xx,y4,c='k',ls='--',label='4th-order')
 pylab.plot(xx,yr,c='k',label='Runge')
@@ -822,18 +822,18 @@ pylab.legend()
 ```python
 import numpy as np
 import pylab
-# generate 11 equally-spaced points and function values
+# ижил зайтай 11 цэг ба функцийн утгуудыг үүсгэх
 x = np.linspace(-1.,1.,11)
 y = 1./(1.+25.*x**2)
-# 100 interpolation points
+# интерполяцийн 100 цэг
 xx = np.linspace(-1.,1.,100)
-# fit 10th-order polynomial
+# 10-р эрэмбийн олон гишүүнт тааруулах
 coef = np.polyfit(x,y,10)
-# use polynomial to interpolate
+# олон гишүүнтээр интерполяцлах
 y10 = np.polyval(coef,xx)
-# Runge's function values
+# Рунгегийн функцийн утгууд
 yr = 1./(1.+25.*xx**2)
-# generate plot
+# график байгуулах
 pylab.scatter(x,y,c='k',marker='o')
 pylab.plot(xx,y10,c='k',ls='--',label='10th-order')
 pylab.plot(xx,yr,c='k',label='Runge')

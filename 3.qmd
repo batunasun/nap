@@ -62,7 +62,7 @@ Created on Sat May 11 15:43:22 2019
 """
 Энэ скрипт чөлөөтэй унаж буй банжи үсрэгчийн хурдыг заасан агшинд тооцоолно.
 Sat May 11 15:43:22 2019
-Author: David Clough
+Зохиогч: David Clough
 """
 ```
 
@@ -796,49 +796,49 @@ else:
 ```python
 def quadroots(a, b, c):
     """
-    quadroots: roots of the quadratic equation
-    quadroots(a,b,c): real and complex roots of quadratic equation
-    a = second-order coefficient
-    b = first-order coefficient
-    c = zero-order coefficient
-    r1: real part of the first root
-    i1: imaginary part of first root
-    r2: real part of second root
-    i2: imaginary part of second root
+    quadroots: квадрат тэгшитгэлийн язгуурууд
+    quadroots(a,b,c): квадрат тэгшитгэлийн бодит ба комплекс язгуурууд
+    a = хоёрдугаар эрэмбийн коэффициент
+    b = нэгдүгээр эрэмбийн коэффициент
+    c = тэг эрэмбийн коэффициент
+    r1: нэгдүгээр язгуурын бодит хэсэг
+    i1: нэгдүгээр язгуурын хуурмаг хэсэг
+    r2: хоёрдугаар язгуурын бодит хэсэг
+    i2: хоёрдугаар язгуурын хуурмаг хэсэг
     """
     if a == 0:
-        # special cases
+        # тусгай тохиолдлууд
     else:
-        # quadratic formula
+        # квадрат тэгшитгэлийн томьёо
         return r1, i1, r2, i2
 ```
 
 Дараа нь тусгай тохиолдлыг боловсруулах нарийвчилсан код:
 
 ```python
-# special cases
+# тусгай тохиолдлууд
 if b != 0:
-    # single root
+    # нэг язгуур
     r1 = -c / b
     return r1
 else:
-    # trivial solution
+    # тривиаль шийд
     print('Trivial solution. Try again.')
 ```
 
 Мөн квадрат томьёоны тохиолдолд зориулсан нарийвчилсан код:
 
 ```python
-# quadratic formula
+# квадрат тэгшитгэлийн томьёо
 d = b**2 - 4 * a * c
 if d >= 0:
-    # real roots
+    # бодит язгуурууд
     r1 = (-b + math.sqrt(d)) / (2 * a)
     r2 = (-b - math.sqrt(d)) / (2 * a)
     i1 = 0
     i2 = 0
 else:
-    # complex roots
+    # комплекс язгуурууд
     r1 = -b / (2 * a)
     i1 = math.sqrt(abs(d)) / (2 * a)
     r2 = r1
@@ -1006,14 +1006,14 @@ import numpy as np
 
 def funcavg(a, b, n):
     """
-    computes the average value of a function over a range
-    requires import of numpy module
-    input:
-    a = lower bound of range
-    b = upper bound of range
-    n = number of intervals
-    output:
-    favg = average value of function
+    өгсөн муж дахь функцийн дундаж утгыг тооцоолно
+    numpy модулийг импортолсон байх шаардлагатай
+    оролт:
+    a = мужийн доод хязгаар
+    b = мужийн дээд хязгаар
+    n = завсрын тоо
+    гаралт:
+    favg = функцийн дундаж утга
     """
     x = np.linspace(a, b, n)
     y = func(x)
@@ -1041,15 +1041,15 @@ import numpy as np
 
 def funcavg(f, a, b, n):
     """
-    computes the average value of a function over a range
-    requires import of numpy module
-    input:
-    f = function to be evaluated
-    a = lower bound of range
-    b = upper bound of range
-    n = number of intervals
-    output:
-    favg = average value of function
+    өгсөн муж дахь функцийн дундаж утгыг тооцоолно
+    numpy модулийг импортолсон байх шаардлагатай
+    оролт:
+    f = утгыг нь тооцоолох функц
+    a = мужийн доод хязгаар
+    b = мужийн дээд хязгаар
+    n = завсрын тоо
+    гаралт:
+    favg = функцийн дундаж утга
     """
     x = np.linspace(a, b, n)
     y = f(x)
@@ -1495,13 +1495,13 @@ $$
 import numpy as np
 def cyltank(r, L, plot_title):
     """
-    create a plot of the volume of liquid
-    in a horizontal, cylindrical tank
-    from empty to full tank
-    inputs:
-    r = inside radius of tank
-    L = length
-    plot_title = string for title of plot
+    хэвтээ цилиндр сав хоосноос дүүрэн болох
+    хүртэлх шингэний эзлэхүүний
+    графикийг байгуулна
+    оролт:
+    r = савны дотоод радиус
+    L = урт
+    plot_title = графикийн гарчгийн тэмдэгт мөр
     """
 ```
 
@@ -1711,9 +1711,9 @@ $$
 
 ```python
 """
-Script to generate a plot of
-temperature, pressure and density
-for the International Standard Atmosphere
+Олон улсын стандарт агаар мандлын
+температур, даралт, нягтын графикийг
+байгуулах скрипт
 """
 import numpy as np
 import pylab

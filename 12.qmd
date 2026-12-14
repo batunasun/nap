@@ -165,42 +165,42 @@ import numpy as np
 
 def GaussSeidel(A,b,es=1.e-7,maxit=50):
     """
-    Implements the Gauss-Seidel method
-    to solve a set of linear algebraic equations
-    without relaxation
-    Input:
-    A = coefficient matrix
-    b = constant vector
-    es = stopping criterion (default = 1.e-7)
-    maxit = maximum number of iterations (default=50)
-    Output:
-    x = solution vector
+    Шугаман алгебрын тэгшитгэлийн системийг
+    релаксацигүй Гаусс-Зейделийн аргаар
+    бодно
+    Оролт:
+    A = коэффициентийн матриц
+    b = тогтмол вектор
+    es = зогсоох шалгуур (анхдагч = 1.e-7)
+    maxit = давталтын хамгийн их тоо (анхдагч = 50)
+    Гаралт:
+    x = шийдийн вектор
     """
     n,m = np.shape(A)
     if n != m :
         return 'Coefficient matrix must be square'
     C = np.zeros((n,n))
     x = np.zeros((n,1))
-    for i in range(n): # set up C matrix with zeros on the diagonal
+    for i in range(n): # диагональ дээрээ тэгтэй C матриц байгуулах
         for j in range(n):
             if i != j:
                 C[i,j] = A[i,j]
     d = np.zeros((n,1))
-    for i in range(n): # divide C elements by A pivots
+    for i in range(n): # C-ийн элементүүдийг A-ийн гол элементүүдэд хуваах
         C[i,0:n] = C[i,0:n]/A[i,i]
         d[i] = b[i]/A[i,i]
     ea = np.zeros((n,1))
     xold = np.zeros((n,1))
-    for it in range(maxit): # Gauss-Seidel method
+    for it in range(maxit): # Гаусс-Зейделийн арга
         for i in range(n):
-            xold[i] = x[i] # save the x's for convergence test
+            xold[i] = x[i] # нийлэлтийг шалгахад зориулж x-үүдийг хадгалах
         for i in range(n):
-            x[i] = d[i] - C[i,:].dot(x) # update the x's 1-by-1
+            x[i] = d[i] - C[i,:].dot(x) # x-үүдийг нэг нэгээр нь шинэчлэх
             if x[i] != 0:
-                ea[i] = abs((x[i]-xold[i])/x[i]) # compute change error
-        if np.max(ea) < es: # exit for loop if stopping criterion met
+                ea[i] = abs((x[i]-xold[i])/x[i]) # өөрчлөлтийн алдааг тооцоолох
+        if np.max(ea) < es: # зогсоох шалгуур хангагдвал for давталтаас гарах
             break
-    if it == maxit: # check for maximum iteration exit
+    if it == maxit: # давталтын дээд тоонд хүрсэн эсэхийг шалгах
         return 'maximum iterations reached'
     else:
         return x
@@ -639,33 +639,33 @@ import numpy as np
 
 def newtmult(fandJ,x0,es=1.e-7,maxit=20):
     """
-    Newton-Raphson solution of sets of nonlinear algebraic equations
-    Input:
-    fandJ = function name that supplies f and Jacobian values
-    x0 = initial guesses for x
-    es = convergence tolerance (default = 1.e-7)
-    maxit = iteration limit (default = 20)
-    Output:
-    x = solution
-    f = function values at the solution
-    ea = relative error
-    iter = number of iterations taken
+    Шугаман бус алгебрын тэгшитгэлийн системийг Ньютон-Рафсоны аргаар бодно
+    Оролт:
+    fandJ = f ба Якобийн матрицын утгыг өгөх функцийн нэр
+    x0 = x-ийн анхны таамгууд
+    es = нийлэлтийн хүлцэх алдаа (анхдагч = 1.e-7)
+    maxit = давталтын хязгаар (анхдагч = 20)
+    Гаралт:
+    x = шийд
+    f = шийд дэх функцийн утгууд
+    ea = харьцангуй алдаа
+    iter = хийсэн давталтын тоо
     """
-    n,m = np.shape(x0) # get the number of equations in n
+    n,m = np.shape(x0) # тэгшитгэлийн тоог n-д авах
     x = np.zeros((n,m))
-    for i in range(n): # initialize x
+    for i in range(n): # x-д анхны утга оноох
         x[i] = x0[i]
     for i in range(maxit):
-        f,J = fandJ(x) # get the function values and the Jacobian
-        dx = np.linalg.inv(J).dot(f) # Newton-Raphson iteration
+        f,J = fandJ(x) # функцийн утгууд ба Якобийн матрицыг авах
+        dx = np.linalg.inv(J).dot(f) # Ньютон-Рафсоны давталт
         x = x - dx
         ers = dx/x
         ea = max(abs(ers))
-        if ea < es: break # check for convergence
+        if ea < es: break # нийлэлтийг шалгах
     if i == maxit:
         return 'iteration limit reached'
     else:
-        return x,f,ea,i+1 # here if solution successful
+        return x,f,ea,i+1 # шийд амжилттай олдвол энд хүрнэ
 ```
 
 Шугаман бус тэгшитгэлийн системд Ньютон-Рафсоны аргыг хэрэгжүүлэх Python функц.

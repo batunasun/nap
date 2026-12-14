@@ -546,14 +546,14 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.fft import fft
 
-# compute the time series
+# хугацааны цувааг тооцоолох
 n = 8 ; dt = 0.02 ; fs = 1/dt ; T = 0.16
 tspan = np.arange(0,n)/fs
 y = 5 + np.cos(2*np.pi*12.5*tspan) + np.sin(2*np.pi*18.75*tspan)
 
-# create a frame for 2 subplots
-# and plot the time samples
-# as the first subplot
+# 2 дэд график бүхий зураг үүсгэж,
+# хугацааны түүврийг эхний
+# дэд график болгон зурах
 fig=plt.figure()
 ax1 = fig.add_subplot(211)
 fig.subplots_adjust(hspace=0.5)
@@ -567,7 +567,7 @@ ax1.set_xlabel('a) f(t) vs. time (s)')
 `fft` функцээр DFT-г тооцоолж, үр дүнг харуулж болно.
 
 ```python
-# compute and print the DFT
+# DFT-г тооцоолж хэвлэх
 np.set_printoptions(precision=3,suppress=True)
 Y = fft(y)/n
 print(Y)
@@ -595,8 +595,8 @@ print(Y)
 Matplotlib модулийн `stem` графикийн хэлбэрээр DFT утгуудын хэмжээг давтамжийн эсрэг байгуулсан график нэмье:
 
 ```python
-# plot the magnitude of the DFT
-# as the second subplot
+# DFT-ийн хэмжээг хоёр дахь
+# дэд график болгон зурах
 Ymag = abs(Y[1:])
 freq = np.arange(1,n)/T
 ax2 = fig.add_subplot(212)
@@ -635,13 +635,13 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.fft import fft
 
-# compute the DFT
+# DFT-г тооцоолох
 n = 8 ; dt = 0.02 ; fs = 1/dt ; T = 0.16
 tspan = np.arange(0,n)/fs
 y = 5 + np.cos(2*np.pi*12.5*tspan) + np.sin(2*np.pi*18.75*tspan)
 Y = fft(y)/n
 freq = np.arange(1,n)/T
-# compute and plot the power spectrum
+# чадлын спектрийг тооцоолж зурах
 nyquist = fs/2
 n2 = int(n/2)
 fP = freq[0:n2]
@@ -698,7 +698,7 @@ pylab.ylabel('Sunspot Number')
 
 from scipy.fft import fft
 Y = fft(y)
-fs = 1  # 1/yr
+fs = 1  # 1/жил
 n = len(yr)
 f = np.arange(1,n)*fs/n
 n2 = int(n/2)

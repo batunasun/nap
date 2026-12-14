@@ -200,16 +200,16 @@ $$
 ```python
 def romberg(func,a,b,es=1.e-8,maxit=30):
     """
-    Romberg integration quadrature
-    input:
-        func = name of function to be integrated
-        a, b = integration limits
-        es = desired relative error (default = 1.e-8)
-        maxit = iteration limit (default = 30)
-    output:
-        q = integral estimate
-        ea = approximate relative error achieved
-        iter = iterations taken
+    Ромбергийн интегралчлалын квадратур
+    оролт:
+        func = интегралчлах функцийн нэр
+        a, b = интегралчлалын хязгаарууд
+        es = хүссэн харьцангуй алдаа (анхдагч = 1.e-8)
+        maxit = давталтын хязгаар (анхдагч = 30)
+    гаралт:
+        q = интегралын үнэлгээ
+        ea = хүрсэн ойролцоо харьцангуй алдаа
+        iter = хийсэн давталтын тоо
     """
     n = 1
     I = np.zeros((2*maxit,maxit+1))
@@ -576,7 +576,7 @@ $$ {#eq-20-30}
 ```python
 def quadadapt(func,a,b,tol=1.e-8):
     """
-    Evaluates the definite integral of f(x) from a to b
+    f(x)-ийн a-аас b хүртэлх тодорхой интегралыг тооцоолно
     """
     c = (a+b)/2
     fa = func(a) ; fb = func(b) ; fc = func(c)
