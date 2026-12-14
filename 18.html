@@ -576,6 +576,38 @@ window.Quarto = {
 </li>
       </ul>
   </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Хавсралтууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Matplotlib</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-B.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Куб сплайн гөлгөршүүлэлт</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-D.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Номд үзүүлсэн Python функц ба скриптүүд</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -1941,7 +1973,7 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <p>Англи эхэд <span class="math inline">\(p_i = 2(h_{i-1} - h_i)\)</span>, <span class="math inline">\(b_i\)</span>-ийн томьёонд <span class="math inline">\((c_{i+1} - 2c_i)\)</span> гэж бичсэн; мөн эхийн код <span class="math inline">\(\mathbf{R}\)</span> матрицын индекс, <span class="math inline">\(b_i\)</span>, <span class="math inline">\(c\)</span>-ийн массивын хувьд алдаатай. <a href="#eq-18-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>18.24</span></a> -тэй нийцүүлэн <span class="math inline">\(p_i = 2(h_{i-1} + h_i)\)</span>, <span class="math inline">\((c_{i+1} + 2c_i)\)</span> болгож, кодыг зассан.</p>
 </div>
 </div>
-<p>Бид функцийг химийн концентрацийн шуугиантай хэмжилтийн олонлогоор турших болно. Эдгээрийг эх номын Хавсралт B-д жагсаасан бөгөөд Python скриптэд оруулахаар <code>ConcentrationData.txt</code> текст файлд бэлтгэсэн.</p>
+<p>Бид функцийг химийн концентрацийн шуугиантай хэмжилтийн олонлогоор турших болно. Эдгээрийг <a href="Appendix-B.html" class="quarto-xref"><span>Хавсралт B</span></a> -д жагсаасан бөгөөд Python скриптэд оруулахаар <code>ConcentrationData.txt</code> текст файлд бэлтгэсэн.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a>conc <span class="op">=</span> np.loadtxt(fname<span class="op">=</span><span class="st">'ConcentrationData.txt'</span>)</span>
 <span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(conc)</span>
 <span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>samp <span class="op">=</span> np.zeros((n))</span>
