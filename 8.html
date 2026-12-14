@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; Шугаман алгебрын тэгшитгэл ба матрицууд – Хэрэглээний Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./9.html" rel="next">
+<link href="./7.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./8.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Хэрэглээний Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Тоймлолтын ба таслалтын алдаанууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#танд-нэгэн-бодлого-тулгарлаа" id="toc-танд-нэгэн-бодлого-тулгарлаа" class="nav-link active" data-scroll-target="#танд-нэгэн-бодлого-тулгарлаа">Танд нэгэн бодлого тулгарлаа</a></li>
+  <li><a href="#sec-8-1" id="toc-sec-8-1" class="nav-link" data-scroll-target="#sec-8-1"><span class="header-section-number">8.1</span> Матрицын алгебрын тойм</a>
+  <ul class="collapse">
+  <li><a href="#sec-8-1-1" id="toc-sec-8-1-1" class="nav-link" data-scroll-target="#sec-8-1-1"><span class="header-section-number">8.1.1</span> Матрицын тэмдэглэгээ</a></li>
+  <li><a href="#sec-8-1-2" id="toc-sec-8-1-2" class="nav-link" data-scroll-target="#sec-8-1-2"><span class="header-section-number">8.1.2</span> Матрицын үйлдлийн дүрмүүд</a></li>
+  <li><a href="#sec-8-1-3" id="toc-sec-8-1-3" class="nav-link" data-scroll-target="#sec-8-1-3"><span class="header-section-number">8.1.3</span> Шугаман алгебрын тэгшитгэлийг матрицын хэлбэрээр илэрхийлэх</a></li>
+  </ul></li>
+  <li><a href="#sec-8-2" id="toc-sec-8-2" class="nav-link" data-scroll-target="#sec-8-2"><span class="header-section-number">8.2</span> Python ашиглан шугаман алгебрын тэгшитгэл бодох нь</a></li>
+  <li><a href="#sec-8-3" id="toc-sec-8-3" class="nav-link" data-scroll-target="#sec-8-3"><span class="header-section-number">8.3</span> Тохиолдлын судалгаа: Хэлхээний гүйдэл ба хүчдэл</a>
+  <ul class="collapse">
+  <li><a href="#ерөнхий-мэдээлэл" id="toc-ерөнхий-мэдээлэл" class="nav-link" data-scroll-target="#ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</a></li>
+  <li><a href="#бодолт" id="toc-бодолт" class="nav-link" data-scroll-target="#бодолт">Бодолт</a></li>
+  </ul></li>
+  <li><a href="#sec-8-problems" id="toc-sec-8-problems" class="nav-link" data-scroll-target="#sec-8-problems"><span class="header-section-number">8.4</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-8" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Бүлгийн зорилго
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэхүү бүлгийн үндсэн зорилго нь шугаман алгебрын тэгшитгэлүүд болон тэдгээрийн матриц, матрицын алгебртай холбогдох хамаарлыг танилцуулахад оршино. Тодруулбал, дараах сэдэв, зорилгуудыг хамарна:</p>
+<ul>
+<li>Матрицын тэмдэглэгээг ойлгох.</li>
+<li>Нэгж (identity), диагональ (diagonal), тэгш хэмт (symmetric), гурвалжин (triangular) болон гурван диагональ (tridiagonal) зэрэг матрицын төрлүүдийг таньж ялгах чадвартай болох.</li>
+<li>Матрицын үржвэрийг хэрхэн гүйцэтгэхийг мэдэх болон хэзээ үржих боломжтойг үнэлж чаддаг болох.</li>
+<li>Шугаман алгебрын тэгшитгэлийн системийг матрицын хэлбэрээр хэрхэн илэрхийлэхийг мэдэх.</li>
+<li>Python дээр урвуу матриц болон NumPy модулийн <code>linalg.solve</code> функцийг ашиглан шугаман алгебрын тэгшитгэлүүдийг хэрхэн бодохыг мэдэх.</li>
+</ul>
+</div>
+</div>
+<section id="танд-нэгэн-бодлого-тулгарлаа" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="танд-нэгэн-бодлого-тулгарлаа">Танд нэгэн бодлого тулгарлаа</h2>
+<p>Гурван үсрэгч банжи олсоор холбогдсон гэж үзье. <a href="#fig-8-1" class="quarto-xref">Зураг&nbsp;<span>8.1</span></a> (а)-д олс бүр бүрэн тэнийсэн боловч сунаагүй байхаар тэднийг босоо байрлалд барьж байгааг харуулсан байна. Бид сунаагүй анхны байрлал бүрээс нь доош хэмжсэн <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> болон <span class="math inline">\(x_3\)</span> гэсэн гурван зайг тодорхойлж болно. Тэднийг сул тавьсны дараа хүндийн хүч үйлчилж, үсрэгчид эцэстээ <a href="#fig-8-1" class="quarto-xref">Зураг&nbsp;<span>8.1</span></a> (б)-д харуулсан тэнцвэрийн байрлалд хүрнэ.</p>
+<div id="fig-8-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.1: Банжи олсоор холбогдсон гурван хүн: (а) Сунаагүй байдал, (б) Сунасан байдал.
+</figcaption>
+</figure>
+</div>
+<p>Танаас үсрэгч бүрийн шилжилтийг тооцоолохыг хүссэн гэж үзье. Хэрэв олс бүр шугаман пүрш шиг ажиллаж, Гукийн хуульд захирагддаг гэж үзвэл <a href="#fig-8-2" class="quarto-xref">Зураг&nbsp;<span>8.2</span></a> -т дүрсэлсэнчлэн үсрэгч бүрийн хувьд чөлөөт биеийн диаграммыг байгуулж болно.</p>
+<div id="fig-8-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.2: Чөлөөт биеийн диаграммууд.
+</figcaption>
+</figure>
+</div>
+<p>Ньютоны хоёрдугаар хуулийг ашиглан үсрэгч бүрийн хувьд хүчний балансыг бичиж болно:</p>
+<p><span id="eq-8-1"><span class="math display">\[
+\begin{aligned}
+m_1 \frac{d^2 x_1}{dt^2} &amp;= m_1 g + k_2(x_2 - x_1) - k_1 x_1 \\
+m_2 \frac{d^2 x_2}{dt^2} &amp;= m_2 g + k_3(x_3 - x_2) + k_2(x_1 - x_2) \\
+m_3 \frac{d^2 x_3}{dt^2} &amp;= m_3 g + k_3(x_2 - x_3)
+\end{aligned}
+\tag{8.1}\]</span></span></p>
+<p>энд <span class="math inline">\(m_i = i\)</span>-р үсрэгчийн масс (<span class="math inline">\(\text{кг}\)</span>), <span class="math inline">\(t =\)</span> хугацаа (<span class="math inline">\(\text{с}\)</span>), <span class="math inline">\(k_j = j\)</span>-р олсны харимхайн коэффициент (<span class="math inline">\(\text{Н/м}\)</span>), <span class="math inline">\(x_i = i\)</span>-р үсрэгчийн тэнцвэрийн байрлалаас доош хэмжсэн шилжилт (<span class="math inline">\(\text{м}\)</span>) болон <span class="math inline">\(g =\)</span> хүндийн хүчний хурдатгал (<span class="math inline">\(9.81\text{ м/с}^2\)</span>). Бид тогтворжсон төлөвийн (steady-state) шийдийг сонирхож байгаа тул хоёрдугаар эрэмбийн уламжлалуудыг тэгтэй тэнцүү гэж авч болно. Гишүүдийг эмхэтгэвэл:</p>
+<p><span id="eq-8-2"><span class="math display">\[
+\begin{aligned}
+(k_1 + k_2)x_1 - k_2 x_2 &amp;= m_1 g \\
+-k_2 x_1 + (k_2 + k_3)x_2 - k_3 x_3 &amp;= m_2 g \\
+-k_3 x_2 + k_3 x_3 &amp;= m_3 g
+\end{aligned}
+\tag{8.2}\]</span></span></p>
+<p>Ийнхүү бодлого нь гурван үл мэдэгдэх шилжилтийг олох гурван зэрэгцээ тэгшитгэлийн системийг бодоход шилжинэ. Бид олсны хувьд шугаман хууль ашигласан учраас эдгээр тэгшитгэл нь шугаман алгебрын тэгшитгэлүүд юм. 8-аас 12-р бүлэг хүртэл ийм тэгшитгэлийн системүүдийг бодоход Python-ийг хэрхэн ашиглахыг танилцуулна.</p>
+</section>
+<section id="sec-8-1" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-8-1"><span class="header-section-number">8.1</span> Матрицын алгебрын тойм</h2>
+<p>Шугаман алгебрын тэгшитгэлүүдийн шийдийг ойлгоход матрицын мэдлэг зайлшгүй шаардлагатай. Дараагийн дэд хэсгүүдэд матрицууд шугаман алгебрын тэгшитгэлүүдийг хэрхэн товч илэрхийлж, хувиргах боломж олгодог талаар тоймлон үзүүлнэ.</p>
+<section id="sec-8-1-1" class="level3" data-number="8.1.1">
+<h3 data-number="8.1.1" class="anchored" data-anchor-id="sec-8-1-1"><span class="header-section-number">8.1.1</span> Матрицын тэмдэглэгээ</h3>
+<p><em>Матриц (matrix)</em> нь ганц тэмдэгтээр илэрхийлэгддэг элементүүдийн тэгш өнцөгт хүснэгтээс бүрдэнэ. <a href="#fig-8-3" class="quarto-xref">Зураг&nbsp;<span>8.3</span></a> -т дүрсэлсэнчлэн <span class="math inline">\([A]\)</span> нь матрицын товч тэмдэглэгээ бөгөөд <span class="math inline">\(a_{ij}\)</span> нь матрицын тусдаа нэг <em>элементийг (element)</em> заана.</p>
+<div id="fig-8-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.3: Матриц.
+</figcaption>
+</figure>
+</div>
+<p>Элементүүдийн хэвтээ олонлогийг <em>мөр (row)</em>, босоо олонлогийг <em>багана (column)</em> гэж нэрлэдэг. Эхний индекс <span class="math inline">\(i\)</span> нь тухайн элемент оршиж буй мөрийн дугаарыг үргэлж заана. Хоёр дахь индекс <span class="math inline">\(j\)</span> нь баганыг заана. Жишээлбэл, <span class="math inline">\(a_{23}\)</span> элемент нь 2-р мөр, 3-р баганад оршино.</p>
+<p><a href="#fig-8-3" class="quarto-xref">Зураг&nbsp;<span>8.3</span></a> дахь матриц нь <span class="math inline">\(m\)</span> мөр, <span class="math inline">\(n\)</span> баганатай бөгөөд <span class="math inline">\(m\)</span>-ийг харьцах <span class="math inline">\(n\)</span> (буюу <span class="math inline">\(m \times n\)</span>) хэмжээстэй гэж хэлнэ. Үүнийг <span class="math inline">\(m \times n\)</span> матриц гэж нэрлэдэг.</p>
+<p>Мөрийн хэмжээс нь <span class="math inline">\(m = 1\)</span> байх матрицуудыг, жишээлбэл:</p>
+<p><span class="math display">\[
+[b] = \begin{bmatrix} b_1 &amp; b_2 &amp; \cdots &amp; b_n \end{bmatrix}
+\]</span></p>
+<p><em>мөр вектор (row vector)</em> гэж нэрлэдэг. Хялбар болгох үүднээс элемент бүрийн эхний индексийг орхидог болохыг анхаарна уу. Мөн мөр матрицыг бусад төрлийн матрицаас ялгахын тулд тусгай товч тэмдэглэгээ ашиглах нь тохиромжтой байдаг үе бий гэдгийг дурдах хэрэгтэй. Үүнийг хийх нэг арга бол <span class="math inline">\(\lfloor b \rfloor\)</span> гэх мэт дээд тал нь нээлттэй тусгай хаалт ашиглах явдал юм.</p>
+<p>Баганын хэмжээс нь <span class="math inline">\(n = 1\)</span> байх матрицуудыг, жишээлбэл:</p>
+<p><span id="eq-8-3"><span class="math display">\[
+[c] = \begin{bmatrix} c_1 \\ c_2 \\ \vdots \\ c_m \end{bmatrix}
+\tag{8.3}\]</span></span></p>
+<p><em>багана вектор (column vector)</em> гэж нэрлэдэг. Хялбар болгох үүднээс хоёр дахь индексийг орхидог. Мөр векторын нэгэн адил багана матрицыг бусад төрлийн матрицаас ялгахын тулд тусгай товч тэмдэглэгээ ашиглах тохиолдол бий. Үүнийг хийх нэг арга бол <span class="math inline">\(\{c\}\)</span> гэх мэт тусгай (уран) хаалт ашиглах явдал юм.</p>
+<p><span class="math inline">\(m = n\)</span> байх матрицуудыг <em>квадрат матриц (square matrix)</em> гэж нэрлэдэг. Жишээлбэл, <span class="math inline">\(3 \times 3\)</span> матриц нь:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(a_{11}\)</span>, <span class="math inline">\(a_{22}\)</span> болон <span class="math inline">\(a_{33}\)</span> элементүүдээс бүрдсэн диагоналийг матрицын <em>гол диагональ (principal or main diagonal)</em> гэж нэрлэдэг.</p>
+<p>Квадрат матрицууд нь шугаман тэгшитгэлийн системийг бодоход онцгой ач холбогдолтой. Ийм системүүдийн хувьд цорын ганц шийд оршин байх боломжтой байхын тулд тэгшитгэлийн тоо (мөрт харгалзах) болон үл мэдэгдэгчийн тоо (баганад харгалзах) тэнцүү байх ёстой. Тиймээс ийм системүүдтэй ажиллахад коэффициентүүдийн квадрат матрицууд тохиолддог.</p>
+<p>Анхаарах шаардлагатай квадрат матрицын хэд хэдэн чухал тусгай хэлбэрүүд байдаг:</p>
+<p><em>Тэгш хэмт матриц (symmetric matrix)</em> гэдэг нь мөрүүд нь багануудтайгаа тэнцүү байх, өөрөөр хэлбэл бүх <span class="math inline">\(i\)</span> ба <span class="math inline">\(j\)</span>-ийн хувьд <span class="math inline">\(a_{ij} = a_{ji}\)</span> байх матриц юм. Жишээлбэл:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} 5 &amp; 1 &amp; 2 \\ 1 &amp; 3 &amp; 7 \\ 2 &amp; 7 &amp; 8 \end{bmatrix}
+\]</span></p>
+<p>нь <span class="math inline">\(3 \times 3\)</span> тэгш хэмт матриц юм.</p>
+<p><em>Диагональ матриц (diagonal matrix)</em> гэдэг нь гол диагоналиас гадуурх бүх элемент нь тэгтэй тэнцүү квадрат матриц юм:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; &amp; \\ &amp; a_{22} &amp; \\ &amp; &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p>Элементүүдийн томоохон хэсгүүд тэг байгаа үед тэдгээрийг хоосон орхидог болохыг анхаарна уу.</p>
+<p><em>Нэгж матриц (identity matrix)</em> гэдэг нь гол диагональ дээрх бүх элемент нь 1-тэй тэнцүү диагональ матриц юм:</p>
+<p><span class="math display">\[
+[I] = \begin{bmatrix} 1 &amp; &amp; \\ &amp; 1 &amp; \\ &amp; &amp; 1 \end{bmatrix}
+\]</span></p>
+<p>Нэгж матриц нь нэг (1) тоотой төстэй шинж чанартай. Өөрөөр хэлбэл:</p>
+<p><span class="math display">\[
+[A][I] = [I][A] = [A]
+\]</span></p>
+<p><em>Дээд гурвалжин матриц (upper triangular matrix)</em> гэдэг нь гол диагоналиас дооших бүх элемент нь тэг байх матриц юм:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ &amp; a_{22} &amp; a_{23} \\ &amp; &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p><em>Доод гурвалжин матриц (lower triangular matrix)</em> гэдэг нь гол диагоналиас дээших бүх элемент нь тэг байх матриц юм:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; &amp; \\ a_{21} &amp; a_{22} &amp; \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p><em>Туузан матриц (banded matrix)</em> нь гол диагональ дээр төвлөрсөн туузаас бусад бүх элемент нь тэгтэй тэнцүү матриц юм:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; a_{12} &amp; &amp; \\ a_{21} &amp; a_{22} &amp; a_{23} &amp; \\ &amp; a_{32} &amp; a_{33} &amp; a_{34} \\ &amp; &amp; a_{43} &amp; a_{44} \end{bmatrix}
+\]</span></p>
+<p>Дээрх матриц нь 3 өргөнтэй туузтай (bandwidth of 3) бөгөөд <em>гурван диагональ матриц (tridiagonal matrix)</em> гэсэн тусгай нэртэй.</p>
+</section>
+<section id="sec-8-1-2" class="level3" data-number="8.1.2">
+<h3 data-number="8.1.2" class="anchored" data-anchor-id="sec-8-1-2"><span class="header-section-number">8.1.2</span> Матрицын үйлдлийн дүрмүүд</h3>
+<p>Бид матриц гэж юу болохыг тодорхойлсон тул одоо түүний хэрэглээг зохицуулах зарим үйлдлийн дүрмийг тодорхойлж болно. Хоёр <span class="math inline">\(m \times n\)</span> матриц нь эхний матрицын элемент бүр хоёр дахь матрицын харгалзах элементтэй тэнцүү байх үед л тэнцүү байна — өөрөөр хэлбэл, бүх <span class="math inline">\(i\)</span> ба <span class="math inline">\(j\)</span>-ийн хувьд <span class="math inline">\(a_{ij} = b_{ij}\)</span> байвал <span class="math inline">\([A] = [B]\)</span> болно.</p>
+<p>Жишээ нь <span class="math inline">\([A]\)</span> ба <span class="math inline">\([B]\)</span> хоёр матрицыг нэмэхдээ матриц бүрийн харгалзах гишүүдийг нэмж гүйцэтгэнэ. Үр дүнд нь гарах <span class="math inline">\([C]\)</span> матрицын элементүүдийг дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+c_{ij} = a_{ij} + b_{ij}
+\]</span></p>
+<p>энд <span class="math inline">\(i = 1, 2, \dots, m\)</span> болон <span class="math inline">\(j = 1, 2, \dots, n\)</span>. Үүнтэй адилаар хоёр матрицыг хасах, жишээ нь <span class="math inline">\([E]\)</span>-ээс <span class="math inline">\([F]\)</span>-ийг хасахдаа харгалзах гишүүдийг хасаж гарган авна:</p>
+<p><span class="math display">\[
+d_{ij} = e_{ij} - f_{ij}
+\]</span></p>
+<p>энд <span class="math inline">\(i = 1, 2, \dots, m\)</span> болон <span class="math inline">\(j = 1, 2, \dots, n\)</span>. Дээрх тодорхойлолтуудаас нэмэх болон хасах үйлдлийг зөвхөн ижил хэмжээстэй матрицуудын хооронд л гүйцэтгэж болох нь шууд харагдаж байна.</p>
+<p>Нэмэх болон хасах үйлдэл нь байр сэлгэх (commutative) шинж чанартай:</p>
+<p><span class="math display">\[
+[A] + [B] = [B] + [A]
+\]</span></p>
+<p>мөн бүлэглэх (associative) шинж чанартай:</p>
+<p><span class="math display">\[
+([A] + [B]) + [C] = [A] + ([B] + [C])
+\]</span></p>
+<p><span class="math inline">\([A]\)</span> матрицыг <span class="math inline">\(g\)</span> скаляраар үржүүлэхдээ <span class="math inline">\([A]\)</span>-ийн элемент бүрийг <span class="math inline">\(g\)</span>-ээр үржүүлж гарган авна. Жишээлбэл, <span class="math inline">\(3 \times 3\)</span> матрицын хувьд:</p>
+<p><span class="math display">\[
+[D] = g[A] = \begin{bmatrix} g a_{11} &amp; g a_{12} &amp; g a_{13} \\ g a_{21} &amp; g a_{22} &amp; g a_{23} \\ g a_{31} &amp; g a_{32} &amp; g a_{33} \end{bmatrix}
+\]</span></p>
+<p>Хоёр матрицын үржвэрийг <span class="math inline">\([C] = [A][B]\)</span> гэж илэрхийлэх бөгөөд <span class="math inline">\([C]\)</span>-ийн элементүүдийг дараах байдлаар тодорхойлно:</p>
+<p><span id="eq-8-4"><span class="math display">\[
+c_{ij} = \sum_{k=1}^{n} a_{ik} b_{kj}
+\tag{8.4}\]</span></span></p>
+<p>энд <span class="math inline">\(n = [A]\)</span> матрицын баганын тоо болон <span class="math inline">\([B]\)</span> матрицын мөрийн тоо. Өөрөөр хэлбэл, <span class="math inline">\(c_{ij}\)</span> элементийг эхний матриц болох <span class="math inline">\([A]\)</span>-ийн <span class="math inline">\(i\)</span>-р мөрийн элементүүдийг хоёр дахь матриц болох <span class="math inline">\([B]\)</span>-ийн <span class="math inline">\(j\)</span>-р баганын харгалзах элементүүдээр үржүүлж нэмэн гарган авна. <a href="#fig-8-4" class="quarto-xref">Зураг&nbsp;<span>8.4</span></a> -т матрицын үржвэр хийхэд мөр болон баганууд хэрхэн таарч байгааг харааны хэлбэрээр дүрсэлсэн байна.</p>
+<div id="fig-8-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-4.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.4: Матрицын үржвэр хийхэд мөр болон баганууд хэрхэн харгалзахыг харуулсан дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p>Энэ тодорхойлолтын дагуу матрицын үржвэрийг зөвхөн эхний матрицын баганын тоо хоёр дахь матрицын мөрийн тоотой тэнцүү үед л гүйцэтгэж болно. Иймд хэрэв <span class="math inline">\([A]\)</span> нь <span class="math inline">\(m \times n\)</span> матриц бол <span class="math inline">\([B]\)</span> нь <span class="math inline">\(n \times l\)</span> матриц байж болно. Энэ тохиолдолд үр дүнд гарах <span class="math inline">\([C]\)</span> матриц нь <span class="math inline">\(m \times l\)</span> хэмжээстэй байна. Гэвч хэрэв <span class="math inline">\([B]\)</span> нь <span class="math inline">\(m \times l\)</span> матриц байсан бол үржвэрийг гүйцэтгэх боломжгүй байх байв. <a href="#fig-8-5" class="quarto-xref">Зураг&nbsp;<span>8.5</span></a> -д хоёр матрицыг үржүүлж болох эсэхийг шалгах хялбар аргыг үзүүлэв.</p>
+<div id="fig-8-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-5.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.5: Матрицын үржвэрийг зөвхөн дотоод хэмжээсүүд нь тэнцүү үед л гүйцэтгэж болно.
+</figcaption>
+</figure>
+</div>
+<p>Хэрэв матрицуудын хэмжээс тохирч байвал матрицын үржвэр нь <em>бүлэглэх (associative)</em> шинж чанартай:</p>
+<p><span class="math display">\[
+([A][B])[C] = [A]([B][C])
+\]</span></p>
+<p>болон <em>гишүүнчлэн үржүүлэх (distributive)</em> шинж чанартай:</p>
+<p><span class="math display">\[
+[A]([B] + [C]) = [A][B] + [A][C]
+\]</span></p>
+<p>эсвэл:</p>
+<p><span class="math display">\[
+([A] + [B])[C] = [A][C] + [B][C]
+\]</span></p>
+<p>Гэвч үржвэр нь ерөнхийдөө <em>байр сэлгэх (commutative)</em> шинж чанаргүй:</p>
+<p><span class="math display">\[
+[A][B] \neq [B][A]
+\]</span></p>
+<p>Өөрөөр хэлбэл, матрицуудыг үржүүлэх дараалал маш чухал юм.</p>
+<p>Үржүүлэх үйлдэл боломжтой хэдий ч матрицыг хуваах үйлдэл тодорхойлогдоогүй байдаг. Гэвч хэрэв <span class="math inline">\([A]\)</span> матриц нь квадрат бөгөөд бөхөөгүй (nonsingular) бол <span class="math inline">\([A]\)</span>-ийн <em>урвуу матриц (inverse)</em> гэж нэрлэгдэх <span class="math inline">\([A]^{-1}\)</span> матриц оршин байх ба дараах нөхцөлийг хангана:</p>
+<p><span class="math display">\[
+[A][A]^{-1} = [A]^{-1}[A] = [I]
+\]</span></p>
+<p>Тиймээс матрицыг урвуу матрицаар нь үржүүлэх нь тоог өөрт нь хуваахад 1 гардгийн адил хуваах үйлдэлтэй төстэй юм. Өөрөөр хэлбэл, матрицыг урвуугаар нь үржүүлэхэд нэгж матриц гарна.</p>
+<p><span class="math inline">\(2 \times 2\)</span> матрицын урвууг энгийнээр дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+[A]^{-1} = \frac{1}{a_{11}a_{22} - a_{12}a_{21}} \begin{bmatrix} a_{22} &amp; -a_{12} \\ -a_{21} &amp; a_{11} \end{bmatrix}
+\]</span></p>
+<p>Илүү өндөр хэмжээст матрицуудын хувьд үүнтэй төстэй томьёонууд хамаагүй илүү нарийн төвөгтэй байдаг. 11-р бүлэгт ийм системүүдийн урвуу матрицыг тоон аргууд болон компьютер ашиглан тооцоолох аргачлалуудыг авч үзнэ.</p>
+<p>Матрицын <em>хөрвүүлэлт (transpose)</em> гэдэг нь түүний мөрүүдийг багана болгон, багануудыг мөр болгон хувиргах үйлдэл юм. Жишээлбэл, <span class="math inline">\(3 \times 3\)</span> матрицын хувьд:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\([A]^T\)</span> гэж тэмдэглэгдэх хөрвүүлсэн матриц нь дараах байдлаар тодорхойлогдоно:</p>
+<p><span class="math display">\[
+[A]^T = \begin{bmatrix} a_{11} &amp; a_{21} &amp; a_{31} \\ a_{12} &amp; a_{22} &amp; a_{32} \\ a_{13} &amp; a_{23} &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p>Өөрөөр хэлбэл, хөрвүүлсэн матрицын <span class="math inline">\(a_{ij}\)</span> элемент нь анхны матрицын <span class="math inline">\(a_{ji}\)</span> элементтэй тэнцүү байна.</p>
+<p>Хөрвүүлэлт нь матрицын алгебрт олон үүрэг гүйцэтгэдэг. Нэг энгийн давуу тал нь багана векторыг мөр болгон, эсрэгээр нь бичих боломжийг олгодог явдал юм. Жишээлбэл, хэрэв:</p>
+<p><span class="math display">\[
+\{c\} = \begin{Bmatrix} c_1 \\ c_2 \\ c_3 \end{Bmatrix}
+\]</span></p>
+<p>бол:</p>
+<p><span class="math display">\[
+\{c\}^T = \lfloor c_1 \quad c_2 \quad c_3 \rfloor
+\]</span></p>
+<p>Нэмж дурдахад, хөрвүүлэлт нь олон математик хэрэглээтэй.</p>
+<p><em>Сэлгэмлийн матриц (permutation matrix)</em> (мөн <em>transposition matrix</em> гэж нэрлэдэг) нь мөр болон багануудынх нь байрыг сольсон нэгж матриц юм. Жишээлбэл, <span class="math inline">\(3 \times 3\)</span> нэгж матрицын нэг ба гуравдугаар мөр, багануудын байрыг сольж байгуулсан сэлгэмлийн матриц нь:</p>
+<p><span class="math display">\[
+[P] = \begin{bmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\([A]\)</span> матрицыг энэ матрицаар зүүн гар талаас нь үржүүлэх буюу <span class="math inline">\([P][A]\)</span> үйлдэл хийхэд <span class="math inline">\([A]\)</span>-ийн харгалзах мөрүүдийн байр солигдоно. Баруун гар талаас нь үржүүлэх буюу <span class="math inline">\([A][P]\)</span> үйлдэл хийхэд харгалзах багануудын байр солигдоно. Зүүн гар талаас үржүүлэх жишээг энд харуулав:</p>
+<p><span class="math display">\[
+[P][A] = \begin{bmatrix} 0 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \end{bmatrix} \begin{bmatrix} 2 &amp; -7 &amp; 4 \\ 8 &amp; 3 &amp; -6 \\ 5 &amp; 1 &amp; 9 \end{bmatrix} = \begin{bmatrix} 5 &amp; 1 &amp; 9 \\ 8 &amp; 3 &amp; -6 \\ 2 &amp; -7 &amp; 4 \end{bmatrix}
+\]</span></p>
+<p>Бидний хэлэлцүүлэгт хэрэг болох матрицын сүүлийн хувиргалт бол <em>өргөтгөх (augmentation)</em> юм. Анхны матриц дээр нэг (эсвэл хэд хэдэн) багана нэмснээр матрицыг өргөтгөнө. Жишээлбэл, бидэнд <span class="math inline">\(3 \times 3\)</span> хэмжээтэй коэффициентүүдийн матриц байна гэж үзье. Бид энэ <span class="math inline">\([A]\)</span> матрицыг <span class="math inline">\(3 \times 3\)</span> нэгж матрицаар өргөтгөж <span class="math inline">\(3 \times 6\)</span> хэмжээст матриц гарган авч болно:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|ccc}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; 1 &amp; 0 &amp; 0 \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; 0 &amp; 1 &amp; 0 \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; 0 &amp; 0 &amp; 1
+\end{array}\right]
+\]</span></p>
+<p>Хоёр матрицын мөрүүд дээр ижил багц үйлдлүүдийг гүйцэтгэх шаардлагатай үед ийм илэрхийлэл маш хэрэгтэй байдаг. Ингэснээр бид хоёр тусдаа матриц дээр биш, харин ганц өргөтгөсөн матриц дээр үйлдлүүдээ гүйцэтгэж чадна.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 8.1: Python дээрх массив болон матрицын хувиргалтууд
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Мэдээлэл агуулдаг Python-ийн янз бүрийн өгөгдлийн бүтцүүдийг тоймлон авч үзэж, матрицын хувиргалтуудыг хэрэгжүүлэхэд анхаарлаа хандуулна уу. Энэ жишээг компьютер дээрээ дагаж хийх дадлага ажил болгон судлах нь хамгийн тохиромжтой.</p>
+<p><strong>Бодолт</strong></p>
+<p>Элементүүдийн цуглуулга агуулдаг Python-ийн хамгийн энгийн өгөгдлийн бүтэц бол жагсаалт (<code>list</code>) юм. Энд сонирхож буй элементүүд нь тоонууд байна. Жишээлбэл:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> [ <span class="fl">4.3</span> , <span class="fl">6.5</span> , <span class="fl">1.9</span> , <span class="op">-</span><span class="fl">0.4</span> ]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Нэр (Name)</th>
+<th style="text-align: left;">Төрөл (Type)</th>
+<th style="text-align: left;">Хэмжээ (Size)</th>
+<th style="text-align: left;">Утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>a</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><code>[4.3, 6.5, 1.9, -0.4]</code></td>
+</tr>
+</tbody>
+</table>
+<p>Бид жагсаалтын тусдаа элементүүд эсвэл дэд олонлогуудад хялбархан хандаж чадна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>a[<span class="dv">2</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>1.9</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>a[<span class="dv">1</span>:<span class="dv">3</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>[6.5, 1.9]</code></pre>
+<p><em>Тэмдэглэл:</em> <code>[1:3]</code> нь зөвхөн 1 ба 2-р индексүүдийг багтаах бөгөөд 0 нь эхний индекс тул бид <code>a</code>-ийн 2 ба 3 дахь элементүүдийг гарган авч байна.</p>
+<p>Гэхдээ бид жагсаалттай «математик үйлдэл» хийж чадах уу?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="dv">3</span><span class="op">*</span>a</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>[4.3, 6.5, 1.9, -0.4, 4.3, 6.5, 1.9, -0.4, 4.3, 6.5, 1.9, -0.4]</code></pre>
+<p>Бидний бодсон шиг биш байна. Энд жагсаалт гурван удаа давтагдан хуулагдсан байна. Мөн:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> [ <span class="fl">12.5</span> , <span class="fl">33.6</span> , <span class="op">-</span><span class="fl">129.1</span> , <span class="op">-</span><span class="fl">11.4</span> ]</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>a<span class="op">*</span>b</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>can't multiply sequence by non-int of type 'list'</code></pre>
+<p>Кортеж (<code>tuple</code>) үүсгэх болон түүн дээр үйлдэл хийхэд мөн ижил үр дүн гарна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> ( <span class="fl">4.3</span>, <span class="fl">6.5</span>, <span class="fl">1.9</span>, <span class="op">-</span><span class="fl">0.4</span> )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Нэр (Name)</th>
+<th style="text-align: left;">Төрөл (Type)</th>
+<th style="text-align: left;">Хэмжээ (Size)</th>
+<th style="text-align: left;">Утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>a</code></td>
+<td style="text-align: left;"><code>tuple</code></td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><code>(4.3, 6.5, 1.9, -0.4)</code></td>
+</tr>
+</tbody>
+</table>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="dv">3</span><span class="op">*</span>a</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>(4.3, 6.5, 1.9, -0.4, 4.3, 6.5, 1.9, -0.4, 4.3, 6.5, 1.9, -0.4)</code></pre>
+<p>Иймд эдгээр өгөгдлийн бүтэц нь массив болон матрицын үйлдлүүдийг хэрэгжүүлэхэд хамгийн тохиромжтой биш юм. NumPy модулиар дамжуулан <code>ndarray</code> класс байдаг. Бид жагсаалт эсвэл кортежоос <em>массив (array)</em> үүсгэж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> np.array([ <span class="fl">12.5</span> , <span class="fl">33.6</span> , <span class="op">-</span><span class="fl">129.1</span> , <span class="op">-</span><span class="fl">11.4</span> ])</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([ 12.5,  33.6, -129.1, -11.4])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> np.array((<span class="fl">4.3</span>, <span class="fl">6.5</span>, <span class="fl">1.9</span>, <span class="op">-</span><span class="fl">0.4</span>))</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>a</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([ 4.3,  6.5,  1.9, -0.4])</code></pre>
+<p>Одоо бид массивуудтай «математик үйлдэл» хийж чадах уу?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="dv">3</span><span class="op">*</span>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([  37.5,  100.8, -387.3,  -34.2])</code></pre>
+<p>Тийм ээ! Мөн:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>a<span class="op">*</span>c</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([  53.75,  218.4 , -245.29,    4.56])</code></pre>
+<p>Энд <code>a</code> болон <code>c</code>-ийн харгалзах элементүүд үржигдсэн бөгөөд энэ нь <em>массивын үйлдэл (array operation)</em> юм.</p>
+<p>Эдгээр массивууд мөр байдлаар байрласан байна. Бид нэгийг нь багана болгон байрлуулж чадах уу?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.array([ [<span class="fl">12.5</span>] , [<span class="fl">33.6</span>] , [<span class="op">-</span><span class="fl">129.1</span>] , [<span class="op">-</span><span class="fl">11.4</span>] ])</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>b</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[  12.5],
+       [  33.6],
+       [-129.1],
+       [ -11.4]])</code></pre>
+<p>Бага зэрэг эвгүй санагдаж болох ч тийм ээ, болно. Одоо <code>a</code>-г <code>b</code>-ээр үржүүлбэл юу болох вэ?</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>a<span class="op">*</span>b</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[  53.75,   81.25,   23.75,   -5.  ],
+       [ 144.48,  218.4 ,   63.84,  -13.44],
+       [-555.13, -839.15, -245.29,   51.64],
+       [ -49.02,  -74.1 ,  -21.66,    4.56]])</code></pre>
+<p>Бид үүнийг хүлээгээгүй. Юу болсныг та ойлгож чадах уу? Бид мөр векторыг багана вектороор үржүүлэхэд скаляр үржвэр (inner буюу “dot” product) гарна гэж найдаж байсан байх. Массивууд дээрх шууд үйлдлүүдийг энэ шалтгаанаар «массивын үйлдлүүд» гэж нэрлэдэг. Гэвч хэрэв бид дараах байдлаар оролдвол:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>a.dot(b)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([31.42])</code></pre>
+<p>бид скаляр үржвэрийг гарган авах бөгөөд энэ нь массивын төрлийн бүтэц хэвээр байна. Мөн бид скаляр болон гадаад үржвэрийн хувьд дараах функцүүдийг ашиглаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>np.inner(c,a)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>31.420000000000044        # Үр дүн нь массив төрөл БИШ.</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>np.outer(c,a)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[  53.75,   81.25,   23.75,   -5.  ],
+       [ 144.48,  218.4 ,   63.84,  -13.44],
+       [-555.13, -839.15, -245.29,   51.64],
+       [ -49.02,  -74.1 ,  -21.66,    4.56]])</code></pre>
+<p>мөн хөрвүүлэлт болон матрицын үржвэрийг энд үзүүлсэнчлэн гүйцэтгэж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.array( [[ <span class="dv">3</span> , <span class="dv">2</span> ] , [ <span class="dv">6</span> , <span class="dv">8</span> ]] )</span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[3, 2],
+       [6, 8]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>A.transpose()             <span class="co"># мөр ба баганууд солигдоно</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[3, 6],
+       [2, 8]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.array( [ [ <span class="op">-</span><span class="dv">6</span> , <span class="dv">20</span> ] , [ <span class="dv">7</span> , <span class="op">-</span><span class="dv">11</span> ] ] )</span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>B</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[ -6,  20],
+       [  7, -11]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>A.dot(B)                  <span class="co"># матрицын үржвэрийг гүйцэтгэнэ</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[-4, 38],
+       [20, 32]])</code></pre>
+<p>NumPy-ийн <code>zeros</code>, <code>ones</code> болон <code>eye</code> функцүүдийг ашиглан гурван ашигтай матриц үүсгэж болно — <code>eye</code> функцийн хувьд <code>[ ]</code> хаалт шаардлагагүй болохыг анхаарна уу:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>np.zeros([<span class="dv">3</span>,<span class="dv">4</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[0., 0., 0., 0.],
+       [0., 0., 0., 0.],
+       [0., 0., 0., 0.]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>np.ones([<span class="dv">4</span>,<span class="dv">3</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[1., 1., 1.],
+       [1., 1., 1.],
+       [1., 1., 1.],
+       [1., 1., 1.]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>np.eye(<span class="dv">5</span>,<span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[1., 0., 0., 0., 0.],
+       [0., 1., 0., 0., 0.],
+       [0., 0., 1., 0., 0.],
+       [0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1.]])</code></pre>
+<p>Массив төрлийн аливаа математик үйлдэл элемент бүр дээр тус тусад нь хийгддэг:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>np.sqrt(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[1.73205081, 1.41421356],
+       [2.44948974, 2.82842712]])</code></pre>
+<p>Дээрх бүхнийг авч үзсэний дараа бид одоо матрицын математикт зориулсан өөр нэг өгөгдлийн бүтэц буюу массивын тусгай хувилбар болох <em>матрицын бүтцийг (<code>matrix</code> structure)</em> танилцуулъя:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix([[<span class="fl">3.6</span>,<span class="fl">1.2</span>,<span class="op">-</span><span class="fl">5.7</span>],[<span class="fl">12.9</span>,<span class="op">-</span><span class="fl">9.8</span>,<span class="fl">0.4</span>],[<span class="fl">10.6</span>,<span class="fl">2.9</span>,<span class="op">-</span><span class="fl">4.7</span>]])</span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 3.6,  1.2, -5.7],
+        [12.9, -9.8,  0.4],
+        [10.6,  2.9, -4.7]])</code></pre>
+<p>Матриц төрөл нь үргэлж хоёр хэмжээст байдаг. Мөр эсвэл багана матриц (эсвэл вектор) ч гэсэн харгалзан <code>[1,m]</code> эсвэл <code>[n,1]</code> хэмжээстэй байна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a>q</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[23, 10, -5]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>q[<span class="dv">0</span>,<span class="dv">1</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>10</code></pre>
+<p>Хэрэв та <code>q[1]</code> гэж оролдвол алдаа гарна.</p>
+<p>Стандарт математик операторуудыг (<code>+</code>, <code>-</code>, <code>*</code>) ашиглахад «матрицын» үйлдлүүд хийгдэнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb53"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>q<span class="op">*</span>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 158.8,  -84.9, -103.6]])</code></pre>
+<p><code>A</code> матрицыг өөрөөр нь үржүүлбэл:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb55"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>A<span class="op">*</span>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[-31.98, -23.97,   6.75],
+        [-75.74, 112.68, -79.33],
+        [ 25.75, -29.33, -37.17]])</code></pre>
+<p>Гэхдээ <code>/</code> операторын хувьд тийм биш:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb57"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span><span class="op">/</span>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 0.27777778,  0.83333333, -0.1754386 ],
+        [ 0.07751938, -0.10204082,  2.5       ],
+        [ 0.09433962,  0.34482759, -0.21276596]])</code></pre>
+<p>Энэ нь матрицын урвуу <em>биш</em>, харин <code>A</code> дахь элемент бүрийн урвуу утга юм.</p>
+<p>Мөн бид MATLAB програм хангамжид ашиглагддагтай төстэй илүү энгийн синтакс ашиглан матриц оноож болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb59"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">' 3.6 1.2 -5.7 ; 12.9 -9.8 0.4 ; 10.6 2.9 -4.7 '</span>)</span>
+<span id="cb59-2"><a href="#cb59-2" aria-hidden="true" tabindex="-1"></a>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 3.6,  1.2, -5.7],
+        [12.9, -9.8,  0.4],
+        [10.6,  2.9, -4.7]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb61"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>r <span class="op">=</span> np.matrix(<span class="st">' 2 4 6 '</span>)</span>
+<span id="cb61-2"><a href="#cb61-2" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> np.matrix(<span class="st">' 1 ; 3 ; 5 '</span>)</span>
+<span id="cb61-3"><a href="#cb61-3" aria-hidden="true" tabindex="-1"></a>r</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[2, 4, 6]])</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb63"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb63-1"><a href="#cb63-1" aria-hidden="true" tabindex="-1"></a>p</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[1],
+        [3],
+        [5]])</code></pre>
+<p>Матрицын урвууг <code>np.linalg.inv</code> функцээр тооцоолж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb65"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a>Ainv <span class="op">=</span> np.linalg.inv(A)</span>
+<span id="cb65-2"><a href="#cb65-2" aria-hidden="true" tabindex="-1"></a>Ainv</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[-0.07934699,  0.01924474,  0.09786717],
+        [-0.11463784, -0.07687292,  0.13248649],
+        [-0.24968676, -0.0040292 ,  0.08970274]])</code></pre>
+<p>Дараа нь бид урвуу матриц <code>Ainv</code>-ийг <code>A</code>-аар үржүүлж шалгаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb67"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a>Ainv <span class="op">=</span> np.linalg.inv(A)</span>
+<span id="cb67-2"><a href="#cb67-2" aria-hidden="true" tabindex="-1"></a>Ainv<span class="op">*</span>A</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 1.00000000e+00,  3.29410122e-17,  2.42486610e-17],
+        [-2.85766608e-16,  1.00000000e+00, -8.73721529e-17],
+        [-1.01257754e-16, -4.26616733e-17,  1.00000000e+00]])</code></pre>
+<p>Үржвэр нь үндсэндээ гол диагональ дээрээ нэгүүдтэй, бусад хэсэгтээ өчүүхэн бага тоонуудтай нэгж матриц байна.</p>
+<p><code>np.linalg</code>-ийн хэсэг болох бусад ашигтай функцүүд мөн байдаг:</p>
+<ul>
+<li><code>A</code>-ийн Фробениусын норм (Frobenius norm) — <code>A</code>-ийн бүх элементийн квадратуудын нийлбэрийн квадрат язгуур:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb69"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb69-1"><a href="#cb69-1" aria-hidden="true" tabindex="-1"></a>np.linalg.norm(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>21.26875642815066</code></pre>
+<ul>
+<li><code>A</code>-ийн тодорхойлогч (determinant):</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb71"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb71-1"><a href="#cb71-1" aria-hidden="true" tabindex="-1"></a>np.linalg.det(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>-565.8690000000003</code></pre>
+<ul>
+<li><code>A</code>-ийн матрицын ранг (энд бүрэн рангтай):</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb73"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb73-1"><a href="#cb73-1" aria-hidden="true" tabindex="-1"></a>np.linalg.matrix_rank(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>3</code></pre>
+<ul>
+<li><code>A</code>-ийн диагональ элементүүдийн нийлбэр (мөр/trace):</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb75"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb75-1"><a href="#cb75-1" aria-hidden="true" tabindex="-1"></a>np.trace(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>-10.900000000000002</code></pre>
+<ul>
+<li>Хөрвүүлэлт — мөр ба баганууд солигдоно:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb77"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a>np.transpose(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 3.6, 12.9, 10.6],
+        [ 1.2, -9.8,  2.9],
+        [-5.7,  0.4, -4.7]])</code></pre>
+<p>Гэхдээ бид мөн дараах байдлаар ашиглаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb79"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb79-1"><a href="#cb79-1" aria-hidden="true" tabindex="-1"></a>A.trace()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[-10.9]])</code></pre>
+<p>Энэ нь матриц төрлөөр буцаагдаж байгааг анхаарна уу.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb81"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a>A.transpose()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>matrix([[ 3.6, 12.9, 10.6],
+        [ 1.2, -9.8,  2.9],
+        [-5.7,  0.4, -4.7]])</code></pre>
+<p>Энэ нь ерөнхийдөө массивуудад ч мөн адил хамаарна.</p>
+<p>Хэрэв бид массивууд эсвэл матрицуудыг нэгтгэхийг хүсвэл «stack» (давхарлах) функцүүдийг ашиглаж болно. Хэрэв бид:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb83"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.array([<span class="dv">8</span>, <span class="dv">6</span>, <span class="dv">9</span>])</span>
+<span id="cb83-2"><a href="#cb83-2" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">5</span>, <span class="dv">8</span>, <span class="dv">1</span>])</span>
+<span id="cb83-3"><a href="#cb83-3" aria-hidden="true" tabindex="-1"></a>z <span class="op">=</span> np.array([<span class="dv">4</span>, <span class="dv">8</span>, <span class="dv">2</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>гэж тодорхойлбол:</p>
+<ul>
+<li>Тусдаа мөрүүдийг бие биеийнх нь дээр давхарлах:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb84"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.vstack((x,y,z))</span>
+<span id="cb84-2"><a href="#cb84-2" aria-hidden="true" tabindex="-1"></a>B</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[ 8,  6,  9],
+       [-5,  8,  1],
+       [ 4,  8,  2]])</code></pre>
+<ul>
+<li>Тусдаа мөрүүдийг зэрэгцүүлэн байрлуулах:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb86"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a>C <span class="op">=</span> np.hstack((x,y,z))</span>
+<span id="cb86-2"><a href="#cb86-2" aria-hidden="true" tabindex="-1"></a>C</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([ 8,  6,  9, -5,  8,  1,  4,  8,  2])</code></pre>
+<ul>
+<li>Тусдаа багануудыг зэрэгцүүлэн байрлуулах:</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb88"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> np.dstack((x,y,z))</span>
+<span id="cb88-2"><a href="#cb88-2" aria-hidden="true" tabindex="-1"></a>D</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[[ 8, -5,  4],
+        [ 6,  8,  8],
+        [ 9,  1,  2]]])</code></pre>
+<p>Мөн урвуу үйлдлүүдэд зориулсан «split» (хуваах) функцүүд байдаг.</p>
+<p>Матрицуудын хувьд бид бүх эсвэл тодорхой муж дахь индексүүдийг заахдаа тодорхойлох цэг (<code>:</code>) индексийг ашиглаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb90"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a>B1 <span class="op">=</span> B[<span class="dv">1</span>,:]</span>
+<span id="cb90-2"><a href="#cb90-2" aria-hidden="true" tabindex="-1"></a>B1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([-5,  8,  1])        # 2-р мөр, бүх багана</code></pre>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb92"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb92-1"><a href="#cb92-1" aria-hidden="true" tabindex="-1"></a>B2 <span class="op">=</span> B[<span class="dv">0</span>:<span class="dv">2</span>,:]              <span class="co"># 0:2 нь 2-ыг оруулахгүй, зөвхөн 0 ба 1 (анхаар!)</span></span>
+<span id="cb92-2"><a href="#cb92-2" aria-hidden="true" tabindex="-1"></a>B2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>array([[ 8,  6,  9],
+       [-5,  8,  1]])</code></pre>
+<p>Эцэст нь та массив эсвэл матрицын хэмжээсийг дараах байдлаар гарган авч болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb94"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb94-1"><a href="#cb94-1" aria-hidden="true" tabindex="-1"></a>B2.shape</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>(2, 3)                     # 2 мөр, 3 багана</code></pre>
+<p>Энэхүү жишээний зорилго нь Python болон NumPy модулийг ашиглан массив, матрицуудыг тодорхойлох, тэдгээртэй ажиллах олон аргыг танд харуулах (мөн биечлэн турших боломж олгох) явдал юм. Бүлгийн дараагийн хэсэгт бид эдгээрийг шугаман алгебрын тэгшитгэлийн системийг бодоход хэрхэн ашиглахыг харуулна. Дараагийн бүлгүүд үргэлжлэх тусам та энэ бүхэнтэй илүү сайн танилцах болно. Тэвчээртэй байгаарай!</p>
+</div>
+</div>
+</section>
+<section id="sec-8-1-3" class="level3" data-number="8.1.3">
+<h3 data-number="8.1.3" class="anchored" data-anchor-id="sec-8-1-3"><span class="header-section-number">8.1.3</span> Шугаман алгебрын тэгшитгэлийг матрицын хэлбэрээр илэрхийлэх</h3>
+<p>Матрицууд нь зэрэгцээ шугаман тэгшитгэлүүдийг илэрхийлэхэд маш товч тэмдэглэгээ өгдөг нь тодорхой байна. Жишээлбэл, <span class="math inline">\(3 \times 3\)</span> шугаман тэгшитгэлийн систем болох:</p>
+<p><span id="eq-8-5"><span class="math display">\[
+\begin{aligned}
+a_{11} x_1 + a_{12} x_2 + a_{13} x_3 &amp;= b_1 \\
+a_{21} x_1 + a_{22} x_2 + a_{23} x_3 &amp;= b_2 \\
+a_{31} x_1 + a_{32} x_2 + a_{33} x_3 &amp;= b_3
+\end{aligned}
+\tag{8.5}\]</span></span></p>
+<p>нь дараах байдлаар илэрхийлэгдэж болно:</p>
+<p><span id="eq-8-6"><span class="math display">\[
+[A]\{x\} = \{b\}
+\tag{8.6}\]</span></span></p>
+<p>энд <span class="math inline">\([A]\)</span> нь коэффициентүүдийн матриц:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(\{b\}\)</span> нь тогтмолуудын багана вектор:</p>
+<p><span class="math display">\[
+\{b\}^T = \lfloor b_1 \quad b_2 \quad b_3 \rfloor
+\]</span></p>
+<p>ба <span class="math inline">\(\{x\}\)</span> нь үл мэдэгдэгчдийн багана вектор:</p>
+<p><span class="math display">\[
+\{x\}^T = \lfloor x_1 \quad x_2 \quad x_3 \rfloor
+\]</span></p>
+<p><a href="#eq-8-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.5</span></a> болон <a href="#eq-8-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.6</span></a> нь хоорондоо эквивалент гэдэгт итгэлтэй болохын тулд матрицын үржвэрийн тодорхойлолтыг (<a href="#eq-8-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.4</span></a>) эргэн санана уу. Мөн эхний матриц <span class="math inline">\([A]\)</span>-ийн баганын тоо <span class="math inline">\(n\)</span> нь хоёр дахь матриц <span class="math inline">\(\{x\}\)</span>-ийн мөрийн тоо <span class="math inline">\(n\)</span>-тэй тэнцүү учраас <a href="#eq-8-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.6</span></a> нь зөвшөөрөгдөх матрицын үржвэр гэдгийг анхаарна уу.</p>
+<p>Номын энэ хэсэг нь <a href="#eq-8-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.6</span></a> -г <span class="math inline">\(\{x\}\)</span>-ийн хувьд бодоход зориулагдсан. Матрицын алгебрыг ашиглан шийд гарган авах албан ёсны арга нь тэгшитгэлийн хоёр талыг <span class="math inline">\([A]\)</span>-ийн урвуу матрицаар үржүүлэх явдал юм:</p>
+<p><span class="math display">\[
+[A]^{-1}[A]\{x\} = [A]^{-1}\{b\}
+\]</span></p>
+<p><span class="math inline">\([A]^{-1}[A]\)</span> нь нэгж матрицтай тэнцүү учраас тэгшитгэл дараах хэлбэрт орно:</p>
+<p><span id="eq-8-7"><span class="math display">\[
+\{x\} = [A]^{-1}\{b\}
+\tag{8.7}\]</span></span></p>
+<p>Ийнхүү тэгшитгэл <span class="math inline">\(\{x\}\)</span>-ийн хувьд бодогдлоо. Энэ нь матрицын алгебрт урвуу матриц хуваах үйлдэлтэй төстэй үүрэг гүйцэтгэдгийн өөр нэг жишээ юм. Энэ нь тэгшитгэлийн системийг бодох тийм ч үр ашигтай арга биш гэдгийг тэмдэглэх хэрэгтэй. Тиймээс тоон алгоритмуудад өөр аргуудыг ашигладаг. Гэвч 11.1.2-р дэд хэсэгт авч үзэхчлэн урвуу матриц өөрөө ийм системүүдийн инженерийн шинжилгээнд ихээхэн ач холбогдолтой байдаг.</p>
+<p>Үл мэдэгдэгчдийн (багануудын) тооноос илүү олон тэгшитгэлтэй (мөртэй) системүүдийг (<span class="math inline">\(m &gt; n\)</span>) <em>хэт тодорхойлогдсон (overdetermined)</em> систем гэдгийг тэмдэглэх нь зүйтэй. Үүний сонгодог жишээ бол <span class="math inline">\(n\)</span> коэффициенттэй тэгшитгэлийг <span class="math inline">\(m\)</span> өгөгдлийн цэгт <span class="math inline">\((x, y)\)</span> тааруулдаг хамгийн бага квадратын регресс юм. Эсрэгээрээ, үл мэдэгдэгчдийн тооноос цөөн тэгшитгэлтэй системүүдийг (<span class="math inline">\(m &lt; n\)</span>) <em>дутуу тодорхойлогдсон (underdetermined)</em> систем гэдэг. Дутуу тодорхойлогдсон системийн сонгодог жишээ бол тоон оновчлол юм.</p>
+</section>
+</section>
+<section id="sec-8-2" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-8-2"><span class="header-section-number">8.2</span> Python ашиглан шугаман алгебрын тэгшитгэл бодох нь</h2>
+<p>Python-ийн NumPy модуль нь шугаман алгебрын тэгшитгэлийн системийг бодох хоёр аргыг санал болгодог. Хамгийн үр ашигтай арга нь NumPy-ийн <code>linalg</code> дэд модульд байрлах <code>solve</code> функцийг ашиглах явдал юм:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb96"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb96-1"><a href="#cb96-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.linalg.solve(A,b)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Хоёр дахь нь урвуу матриц болон матрицын үржвэрийг ил тод ашиглах явдал юм:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb97"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb97-1"><a href="#cb97-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.linalg.inv(A)<span class="op">*</span>b</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><a href="#sec-8-1-3" class="quarto-xref"><span>Хэсэг 8.1.3</span></a> -ийн төгсгөлд дурдсанчлан урвуу матрицаар бодох нь <code>solve</code> функцийг шууд ашиглахаас бага үр ашигтай. Хоёр хувилбарыг хоёуланг нь дараах жишээнд харуулав.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 8.2: Банжи үсрэгчийн бодлогыг Python ашиглан бодох нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Энэ бүлгийн эхэнд тайлбарласан банжи үсрэгчийн бодлогыг бодохдоо Python ашиглана уу. Бодлогын параметрүүд нь:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Үсрэгч</th>
+<th style="text-align: center;">Масс (кг)</th>
+<th style="text-align: center;">Харимхайн коэффициент (Н/м)</th>
+<th style="text-align: center;">Сунаагүй олсны урт (м)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Дээд (1)</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">50</td>
+<td style="text-align: center;">20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Дунд (2)</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Доод (3)</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">50</td>
+<td style="text-align: center;">20</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Бодолт</strong></p>
+<p>Эдгээр параметрийн утгуудыг <a href="#eq-8-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>8.2</span></a> -т орлуулбал:</p>
+<p><span class="math display">\[
+\begin{bmatrix} 150 &amp; -100 &amp; 0 \\ -100 &amp; 150 &amp; -50 \\ 0 &amp; -50 &amp; 50 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} = \begin{bmatrix} 588.6 \\ 686.7 \\ 784.8 \end{bmatrix}
+\]</span></p>
+<p>Коэффициентүүдийн матрицыг <code>A</code>-д, тогтмол векторыг <code>b</code>-д оноохын тулд дараах Python кодыг оруулна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb98"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb98-1"><a href="#cb98-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb98-2"><a href="#cb98-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">' 150 -100 0 ; -100 150 -50 ; 0 -50 50 '</span>)</span>
+<span id="cb98-3"><a href="#cb98-3" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.matrix(<span class="st">' 588.6 ; 686.7 ; 784.8 '</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>NumPy-ийн <code>linalg</code> дэд модулиас <code>solve</code> функцийг хэрэглэвэл:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb99"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb99-1"><a href="#cb99-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.linalg.solve(A,b)</span>
+<span id="cb99-2"><a href="#cb99-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">' Solution is '</span> ,x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Solution is [[41.202]
+ [55.917]
+ [71.613]]</code></pre>
+<p>Эсвэл коэффициентүүдийн матрицын урвууг тогтмол вектороор үржүүлэхэд ижил үр дүн гарна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb101"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb101-1"><a href="#cb101-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.linalg.inv(A)<span class="op">*</span>b</span>
+<span id="cb101-2"><a href="#cb101-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span> (<span class="st">' 2nd solution is'</span> ,x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>2nd solution is [[41.202]
+ [55.917]
+ [71.613]]</code></pre>
+<p>Үсрэгчид 20 м урттай олсоор холбогдсон байсан тул тавцантай харьцуулсан тэдний анхны байрлалыг багана вектор <code>xi</code>-д оноож болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb103"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb103-1"><a href="#cb103-1" aria-hidden="true" tabindex="-1"></a>xi <span class="op">=</span> np.matrix(<span class="st">' 20 ; 40 ; 60'</span> )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>болон тэдний эцсийн байрлалыг дараах байдлаар тооцоолж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb104"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a>xf <span class="op">=</span> x <span class="op">+</span> xi</span>
+<span id="cb104-2"><a href="#cb104-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">' Final positions:</span><span class="ch">\n</span><span class="st">'</span> ,xf)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Final positions:
+[[ 61.202]
+ [ 95.917]
+ [131.613]]</code></pre>
+<p><a href="#fig-8-6" class="quarto-xref">Зураг&nbsp;<span>8.6</span></a> -д харуулсан үр дүн нь физик утгаараа бүрэн нийцэж байна. Эхний олс нь харимхайн коэффициент багатай бөгөөд хамгийн их жин (гурван үсрэгч гурвуулаа) дааж байгаа тул хамгийн урт сунасан байна. Хоёр болон гурав дахь олснууд ойролцоогоор ижил хэмжээгээр сунасан байгааг анхаарна уу. Хоёр дахь олс нь хоёр үсрэгчийн жинг дааж байгаа тул гурав дахь олсноос илүү урт сунана гэж таамаглаж болох байв. Гэвч энэ нь илүү хатуу буюу харимхайн коэффициент өндөртэй учраас дааж буй жингээсээ хүлээгдэж байснаас бага сунасан байна.</p>
+<div id="fig-8-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.6: Гурван банжи олсоор холбогдсон гурван хүний байрлал: (а) Сунаагүй болон (б) Сунасан байдал.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="sec-8-3" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-8-3"><span class="header-section-number">8.3</span> Тохиолдлын судалгаа: Хэлхээний гүйдэл ба хүчдэл</h2>
+<section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
+<p>1-р бүлэгт бид инженерчлэлд чухал байр суурь эзэлдэг зарим загварууд болон тэдгээртэй холбоотой хадгалагдах хуулиудыг нэгтгэн авч үзсэнийг эргэн санана уу. <a href="#fig-8-7" class="quarto-xref">Зураг&nbsp;<span>8.7</span></a> -д харуулсанчлан загвар бүр харилцан үйлчлэлцэгч элементүүдийн системийг илэрхийлдэг. Үүний үр дүнд хадгалагдах хуулиудаас гарган авсан тогтворжсон төлөвийн (steady-state) балансууд нь зэрэгцээ тэгшитгэлийн системүүдийг үүсгэдэг. Олон тохиолдолд ийм системүүд шугаман байдаг тул матрицын хэлбэрээр илэрхийлж болно. Энэхүү тохиолдлын судалгаа нь ийм нэгэн хэрэглээ болох цахилгаан хэлхээний шинжилгээнд төвлөрнө.</p>
+<div id="fig-8-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-7.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.7: Тогтворжсон төлөвт шугаман алгебрын тэгшитгэлээр загварчилж болох инженерийн системүүд: (а) Химийн инженерчлэл (Реакторууд), (б) Барилгын инженерчлэл (Бүтэц), (в) Цахилгааны инженерчлэл (Хэлхээ), (г) Механик инженерчлэл (Машин).
+</figcaption>
+</figure>
+</div>
+<p>Цахилгааны инженерчлэлд түгээмэл тохиолддог нэг бодлого бол резисторын сүлжээ бүхий тогтмол гүйдлийн хэлхээний янз бүрийн цэгүүд дэх гүйдэл ба хүчдэлийг тодорхойлох явдал юм. Эдгээр бодлогыг ихэвчлэн <em>Кирхгофын гүйдлийн дүрэм</em> болон <em>Омын хуулийг</em> ашиглан боддог. <em>Гүйдлийн (буюу зангилааны) дүрэм</em> нь зангилаа руу орж буй бүх гүйдлийн алгебрын нийлбэр тэгтэй тэнцүү байх ёстой гэж заадаг (<a href="#fig-8-8" class="quarto-xref">Зураг&nbsp;<span>8.8</span></a>):</p>
+<p><span class="math display">\[
+\sum i = 0
+\]</span></p>
+<div id="fig-8-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-8.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.8: Шугаман алгебрын тэгшитгэлээр бодох эсэргүүцлийн хэлхээ.
+</figcaption>
+</figure>
+</div>
+<p>Энд <span class="math inline">\(i\)</span> хувьсагчдыг нэмж байгаа нь тэдгээрийн утгад эерэг болон сөрөг хэмжигдэхүүнүүд аль аль нь багтахыг илэрхийлнэ. <span class="math inline">\(i\)</span> нь зангилаа руу орж буй гүйдлийг илэрхийлэх бөгөөд хэрэв түүний утга сөрөг гарвал гүйдэл нь үнэндээ зангилаанаас гарч байгааг илтгэнэ гэж тохирдог. Гүйдлийн дүрэм нь <em>цэнэг хадгалагдах</em> зарчмын хэрэглээ юм.</p>
+<p>Омын хууль нь резистороор гүйх тогтмол гүйдлийг резистор дээрх потенциал буюу хүчдэлтэй дараах байдлаар холбох боломжийг олгоно:</p>
+<p><span class="math display">\[
+\Delta V = iR
+\]</span></p>
+<p>Хэлхээний битүү хүрээний дагуух эдгээр хүчдэлийн «уналтуудыг» авч үзвэл тэдгээрийн нийлбэр тэг байх ёстой. (Энгийнээр хэлбэл, та эхэлсэн газраа эргэж ирэх ёстой.) Иймд Кирхгофын хүчдэлийн хүрээний дүрэм нь:</p>
+<p><span class="math display">\[
+\sum \Delta V_{\text{loop}} = 0
+\]</span></p>
+<p>Энэ нь <em>энерги хадгалагдах хуулийн</em> илэрхийлэл юм. Мэдээж статик хэлхээ нь резистороос гадна өөр элементүүд агуулж болно. Жишээлбэл, хэлхээнд зай (батарей) эсвэл тэжээлийн үүсгүүр байж болно. Эдгээр нь хэлхээнд потенциал буюу хүчдэлийн ялгаа үүсгэх боловч хүрээн дэх бүх элементийн нийлбэр тэг хэвээр байх ёстой.</p>
+</section>
+<section id="бодолт" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодолт">Бодолт</h3>
+<p>Хэлхээний доторх янз бүрийн хүрээнүүд хоорондоо холбогдсон байдаг тул эдгээр дүрмийг хэрэглэснээр зэрэгцээ шугаман алгебрын тэгшитгэлийн системүүд үүсдэг. Жишээ болгон <a href="#fig-8-8" class="quarto-xref">Зураг&nbsp;<span>8.8</span></a> -д харуулсан эсэргүүцлийн хэлхээг авч үзье.</p>
+<p>Зургийг судлан харвал гүйдлүүдийн нийлбэр тэг байх ёстой цэгүүдийг илэрхийлэх дөрвөн зангилаа байгааг бид харж байна. Эдгээрийг зураг дээр 2-оос 5 хүртэл дугаарласан. 1 болон 6-р зангилаанууд нь өгөгдсөн потенциалуудыг илэрхийлэх бөгөөд 1-р зангилаа нь зай эсвэл тэжээлийн үүсгүүрээс, харин 6-р зангилаа нь газардуулгатай холбогдсон байж болно.</p>
+<p>Иймд гүйдлүүдийн нийлбэр тэг байна гэсэн тохиролцоог ашиглан зангилаануудын хувьд дөрвөн тэгшитгэл бичье:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{Зангилаа 2:} \quad &amp; i_{12} + i_{32} + i_{52} = 0 \\
+\text{Зангилаа 3:} \quad &amp; i_{23} + i_{43} = 0 \\
+\text{Зангилаа 4:} \quad &amp; i_{34} + i_{54} = 0 \\
+\text{Зангилаа 5:} \quad &amp; i_{45} + i_{25} + i_{65} = 0
+\end{aligned}
+\]</span></p>
+<p>Индексүүд нь хувьсагчийн зангилаа руу орох чиглэлийг заана. Өмнө дурдсанчлан цэнэгийн хадгалалтыг хангахын тулд гүйдлийн утгууд эерэг болон сөрөг тоонуудын холимог байна.</p>
+<p>Одоо бид Омын хуулийг ашиглан дээрх тэгшитгэлүүдийг хэлхээний хүчдэлүүдээр илэрхийлье:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\text{Зангилаа 2:} \quad &amp; \frac{V_1 - V_2}{R_{12}} + \frac{V_3 - V_2}{R_{23}} + \frac{V_5 - V_2}{R_{25}} = 0 \\
+\text{Зангилаа 3:} \quad &amp; \frac{V_2 - V_3}{R_{23}} + \frac{V_4 - V_3}{R_{34}} = 0 \\
+\text{Зангилаа 4:} \quad &amp; \frac{V_3 - V_4}{R_{34}} + \frac{V_5 - V_4}{R_{45}} = 0 \\
+\text{Зангилаа 5:} \quad &amp; \frac{V_4 - V_5}{R_{45}} + \frac{V_2 - V_5}{R_{25}} + \frac{V_6 - V_5}{R_{56}} = 0
+\end{aligned}
+\]</span></p>
+<p>Гүйдлийн гишүүн бүрд орсон хүчдэлийн ялгавар нь тухайн гишүүний индексийг дагаж, зангилааны хүчдэл үргэлж хоёрдугаарт сөрөг тэмдэгтэй орж байгааг анхаарна уу. Энэ нь «зангилаа руу орох гүйдэл» гэсэн тохиролцоог дагаж байна. Резисторууд чиглэлээс үл хамаарах тул резисторын индексүүд тодорхой дараалалтай байх албагүй.</p>
+<p>Алгебрын хувиргалт хийснээр дээрх дөрвөн тэгшитгэлийг дараах матрицын хэлбэрт оруулж болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+\left(\dfrac{1}{R_{12}} + \dfrac{1}{R_{23}} + \dfrac{1}{R_{25}}\right) &amp; -\left(\dfrac{1}{R_{23}}\right) &amp; 0 &amp; -\left(\dfrac{1}{R_{25}}\right) \\[10pt]
+-\left(\dfrac{1}{R_{23}}\right) &amp; \left(\dfrac{1}{R_{23}} + \dfrac{1}{R_{34}}\right) &amp; -\left(\dfrac{1}{R_{34}}\right) &amp; 0 \\[10pt]
+0 &amp; -\left(\dfrac{1}{R_{34}}\right) &amp; \left(\dfrac{1}{R_{34}} + \dfrac{1}{R_{45}}\right) &amp; -\left(\dfrac{1}{R_{45}}\right) \\[10pt]
+-\left(\dfrac{1}{R_{25}}\right) &amp; 0 &amp; -\left(\dfrac{1}{R_{45}}\right) &amp; \left(\dfrac{1}{R_{25}} + \dfrac{1}{R_{45}} + \dfrac{1}{R_{56}}\right)
+\end{bmatrix}
+\begin{Bmatrix} V_2 \\ V_3 \\ V_4 \\ V_5 \end{Bmatrix}
+=
+\begin{Bmatrix} \dfrac{1}{R_{12}} V_1 \\[6pt] 0 \\[6pt] 0 \\[6pt] \dfrac{1}{R_{56}} V_6 \end{Bmatrix}
+\]</span></p>
+<p>Бүх хүчдэл мэдэгдсэний дараа бид Омын хуулийг ашиглан бүх гүйдлийг тооцоолж болно.</p>
+<p>Гараар бодоход практик бус хэдий ч энэ системийг NumPy-ийн <code>linalg.solve</code> функцтэй Python-оор хялбархан бодож чадна. Бодолт нь:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb106"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb106-1"><a href="#cb106-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb106-2"><a href="#cb106-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-3"><a href="#cb106-3" aria-hidden="true" tabindex="-1"></a><span class="co"># set the parameter values</span></span>
+<span id="cb106-4"><a href="#cb106-4" aria-hidden="true" tabindex="-1"></a>R12 <span class="op">=</span> <span class="dv">5</span> <span class="co"># ohms</span></span>
+<span id="cb106-5"><a href="#cb106-5" aria-hidden="true" tabindex="-1"></a>R23 <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb106-6"><a href="#cb106-6" aria-hidden="true" tabindex="-1"></a>R25 <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb106-7"><a href="#cb106-7" aria-hidden="true" tabindex="-1"></a>R34 <span class="op">=</span> <span class="dv">5</span></span>
+<span id="cb106-8"><a href="#cb106-8" aria-hidden="true" tabindex="-1"></a>R45 <span class="op">=</span> <span class="dv">15</span></span>
+<span id="cb106-9"><a href="#cb106-9" aria-hidden="true" tabindex="-1"></a>R56 <span class="op">=</span> <span class="dv">20</span></span>
+<span id="cb106-10"><a href="#cb106-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-11"><a href="#cb106-11" aria-hidden="true" tabindex="-1"></a>V1 <span class="op">=</span> <span class="dv">200</span> <span class="co"># V</span></span>
+<span id="cb106-12"><a href="#cb106-12" aria-hidden="true" tabindex="-1"></a>V6 <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb106-13"><a href="#cb106-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-14"><a href="#cb106-14" aria-hidden="true" tabindex="-1"></a><span class="co"># set up the coefficient matrix and the constant vector</span></span>
+<span id="cb106-15"><a href="#cb106-15" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix([[ <span class="dv">1</span><span class="op">/</span>R12<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R23<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R25, <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R23,            <span class="dv">0</span>,                <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R25],</span>
+<span id="cb106-16"><a href="#cb106-16" aria-hidden="true" tabindex="-1"></a>               [<span class="op">-</span><span class="dv">1</span><span class="op">/</span>R23,              <span class="dv">1</span><span class="op">/</span>R23<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R34,     <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R34,             <span class="dv">0</span>],</span>
+<span id="cb106-17"><a href="#cb106-17" aria-hidden="true" tabindex="-1"></a>               [ <span class="dv">0</span>,                 <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R34,            <span class="dv">1</span><span class="op">/</span>R34<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R45,      <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R45],</span>
+<span id="cb106-18"><a href="#cb106-18" aria-hidden="true" tabindex="-1"></a>               [<span class="op">-</span><span class="dv">1</span><span class="op">/</span>R25,              <span class="dv">0</span>,               <span class="op">-</span><span class="dv">1</span><span class="op">/</span>R45,             <span class="dv">1</span><span class="op">/</span>R25<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R45<span class="op">+</span><span class="dv">1</span><span class="op">/</span>R56]])</span>
+<span id="cb106-19"><a href="#cb106-19" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.matrix([[V1<span class="op">/</span>R12],[<span class="dv">0</span>],[<span class="dv">0</span>],[V6<span class="op">/</span>R56]])</span>
+<span id="cb106-20"><a href="#cb106-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-21"><a href="#cb106-21" aria-hidden="true" tabindex="-1"></a><span class="co"># solve for the voltages</span></span>
+<span id="cb106-22"><a href="#cb106-22" aria-hidden="true" tabindex="-1"></a>V <span class="op">=</span> np.linalg.solve(A,b)</span>
+<span id="cb106-23"><a href="#cb106-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-24"><a href="#cb106-24" aria-hidden="true" tabindex="-1"></a><span class="co"># assign voltages to familiar variables</span></span>
+<span id="cb106-25"><a href="#cb106-25" aria-hidden="true" tabindex="-1"></a>V2 <span class="op">=</span> V[<span class="dv">0</span>,<span class="dv">0</span>]</span>
+<span id="cb106-26"><a href="#cb106-26" aria-hidden="true" tabindex="-1"></a>V3 <span class="op">=</span> V[<span class="dv">1</span>,<span class="dv">0</span>]</span>
+<span id="cb106-27"><a href="#cb106-27" aria-hidden="true" tabindex="-1"></a>V4 <span class="op">=</span> V[<span class="dv">2</span>,<span class="dv">0</span>]</span>
+<span id="cb106-28"><a href="#cb106-28" aria-hidden="true" tabindex="-1"></a>V5 <span class="op">=</span> V[<span class="dv">3</span>,<span class="dv">0</span>]</span>
+<span id="cb106-29"><a href="#cb106-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-30"><a href="#cb106-30" aria-hidden="true" tabindex="-1"></a><span class="co"># display voltages</span></span>
+<span id="cb106-31"><a href="#cb106-31" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="ch">\n</span><span class="st">V2 = </span><span class="sc">{0:6.2f}</span><span class="st"> volts'</span>.<span class="bu">format</span>(V2))</span>
+<span id="cb106-32"><a href="#cb106-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'V3 = </span><span class="sc">{0:6.2f}</span><span class="st"> volts'</span>.<span class="bu">format</span>(V3))</span>
+<span id="cb106-33"><a href="#cb106-33" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'V4 = </span><span class="sc">{0:6.2f}</span><span class="st"> volts'</span>.<span class="bu">format</span>(V4))</span>
+<span id="cb106-34"><a href="#cb106-34" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'V5 = </span><span class="sc">{0:6.2f}</span><span class="st"> volts'</span>.<span class="bu">format</span>(V5))</span>
+<span id="cb106-35"><a href="#cb106-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-36"><a href="#cb106-36" aria-hidden="true" tabindex="-1"></a><span class="co"># calculate currents</span></span>
+<span id="cb106-37"><a href="#cb106-37" aria-hidden="true" tabindex="-1"></a>i12 <span class="op">=</span> (V1<span class="op">-</span>V2)<span class="op">/</span>R12</span>
+<span id="cb106-38"><a href="#cb106-38" aria-hidden="true" tabindex="-1"></a>i23 <span class="op">=</span> (V2<span class="op">-</span>V3)<span class="op">/</span>R23</span>
+<span id="cb106-39"><a href="#cb106-39" aria-hidden="true" tabindex="-1"></a>i25 <span class="op">=</span> (V2<span class="op">-</span>V5)<span class="op">/</span>R25</span>
+<span id="cb106-40"><a href="#cb106-40" aria-hidden="true" tabindex="-1"></a>i34 <span class="op">=</span> (V3<span class="op">-</span>V4)<span class="op">/</span>R34</span>
+<span id="cb106-41"><a href="#cb106-41" aria-hidden="true" tabindex="-1"></a>i45 <span class="op">=</span> (V4<span class="op">-</span>V5)<span class="op">/</span>R45</span>
+<span id="cb106-42"><a href="#cb106-42" aria-hidden="true" tabindex="-1"></a>i56 <span class="op">=</span> (V5<span class="op">-</span>V6)<span class="op">/</span>R56</span>
+<span id="cb106-43"><a href="#cb106-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb106-44"><a href="#cb106-44" aria-hidden="true" tabindex="-1"></a><span class="co"># display currents</span></span>
+<span id="cb106-45"><a href="#cb106-45" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="ch">\n</span><span class="st">i12 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i12))</span>
+<span id="cb106-46"><a href="#cb106-46" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'i23 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i23))</span>
+<span id="cb106-47"><a href="#cb106-47" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'i25 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i25))</span>
+<span id="cb106-48"><a href="#cb106-48" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'i34 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i34))</span>
+<span id="cb106-49"><a href="#cb106-49" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'i45 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i45))</span>
+<span id="cb106-50"><a href="#cb106-50" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'i56 = </span><span class="sc">{0:6.2f}</span><span class="st"> amps'</span>.<span class="bu">format</span>(i56))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>V2 = 169.23 volts
+V3 = 153.85 volts
+V4 = 146.15 volts
+V5 = 123.08 volts
+
+i12 =   6.15 amps
+i23 =   1.54 amps
+i25 =   4.62 amps
+i34 =   1.54 amps
+i45 =   1.54 amps
+i56 =   6.15 amps</code></pre>
+<p>Хэлхээний гүйдэл ба хүчдэлүүдийг <a href="#fig-8-9" class="quarto-xref">Зураг&nbsp;<span>8.9</span></a> -д харуулав. Дээрх үр дүнгээс Кирхгофын хүрээний гүйдлийн дүрэм биелж байгааг та харж болно. Энэ төрлийн бодлогуудад Python болон NumPy-ийн давуу тал илэрхий харагдаж байна.</p>
+<div id="fig-8-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-8-9.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.9: Python ашиглан гарган авсан гүйдэл болон хүчдэлийн шийд.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-8-problems" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="sec-8-problems"><span class="header-section-number">8.4</span> Бодлогууд</h2>
+<p><strong>8.1</strong> Нэг квадрат матриц <span class="math inline">\(A\)</span> өгөгдсөн үед анхны <span class="math inline">\(A\)</span> матрицыг (баруун гар талаас нь) нэгж матриц <span class="math inline">\(I\)</span>-ээр өргөтгөсөн шинэ <code>Aug</code> матриц үүсгэх Python мэдэгдэл(үүд) бичнэ үү.</p>
+<p><strong>8.2</strong> Дараах хэд хэдэн матриц тодорхойлогдов:</p>
+<p><span class="math display">\[
+A = \begin{bmatrix} 4 &amp; 7 \\ 1 &amp; 2 \\ 5 &amp; 6 \end{bmatrix} \quad
+B = \begin{bmatrix} 4 &amp; 3 &amp; 7 \\ 1 &amp; 2 &amp; 7 \\ 2 &amp; 0 &amp; 4 \end{bmatrix} \quad
+C = \begin{bmatrix} 3 \\ 6 \\ 1 \end{bmatrix}
+\]</span></p>
+<p><span class="math display">\[
+D = \begin{bmatrix} 9 &amp; 4 &amp; 3 &amp; -6 \\ 2 &amp; -1 &amp; 7 &amp; 5 \end{bmatrix} \quad
+E = \begin{bmatrix} 1 &amp; 5 &amp; 8 \\ 7 &amp; 2 &amp; 3 \\ 4 &amp; 0 &amp; 6 \end{bmatrix}
+\]</span></p>
+<p><span class="math display">\[
+F = \begin{bmatrix} 3 &amp; 0 &amp; 1 \\ 1 &amp; 7 &amp; 3 \end{bmatrix} \quad
+G = \begin{bmatrix} 7 &amp; 6 &amp; 4 \end{bmatrix}
+\]</span></p>
+<p>Эдгээр матрицтай холбоотой дараах асуултуудад хариулна уу:</p>
+<ol type="a">
+<li>Матрицуудын хэмжээсүүд хэд вэ?</li>
+<li>Квадрат, багана болон мөр матрицуудыг ялгаж нэрлэнэ үү.</li>
+<li>Дараах элементүүдийн утга хэд вэ: <span class="math inline">\(a_{12}\)</span>, <span class="math inline">\(b_{23}\)</span>, <span class="math inline">\(d_{32}\)</span>, <span class="math inline">\(e_{22}\)</span>, <span class="math inline">\(f_{12}\)</span> болон <span class="math inline">\(g_{12}\)</span>?</li>
+<li>Дараах үйлдлүүдийг гүйцэтгэнэ үү:
+<ol type="1">
+<li><span class="math inline">\(E + B\)</span> &nbsp;&nbsp; 2) <span class="math inline">\(A + F\)</span> &nbsp;&nbsp; 3) <span class="math inline">\(B - E\)</span> &nbsp;&nbsp; 4) <span class="math inline">\(7 \times B\)</span></li>
+<li><span class="math inline">\(C^T\)</span> &nbsp;&nbsp; 6) <span class="math inline">\(E \times B\)</span> &nbsp;&nbsp; 7) <span class="math inline">\(B \times A\)</span> &nbsp;&nbsp; 8) <span class="math inline">\(D^T\)</span></li>
+<li><span class="math inline">\(A \times C\)</span> &nbsp;&nbsp; 10) <span class="math inline">\(I \times B\)</span> &nbsp;&nbsp; 11) <span class="math inline">\(E^T \times E\)</span> &nbsp;&nbsp; 12) <span class="math inline">\(C^T \times C\)</span></li>
+</ol></li>
+</ol>
+<p><strong>8.3</strong> Дараах тэгшитгэлийн системийг матрицын хэлбэрээр бичнэ үү:</p>
+<p><span class="math display">\[
+\begin{aligned}
+50 &amp;= 5x_3 - 7x_2 \\
+4x_2 + 7x_3 + 30 &amp;= 0 \\
+x_1 - 7x_3 &amp;= 40 - 3x_2 + 5x_1
+\end{aligned}
+\]</span></p>
+<p>Үл мэдэгдэгчдийг олохдоо Python ашиглана уу. Нэмж дурдахад, коэффициентүүдийн матрицын хөрвүүлсэн болон урвуу матрицыг тооцоолно уу.</p>
+<p><strong>8.4</strong> Гурван матриц дараах байдлаар тодорхойлогдов:</p>
+<p><span class="math display">\[
+A = \begin{bmatrix} 6 &amp; -1 \\ 12 &amp; 8 \\ -5 &amp; 4 \end{bmatrix} \quad
+B = \begin{bmatrix} 4 &amp; 0 \\ 0.5 &amp; 2 \end{bmatrix} \quad
+C = \begin{bmatrix} 2 &amp; -2 \\ 3 &amp; 1 \end{bmatrix}
+\]</span></p>
+<ol type="a">
+<li>Эдгээр матрицуудын хосуудын хоорондох боломжит бүх үржвэрийг гүйцэтгэнэ үү.</li>
+<li>Үлдсэн хосуудыг яагаад үржүүлж болохгүйг үндэслэн тайлбарлана уу.</li>
+<li>(a)-ийн үр дүнг ашиглан үржүүлэх дараалал яагаад чухал болохыг харуулна уу.</li>
+</ol>
+<p><strong>8.5</strong> Дараах комплекс шугаман тэгшитгэлийн системийг Python ашиглан бодно уу:</p>
+<p><span class="math display">\[
+\begin{bmatrix} 3 + 2j &amp; 4 \\ -j &amp; 1 \end{bmatrix} \begin{bmatrix} z_1 \\ z_2 \end{bmatrix} = \begin{bmatrix} 2 + j \\ 3 \end{bmatrix}
+\]</span></p>
+<p><em>Санамж:</em> NumPy-ийн <code>linalg</code> дэд модулийн <code>solve</code> функц комплекс шугаман тэгшитгэл дээр ажиллахгүй байж магадгүй. Гэвч та <code>linalg.inv</code> функцээр урвуу матрицыг тооцоолж, комплекс матрицуудыг үржүүлж болно. Мөн матрицын тодорхойлолтод комплекс коэффициентийг <code>3+2j</code> гэж биш, харин <code>complex(3,2)</code> гэж оруулж болно.</p>
+<p><strong>8.6</strong> Хоёр матрицыг үржүүлэх (<span class="math inline">\(X = YZ\)</span>, энд <span class="math inline">\(Y\)</span> нь <span class="math inline">\(m \times n\)</span>, <span class="math inline">\(Z\)</span> нь <span class="math inline">\(n \times p\)</span>) өөрийн <code>matmult</code> Python функцийг боловсруулж, алдааг нь засварлан шалгана уу. Үржвэрийг хэрэгжүүлэхдээ давхар <code>for</code> давталт ашиглаж, буруу тохиолдлуудыг илрүүлэх алдааны хамгаалалт (error traps) оруулна уу. Програмаа буруу тохиолдлуудыг оролцуулан Бодлого 8.4-ийн матрицууд дээр шалгана уу.</p>
+<p><strong>8.7</strong> Матрицын хөрвүүлэлтийг (transpose) үүсгэх өөрийн <code>tranmat</code> Python функцийг боловсруулж, алдааг нь засварлан шалгана уу. Хөрвүүлэлтийг хэрэгжүүлэхдээ давхар <code>for</code> давталт ашиглана уу. Бодлого 8.4-ийн матрицууд дээр шалгана уу.</p>
+<p><strong>8.8</strong> Сэлгэмлийн матриц ашиглан матрицын мөрүүдийн байрыг солих өөрийн <code>rowperm</code> Python функцийг боловсруулж, алдааг нь засварлан шалгана уу. Функцийн эхний мөрүүд дараах байдалтай байх ёстой:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb108"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb108-1"><a href="#cb108-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb108-2"><a href="#cb108-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb108-3"><a href="#cb108-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> rowperm(A,r1,r2):</span>
+<span id="cb108-4"><a href="#cb108-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb108-5"><a href="#cb108-5" aria-hidden="true" tabindex="-1"></a><span class="co">    rowperm: switches rows of matrix A by</span></span>
+<span id="cb108-6"><a href="#cb108-6" aria-hidden="true" tabindex="-1"></a><span class="co">    multiplying by a permutation matrix</span></span>
+<span id="cb108-7"><a href="#cb108-7" aria-hidden="true" tabindex="-1"></a><span class="co">    PA = rowperm(A,r1,r2)</span></span>
+<span id="cb108-8"><a href="#cb108-8" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
+<span id="cb108-9"><a href="#cb108-9" aria-hidden="true" tabindex="-1"></a><span class="co">      A = original matrix</span></span>
+<span id="cb108-10"><a href="#cb108-10" aria-hidden="true" tabindex="-1"></a><span class="co">      r1, r2 = rows to be switched</span></span>
+<span id="cb108-11"><a href="#cb108-11" aria-hidden="true" tabindex="-1"></a><span class="co">    output:</span></span>
+<span id="cb108-12"><a href="#cb108-12" aria-hidden="true" tabindex="-1"></a><span class="co">      PA = matrix A with rows r1 and r2 switches</span></span>
+<span id="cb108-13"><a href="#cb108-13" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Жишээлбэл, хэрэглэгч анхны матрицын хэмжээсээс хэтэрсэн мөр заасан гэх мэт буруу оролтод зориулсан алдааны хамгаалалт оруулна уу.</p>
+<p><strong>8.9</strong> Хоолойгоор холбогдсон таван савыг <a href="#fig-p8-9" class="quarto-xref">Зураг&nbsp;<span>8.10</span></a> -д харуулав. Хоолой бүрээр дамжих бүрэлдэхүүн хэсгийн массын урсгалын хурдыг эзлэхүүний зарцуулалт <span class="math inline">\(Q\)</span> (<span class="math inline">\(\text{л/мин}\)</span>) болон тухайн бүрэлдэхүүн хэсгийн концентраци <span class="math inline">\(c\)</span> (<span class="math inline">\(\text{г/л}\)</span>)-ийн үржврээр тооцоолно. Тогтворжсон төлөвийн нөхцөлд реактор тус бүр рүү орох болон гарах массын урсгалын хурд тэнцүү байх ёстой. Сав бүр сайн холилдсон тул савнаас гарч буй концентраци нь сав доторх концентрацитай ижил байна. Жишээлбэл, эхний савны хувьд <em>массын балансыг</em> дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+Q_{01} c_{01} + Q_{31} c_3 = Q_{15} c_1 + Q_{12} c_1
+\]</span></p>
+<div id="fig-p8-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-9.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.10: Хоолойгоор холбогдсон таван сав.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-p8-9" class="quarto-xref">Зураг&nbsp;<span>8.10</span></a> -д харуулсан үлдсэн савнуудын хувьд массын балансыг бичиж, шугаман тэгшитгэлийн системийг матрицын хэлбэрээр илэрхийлнэ үү. Дараа нь сав бүр дэх концентрацийг олох Python код бичнэ үү.</p>
+<p><strong>8.10</strong> Барилгын бүтээцийн инженерчлэлийн нэг чухал бодлого бол статик тодорхойлогдсон ферм (statically determinate truss) дэх хүчнүүдийг олох явдал юм (<a href="#fig-p8-10" class="quarto-xref">Зураг&nbsp;<span>8.11</span></a>). Энэ төрлийн бүтээцийг хүчний балансаас гарган авсан холбоотой шугаман алгебрын тэгшитгэлийн системээр дүрсэлж болно. Зангилаа бүрийн чөлөөт биеийн диаграммд үндэслэн систем тайван төлөвт байгаа тул зангилаа бүр дээрх хэвтээ болон босоо чиглэлийн хүчнүүдийн нийлбэр тэг байх ёстой. Иймд 1-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = -F_1\cos(30^\circ) + F_3\cos(60^\circ) + F_{1,h} \\
+\sum F_V &amp;= 0 = -F_1\sin(30^\circ) - F_3\sin(60^\circ) + F_{1,v}
+\end{aligned}
+\]</span></p>
+<p>2-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = F_2 - F_1\cos(30^\circ) + F_{2,h} + H_2 \\
+\sum F_V &amp;= 0 = F_1\sin(30^\circ) + F_{2,v} + V_2
+\end{aligned}
+\]</span></p>
+<p>болон 3-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = -F_3\cos(60^\circ) + F_{3,h} \\
+\sum F_V &amp;= 0 = F_3\sin(60^\circ) + F_{3,v} + V_3
+\end{aligned}
+\]</span></p>
+<p>энд <span class="math inline">\(F_{i,h}\)</span> нь <span class="math inline">\(i\)</span>-р зангилаанд үйлчилж буй гадаад хэвтээ хүч (баруун тийш эерэг), <span class="math inline">\(F_{i,v}\)</span> нь <span class="math inline">\(i\)</span>-р зангилаанд үйлчилж буй гадаад босоо хүч (дээш эерэг). Иймд энэ бодлогод 1-р зангилаа дээрх доош чиглэсэн <span class="math inline">\(1000\text{ Н}\)</span> (эсвэл <span class="math inline">\(2000\text{ Н}\)</span>) хүч нь <span class="math inline">\(F_{1,v} = -2000\)</span>-д харгалзана. Энэ бодлогын хувьд бусад бүх <span class="math inline">\(F_{i,h}\)</span> болон <span class="math inline">\(F_{i,v}\)</span> нь тэг байна. Энэхүү шугаман алгебрын тэгшитгэлийн системийг матрицын хэлбэрээр илэрхийлж, дараа нь үл мэдэгдэгчдийг олохдоо Python ашиглана уу.</p>
+<div id="fig-p8-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-10.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.11: Статик тодорхойлогдсон ферм.
+</figcaption>
+</figure>
+</div>
+<p><strong>8.11</strong> <a href="#fig-p8-11" class="quarto-xref">Зураг&nbsp;<span>8.12</span></a> -д харуулсан гурван масс — дөрвөн пүршт системийг авч үзье. Масс бүрийн хувьд чөлөөт биеийн диаграммыг нь ашиглан <span class="math inline">\(\sum F_x = m a_x\)</span>-ээс хөдөлгөөний тэгшитгэлүүдийг гарган авбал дараах дифференциал тэгшитгэлүүд үүснэ:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\ddot{x}_1 + \left(\frac{k_1 + k_2}{m_1}\right) x_1 - \left(\frac{k_2}{m_1}\right) x_2 &amp;= 0 \\
+\ddot{x}_2 - \left(\frac{k_2}{m_2}\right) x_1 + \left(\frac{k_2 + k_3}{m_2}\right) x_2 - \left(\frac{k_3}{m_2}\right) x_3 &amp;= 0 \\
+\ddot{x}_3 - \left(\frac{k_3}{m_3}\right) x_2 + \left(\frac{k_3 + k_4}{m_3}\right) x_3 &amp;= 0
+\end{aligned}
+\]</span></p>
+<p>энд <span class="math inline">\(x_i\)</span> нь <span class="math inline">\(i\)</span>-р массын тэнцвэрийн байрлалаас баруун тийш шилжсэн шилжилт, <span class="math inline">\(k_1 = k_4 = 10\text{ Н/м}\)</span>, <span class="math inline">\(k_2 = k_3 = 30\text{ Н/м}\)</span> болон <span class="math inline">\(m_1 = m_2 = m_3 = 1\text{ кг}\)</span>. Гурван тэгшитгэлийг матрицын хэлбэрээр бичиж болно:</p>
+<p><span class="math display">\[
+0 = [\text{хурдатгалын вектор } \ddot{x}] + [k/m \text{ матриц}][\text{шилжилтийн вектор } x]
+\]</span></p>
+<div id="fig-p8-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-11.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.12: Гурван масс — дөрвөн пүршт систем.
+</figcaption>
+</figure>
+</div>
+<p><span class="math inline">\(k/m\)</span> матриц нь гурван диагональ (tridiagonal) хэлбэртэй байна. Тодорхой нэг агшинд <span class="math inline">\(x_1 = 0.05\text{ м}\)</span>, <span class="math inline">\(x_2 = 0.04\text{ м}\)</span> болон <span class="math inline">\(x_3 = 0.03\text{ м}\)</span> байна. Эдгээр нөхцөлийн хувьд хурдатгалын векторыг тооцоолно уу.</p>
+<p><strong>8.12</strong> Жишээ 8.2-той ижил тооцооллыг гүйцэтгэхдээ дараах үзүүлэлтүүдтэй таван үсрэгчийг ашиглана уу:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Үсрэгч</th>
+<th style="text-align: center;">Масс (кг)</th>
+<th style="text-align: center;">Харимхайн коэффициент (Н/м)</th>
+<th style="text-align: center;">Сунаагүй олсны урт (м)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">55</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">50</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>8.13</strong> Гурван масс ижил пүршнүүдийн цуваанаас босоо байдлаар дүүжлэгдсэн бөгөөд 1-р масс хамгийн дээр, 3-р масс хамгийн доор байна. Хэрэв <span class="math inline">\(m_1 = 2\text{ кг}\)</span>, <span class="math inline">\(m_2 = 3\text{ кг}\)</span>, <span class="math inline">\(m_3 = 2.5\text{ кг}\)</span> болон <span class="math inline">\(k\)</span>-ууд <span class="math inline">\(= 10\text{ Н/м}\)</span> бол шилжилтүүдийг бодох Python скрипт бичнэ үү.</p>
+<p><strong>8.14</strong> <a href="#sec-8-3" class="quarto-xref"><span>Хэсэг 8.3</span></a> -т хийсэнтэй ижил тооцооллыг <a href="#fig-p8-14" class="quarto-xref">Зураг&nbsp;<span>8.13</span></a> дахь хэлхээний хувьд гүйцэтгэнэ үү.</p>
+<div id="fig-p8-14" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-14.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.13: Бодлого 8.14-ийн эсэргүүцлийн хэлхээ.
+</figcaption>
+</figure>
+</div>
+<p><strong>8.15</strong> <a href="#sec-8-3" class="quarto-xref"><span>Хэсэг 8.3</span></a> -т хийсэнтэй ижил тооцооллыг <a href="#fig-p8-15" class="quarto-xref">Зураг&nbsp;<span>8.14</span></a> дахь хэлхээний хувьд гүйцэтгэнэ үү.</p>
+<div id="fig-p8-15" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-15.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.14: Бодлого 8.15-ийн эсэргүүцлийн хэлхээ.
+</figcaption>
+</figure>
+</div>
+<p><strong>8.16</strong> Десорбцийн багана (stripper column)-ыг шингэн урсгалаас хүсээгүй бохирдуулагч бодисуудыг ялган зайлуулахад ашигладаг. Уг процессыг зургаан шаттай баганын хувьд <a href="#fig-p8-16" class="quarto-xref">Зураг&nbsp;<span>8.15</span></a> -д дүрсэлсэн байна. Шингэн нь дээд хэсгээр орж доод хэсгээр гарах бол хий нь доод хэсгээр орж дээд хэсгээр гардаг. Хэд хэдэн контактын шатуудаар дамжин шингэн болон хий холилдож, шат бүр дээр масс шилжилтийн тэнцвэр тогтдог. Аажмаар хүсээгүй нэгдлүүд хийн урсгал руу шилжиж, цааш нь цэвэршүүлэх боломжтой болдог. <a href="#fig-p8-16" class="quarto-xref">Зураг&nbsp;<span>8.15</span></a> дахь зургаан шаттай баганын энгийн загварыг авч үзье. <span class="math inline">\(m\)</span>-р шат дээрх шингэний (<span class="math inline">\(x_m\)</span>) болон уурын (<span class="math inline">\(y_m\)</span>) молийн хувь хоорондын тэнцвэрийн хамаарал нь дараах томьёогоор өгөгдөнө:</p>
+<p><span class="math display">\[
+y_m = a x_m + b
+\]</span></p>
+<div id="fig-p8-16" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p8-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p8-16.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p8-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.15: Зургаан шаттай десорбцийн багана (stripper column).
+</figcaption>
+</figure>
+</div>
+<p>Оролтын найрлагууд болох <span class="math inline">\(x_0\)</span> болон <span class="math inline">\(y_7\)</span>-г шингэний (<span class="math inline">\(L\)</span>) болон хийн (<span class="math inline">\(G\)</span>) молийн урсгалын хурдуудын хамт өгөгдсөн гэж үзнэ. Бүх шат дээрх найрлагуудыг, ялангуяа гаралтын найрлагууд болох <span class="math inline">\(y_1\)</span> болон <span class="math inline">\(x_6\)</span>-г тооцоолох шаардлагатай. Үүнийг хийхийн тулд төлөөлөх <span class="math inline">\(n\)</span>-р шат дээр бүрэлдэхүүн хэсгийн материалын балансыг бичнэ:</p>
+<p><span class="math display">\[
+L x_{n-1} + G y_{n+1} = L x_n + G y_n
+\]</span></p>
+<p>Тэнцвэрийн хамаарлыг орлуулан бичвэл энэ нь дараах хэлбэрт орно:</p>
+<p><span class="math display">\[
+L x_{n-1} - (L + Ga) x_n + Ga x_{n+1} = 0
+\]</span></p>
+<p>Баганын хувьд нийт тэгшитгэлийн систем нь:</p>
+<p><span class="math display">\[
+\begin{aligned}
+-(L + Ga)x_1 + Ga x_2 &amp;= -L x_0 \\
+L x_1 - (L + Ga)x_2 + Ga x_3 &amp;= 0 \\
+L x_2 - (L + Ga)x_3 + Ga x_4 &amp;= 0 \\
+L x_3 - (L + Ga)x_4 + Ga x_5 &amp;= 0 \\
+L x_4 - (L + Ga)x_5 + Ga x_6 &amp;= 0 \\
+L x_5 - (L + Ga)x_6 &amp;= -G(y_7 + b)
+\end{aligned}
+\]</span></p>
+<p>Шингэний найрлагууд болох <span class="math inline">\(x\)</span>-үүдийг, дараа нь <span class="math inline">\(y\)</span>-үүдийг бодож олох Python скрипт бичнэ үү. Эдгээрийн шатны дугаараас хамаарах графикийг байгуулна уу. Параметрийн утгууд нь:</p>
+<ul>
+<li>Шингэний урсгалын хурд: <span class="math inline">\(L = 20\text{ моль/с}\)</span></li>
+<li>Оролтын шингэний молийн хувь: <span class="math inline">\(x_0 = 0\)</span></li>
+<li>Хийн урсгалын хурд: <span class="math inline">\(G = 12\text{ моль/с}\)</span></li>
+<li>Оролтын хийн молийн хувь: <span class="math inline">\(y_7 = 0.1\)</span></li>
+<li>Тэнцвэрийн загвар: <span class="math inline">\(a = 0.7\)</span>, <span class="math inline">\(b = 0\)</span></li>
+</ul>
+<p><em>Зөвлөмж:</em> Энэ тэгшитгэлийн системийн коэффициентүүдийн матриц нь мөр бүрдээ ижил дараалалтай утгууд бүхий гурван диагональ матриц болохыг та анзаарах болно. Бүх элемент нь тэг байх коэффициентүүдийн матриц үүсгээд, дараа нь <code>for</code> давталтаар гурван диагональ элементүүдийг нь оноож өгөөрэй. Ингэснээр та ердөө зургаан шатны оронд 100 шаттай бодлогыг ч яг ижилхэн хялбархан байгуулж чадна.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./7.html" class="pagination-link" aria-label="Оновчлол">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./9.html" class="pagination-link" aria-label="Гауссын зайлуулах арга">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

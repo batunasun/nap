@@ -71,6 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./6.html" rel="next">
 <link href="./4.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -84,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -395,6 +396,36 @@ window.Quarto = {
  <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -694,39 +725,53 @@ f(x_l)f(x_u) &lt; 0
 </figcaption>
 </figure>
 </div>
-<p><code>xmin</code>-ээс <code>xmax</code> хүртэлх мужид <code>func</code> функцийн язгууруудыг олох алхамт хайлтыг хэрэгжүүлэх Python функц бичиж болно (<span class="quarto-unresolved-ref">?fig-5-4</span>). Нэмэлт түлхүүр аргумент <code>ns</code> нь хэрэглэгчид уг муж дахь дэд завсрын тоог зааж өгөх боломжийг олгоно. Хэрэв <code>ns</code>-ийг орхигдуулбал анхдагч утгаараа 50 гэж авна. Дэд завсар бүрээр гүйхийн тулд <code>for</code> давталтыг ашиглана. Хэрэв тэмдгийн өөрчлөлт гарвал дээд ба доод хязгааруудыг <code>xb</code> массивт хадгална.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<p><code>xmin</code>-ээс <code>xmax</code> хүртэлх мужид <code>func</code> функцийн язгууруудыг олох алхамт хайлтыг хэрэгжүүлэх Python функц бичиж болно (<a href="#fig-5-4" class="quarto-xref">Зураг&nbsp;<span>5.4</span></a>). Нэмэлт түлхүүр аргумент <code>ns</code> нь хэрэглэгчид уг муж дахь дэд завсрын тоог зааж өгөх боломжийг олгоно. Хэрэв <code>ns</code>-ийг орхигдуулбал анхдагч утгаараа 50 гэж авна. Дэд завсар бүрээр гүйхийн тулд <code>for</code> давталтыг ашиглана. Хэрэв тэмдгийн өөрчлөлт гарвал дээд ба доод хязгааруудыг <code>xb</code> массивт хадгална.</p>
+<div id="fig-5-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div id="d533ef5a" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> incsearch(func,xmin,xmax,ns<span class="op">=</span><span class="dv">50</span>):</span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="co">    incsearch: incremental search locator</span></span>
-<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a><span class="co">      incsearch(func,xmin,xmax,ns)</span></span>
-<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="co">      finds brackets of x that contain sign changes in</span></span>
-<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="co">      a function of x on an interval</span></span>
-<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
-<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a><span class="co">      func = name of the function</span></span>
-<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a><span class="co">      xmin, xmax = endpoints of the interval</span></span>
-<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a><span class="co">      ns = number of subintervals, default value = 50</span></span>
-<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a><span class="co">    output: a tuple containing</span></span>
-<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a><span class="co">      nb = number of bracket pairs found</span></span>
-<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="co">      xb = list of bracket pair values</span></span>
-<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a><span class="co">      or returns "no brackets found"</span></span>
-<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.linspace(xmin,xmax,ns) <span class="co"># create array of x values</span></span>
-<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> [] <span class="co"># build array of corresponding function values</span></span>
-<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(ns<span class="op">-</span><span class="dv">1</span>):</span>
-<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>        f.append(func(x[k]))</span>
-<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>    nb <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>    xb <span class="op">=</span> []</span>
-<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(ns<span class="op">-</span><span class="dv">2</span>): <span class="co"># check adjacent pairs of function values</span></span>
-<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(x[k])<span class="op">*</span>func(x[k<span class="op">+</span><span class="dv">1</span>])<span class="op">&lt;</span><span class="dv">0</span>: <span class="co"># for sign change</span></span>
-<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a>            nb <span class="op">=</span> nb <span class="op">+</span> <span class="dv">1</span> <span class="co"># increment the bracket counter</span></span>
-<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a>            xb.append((x[k],x[k<span class="op">+</span><span class="dv">1</span>])) <span class="co"># save the bracketing pair</span></span>
-<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> nb <span class="op">==</span> <span class="dv">0</span>:</span>
-<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'no brackets found'</span></span>
-<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
-<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> nb,xb</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>: Алхамт хайлтыг хэрэгжүүлэх Python функц {#fig-5-4}</p>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> incsearch(func, xmin, xmax, ns<span class="op">=</span><span class="dv">50</span>):</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a><span class="co">    incsearch: алхамт хайлтын функц</span></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a><span class="co">      incsearch(func,xmin,xmax,ns)</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="co">      Өгсөн завсарт функцийн утга тэмдгээ солих</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="co">      дэд завсруудыг олно.</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a><span class="co">      func = шалгах функц</span></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a><span class="co">      xmin, xmax = завсрын хоёр төгсгөл</span></span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a><span class="co">      ns = хуваалтын цэгийн тоо, анхдагч утга нь 50</span></span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="co">      (nb, xb) гэсэн хос утга буцаана.</span></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a><span class="co">      nb = олдсон дэд завсрын тоо</span></span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a><span class="co">      xb = дэд завсар бүрийн хоёр төгсгөлийг агуулсан жагсаалт</span></span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a><span class="co">      Дэд завсар олдоогүй бол "no brackets found" мөрийг буцаана.</span></span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> np.linspace(xmin, xmax, ns)  <span class="co"># x-ийн утгуудын массив үүсгэнэ</span></span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> []  <span class="co"># Функцийн харгалзах утгуудыг жагсаалтад цуглуулна</span></span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(ns <span class="op">-</span> <span class="dv">1</span>):</span>
+<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>        f.append(func(x[k]))</span>
+<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>    nb <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>    xb <span class="op">=</span> []</span>
+<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(</span>
+<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a>        ns <span class="op">-</span> <span class="dv">2</span></span>
+<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>    ):  <span class="co"># Зэргэлдээ цэгүүд дээрх функцийн утгуудыг хосоор нь шалгана</span></span>
+<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(x[k]) <span class="op">*</span> func(x[k <span class="op">+</span> <span class="dv">1</span>]) <span class="op">&lt;</span> <span class="dv">0</span>:  <span class="co"># Хоёр утга эсрэг тэмдэгтэй бол</span></span>
+<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>            nb <span class="op">=</span> nb <span class="op">+</span> <span class="dv">1</span>  <span class="co"># Олдсон дэд завсрын тоог нэгээр нэмнэ</span></span>
+<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>            xb.append((x[k], x[k <span class="op">+</span> <span class="dv">1</span>]))  <span class="co"># Дэд завсрын хоёр төгсгөлийг хадгална</span></span>
+<span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> nb <span class="op">==</span> <span class="dv">0</span>:</span>
+<span id="cb18-33"><a href="#cb18-33" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">"no brackets found"</span></span>
+<span id="cb18-34"><a href="#cb18-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb18-35"><a href="#cb18-35" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> nb, xb  <span class="co"># Энд одоо байгаа кодоо оруулна</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.4: Алхамт хайлтыг хэрэгжүүлэх Python функц
+</figcaption>
+</figure>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -738,7 +783,7 @@ f(x_l)f(x_u) &lt; 0
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p><span class="quarto-unresolved-ref">?fig-5-4</span> дахь Python-ийн <code>incsearch</code> функцийг ашиглан <span class="math inline">\([3, 6]\)</span> завсарт дараах функцийн язгууруудыг хашсан завсруудыг тодорхойлно уу:</p>
+<p><a href="#fig-5-4" class="quarto-xref">Зураг&nbsp;<span>5.4</span></a> дахь Python-ийн <code>incsearch</code> функцийг ашиглан <span class="math inline">\([3, 6]\)</span> завсарт дараах функцийн язгууруудыг хашсан завсруудыг тодорхойлно уу:</p>
 <p><span id="eq-5-4"><span class="math display">\[
 f(x) = \sin(10x) + \cos(3x)
 \tag{5.4}\]</span></span></p>
@@ -779,14 +824,14 @@ f(x) = \sin(10x) + \cos(3x)
 </section>
 <section id="sec-5-4" class="level2" data-number="5.4">
 <h2 data-number="5.4" class="anchored" data-anchor-id="sec-5-4"><span class="header-section-number">5.4</span> Таллан хуваах арга</h2>
-<p><em>Таллан хуваах арга (bisection method)</em> нь алхамт хайлтын аргын нэг хувилбар бөгөөд давталт бүрд язгуурыг агуулсан завсрыг хоёр тэнцүү хэсэгт хуваадаг. Хэрэв функц нэгэн завсарт тэмдгээ өөрчилж байвал дундаж цэг (midpoint) дээрх функцийн утгыг тооцоолно. Дараа нь тэмдгийн өөрчлөлт гарч буй хагас завсарт язгуур оршиж байна гэж тодорхойлно. Тэрхүү дэд завсар нь дараагийн давталтын завсар болно. Язгуурыг шаардлагатай нарийвчлалтайгаар олох хүртэл энэ үйл явцыг давтана. Уг аргын график дүрслэлийг <a href="#fig-5-5" class="quarto-xref">Зураг&nbsp;<span>5.4</span></a> -д үзүүлэв. Дараагийн жишээнд энэ аргад хийгдэх бодит тооцооллыг харуулна.</p>
+<p><em>Таллан хуваах арга (bisection method)</em> нь алхамт хайлтын аргын нэг хувилбар бөгөөд давталт бүрд язгуурыг агуулсан завсрыг хоёр тэнцүү хэсэгт хуваадаг. Хэрэв функц нэгэн завсарт тэмдгээ өөрчилж байвал дундаж цэг (midpoint) дээрх функцийн утгыг тооцоолно. Дараа нь тэмдгийн өөрчлөлт гарч буй хагас завсарт язгуур оршиж байна гэж тодорхойлно. Тэрхүү дэд завсар нь дараагийн давталтын завсар болно. Язгуурыг шаардлагатай нарийвчлалтайгаар олох хүртэл энэ үйл явцыг давтана. Уг аргын график дүрслэлийг <a href="#fig-5-5" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a> -д үзүүлэв. Дараагийн жишээнд энэ аргад хийгдэх бодит тооцооллыг харуулна.</p>
 <div id="fig-5-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-5-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-5-5.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.4: Таллан хуваах аргын график дүрслэл. Энэхүү график нь Жишээ 5.4-ийн эхний дөрвөн давталтад харгалзана.
+Зураг&nbsp;5.5: Таллан хуваах аргын график дүрслэл. Энэхүү график нь Жишээ 5.4-ийн эхний дөрвөн давталтад харгалзана.
 </figcaption>
 </figure>
 </div>
@@ -943,20 +988,20 @@ x_r = \frac{125 + 162.5}{2} = 143.75
 </tbody>
 </table>
 <p>Ийнхүү найман давталтын дараа <span class="math inline">\(\varepsilon_a\)</span> нь эцэстээ <span class="math inline">\(\varepsilon_s = 0.5\%\)</span>-аас доош орж, тооцооллыг зогсоож болно.</p>
-<p>Эдгээр үр дүнг <a href="#fig-5-6" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a> -д нэгтгэн харуулав. Жинхэнэ алдааны «долгиолсон» (ragged) шинж чанар нь таллан хуваах аргын хувьд жинхэнэ язгуур нь хашсан завсрын аль ч хэсэгт оршиж болохтой холбоотой. 3-р давталт дээрх шиг жинхэнэ язгуур завсрын аль нэг захад ойр орших үед жинхэнэ болон ойролцоо алдаанууд хоорондоо хол зөрүүтэй байдаг. Харин 4-р давталт дээрх шиг жинхэнэ язгуур завсрын төвд ойр байвал тэдгээр нь хоорондоо ойр байна.</p>
+<p>Эдгээр үр дүнг <a href="#fig-5-6" class="quarto-xref">Зураг&nbsp;<span>5.6</span></a> -д нэгтгэн харуулав. Жинхэнэ алдааны «долгиолсон» (ragged) шинж чанар нь таллан хуваах аргын хувьд жинхэнэ язгуур нь хашсан завсрын аль ч хэсэгт оршиж болохтой холбоотой. 3-р давталт дээрх шиг жинхэнэ язгуур завсрын аль нэг захад ойр орших үед жинхэнэ болон ойролцоо алдаанууд хоорондоо хол зөрүүтэй байдаг. Харин 4-р давталт дээрх шиг жинхэнэ язгуур завсрын төвд ойр байвал тэдгээр нь хоорондоо ойр байна.</p>
 <div id="fig-5-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-5-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-5-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.5: Таллан хуваах аргын алдаанууд. Жинхэнэ ба ойролцоо алдаануудыг давталтын тооноос хамааруулан дүрсэлсэн байна.
+Зураг&nbsp;5.6: Таллан хуваах аргын алдаанууд. Жинхэнэ ба ойролцоо алдаануудыг давталтын тооноос хамааруулан дүрсэлсэн байна.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Хэдийгээр ойролцоо алдаа нь жинхэнэ алдааны яг нарийн үнэлгээг өгдөггүй ч <a href="#fig-5-6" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a> нь <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_t\)</span>-ийн буурах хандлагыг зөв тусгаж байгааг харуулж байна. Нэмж дурдахад, график нь <span class="math inline">\(\varepsilon_a\)</span> үргэлж <span class="math inline">\(\varepsilon_t\)</span>-ээс их байдаг гэсэн таатай шинж чанарыг харуулж байна. Тиймээс <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s\)</span>-ээс доош ороход язгуурын үр дүн нь урьдчилан тогтоосон зөвшөөрөгдөх түвшнээс доошгүй нарийвчлалтай байгаа гэдэгт бүрэн итгэлтэйгээр тооцооллыг зогсоож болно.</p>
+<p>Хэдийгээр ойролцоо алдаа нь жинхэнэ алдааны яг нарийн үнэлгээг өгдөггүй ч <a href="#fig-5-6" class="quarto-xref">Зураг&nbsp;<span>5.6</span></a> нь <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_t\)</span>-ийн буурах хандлагыг зөв тусгаж байгааг харуулж байна. Нэмж дурдахад, график нь <span class="math inline">\(\varepsilon_a\)</span> үргэлж <span class="math inline">\(\varepsilon_t\)</span>-ээс их байдаг гэсэн таатай шинж чанарыг харуулж байна. Тиймээс <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s\)</span>-ээс доош ороход язгуурын үр дүн нь урьдчилан тогтоосон зөвшөөрөгдөх түвшнээс доошгүй нарийвчлалтай байгаа гэдэгт бүрэн итгэлтэйгээр тооцооллыг зогсоож болно.</p>
 <p>Ганц жишээн дээр үндэслэн ерөнхий дүгнэлт гаргах нь эрсдэлтэй хэдий ч таллан хуваах аргын хувьд <span class="math inline">\(\varepsilon_a\)</span> үргэлж <span class="math inline">\(\varepsilon_t\)</span>-ээс их байдгийг баталж болно. Энэ нь таллан хуваах аргаар <span class="math inline">\(x_r = (x_l + x_u)/2\)</span> гэж ойролцоо язгуурыг олох бүрд жинхэнэ язгуур нь <span class="math inline">\(\Delta x = x_u - x_l\)</span> завсрын хаа нэгтээ оршдогтой холбоотой. Иймд язгуур нь бидний үнэлгээнээс <span class="math inline">\(\pm \Delta x/2\)</span> хязгаарт орших ёстой. Жишээлбэл, Жишээ 5.5-ыг зогсоох үед бид дараах тодорхой мэдэгдлийг хийж чадна:</p>
 <p><span class="math display">\[
 x_r = 143.1641 \pm \frac{143.7500 - 142.5781}{2} \cong 143.1641 \pm 0.5859
@@ -988,31 +1033,43 @@ n \cong \log_2\left(\frac{150}{0.01}\right) = \frac{\log_{10}\left(\frac{150}{0.
 <p>Бид таллан хуваах аргыг дуусгах нөхцөлийг тодорхойлоход харьцангуй алдааг ашиглахыг харуулахын зэрэгцээ абсолют алдааны шаардлагыг хангахын тулд тодорхой тооны давталт гүйцэтгэх өөр нэг хувилбарыг мөн үзүүлнэ. Дээрх жишээнд үзүүлсэнчлэн хоёр дахь хувилбарыг хэрэглэхэд бодлогын физик утга агуулгын талаарх мэдлэг ихэвчлэн тус болдог.</p>
 <section id="sec-5-4-1" class="level3" data-number="5.4.1">
 <h3 data-number="5.4.1" class="anchored" data-anchor-id="sec-5-4-1"><span class="header-section-number">5.4.1</span> Таллан хуваах аргын Python функцүүд</h3>
-<p>Эхний Python функц болох <code>bisect1</code>-ийг <span class="quarto-unresolved-ref">?fig-5-7</span> -д харуулав. Функцэд гурван аргумент дамжуулна: бодох функцийн нэр болон доод, дээд анхны таамгууд. <code>bisect1</code> функц эхлээд анхны таамгууд шийдийг хашиж байгаа эсэхийг шалгаж, хэрэв тийм биш бол алдааны мэдэгдэл буцаана. Хэрэв анхны таамгууд шаардлага хангавал аргыг 20 удаа давтан ажиллуулж, анхны завсрын саяны нэг хэсгийн нарийвчлалтай язгуурын үнэлгээг гарган авна.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bisect1(func,xl,xu,maxit<span class="op">=</span><span class="dv">20</span>):</span>
+<p>Эхний Python функц болох <code>bisect1</code>-ийг <a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> -д харуулав. Функцэд гурван аргумент дамжуулна: бодох функцийн нэр болон доод, дээд анхны таамгууд. <code>bisect1</code> функц эхлээд анхны таамгууд шийдийг хашиж байгаа эсэхийг шалгаж, хэрэв тийм биш бол алдааны мэдэгдэл буцаана. Хэрэв анхны таамгууд шаардлага хангавал аргыг 20 удаа давтан ажиллуулж, анхны завсрын саяны нэг хэсгийн нарийвчлалтай язгуурын үнэлгээг гарган авна.</p>
+<div id="fig-5-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bisect1(func, xl, xu, maxit<span class="op">=</span><span class="dv">20</span>):</span>
 <span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Uses the bisection method to estimate a root of func(x).</span></span>
-<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="co">    The method is iterated maxit (default = 20) times.</span></span>
-<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a><span class="co">      func = name of the function</span></span>
-<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a><span class="co">      xl = lower guess</span></span>
-<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a><span class="co">      xu = upper guess</span></span>
-<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a><span class="co">      xm = root estimate</span></span>
-<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a><span class="co">      or</span></span>
-<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a><span class="co">      error message if initial guesses do not bracket solution</span></span>
-<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> func(xl)<span class="op">*</span>func(xu)<span class="op">&gt;</span><span class="dv">0</span>:</span>
-<span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'initial estimates do not bracket solution'</span></span>
-<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
-<span id="cb27-17"><a href="#cb27-17" aria-hidden="true" tabindex="-1"></a>        xm <span class="op">=</span> (xl<span class="op">+</span>xu)<span class="op">/</span><span class="dv">2</span></span>
-<span id="cb27-18"><a href="#cb27-18" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(xm)<span class="op">*</span>func(xl)<span class="op">&gt;</span><span class="dv">0</span>:</span>
-<span id="cb27-19"><a href="#cb27-19" aria-hidden="true" tabindex="-1"></a>            xl <span class="op">=</span> xm</span>
-<span id="cb27-20"><a href="#cb27-20" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb27-21"><a href="#cb27-21" aria-hidden="true" tabindex="-1"></a>            xu <span class="op">=</span> xm</span>
-<span id="cb27-22"><a href="#cb27-22" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> xm</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>: Тогтмол 20 давталтаар таллан хуваах аргыг хэрэгжүүлэх Python функц {#fig-5-7}</p>
-<p><span class="quarto-unresolved-ref">?fig-5-7</span> дахь таллан хуваах аргын хэрэгжүүлэлт нь ердөө арван мөр код бүхий маш товч болохыг анхаарна уу. Уг кодыг доор шалгаж үзэхэд хүссэн үр дүнгээ гаргаж байна.</p>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="co">    func(x) функцийн язгуурыг таллан хуваах аргаар ойролцоолон олно.</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Аргыг maxit удаа (анхдагч утга нь 20) давтан хэрэгжүүлнэ.</span></span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a><span class="co">        func  = язгуурыг нь олох функц</span></span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a><span class="co">        xl    = язгуурын доод хязгаарын анхны утга</span></span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a><span class="co">        xu    = язгуурын дээд хязгаарын анхны утга</span></span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a><span class="co">        maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a><span class="co">        xm = язгуурын ойролцоо утга</span></span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a><span class="co">        эсвэл</span></span>
+<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a><span class="co">        Анхны хязгаарууд язгуурыг хавчаагүй бол</span></span>
+<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a><span class="co">        алдааны мэдээлэл буцаана.</span></span>
+<span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> func(xl) <span class="op">*</span> func(xu) <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb27-17"><a href="#cb27-17" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'Анхны хязгаарууд язгуурыг хавчаагүй байна'</span></span>
+<span id="cb27-18"><a href="#cb27-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-19"><a href="#cb27-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
+<span id="cb27-20"><a href="#cb27-20" aria-hidden="true" tabindex="-1"></a>        xm <span class="op">=</span> (xl <span class="op">+</span> xu) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb27-21"><a href="#cb27-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-22"><a href="#cb27-22" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(xm) <span class="op">*</span> func(xl) <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb27-23"><a href="#cb27-23" aria-hidden="true" tabindex="-1"></a>            xl <span class="op">=</span> xm</span>
+<span id="cb27-24"><a href="#cb27-24" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb27-25"><a href="#cb27-25" aria-hidden="true" tabindex="-1"></a>            xu <span class="op">=</span> xm</span>
+<span id="cb27-26"><a href="#cb27-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> xm</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.7: Таллан хуваах аргын Python хэрэгжүүлэлт
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> дахь таллан хуваах аргын хэрэгжүүлэлт нь ердөө арван мөр код бүхий маш товч болохыг анхаарна уу. Уг кодыг доор шалгаж үзэхэд хүссэн үр дүнгээ гаргаж байна.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f(m):</span>
@@ -1025,42 +1082,57 @@ n \cong \log_2\left(\frac{150}{0.01}\right) = \frac{\log_{10}\left(\frac{150}{0.
 <span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> bisect1(f,<span class="dv">50</span>,<span class="dv">200</span>)</span>
 <span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'mass = </span><span class="sc">{0:7.3f}</span><span class="st"> kg'</span>.<span class="bu">format</span>(m))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>mass = 142.738 kg</code></pre>
-<p>Эсвэл бид харьцангуй алдааны шалгуурт суурилсан бөгөөд хэт олон давталт хийхээс сэргийлсэн хамгаалалттай Python функц бичиж болно. Үүнийг <span class="quarto-unresolved-ref">?fig-5-8</span> -д үзүүлэв.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bisect(func,xl,xu,es<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
+<p>Эсвэл бид харьцангуй алдааны шалгуурт суурилсан бөгөөд хэт олон давталт хийхээс сэргийлсэн хамгаалалттай Python функц бичиж болно. Үүнийг <a href="#fig-5-8" class="quarto-xref">Зураг&nbsp;<span>5.8</span></a> -д үзүүлэв.</p>
+<div id="fig-5-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bisect(func, xl, xu, es<span class="op">=</span><span class="fl">1.e-7</span>, maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Uses the bisection method to estimate a root of func(x).</span></span>
-<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a><span class="co">    The method is iterated until the relative error from</span></span>
-<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a><span class="co">    one iteration to the next falls below the specified</span></span>
-<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a><span class="co">    value or until the maximum number of iterations is</span></span>
-<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a><span class="co">    reached first.</span></span>
-<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a><span class="co">      func = name of the function</span></span>
-<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a><span class="co">      xl = lower guess</span></span>
-<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a><span class="co">      xu = upper guess</span></span>
-<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a><span class="co">      es = relative error specification (default 1.e-7)</span></span>
-<span id="cb30-13"><a href="#cb30-13" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = maximum number of iterations allowed (default 30)</span></span>
-<span id="cb30-14"><a href="#cb30-14" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb30-15"><a href="#cb30-15" aria-hidden="true" tabindex="-1"></a><span class="co">      xm = root estimate</span></span>
-<span id="cb30-16"><a href="#cb30-16" aria-hidden="true" tabindex="-1"></a><span class="co">      fm = function value at the root estimate</span></span>
-<span id="cb30-17"><a href="#cb30-17" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = actual relative error achieved</span></span>
-<span id="cb30-18"><a href="#cb30-18" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = number of iterations required</span></span>
-<span id="cb30-19"><a href="#cb30-19" aria-hidden="true" tabindex="-1"></a><span class="co">      or</span></span>
-<span id="cb30-20"><a href="#cb30-20" aria-hidden="true" tabindex="-1"></a><span class="co">      error message if initial guesses do not bracket solution</span></span>
-<span id="cb30-21"><a href="#cb30-21" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb30-22"><a href="#cb30-22" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> func(xl)<span class="op">*</span>func(xu)<span class="op">&gt;</span><span class="dv">0</span>:</span>
-<span id="cb30-23"><a href="#cb30-23" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'initial estimates do not bracket solution'</span></span>
-<span id="cb30-24"><a href="#cb30-24" aria-hidden="true" tabindex="-1"></a>    xmold <span class="op">=</span> xl</span>
-<span id="cb30-25"><a href="#cb30-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
-<span id="cb30-26"><a href="#cb30-26" aria-hidden="true" tabindex="-1"></a>        xm <span class="op">=</span> (xl<span class="op">+</span>xu)<span class="op">/</span><span class="dv">2</span></span>
-<span id="cb30-27"><a href="#cb30-27" aria-hidden="true" tabindex="-1"></a>        ea <span class="op">=</span> <span class="bu">abs</span>((xm<span class="op">-</span>xmold)<span class="op">/</span>xm)</span>
-<span id="cb30-28"><a href="#cb30-28" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> ea <span class="op">&lt;</span> es:  <span class="cf">break</span></span>
-<span id="cb30-29"><a href="#cb30-29" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(xm)<span class="op">*</span>func(xl)<span class="op">&gt;</span><span class="dv">0</span>:</span>
-<span id="cb30-30"><a href="#cb30-30" aria-hidden="true" tabindex="-1"></a>            xl <span class="op">=</span> xm</span>
-<span id="cb30-31"><a href="#cb30-31" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb30-32"><a href="#cb30-32" aria-hidden="true" tabindex="-1"></a>            xu <span class="op">=</span> xm</span>
-<span id="cb30-33"><a href="#cb30-33" aria-hidden="true" tabindex="-1"></a>        xmold <span class="op">=</span> xm</span>
-<span id="cb30-34"><a href="#cb30-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> xm,func(xm),ea,i<span class="op">+</span><span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>: Харьцангуй алдаа болон давталтын тооны зогсоох шалгуурыг агуулсан таллан хуваах аргын хэрэгжүүлэлт {#fig-5-8}</p>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a><span class="co">    func(x) функцийн язгуурыг таллан хуваах аргаар ойролцоолон олно.</span></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Дараалсан хоёр давталтын хоорондох харьцангуй алдаа</span></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a><span class="co">    өгөгдсөн хүлцэх хэмжээнээс бага болох хүртэл,</span></span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a><span class="co">    эсвэл давталтын хамгийн их тоонд хүрэх хүртэл</span></span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a><span class="co">    тооцооллыг үргэлжлүүлнэ.</span></span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a><span class="co">        func  = язгуурыг нь олох функц</span></span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a><span class="co">        xl    = язгуурын доод хязгаарын анхны утга</span></span>
+<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a><span class="co">        xu    = язгуурын дээд хязгаарын анхны утга</span></span>
+<span id="cb30-12"><a href="#cb30-12" aria-hidden="true" tabindex="-1"></a><span class="co">        es    = харьцангуй алдааны хүлцэх хэмжээ</span></span>
+<span id="cb30-13"><a href="#cb30-13" aria-hidden="true" tabindex="-1"></a><span class="co">                (анхдагч утга 1.e-7)</span></span>
+<span id="cb30-14"><a href="#cb30-14" aria-hidden="true" tabindex="-1"></a><span class="co">        maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb30-15"><a href="#cb30-15" aria-hidden="true" tabindex="-1"></a><span class="co">                (анхдагч утга 30)</span></span>
+<span id="cb30-16"><a href="#cb30-16" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb30-17"><a href="#cb30-17" aria-hidden="true" tabindex="-1"></a><span class="co">        xm    = язгуурын ойролцоо утга</span></span>
+<span id="cb30-18"><a href="#cb30-18" aria-hidden="true" tabindex="-1"></a><span class="co">        fm    = язгуурын ойролцоо утга дахь функцийн утга</span></span>
+<span id="cb30-19"><a href="#cb30-19" aria-hidden="true" tabindex="-1"></a><span class="co">        ea    = тооцоолсон харьцангуй алдаа</span></span>
+<span id="cb30-20"><a href="#cb30-20" aria-hidden="true" tabindex="-1"></a><span class="co">        i+1   = гүйцэтгэсэн давталтын тоо</span></span>
+<span id="cb30-21"><a href="#cb30-21" aria-hidden="true" tabindex="-1"></a><span class="co">        эсвэл</span></span>
+<span id="cb30-22"><a href="#cb30-22" aria-hidden="true" tabindex="-1"></a><span class="co">        Анхны хязгаарууд язгуурыг хавчаагүй бол</span></span>
+<span id="cb30-23"><a href="#cb30-23" aria-hidden="true" tabindex="-1"></a><span class="co">        алдааны мэдээлэл буцаана.</span></span>
+<span id="cb30-24"><a href="#cb30-24" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
+<span id="cb30-25"><a href="#cb30-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> func(xl) <span class="op">*</span> func(xu) <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb30-26"><a href="#cb30-26" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'Анхны хязгаарууд язгуурыг хавчаагүй байна'</span></span>
+<span id="cb30-27"><a href="#cb30-27" aria-hidden="true" tabindex="-1"></a>    xmold <span class="op">=</span> xl</span>
+<span id="cb30-28"><a href="#cb30-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
+<span id="cb30-29"><a href="#cb30-29" aria-hidden="true" tabindex="-1"></a>        xm <span class="op">=</span> (xl <span class="op">+</span> xu) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb30-30"><a href="#cb30-30" aria-hidden="true" tabindex="-1"></a>        ea <span class="op">=</span> <span class="bu">abs</span>((xm <span class="op">-</span> xmold) <span class="op">/</span> xm)</span>
+<span id="cb30-31"><a href="#cb30-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-32"><a href="#cb30-32" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> ea <span class="op">&lt;</span> es:</span>
+<span id="cb30-33"><a href="#cb30-33" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
+<span id="cb30-34"><a href="#cb30-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-35"><a href="#cb30-35" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> func(xm) <span class="op">*</span> func(xl) <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb30-36"><a href="#cb30-36" aria-hidden="true" tabindex="-1"></a>            xl <span class="op">=</span> xm</span>
+<span id="cb30-37"><a href="#cb30-37" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb30-38"><a href="#cb30-38" aria-hidden="true" tabindex="-1"></a>            xu <span class="op">=</span> xm</span>
+<span id="cb30-39"><a href="#cb30-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-40"><a href="#cb30-40" aria-hidden="true" tabindex="-1"></a>        xmold <span class="op">=</span> xm</span>
+<span id="cb30-41"><a href="#cb30-41" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> xm, func(xm), ea, i <span class="op">+</span> <span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.8: Харьцангуй алдаа болон давталтын тооны зогсоох шалгуурыг агуулсан таллан хуваах аргын хэрэгжүүлэлт
+</figcaption>
+</figure>
+</div>
 <p>Бидний жишээ функц дээр <code>bisect</code> функцийг шалгасан үр дүн нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a></span>
@@ -1091,14 +1163,14 @@ iterations = 20</code></pre>
 </section>
 <section id="sec-5-5" class="level2" data-number="5.5">
 <h2 data-number="5.5" class="anchored" data-anchor-id="sec-5-5"><span class="header-section-number">5.5</span> Хуурамч байрлалын арга</h2>
-<p><em>Хуурамч байрлалын арга (False position)</em> (мөн шугаман интерполяци эсвэл <em>regula falsi</em> гэж нэрлэдэг) нь өөр нэгэн алдартай хаших арга юм. Энэ нь язгуурын шинэ үнэлгээг гарган авахдаа өөр стратеги ашигладгаараа таллан хуваах аргаас ялгаатай. Завсрыг тэнцүү хуваахын оронд <span class="math inline">\(\{x_l, f(x_l)\}\)</span> болон <span class="math inline">\(\{x_u, f(x_u)\}\)</span> цэгүүдийг холбосон шулуун шугам <span class="math inline">\(f(x) = 0\)</span> тэнхлэгийг огтлох цэгээр шинэ үнэлгээг тодорхойлдог. Үүнийг <a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.6</span></a> -д харуулав. Функцийн муруйлт нь шинэ үнэлгээ <span class="math inline">\(x_r\)</span> жинхэнэ язгуурт хэр ойр байхыг нөлөөлдөг.</p>
+<p><em>Хуурамч байрлалын арга (False position)</em> (мөн шугаман интерполяци эсвэл <em>regula falsi</em> гэж нэрлэдэг) нь өөр нэгэн алдартай хаших арга юм. Энэ нь язгуурын шинэ үнэлгээг гарган авахдаа өөр стратеги ашигладгаараа таллан хуваах аргаас ялгаатай. Завсрыг тэнцүү хуваахын оронд <span class="math inline">\(\{x_l, f(x_l)\}\)</span> болон <span class="math inline">\(\{x_u, f(x_u)\}\)</span> цэгүүдийг холбосон шулуун шугам <span class="math inline">\(f(x) = 0\)</span> тэнхлэгийг огтлох цэгээр шинэ үнэлгээг тодорхойлдог. Үүнийг <a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.9</span></a> -д харуулав. Функцийн муруйлт нь шинэ үнэлгээ <span class="math inline">\(x_r\)</span> жинхэнэ язгуурт хэр ойр байхыг нөлөөлдөг.</p>
 <div id="fig-5-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-5-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-5-9.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.6: Хуурамч байрлалын арга.
+Зураг&nbsp;5.9: Хуурамч байрлалын арга.
 </figcaption>
 </figure>
 </div>
@@ -1110,7 +1182,7 @@ iterations = 20</code></pre>
 <p><span id="eq-5-7"><span class="math display">\[
 x_r = \frac{f(x_u)x_l - f(x_l)x_u}{f(x_u) - f(x_l)}
 \tag{5.7}\]</span></span></p>
-<p><a href="#eq-5-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.7</span></a> -оор тооцоолсон <span class="math inline">\(x_r\)</span>-ийн утга нь <span class="math inline">\(f(x_r)\)</span>-ийн тэмдгээс хамааран аргын дараагийн давталтад <span class="math inline">\(x_l\)</span> эсвэл <span class="math inline">\(x_u\)</span>-ийн аль нэгийг орлоно. <a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.6</span></a> -д харуулсанчлан <span class="math inline">\(x_r\)</span> нь дараагийн <span class="math inline">\(x_l\)</span> болно. Ийм байдлаар <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> нь язгуурыг үргэлж хашсан хэвээр байна. Язгуурын үнэлгээ алдааны шаардлагыг хангах хүртэл энэ үйл явцыг давтана.</p>
+<p><a href="#eq-5-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.7</span></a> -оор тооцоолсон <span class="math inline">\(x_r\)</span>-ийн утга нь <span class="math inline">\(f(x_r)\)</span>-ийн тэмдгээс хамааран аргын дараагийн давталтад <span class="math inline">\(x_l\)</span> эсвэл <span class="math inline">\(x_u\)</span>-ийн аль нэгийг орлоно. <a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.9</span></a> -д харуулсанчлан <span class="math inline">\(x_r\)</span> нь дараагийн <span class="math inline">\(x_l\)</span> болно. Ийм байдлаар <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> нь язгуурыг үргэлж хашсан хэвээр байна. Язгуурын үнэлгээ алдааны шаардлагыг хангах хүртэл энэ үйл явцыг давтана.</p>
 <p>Хуурамч байрлалын аргын Python функц нь дундаж цэгийн тооцооллыг <a href="#eq-5-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.7</span></a> -оор орлуулснаас бусад зүйлээрээ таллан хуваах аргын функцтэй ижил байна.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>xm <span class="op">=</span> (func(xu)<span class="op">*</span>xl<span class="op">-</span>func(xl)<span class="op">*</span>xu)<span class="op">/</span>(func(xu)<span class="op">-</span>func(xl))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Мөн хуурамч байрлалын аргын хувьд таллан хуваах аргын адил давталтын тоог ашиглан хамгийн их абсолют алдаа эсвэл тодорхойгүй байдлын завсрыг урьдчилан таамаглах боломжгүй.</p>
@@ -1238,7 +1310,7 @@ iterations = 28</code></pre>
 <h2 data-number="5.6" class="anchored" data-anchor-id="sec-5-6"><span class="header-section-number">5.6</span> Тохиолдлын судалгаа: Хүлэмжийн хий ба борооны ус</h2>
 <section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
-<p>Сүүлийн 50 жилийн хугацаанд «хүлэмжийн хий» хэмээн нэрлэгддэг хэд хэдэн хийн агаар мандал дахь түвшин нэмэгдэж байгаа нь сайн баримтжуулагдсан. Жишээлбэл, <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> -д 1959-өөс 2019 он хүртэл Хавайн Мауна Лоа (Mauna Loa, Hawai’i) ажиглалтын станцад цуглуулсан дээжүүдээс гарган авсан нүүрстөрөгчийн давхар ислийн (<span class="math inline">\(\text{CO}_2\)</span>) парциал даралтын өгөгдлийг харуулсан байна. Эдгээр өгөгдлийн хандлага нь шулуун шугамаас дээш бага зэрэг муруйсан байдалтай бөгөөд хоёрдугаар эрэмбийн олон гишүүнтээр маш сайн тааруулагдаж (fit) болдог:</p>
+<p>Сүүлийн 50 жилийн хугацаанд «хүлэмжийн хий» хэмээн нэрлэгддэг хэд хэдэн хийн агаар мандал дахь түвшин нэмэгдэж байгаа нь сайн баримтжуулагдсан. Жишээлбэл, <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> -д 1959-өөс 2019 он хүртэл Хавайн Мауна Лоа (Mauna Loa, Hawai’i) ажиглалтын станцад цуглуулсан дээжүүдээс гарган авсан нүүрстөрөгчийн давхар ислийн (<span class="math inline">\(\text{CO}_2\)</span>) парциал даралтын өгөгдлийг харуулсан байна. Эдгээр өгөгдлийн хандлага нь шулуун шугамаас дээш бага зэрэг муруйсан байдалтай бөгөөд хоёрдугаар эрэмбийн олон гишүүнтээр маш сайн тааруулагдаж (fit) болдог:</p>
 <p><span class="math display">\[
 p_{\text{CO}_2} = 0.012772(t - 1983)^2 + 1.4272(t - 1983) + 342.35
 \]</span></p>
@@ -1249,7 +1321,7 @@ p_{\text{CO}_2} = 0.012772(t - 1983)^2 + 1.4272(t - 1983) + 342.35
 <img src="image/fig-5-10.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.7: Хавайн Мауна Лоа-д хэмжсэн агаар мандлын нүүрстөрөгчийн давхар ислийн жилийн дундаж парциал даралт (ppm). Ихэвчлэн <span class="math inline">\(\text{CO}_2\)</span>-ийн парциал даралтыг даралтын нэгжээр бус, харин энд харуулсан шиг молийн суурьтай саяны хэсэг (ppm) буюу <span class="math inline">\(\mu\text{mol/mol}\)</span> концентрацийн нэгжээр илэрхийлдэг болохыг анхаарна уу.
+Зураг&nbsp;5.10: Хавайн Мауна Лоа-д хэмжсэн агаар мандлын нүүрстөрөгчийн давхар ислийн жилийн дундаж парциал даралт (ppm). Ихэвчлэн <span class="math inline">\(\text{CO}_2\)</span>-ийн парциал даралтыг даралтын нэгжээр бус, харин энд харуулсан шиг молийн суурьтай саяны хэсэг (ppm) буюу <span class="math inline">\(\mu\text{mol/mol}\)</span> концентрацийн нэгжээр илэрхийлдэг болохыг анхаарна уу.
 </figcaption>
 </figure>
 </div>
@@ -1313,7 +1385,7 @@ c_T = \frac{K_H p_{\text{CO}_2}}{10^6}
 <span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>    KH <span class="op">=</span> <span class="dv">10</span><span class="op">**</span>(<span class="op">-</span><span class="fl">1.46</span>)</span>
 <span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>    H <span class="op">=</span> <span class="dv">10</span><span class="op">**</span>(<span class="op">-</span>pH)</span>
 <span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> K1<span class="op">/</span><span class="fl">1e6</span><span class="op">/</span>H<span class="op">*</span>KH<span class="op">*</span>pCO2 <span class="op">+</span> <span class="dv">2</span><span class="op">*</span>K2<span class="op">*</span>K1<span class="op">/</span><span class="fl">1e6</span><span class="op">/</span>H<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> Kw<span class="op">/</span>H <span class="op">-</span> H</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Дараа нь бид <span class="quarto-unresolved-ref">?fig-5-7</span> -д үзүүлсэн <code>bisect1</code> функцийг давталтын тоог зааж өгөх аргументтай болгон өөрчилж, pH-ийг олоход ашиглаж болно.</p>
+<p>Дараа нь бид <a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> -д үзүүлсэн <code>bisect1</code> функцийг давталтын тоог зааж өгөх аргументтай болгон өөрчилж, pH-ийг олоход ашиглаж болно.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bisect1(func,xl,xu,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Uses the bisection method to estimate a root of func(x).</span></span>
@@ -1349,7 +1421,7 @@ c_T = \frac{K_H p_{\text{CO}_2}}{10^6}
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>(<span class="dv">10</span><span class="op">**</span>(<span class="op">-</span><span class="fl">5.42</span>)<span class="op">-</span><span class="dv">10</span><span class="op">**</span>(<span class="op">-</span><span class="fl">5.48</span>))<span class="op">/</span><span class="dv">10</span><span class="op">**</span>(<span class="op">-</span><span class="fl">5.42</span>)<span class="op">*</span><span class="dv">100</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>12.90364100439204</code></pre>
 <p>Тэгэхээр 61 жилийн хугацаанд устөрөгчийн ионы концентраци ойролцоогоор <span class="math inline">\(13\%\)</span>-иар нэмэгдсэн байна.</p>
-<p>Одоо бид агаар мандлын <span class="math inline">\(\text{CO}_2\)</span>-ийн концентрациас борооны усны pH-ийг тодорхойлох аргатай болсон тул эх өгөгдлийн файлаас зөвхөн <code>year,ppm</code> өгөгдлийг агуулсан <code>MaunaLoaCO2Data.txt</code> текст файл бэлтгэнэ. Бид <code>year</code> болон <code>ppm</code> утгуудыг массив руу унших, жил бүрийн pH-ийг бодох, мөн <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> -тай төстэйгээр pH-ийн жилээс хамаарах графикийг байгуулах Python код нэмж болно. Дээр хөгжүүлсэн <code>bisect1</code> болон <code>f</code> функцүүдийг ашигласан Python скрипт нь:</p>
+<p>Одоо бид агаар мандлын <span class="math inline">\(\text{CO}_2\)</span>-ийн концентрациас борооны усны pH-ийг тодорхойлох аргатай болсон тул эх өгөгдлийн файлаас зөвхөн <code>year,ppm</code> өгөгдлийг агуулсан <code>MaunaLoaCO2Data.txt</code> текст файл бэлтгэнэ. Бид <code>year</code> болон <code>ppm</code> утгуудыг массив руу унших, жил бүрийн pH-ийг бодох, мөн <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> -тай төстэйгээр pH-ийн жилээс хамаарах графикийг байгуулах Python код нэмж болно. Дээр хөгжүүлсэн <code>bisect1</code> болон <code>f</code> функцүүдийг ашигласан Python скрипт нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>year,ppm <span class="op">=</span> np.loadtxt(<span class="st">'MaunaLoaCO2Data.txt'</span>,unpack<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(year)</span>
@@ -1372,12 +1444,12 @@ c_T = \frac{K_H p_{\text{CO}_2}}{10^6}
 <section id="sec-5-problems" class="level2" data-number="5.7">
 <h2 data-number="5.7" class="anchored" data-anchor-id="sec-5-problems"><span class="header-section-number">5.7</span> Бодлогууд</h2>
 <p><strong>5.1</strong> <span class="math inline">\(95\text{ кг}\)</span> жинтэй банжи үсрэгч 9 секундийн чөлөөт уналтын дараа <span class="math inline">\(46\text{ м/с}\)</span> хурдтай байхын тулд шаардагдах эсэргүүцлийн коэффициентийг таллан хуваах аргаар тодорхойлно уу. <em>Тэмдэглэл:</em> Хүндийн хүчний хурдатгал <span class="math inline">\(9.81\text{ м/с}^2\)</span>. <span class="math inline">\(x_l = 0.2\)</span> ба <span class="math inline">\(x_u = 0.5\)</span> гэсэн анхны таамгуудаас эхэлж, ойролцоо харьцангуй алдаа <span class="math inline">\(5\%\)</span>-аас доош ортол давталт хийнэ үү. Эдгээр тооцооллыг тооны машин ашиглан гараар гүйцэтгэнэ үү.</p>
-<p><strong>5.2</strong> <span class="quarto-unresolved-ref">?fig-5-7</span> -д үзүүлсэнтэй төстэй таллан хуваах аргын өөрийн Python функцийг боловсруулна уу. Гэвч хамгийн их давталтын тоо болон <a href="#eq-5-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.5</span></a> -ийг ашиглахын оронд давталтын тоог зогсоох шалгуур болгон тодорхойлохдоо <a href="#eq-5-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.6</span></a> -ийг ашиглана уу. <a href="#eq-5-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.6</span></a> -ийн үр дүнг дараагийн бүхэл тоо руу дээш нь тоймлохоо мартуузай. Python-ийн NumPy-ийн <code>np.ceil</code> функц үүнийг хийхэд маш тохиромжтой боловч бутархай (<code>float</code>) төрлийн үр дүн гаргадаг. Үүнийг бүхэл тоо болгон хувиргахын тулд <code>int</code> функцийг ашиглах шаардлагатай. Функцийн нэрийн нэг хэсэгт өөрийн овгийг оруулна уу. Функцийн эхний мөр нь:</p>
+<p><strong>5.2</strong> <a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> -д үзүүлсэнтэй төстэй таллан хуваах аргын өөрийн Python функцийг боловсруулна уу. Гэвч хамгийн их давталтын тоо болон <a href="#eq-5-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.5</span></a> -ийг ашиглахын оронд давталтын тоог зогсоох шалгуур болгон тодорхойлохдоо <a href="#eq-5-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.6</span></a> -ийг ашиглана уу. <a href="#eq-5-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.6</span></a> -ийн үр дүнг дараагийн бүхэл тоо руу дээш нь тоймлохоо мартуузай. Python-ийн NumPy-ийн <code>np.ceil</code> функц үүнийг хийхэд маш тохиромжтой боловч бутархай (<code>float</code>) төрлийн үр дүн гаргадаг. Үүнийг бүхэл тоо болгон хувиргахын тулд <code>int</code> функцийг ашиглах шаардлагатай. Функцийн нэрийн нэг хэсэгт өөрийн овгийг оруулна уу. Функцийн эхний мөр нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb48"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> LastNamebisect(func,xl,xu,Ead)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>харин сүүлийн мөр нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> root,Ea,ea,n</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>байх ёстой. Гаралтын хувьд <code>Ea</code> = ойролцоо абсолют алдаа, <code>ea</code> = ойролцоо харьцангуй алдаа гэдгийг анхаарна уу. Дараа нь Бодлого 5.1-ийг бодох өөрийн Python скриптийг нэмнэ үү. Параметрүүдийг аргументуудаар дамжуулах ёстойг анхаараарай. Нэмж дурдахад, дээрх <code>def</code> мэдэгдлийг <span class="math inline">\(E_{a,d} = 1 \times 10^{-7}\)</span> анхдагч утгатай байхаар өөрчилнө үү.</p>
-<p><strong>5.3</strong> <a href="#fig-p5-3" class="quarto-xref">Зураг&nbsp;<span>5.8</span></a> -д жигд ачаалалд өртсөн нэг үзүүр нь нугасан, нөгөө үзүүр нь хөшүүн бэхэлгээтэй дам нурууг харуулав. Үүний улмаас үүсэх хотойлтын тэгшитгэл нь:</p>
+<p><strong>5.3</strong> <a href="#fig-p5-3" class="quarto-xref">Зураг&nbsp;<span>5.11</span></a> -д жигд ачаалалд өртсөн нэг үзүүр нь нугасан, нөгөө үзүүр нь хөшүүн бэхэлгээтэй дам нурууг харуулав. Үүний улмаас үүсэх хотойлтын тэгшитгэл нь:</p>
 <p><span class="math display">\[
 y = -\frac{w}{48EI}(2x^4 - 3Lx^3 + L^3 x)
 \]</span></p>
@@ -1387,7 +1459,7 @@ y = -\frac{w}{48EI}(2x^4 - 3Lx^3 + L^3 x)
 <img src="image/fig-p5-3.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.8: Жигд ачаалалтай нугасан-хөшүүн бэхэлгээтэй дам нуруу.
+Зураг&nbsp;5.11: Жигд ачаалалтай нугасан-хөшүүн бэхэлгээтэй дам нуруу.
 </figcaption>
 </figure>
 </div>
@@ -1397,7 +1469,7 @@ y = -\frac{w}{48EI}(2x^4 - 3Lx^3 + L^3 x)
 <li>Өөрийн <code>LastNameBisect</code> функцийг ашиглан хамгийн их хотойлтын цэг, өөрөөр хэлбэл <span class="math inline">\(dy/dx = 0\)</span> байх <span class="math inline">\(x\)</span>-ийн утгыг тодорхойлох. Дараа нь энэ утгыг хотойлтын тэгшитгэлд орлуулж хамгийн их хотойлтын утгыг олох. Анхны таамгуудаар <span class="math inline">\(x_l = 0\)</span> ба <span class="math inline">\(x_u = 0.9L\)</span>-ийг ашиглана уу.</li>
 </ol>
 <p>Тооцоололдоо нэгжүүдийг хооронд нь нийцүүлэн дараах параметрийн утгуудыг ашиглана уу: <span class="math inline">\(L = 400\text{ см}\)</span>, <span class="math inline">\(E = 52,000\text{ кН/см}^2\)</span>, <span class="math inline">\(I = 32,000\text{ см}^4\)</span>, <span class="math inline">\(w = 4\text{ кН/см}\)</span>. Мөн <span class="math inline">\(E_{a,d} = 1 \times 10^{-7}\text{ см}\)</span> гэж авна уу. Үр дүнгээ таслалаас хойш зургаан орны нарийвчлалтайгаар харуулна уу.</p>
-<p><strong>5.4</strong> <a href="#fig-p5-4" class="quarto-xref">Зураг&nbsp;<span>5.9</span></a> -д харуулсанчлан цилиндр савнаас хэвтээ хоолойгоор ус гадагшилж байна. Хоолойг нээсний дараа хоолой дахь усны хурдыг хугацаанаас хамааруулан дараах томьёогоор тооцоолж болно:</p>
+<p><strong>5.4</strong> <a href="#fig-p5-4" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a> -д харуулсанчлан цилиндр савнаас хэвтээ хоолойгоор ус гадагшилж байна. Хоолойг нээсний дараа хоолой дахь усны хурдыг хугацаанаас хамааруулан дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
 v = \sqrt{2gH}\tanh\left(\sqrt{\frac{gH}{L}} t\right)
 \]</span></p>
@@ -1408,7 +1480,7 @@ v = \sqrt{2gH}\tanh\left(\sqrt{\frac{gH}{L}} t\right)
 <img src="image/fig-p5-4.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.9: Хэвтээ гаргах хоолойтой сав.
+Зураг&nbsp;5.12: Хэвтээ гаргах хоолойтой сав.
 </figcaption>
 </figure>
 </div>
@@ -1440,7 +1512,7 @@ v = \sqrt{2gH}\tanh\left(\sqrt{\frac{gH}{L}} t\right)
 <li>дээр үндэслэн өгөгдсөн хүчилтөрөгчийн концентрациас хамааруулан <span class="math inline">\(T\)</span>-г тодорхойлохын тулд Python ашиглана уу. Кодоо <span class="math inline">\(o_{sf} = 8, 10\)</span> болон <span class="math inline">\(14\text{ мг/л}\)</span> утгууд дээр шалгана уу.</li>
 </ol></li>
 </ol>
-<p><strong>5.11</strong> Их хэмжээний шингэнийг ихэвчлэн бөмбөрцөг хэлбэртэй саванд хадгалдаг. Хагас дүүрсэн савыг дүрсэлсэн <a href="#fig-p5-11" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> -ийг үзнэ үү. Сав дахь шингэний эзлэхүүн нь дараах томьёогоор өгөгдөнө:</p>
+<p><strong>5.11</strong> Их хэмжээний шингэнийг ихэвчлэн бөмбөрцөг хэлбэртэй саванд хадгалдаг. Хагас дүүрсэн савыг дүрсэлсэн <a href="#fig-p5-11" class="quarto-xref">Зураг&nbsp;<span>5.13</span></a> -ийг үзнэ үү. Сав дахь шингэний эзлэхүүн нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 V = \frac{\pi h^2 (3R - h)}{3}
 \]</span></p>
@@ -1451,7 +1523,7 @@ V = \frac{\pi h^2 (3R - h)}{3}
 <img src="image/fig-p5-11.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.10: Хагас дүүрсэн бөмбөрцөг сав.
+Зураг&nbsp;5.13: Хагас дүүрсэн бөмбөрцөг сав.
 </figcaption>
 </figure>
 </div>
@@ -1459,7 +1531,7 @@ V = \frac{\pi h^2 (3R - h)}{3}
 <li><span class="math inline">\(R = 5\text{ м}\)</span> радиустай савны хувьд <span class="math inline">\(300\text{ м}^3\)</span> шингэний эзлэхүүнд харгалзах <span class="math inline">\(h\)</span>-ийг таллан хуваах аргаар бодож олно уу. <em>Тэмдэглэл:</em> Дээрх тэгшитгэл нь <span class="math inline">\(h\)</span>-ийн хувьд куб олон гишүүнт бөгөөд гурван бодит язгууртай; гэвч нэг язгуур нь савнаас дээш, нөгөө нь савнаас доош оршдог. Иймд хоосон болон дүүрэн савыг анхны таамаг болгон ашиглах нь утга учиртай язгуурыг ялган авах баталгаа болно. Мөн савны орой дээр <span class="math inline">\(h = 2R\)</span> гэдгийг анхаарна уу.</li>
 <li>Мөн адил таллан хуваах аргыг ашиглан хоосноос эхлээд дүүрэн сав хүртэл (яг дүүрэхийн өмнөх) <span class="math inline">\(10\text{ м}^3\)</span> алхмаар <span class="math inline">\(V\)</span>-ээс хамаарсан <span class="math inline">\(h\)</span>-ийн тохируулгын хүснэгтийг тооцоолж харуулна уу. <em>Тэмдэглэл:</em> Дүүрэн савны эзлэхүүн нь <span class="math inline">\(R\)</span> радиустай бөмбөрцгийн эзлэхүүнтэй тэнцүү.</li>
 </ol>
-<p><strong>5.12</strong> Трапец хэлбэрийн ил сувгаар ус урсаж байна. Сувгийн хөндлөн огтлолын диаграммыг <a href="#fig-p5-12" class="quarto-xref">Зураг&nbsp;<span>5.11</span></a> -оос үзнэ үү. Сувгийн хөндлөн огтлолын талбай нь:</p>
+<p><strong>5.12</strong> Трапец хэлбэрийн ил сувгаар ус урсаж байна. Сувгийн хөндлөн огтлолын диаграммыг <a href="#fig-p5-12" class="quarto-xref">Зураг&nbsp;<span>5.14</span></a> -оос үзнэ үү. Сувгийн хөндлөн огтлолын талбай нь:</p>
 <p><span class="math display">\[
 A_c = \frac{1}{2}(B + W)y
 \]</span></p>
@@ -1478,7 +1550,7 @@ A_c = (B + y)y
 <img src="image/fig-p5-12.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.11: Трапец сувгийн хөндлөн огтлол.
+Зураг&nbsp;5.14: Трапец сувгийн хөндлөн огтлол.
 </figcaption>
 </figure>
 </div>
@@ -1535,7 +1607,7 @@ S = S_0 - v_m t + k_s \ln\left(\frac{S_0}{S}\right)
 </tr>
 </tbody>
 </table>
-<p><strong>5.15</strong> <a href="#fig-p5-15" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a> (а)-д шугаман өсөх тархмал ачаалалд өртсөн жигд дам нурууг харуулав. Үүний улмаас үүсэх уян муруйн тэгшитгэл нь (<a href="#fig-p5-15" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a> (б)-ийг үзнэ үү — муруйг ойлгомжтой харуулах үүднээс хэтрүүлэн зурсан):</p>
+<p><strong>5.15</strong> <a href="#fig-p5-15" class="quarto-xref">Зураг&nbsp;<span>5.15</span></a> (а)-д шугаман өсөх тархмал ачаалалд өртсөн жигд дам нурууг харуулав. Үүний улмаас үүсэх уян муруйн тэгшитгэл нь (<a href="#fig-p5-15" class="quarto-xref">Зураг&nbsp;<span>5.15</span></a> (б)-ийг үзнэ үү — муруйг ойлгомжтой харуулах үүднээс хэтрүүлэн зурсан):</p>
 <p><span class="math display">\[
 y = \frac{w_0}{120EIL}(-x^5 + 2L^2 x^3 - L^4 x)
 \]</span></p>
@@ -1546,7 +1618,7 @@ y = \frac{w_0}{120EIL}(-x^5 + 2L^2 x^3 - L^4 x)
 <img src="image/fig-p5-15.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.12: Шугаман өсөх ачаалалд өртсөн жигд дам нуруу.
+Зураг&nbsp;5.15: Шугаман өсөх ачаалалд өртсөн жигд дам нуруу.
 </figcaption>
 </figure>
 </div>
@@ -1578,7 +1650,7 @@ P_{u,\max} = 110,000, \quad P_{u,\min} = 80,000, \quad P_{s,\max} = 320,000, \qu
 n = \frac{1}{2}\left(N + \sqrt{N^2 + 4n_i^2}\right) \qquad \text{ба} \qquad \mu = \mu_0 \left(\frac{T}{T_0}\right)^{-2.42}
 \]</span></p>
 <p><span class="math inline">\(T_0 = 300\text{ К}\)</span>, <span class="math inline">\(T = 1000\text{ К}\)</span>, <span class="math inline">\(\mu_0 = 1360\text{ см}^2/\text{В/с}\)</span>, <span class="math inline">\(q = 1.7 \times 10^{-19}\text{ Кл}\)</span>, <span class="math inline">\(n_i = 6.21 \times 10^9\text{ см}^{-3}\)</span> болон хүссэн <span class="math inline">\(\rho = 6.5 \times 10^6\text{ В}\cdot\text{с}\cdot\text{см/Кл}\)</span> өгөгдсөн үед <span class="math inline">\(N\)</span>-ийг тодорхойлно уу. <span class="math inline">\(N\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2.5 \times 10^{10}\)</span>-ийг ашиглана уу. 20 давталт бүхий таллан хуваах аргаар <span class="math inline">\(N\)</span>-ийг бодож олно уу.</p>
-<p><strong>5.19</strong> Нийт <span class="math inline">\(Q\)</span> цэнэг <span class="math inline">\(a\)</span> радиустай цагариг хэлбэрийн дамжуулагч дээгүүр жигд тархсан байна. Тусдаа <span class="math inline">\(q\)</span> цэнэг цагаригийн төвөөс <span class="math inline">\(x\)</span> зайд байрлана (<a href="#fig-p5-19" class="quarto-xref">Зураг&nbsp;<span>5.13</span></a> -ийг үзнэ үү). Цагаригаас уг цэнэгт үйлчлэх хүч нь дараах томьёогоор өгөгдөнө:</p>
+<p><strong>5.19</strong> Нийт <span class="math inline">\(Q\)</span> цэнэг <span class="math inline">\(a\)</span> радиустай цагариг хэлбэрийн дамжуулагч дээгүүр жигд тархсан байна. Тусдаа <span class="math inline">\(q\)</span> цэнэг цагаригийн төвөөс <span class="math inline">\(x\)</span> зайд байрлана (<a href="#fig-p5-19" class="quarto-xref">Зураг&nbsp;<span>5.16</span></a> -ийг үзнэ үү). Цагаригаас уг цэнэгт үйлчлэх хүч нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 F = \frac{1}{4\pi e_0} \frac{qQx}{(x^2 + a^2)^{3/2}}
 \]</span></p>
@@ -1589,7 +1661,7 @@ F = \frac{1}{4\pi e_0} \frac{qQx}{(x^2 + a^2)^{3/2}}
 <img src="image/fig-p5-19.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-19-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.13: Цагариг цэнэг ба цэгэн цэнэг.
+Зураг&nbsp;5.16: Цагариг цэнэг ба цэгэн цэнэг.
 </figcaption>
 </figure>
 </div>
@@ -1638,14 +1710,14 @@ v = u\ln\left(\frac{m_0}{m_0 - qt}\right) - gt
 \text{Alk} + [\text{H}^+] = [\text{HCO}_3^-] + 2[\text{CO}_3^{2-}] + [\text{OH}^-]
 \tag{5.18}\]</span></span></p>
 <p>энд <span class="math inline">\(\text{Alk} =\)</span> шүлтлэг чанар (<span class="math inline">\(\text{экв/л}\)</span>). Жишээлбэл, 2008 онд хэмжсэнээр Супериор нуурын (Lake Superior) дундаж шүлтлэг чанар <span class="math inline">\(0.4 \times 10^{-3}\text{ экв/л}\)</span> байжээ. <a href="#sec-5-6" class="quarto-xref"><span>Хэсэг 5.6</span></a> -д хийсэнтэй ижил тооцооллыг гүйцэтгэж 2008 оны Супериор нуурын pH-ийг тооцоолно уу. Борооны дусалтай адил уг нуур агаар мандлын <span class="math inline">\(\text{CO}_2\)</span>-той тэнцвэрт байгаа гэж үзэх боловч <a href="#eq-p5-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.18</span></a> -т заасны дагуу шүлтлэг чанарыг харгалзан үзнэ үү.</p>
-<p><strong>5.24</strong> <em>Архимедын хуулийн (Archimedes’ principle)</em> дагуу усанд бүрэн эсвэл хагас живсэн биетэд үйлчлэх хөвүүлэх хүч нь тухайн биетийн живсэн хэсгийн түрэн гаргасан шингэний жинтэй тэнцүү байдаг. <a href="#fig-p5-24" class="quarto-xref">Зураг&nbsp;<span>5.14</span></a> -д дүрсэлсэн бөмбөрцгийн хувьд уснаас дээш цухуйсан хэсгийн өндөр <span class="math inline">\(h\)</span>-ийг таллан хуваах аргаар тодорхойлно уу.</p>
+<p><strong>5.24</strong> <em>Архимедын хуулийн (Archimedes’ principle)</em> дагуу усанд бүрэн эсвэл хагас живсэн биетэд үйлчлэх хөвүүлэх хүч нь тухайн биетийн живсэн хэсгийн түрэн гаргасан шингэний жинтэй тэнцүү байдаг. <a href="#fig-p5-24" class="quarto-xref">Зураг&nbsp;<span>5.17</span></a> -д дүрсэлсэн бөмбөрцгийн хувьд уснаас дээш цухуйсан хэсгийн өндөр <span class="math inline">\(h\)</span>-ийг таллан хуваах аргаар тодорхойлно уу.</p>
 <div id="fig-p5-24" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p5-24-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-p5-24.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-24-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.14: Хагас живсэн цул бөмбөрцөг.
+Зураг&nbsp;5.17: Хагас живсэн цул бөмбөрцөг.
 </figcaption>
 </figure>
 </div>
@@ -1654,7 +1726,7 @@ v = u\ln\left(\frac{m_0}{m_0 - qt}\right) - gt
 V = \frac{\pi h^2}{3}(3r - h)
 \]</span></p>
 <p>Тооцоололдоо дараах утгуудыг ашиглана уу: <span class="math inline">\(r = 1\text{ м}\)</span>, <span class="math inline">\(\rho_s =\)</span> бөмбөрцгийн нягт <span class="math inline">\(= 200\text{ кг/м}^3\)</span>, <span class="math inline">\(\rho_w =\)</span> усны нягт <span class="math inline">\(= 1000\text{ кг/м}^3\)</span>.</p>
-<p><strong>5.25</strong> Бодлого 5.24-тэй ижил тооцооллыг <a href="#fig-p5-25" class="quarto-xref">Зураг&nbsp;<span>5.15</span></a> -д дүрсэлсэн шулуун дугуй огтлогдсон конусын (frustum of a right circular cone) хувьд гүйцэтгэнэ үү. Зурагт үзүүлсэн огтлогдсон конусын нийт эзлэхүүн нь дараах томьёогоор өгөгдөнө:</p>
+<p><strong>5.25</strong> Бодлого 5.24-тэй ижил тооцооллыг <a href="#fig-p5-25" class="quarto-xref">Зураг&nbsp;<span>5.18</span></a> -д дүрсэлсэн шулуун дугуй огтлогдсон конусын (frustum of a right circular cone) хувьд гүйцэтгэнэ үү. Зурагт үзүүлсэн огтлогдсон конусын нийт эзлэхүүн нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 V = \frac{\pi h}{3}(r_1^2 + r_2^2 + r_1 r_2)
 \]</span></p>
@@ -1665,7 +1737,7 @@ V = \frac{\pi h}{3}(r_1^2 + r_2^2 + r_1 r_2)
 <img src="image/fig-p5-25.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p5-25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;5.15: Хагас живсэн биет — шулуун дугуй огтлогдсон конус.
+Зураг&nbsp;5.18: Хагас живсэн биет — шулуун дугуй огтлогдсон конус.
 </figcaption>
 </figure>
 </div>
@@ -2205,6 +2277,9 @@ V = \frac{\pi h}{3}(r_1^2 + r_2^2 + r_1 r_2)
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="./6.html" class="pagination-link" aria-label="Язгуур олох: Нээлттэй аргууд">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->
