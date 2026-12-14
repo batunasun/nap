@@ -52,7 +52,11 @@ book:
         - 22.qmd
         - 23.qmd
         - 24.qmd
-    # - appendix.qmd
+  appendices:
+    - Appendix-A.qmd
+    - Appendix-B.qmd
+    - Appendix-C.qmd
+    - Appendix-D.qmd
 
 format:
   html:
@@ -70,6 +74,9 @@ format:
 
 language:
   crossref-fig-title: "Зураг"
+  section-title-appendices: "Хавсралтууд"
+  crossref-apx-prefix: "Хавсралт"
+  crossref-ch-prefix: "Бүлэг"
   crossref-tbl-title: "Хүснэгт"
   crossref-eq-prefix: "Тэгшитгэл"
   crossref-fig-prefix: "Зураг"
