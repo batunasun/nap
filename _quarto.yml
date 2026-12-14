@@ -57,6 +57,10 @@ book:
     - Appendix-B.qmd
     - Appendix-C.qmd
     - Appendix-D.qmd
+    - references.qmd
+    - subject-index.qmd
+
+bibliography: references.bib
 
 format:
   html:

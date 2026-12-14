@@ -1,0 +1,9 @@
+---
+nocite: |
+  @anscombe1973, @bird2007, @bogacki1989, @box2015, @brent1973, @butcher1964, @carnahan1969, @chapra2021, @cooley1965, @dekker1969, @devaney1990, @dormand1980, @draper1981, @fadeev1963, @forsythe1977, @gabel1987, @gander2000, @gear1969, @gerald1998, @hayt1986, @heideman1984, @hill2015, @hornbeck1975, @james1985, @moler2004, @montgomery2014, @munson2013, @nagar2018, @ortega1972, @press1992, @ralston1962, @ralston1978, @ramalho2015, @ramirez1985, @recktenwald2000, @scarborough1966, @shampine1994, @tale2016, @tale2017, @tukey1971, @vanderplas2017, @vanvalkenburg1974, @white2015
+---
+
+# Ашигласан материал {#sec-references .unnumbered}
+
+::: {#refs}
+:::
