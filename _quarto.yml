@@ -38,6 +38,20 @@ book:
     - part: part-4.qmd
       chapters:
         - 14.qmd
+        - 15.qmd
+        - 16.qmd
+        - 17.qmd
+        - 18.qmd
+    - part: part-5.qmd
+      chapters:
+        - 19.qmd
+        - 20.qmd
+        - 21.qmd
+    - part: part-6.qmd
+      chapters:
+        - 22.qmd
+        - 23.qmd
+        - 24.qmd
     # - appendix.qmd
 
 format:
