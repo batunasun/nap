@@ -61,7 +61,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -85,9 +104,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -914,7 +933,7 @@ h^{\text{шинэ}} = sh
 <h3 data-number="23.1.2" class="anchored" data-anchor-id="sec-23-1-2"><span class="header-section-number">23.1.2</span> Анхны утгын бодлого бодох Python функц: SciPy <code>integrate</code>-ийн <code>solve_ivp</code></h3>
 <p>SciPy-ийн <code>integrate</code> модульд дифференциал тэгшитгэл бодох олон функц бий. Тэдгээрийн тайлбар SciPy-ийн баримтжуулалтад бий. Түгээмэл байсан, таныг өөр газраас лавласан байхтай тааралдаж магадгүй нэг нь LSODA Фортран дэд программд үндэслэсэн <code>odeint</code>. Илүү шинэ, олон талт функц бол <code>solve_ivp</code> бөгөөд бид энд түүнийг харуулахаар сонгов. <code>solve_ivp</code>-ийн синтаксийн хялбаршуулсан хувилбар:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> solve_ivp(dydt,(ti,tf),y0,method<span class="op">=</span><span class="st">'RK45'</span>,t_eval<span class="op">=</span>tspan)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>энд <code>dydt</code> нь <code>t</code>, <code>y</code> болон боломжит нэмэлт аргументууд өгөгдөхөд уламжлалыг үнэлэх функц, <code>(ti,tf)</code> нь үл хамаарах хувьсагчийн эхний ба эцсийн утга, <code>y0</code> нь хамааран хувьсагчийн анхны нөхцөлийн массив, <code>method</code> нь хэрэглэх алгоритмыг тодорхойлно. Зургаан алгоритмаас сонгох боломжтой бөгөөд <code>RK45</code> нь анхдагч. RK45 арга яг RKF алгоритм биш боловч төстэй. <code>t_eval</code> аргумент шийдийг буцаах үл хамаарах хувьсагчийн утгуудыг заана. <code>dydt</code>-д дамжуулах параметрийн утга өгөх <code>args=(...)</code> нэмэлт аргумент ч бий.</p>
+<p>энд <code>dydt</code> нь <code>t</code>, <code>y</code> болон боломжит нэмэлт аргументууд өгөгдөхөд уламжлалыг үнэлэх функц, <code>(ti,tf)</code> нь үл хамаарах хувьсагчийн эхний ба эцсийн утга, <code>y0</code> нь хамааран хувьсагчийн анхны нөхцөлийн массив, <code>method</code> нь хэрэглэх алгоритмыг тодорхойлно. Зургаан алгоритмаас сонгох боломжтой бөгөөд <code>RK45</code> нь анхдагч. RK45 арга яг RKF алгоритм биш боловч төстэй. Энэ нь Дорманд–Принсийн хос томьёонд <span class="citation" data-cites="dormand1980">(<a href="references.html#ref-dormand1980" role="doc-biblioref">Dormand and Prince 1980</a>)</span>, харин бага эрэмбийн <code>RK23</code> арга нь Богацки–Шампины хос томьёонд <span class="citation" data-cites="bogacki1989">(<a href="references.html#ref-bogacki1989" role="doc-biblioref">Bogacki and Shampine 1989</a>)</span> үндэслэдэг. <code>t_eval</code> аргумент шийдийг буцаах үл хамаарах хувьсагчийн утгуудыг заана. <code>dydt</code>-д дамжуулах параметрийн утга өгөх <code>args=(...)</code> нэмэлт аргумент ч бий.</p>
 <p><code>dydt</code> функцэд дамжуулах <code>a</code>, <code>b</code>, <code>c</code> гурван параметртэй нэг дифференциал тэгшитгэлийг <code>solve_ivp</code>-ээр бодох жишээ:</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1369,7 +1388,7 @@ E_c = -\frac{15.30224 - 13.44346}{5} = -0.37176
 <p>тооцоолж болно. Энэ нь ч яг алдаатай сайн таарна: <span class="math inline">\(E_t = 14.84392 - 15.30224 = -0.45831\)</span>.</p>
 </div>
 </div>
-<p>Дээрх нь олон алхмын аргуудын товч танилцуулга байлаа. Нэмэлт мэдээллийг өөр газраас (жишээ нь Chapra and Canale, 2010) олж болно. Тэдгээр тодорхой төрлийн бодлого бодоход байр сууриа хадгалсаар байгаа ч инженерчлэл, шинжлэх ухаанд тогтмол тулгардаг ихэнх бодлогод олон алхмын арга ихэвчлэн сонголтын арга биш. Гэсэн ч тэдгээрийг хэрэглэсээр байна. Иймээс таныг тэдгээрийн үндсэн зарчмуудтай танилцуулахын тулд энэ хэсгийг оруулсан.</p>
+<p>Дээрх нь олон алхмын аргуудын товч танилцуулга байлаа. Нэмэлт мэдээллийг өөр газраас <span class="citation" data-cites="chapra2010">(жишээ нь <a href="references.html#ref-chapra2010" role="doc-biblioref">Chapra and Canale 2010</a>)</span> олж болно. Тэдгээр тодорхой төрлийн бодлого бодоход байр сууриа хадгалсаар байгаа ч инженерчлэл, шинжлэх ухаанд тогтмол тулгардаг ихэнх бодлогод олон алхмын арга ихэвчлэн сонголтын арга биш. Гэсэн ч тэдгээрийг хэрэглэсээр байна. Иймээс таныг тэдгээрийн үндсэн зарчмуудтай танилцуулахын тулд энэ хэсгийг оруулсан.</p>
 </section>
 </section>
 <section id="sec-23-3" class="level2" data-number="23.3">
@@ -1915,7 +1934,7 @@ Q_{\text{out}} = C\pi r^2\sqrt{2gy}
 <p>Англи эхэд алхмыг <span class="math inline">\(0.5\)</span> гэж хэвлэсэн нь <span class="math inline">\(0\)</span>–<span class="math inline">\(0.2\)</span> завсраас их тул <span class="math inline">\(0.05\)</span> гэж авсан.</p>
 </div>
 </div>
-<p><strong>23.8</strong> Дараах дифференциал тэгшитгэлийг Hornbeck (1975) <span class="math inline">\(y(0) = 0.08\)</span> үед «паразит» шийдтэй гэж тайлбарласан:</p>
+<p><strong>23.8</strong> Дараах дифференциал тэгшитгэлийг <span class="citation" data-cites="hornbeck1975">Hornbeck (<a href="references.html#ref-hornbeck1975" role="doc-biblioref">1975</a>)</span> <span class="math inline">\(y(0) = 0.08\)</span> үед «паразит» шийдтэй гэж тайлбарласан:</p>
 <p><span class="math display">\[
 \frac{dy}{dt} = 5(y - t^2)
 \]</span></p>
@@ -2226,7 +2245,7 @@ A + C &amp;\xrightarrow{k_2} D + F \\
 A + D &amp;\xrightarrow{k_3} E + F
 \end{aligned}
 \]</span></p>
-<p><span class="math inline">\(A\)</span>–<span class="math inline">\(F\)</span> үсэг өөр өөр химийн бодисыг, доорх дифференциал тэгшитгэлд тэдгээрийн моль/Л концентрацийг ч илэрхийлнэ. Эдгээр Svirbely, Blauer (1961) нарын баримтжуулсан, Himmelblau (1970)-д ч орсон бодит урвалын систем. Урвалын хурдны параметрүүд <span class="math inline">\(k\)</span>-үүд бөгөөд системийн загварыг тоон хэлбэрт оруулахад хоёрдугаар эрэмбийн кинетик илэрхийллүүдийг хэрэглэнэ:</p>
+<p><span class="math inline">\(A\)</span>–<span class="math inline">\(F\)</span> үсэг өөр өөр химийн бодисыг, доорх дифференциал тэгшитгэлд тэдгээрийн моль/Л концентрацийг ч илэрхийлнэ. Эдгээр Svirbely, Blauer <span class="citation" data-cites="svirbely1961">(<a href="references.html#ref-svirbely1961" role="doc-biblioref">1961</a>)</span> нарын баримтжуулсан, <span class="citation" data-cites="himmelblau1970">Himmelblau (<a href="references.html#ref-himmelblau1970" role="doc-biblioref">1970</a>)</span>-д ч орсон бодит урвалын систем. Урвалын хурдны параметрүүд <span class="math inline">\(k\)</span>-үүд бөгөөд системийн загварыг тоон хэлбэрт оруулахад хоёрдугаар эрэмбийн кинетик илэрхийллүүдийг хэрэглэнэ:</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{dA}{dt} &amp;= -k_1AB - k_2AC - k_3AD &amp; A(0) &amp;= 0.0209\ \text{моль/Л} \\
@@ -2403,7 +2422,7 @@ y_{10}(0) &amp;= 1 \\
 y_2(0) &amp;= y_3(0) = \cdots = y_9(0) = 0
 \end{aligned}
 \]</span></p>
-<p><span class="math inline">\(k\)</span> утгуудаас харагдахчлан химийн урвалуудын харьцангуй хурд олон эрэмбээр хэлбэлзэнэ. Энэ нь тэгшитгэлийн хатуу систем — туйлын хэмжээнд! — гэсэн үг. Энэ системийг уламжлалт RK аргаар амжилттай бодох боломжгүй бөгөөд ерөнхийдөө ийм тэгшитгэлийн олонлогийг 1960-аад онд Gear (1969)-ийн анхдагч ажил зэрэг дасан зохицох хатуу интегралчлалын аргууд бий болтол бодож чаддаггүй байв.</p>
+<p><span class="math inline">\(k\)</span> утгуудаас харагдахчлан химийн урвалуудын харьцангуй хурд олон эрэмбээр хэлбэлзэнэ. Энэ нь тэгшитгэлийн хатуу систем — туйлын хэмжээнд! — гэсэн үг. Энэ системийг уламжлалт RK аргаар амжилттай бодох боломжгүй бөгөөд ерөнхийдөө ийм тэгшитгэлийн олонлогийг 1960-аад онд <span class="citation" data-cites="gear1969">Gear (<a href="references.html#ref-gear1969" role="doc-biblioref">1969</a>)</span>-ийн анхдагч ажил зэрэг дасан зохицох хатуу интегралчлалын аргууд бий болтол бодож чаддаггүй байв.</p>
 <p>Таны сорилт энэ, хүлээн авахаар сонгож болно, эсвэл илүү магадлалтайгаар танд даалгасан:</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -2421,6 +2440,158 @@ y_2(0) &amp;= y_3(0) = \cdots = y_9(0) = 0
 <p>Энэ системийг <code>solve_ivp</code>-ээр <span class="math inline">\(0 \le t \le 10^6\)</span> с хугацааны мужид бод. Шийдийг <span class="math inline">\(t = 10^{-14}\)</span>-өөс <span class="math inline">\(10^6\)</span> хүртэл логарифмын жигд зайтай <span class="math inline">\(1000\)</span> цэг дээр буцаах ёстой (санамж: <code>np.logspace</code> хэрэглэ; тийм ээ, энэ бол хугацааны <span class="math inline">\(20\)</span> эрэмбийн муж). Хатуу системийг зохицуулдаг LSODA аргыг заавал хэрэглэ. <code>rtol</code>, <code>atol</code> параметрийг <span class="math inline">\(1 \times 10^{-12}\)</span> болго. Үр дүнг өөр өөр өнгө, шугамын хэв маягийн хослолтой log-log график дээр үзүүл. Үр дүнгээ өмнөө тавиад хойш ухарч, хараад, гайх.</p>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-anscombe1973" class="csl-entry" role="listitem">
+Anscombe, F. J. 1973. <span>«Graphs in Statistical Analysis»</span>. <em>Am. Stat.</em> 27 (1): 17–21.
+</div>
+<div id="ref-bird2007" class="csl-entry" role="listitem">
+Bird, R. B., W. E. Stewart, and E. N. Lightfoot. 2007. <em>Transport Phenomena</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-bogacki1989" class="csl-entry" role="listitem">
+Bogacki, P., and L. F. Shampine. 1989. <span>«A 3(2) Pair of Runge-Kutta Formulas»</span>. <em>Appl. Math. Lett.</em> 2: 1–9.
+</div>
+<div id="ref-box2015" class="csl-entry" role="listitem">
+<span class="nocase">Box, G. E. P. et al.</span> 2015. <em>Time Series Analysis: Forecasting and Control</em>. 5-p ed. Wiley.
+</div>
+<div id="ref-brent1973" class="csl-entry" role="listitem">
+Brent, R. P. 1973. <em>Algorithms for Minimization Without Derivatives</em>. Prentice Hall.
+</div>
+<div id="ref-butcher1964" class="csl-entry" role="listitem">
+Butcher, J. C. 1964. <span>«On Runge-Kutta Processes of Higher Order»</span>. <em>J. Austral. Math. Soc.</em> 4: 179.
+</div>
+<div id="ref-carnahan1969" class="csl-entry" role="listitem">
+Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
+</div>
+<div id="ref-chapra2010" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2010. <em>Numerical Methods for Engineers</em>. 6-p ed. McGraw-Hill.
+</div>
+<div id="ref-chapra2021" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2021. <em>Numerical Methods for Engineers</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-cooley1965" class="csl-entry" role="listitem">
+Cooley, J. W., and J. W. Tukey. 1965. <span>«An Algorithm for the Machine Calculation of Complex Fourier Series»</span>. <em>Math. Comput.</em> 19: 297–301.
+</div>
+<div id="ref-dekker1969" class="csl-entry" role="listitem">
+Dekker, T. J. 1969. <span>«Finding a Zero by Means of Successive Linear Interpolation»</span>. In <em>Constructive Aspects of the Fundamental Theorem of Algebra</em>, edited by B. Dejon and P. Henrici. Wiley-Interscience.
+</div>
+<div id="ref-devaney1990" class="csl-entry" role="listitem">
+Devaney, R. L. 1990. <em>Chaos, Fractals, and Dynamics: Computer Experiments in Mathematics</em>. Addison-Wesley.
+</div>
+<div id="ref-devert2014" class="csl-entry" role="listitem">
+Devert, A. 2014. <em>matplotlib Plotting Cookbook</em>. Packt Publishing.
+</div>
+<div id="ref-dormand1980" class="csl-entry" role="listitem">
+Dormand, J. R., and P. J. Prince. 1980. <span>«A Family of Embedded Runge-Kutta Formulae»</span>. <em>J. Comp. Appl. Math.</em> 6: 19–26.
+</div>
+<div id="ref-draper1981" class="csl-entry" role="listitem">
+Draper, N. R., and H. Smith. 1981. <em>Applied Regression Analysis</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-fadeev1963" class="csl-entry" role="listitem">
+Fadeev, D. K., and V. N. Fadeeva. 1963. <em>Computational Methods of Linear Algebra</em>. Freeman.
+</div>
+<div id="ref-forsythe1977" class="csl-entry" role="listitem">
+Forsythe, G. E., M. A. Malcolm, and C. B. Moler. 1977. <em>Computer Methods for Mathematical Computation</em>. Prentice Hall.
+</div>
+<div id="ref-gabel1987" class="csl-entry" role="listitem">
+Gabel, R. A., and R. A. Roberts. 1987. <em>Signals and Linear Systems</em>. 3-p ed. Wiley.
+</div>
+<div id="ref-gander2000" class="csl-entry" role="listitem">
+Gander, W., and W. Gautschi. 2000. <span>«Adaptive Quadrature-Revisited»</span>. <em>BIT Num. Math.</em> 40: 84–101.
+</div>
+<div id="ref-gear1969" class="csl-entry" role="listitem">
+Gear, C. W. 1969. <span>«The Automatic Integration of Stiff Ordinary Differential Equations»</span>. In <em>Information Processing 68</em>, edited by A. J. H. Morell. North Holland.
+</div>
+<div id="ref-gerald1998" class="csl-entry" role="listitem">
+Gerald, C. F., and P. O. Wheatley. 1998. <em>Applied Numerical Analysis</em>. 6-p ed. Addison-Wesley.
+</div>
+<div id="ref-hayt1986" class="csl-entry" role="listitem">
+Hayt, W. H., and J. E. Kemmerly. 1986. <em>Engineering Circuit Analysis</em>. McGraw-Hill.
+</div>
+<div id="ref-heideman1984" class="csl-entry" role="listitem">
+Heideman, M. T., D. H. Johnson, and C. S. Burrus. 1984. <span>«Gauss and the History of the Fast Fourier Transform»</span>. <em>IEEE ASSP Mag.</em> 1 (4): 14–21.
+</div>
+<div id="ref-hill2015" class="csl-entry" role="listitem">
+Hill, C. 2015. <em>Learning Scientific Programming with <span>Python</span></em>. Cambridge University Press.
+</div>
+<div id="ref-himmelblau1970" class="csl-entry" role="listitem">
+Himmelblau, D. M. 1970. <em>Process Analysis by Statistical Methods</em>. Wiley.
+</div>
+<div id="ref-hornbeck1975" class="csl-entry" role="listitem">
+Hornbeck, R. W. 1975. <em>Numerical Methods</em>. Quantum.
+</div>
+<div id="ref-james1985" class="csl-entry" role="listitem">
+James, M. L., G. M. Smith, and J. C. Wolford. 1985. <em>Applied Numerical Methods for Digital Computations with <span>FORTRAN</span> and <span>CSMP</span></em>. 3-p ed. Harper &amp; Row.
+</div>
+<div id="ref-moler2004" class="csl-entry" role="listitem">
+Moler, C. B. 2004. <em>Numerical Computing with <span>MATLAB</span></em>. SIAM.
+</div>
+<div id="ref-montgomery2014" class="csl-entry" role="listitem">
+Montgomery, D. C., and G. C. Runger. 2014. <em>Applied Statistics and Probability for Engineers</em>. 6-p ed. Wiley.
+</div>
+<div id="ref-munson2013" class="csl-entry" role="listitem">
+Munson, B. R., D. F. Young, T. H. Okiishi, and W. D. Huebsch. 2013. <em>Fundamentals of Fluid Mechanics</em>. 7-p ed. Wiley.
+</div>
+<div id="ref-nagar2018" class="csl-entry" role="listitem">
+Nagar, S. 2018. <em>Introduction to <span>Python</span> for Engineers and Scientists</em>. Apress-Springer.
+</div>
+<div id="ref-ortega1972" class="csl-entry" role="listitem">
+Ortega, J. M. 1972. <em>Numerical Analysis-A Second Course</em>. Academic Press.
+</div>
+<div id="ref-pollock1993" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1993. <em>Smoothing with Cubic Splines</em>. Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-pollock1994" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1994. <em>Smoothing with Cubic Splines</em>. Paper No. 291. Dept. of Economics, Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-press1992" class="csl-entry" role="listitem">
+Press, W. H., S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery. 1992. <em>Numerical Recipes in <span>Fortran</span>: The Art of Scientific Computing</em>. Cambridge University Press.
+</div>
+<div id="ref-ralston1962" class="csl-entry" role="listitem">
+Ralston, A. 1962. <span>«Runge-Kutta Methods with Minimum Error Bounds»</span>. <em>Math. Comp.</em> 16: 431.
+</div>
+<div id="ref-ralston1978" class="csl-entry" role="listitem">
+Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</em>. 2-p ed. McGraw-Hill.
+</div>
+<div id="ref-ramalho2015" class="csl-entry" role="listitem">
+Ramalho, L. 2015. <em>Fluent <span>Python</span></em>. O’Reilly.
+</div>
+<div id="ref-ramirez1985" class="csl-entry" role="listitem">
+Ramirez, R. W. 1985. <em>The <span>FFT</span>, Fundamentals and Concepts</em>. Prentice Hall.
+</div>
+<div id="ref-recktenwald2000" class="csl-entry" role="listitem">
+Recktenwald, G. 2000. <em>Numerical Methods with <span>MATLAB</span></em>. Prentice Hall.
+</div>
+<div id="ref-scarborough1966" class="csl-entry" role="listitem">
+Scarborough, J. B. 1966. <em>Numerical Mathematical Analysis</em>. 6-p ed. The Johns Hopkins University Press.
+</div>
+<div id="ref-shampine1994" class="csl-entry" role="listitem">
+Shampine, L. F. 1994. <em>Numerical Solution of Ordinary Differential Equations</em>. Chapman &amp; Hall.
+</div>
+<div id="ref-svirbely1961" class="csl-entry" role="listitem">
+Svirbely, W. J., and J. A. Blauer. 1961. <span>«The Kinetics of Three-step Competitive Consecutive Second-order Reactions. <span>II</span>»</span>. <em>J. Am. Chem. Soc.</em> 83 (20): 4115–18.
+</div>
+<div id="ref-tale2016" class="csl-entry" role="listitem">
+Tale, S. 2016. <em><span>Python</span> - The Ultimate Beginners Guide</em>. Create Space.
+</div>
+<div id="ref-tale2017" class="csl-entry" role="listitem">
+Tale, S. 2017. <em><span>Python</span> 3 - The Ultimate Beginners Guide for <span>Python</span> 3 Programming</em>. Create Space.
+</div>
+<div id="ref-tukey1971" class="csl-entry" role="listitem">
+Tukey, J. W. 1971. <em>Exploratory Data Analysis</em>. Addison-Wesley.
+</div>
+<div id="ref-vanvalkenburg1974" class="csl-entry" role="listitem">
+Van Valkenburg, M. E. 1974. <em>Network Analysis</em>. Prentice Hall.
+</div>
+<div id="ref-vanderplas2017" class="csl-entry" role="listitem">
+VanderPlas, J. 2017. <em><span>Python</span> Data Science Handbook</em>. O’Reilly.
+</div>
+<div id="ref-white2015" class="csl-entry" role="listitem">
+White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-wood2015" class="csl-entry" role="listitem">
+Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

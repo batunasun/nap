@@ -61,7 +61,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -85,9 +104,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1084,7 +1103,7 @@ e^{\pm ix} = \cos x \pm i \sin x
 </figcaption>
 </figure>
 </div>
-<p>энд <span class="math inline">\(i = \sqrt{-1}\)</span>, <span class="math inline">\(x\)</span> нь радианаар. <a href="#eq-16-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.21</span></a> -ийг ашиглан Фурьегийн цувааг товчоор дараах байдлаар илэрхийлж болно (Chapra and Canale, 2021):</p>
+<p>энд <span class="math inline">\(i = \sqrt{-1}\)</span>, <span class="math inline">\(x\)</span> нь радианаар. <a href="#eq-16-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.21</span></a> -ийг ашиглан Фурьегийн цувааг товчоор дараах байдлаар илэрхийлж болно <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span>:</p>
 <p><span id="eq-16-22"><span class="math display">\[
 f(t) = \sum_{k=-\infty}^{\infty} \tilde{c}_k e^{ik\omega_0 t}
 \tag{16.22}\]</span></span></p>
@@ -1139,7 +1158,7 @@ f(t) = C_1 \cos\left(t + \frac{\pi}{2}\right)
 <section id="sec-16-4" class="level2" data-number="16.4">
 <h2 data-number="16.4" class="anchored" data-anchor-id="sec-16-4"><span class="header-section-number">16.4</span> Фурьегийн интеграл ба хувиргалт</h2>
 <p>Фурьегийн цуваа үет функцийг судлахад ашигтай хэрэгсэл боловч тогтмол давтагддаггүй долгионы хэлбэр олон бий. Жишээлбэл, аянга ганц удаа буудаг (эсвэл дахин буух хүртэл удна), гэхдээ өргөн давтамжийн мужид ажиллах хүлээн авагчдад, жишээлбэл телевиз, радио, богино долгионы хүлээн авагчид саад учруулна. Аянгын үүсгэдэг шиг давтагдахгүй дохио тасралтгүй давтамжийн спектртэй болохыг ийм баримт харуулна. Ийм үзэгдэл инженерүүдийн сонирхлыг ихээр татдаг тул эдгээр үет бус долгионы хэлбэрийг шинжлэхэд Фурьегийн цуваагаас өөр хувилбар үнэ цэнэтэй.</p>
-<p><em>Фурьегийн интеграл</em> (Fourier integral) бол энэ зорилгод хэрэглэх үндсэн хэрэгсэл. Үүнийг Фурьегийн цувааны экспоненциал хэлбэрээс <a href="#eq-16-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.22</span></a> гарган авч болно. Үет функцээс үет бус функц рүү шилжихэд үеийг төгсгөлгүй рүү тэмүүлүүлнэ. Өөрөөр хэлбэл, <span class="math inline">\(T\)</span> төгсгөлгүй болоход функц хэзээ ч давтагдахгүй тул үет бус болно. Үүнийг зөвшөөрвөл Фурьегийн цуваа дараах хэлбэрт шилждэгийг харуулж болно (жишээлбэл, Van Valkenburg, 1974; Hayt and Kemmerly, 1986):</p>
+<p><em>Фурьегийн интеграл</em> (Fourier integral) бол энэ зорилгод хэрэглэх үндсэн хэрэгсэл. Үүнийг Фурьегийн цувааны экспоненциал хэлбэрээс <a href="#eq-16-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.22</span></a> гарган авч болно. Үет функцээс үет бус функц рүү шилжихэд үеийг төгсгөлгүй рүү тэмүүлүүлнэ. Өөрөөр хэлбэл, <span class="math inline">\(T\)</span> төгсгөлгүй болоход функц хэзээ ч давтагдахгүй тул үет бус болно. Үүнийг зөвшөөрвөл Фурьегийн цуваа дараах хэлбэрт шилждэгийг харуулж болно <span class="citation" data-cites="vanvalkenburg1974 hayt1986">(жишээлбэл, <a href="references.html#ref-vanvalkenburg1974" role="doc-biblioref">Van Valkenburg 1974</a>; <a href="references.html#ref-hayt1986" role="doc-biblioref">Hayt and Kemmerly 1986</a>)</span>:</p>
 <p><span id="eq-16-24"><span class="math display">\[
 f(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega) e^{i\omega t}\, d\omega
 \tag{16.24}\]</span></span></p>
@@ -1153,7 +1172,7 @@ F(\omega) = \int_{-\infty}^{\infty} f(t) e^{-i\omega t}\, dt
 </section>
 <section id="sec-16-5" class="level2" data-number="16.5">
 <h2 data-number="16.5" class="anchored" data-anchor-id="sec-16-5"><span class="header-section-number">16.5</span> Фурьегийн дискрет хувиргалт (DFT)</h2>
-<p>Инженерчлэлд функцийг ихэвчлэн төгсгөлөг тооны дискрет утгаар илэрхийлдэг. Түүнчлэн өгөгдлийг ийм дискрет хэлбэрээр цуглуулдаг эсвэл тийм хэлбэрт хувиргадаг. <a href="#fig-16-9" class="quarto-xref">Зураг&nbsp;<span>16.9</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(T\)</span> хүртэлх завсрыг <span class="math inline">\(\Delta t = T/n\)</span> өргөнтэй <span class="math inline">\(n\)</span> ижил дэд завсарт хувааж болно. <span class="math inline">\(j\)</span> индексийг түүвэр авах дискрет агшныг заахад хэрэглэнэ. Иймд <span class="math inline">\(f_j\)</span> нь тасралтгүй функц <span class="math inline">\(f(t)\)</span>-ийн <span class="math inline">\(t_j\)</span> дээр авсан утга. Өгөгдлийн цэгүүдийг <span class="math inline">\(j = 0, 1, 2, \ldots, n-1\)</span> дээр авдгийг анхаарна уу. <span class="math inline">\(j = n\)</span> дээрх утгыг оруулахгүй. (<span class="math inline">\(f_n\)</span>-ийг хасах үндэслэлийг Ramirez, 1985-аас үзнэ үү.)</p>
+<p>Инженерчлэлд функцийг ихэвчлэн төгсгөлөг тооны дискрет утгаар илэрхийлдэг. Түүнчлэн өгөгдлийг ийм дискрет хэлбэрээр цуглуулдаг эсвэл тийм хэлбэрт хувиргадаг. <a href="#fig-16-9" class="quarto-xref">Зураг&nbsp;<span>16.9</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(T\)</span> хүртэлх завсрыг <span class="math inline">\(\Delta t = T/n\)</span> өргөнтэй <span class="math inline">\(n\)</span> ижил дэд завсарт хувааж болно. <span class="math inline">\(j\)</span> индексийг түүвэр авах дискрет агшныг заахад хэрэглэнэ. Иймд <span class="math inline">\(f_j\)</span> нь тасралтгүй функц <span class="math inline">\(f(t)\)</span>-ийн <span class="math inline">\(t_j\)</span> дээр авсан утга. Өгөгдлийн цэгүүдийг <span class="math inline">\(j = 0, 1, 2, \ldots, n-1\)</span> дээр авдгийг анхаарна уу. <span class="math inline">\(j = n\)</span> дээрх утгыг оруулахгүй. <span class="citation" data-cites="ramirez1985">(<span class="math inline">\(f_n\)</span>-ийг хасах үндэслэлийг <a href="references.html#ref-ramirez1985" role="doc-biblioref">Ramirez 1985</a>-аас үзнэ үү.)</span></p>
 <div id="fig-16-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-16-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1210,8 +1229,8 @@ f_{\min} = \frac{1}{0.1 \text{ с}} = 10 \text{ Гц}
 </figcaption>
 </figure>
 </div>
-<p>Анхны FFT алгоритмыг 19-р зууны эхээр Гаусс боловсруулсан (Heideman et al., 1984). 20-р зууны эхээр Рунге, Даниелсон, Ланцош болон бусад чухал хувь нэмэр оруулсан. Гэвч дискрет хувиргалтыг гараар тооцоолоход ихэвчлэн хэдэн өдрөөс хэдэн долоо хоног зарцуулдаг байсан тул орчин үеийн тоон компьютер бий болохоос өмнө тэдгээр өргөн сонирхол татаагүй.</p>
-<p>1965 онд Ж. В. Кули (J. W. Cooley), Ж. В. Туки (J. W. Tukey) нар FFT тооцоолох алгоритмыг тоймлосон гол өгүүллээ хэвлүүлсэн. Гаусс болон бусад өмнөх судлаачдынхтай төстэй энэ схемийг Кули–Тукигийн алгоритм гэдэг. Өнөөдөр энэ аргаас салбарласан олон өөр хандлага бий. Дараа тайлбарлахчлан Python-ы SciPy модуль DFT-г тооцоолоход ийм үр ашигтай алгоритм ашигладаг <code>fft</code> функцийг санал болгоно.</p>
+<p>Анхны FFT алгоритмыг 19-р зууны эхээр Гаусс боловсруулсан <span class="citation" data-cites="heideman1984">(<a href="references.html#ref-heideman1984" role="doc-biblioref">Heideman et al. 1984</a>)</span>. 20-р зууны эхээр Рунге, Даниелсон, Ланцош болон бусад чухал хувь нэмэр оруулсан. Гэвч дискрет хувиргалтыг гараар тооцоолоход ихэвчлэн хэдэн өдрөөс хэдэн долоо хоног зарцуулдаг байсан тул орчин үеийн тоон компьютер бий болохоос өмнө тэдгээр өргөн сонирхол татаагүй.</p>
+<p>1965 онд Ж. В. Кули (J. W. Cooley), Ж. В. Туки (J. W. Tukey) нар FFT тооцоолох алгоритмыг тоймлосон гол өгүүллээ хэвлүүлсэн <span class="citation" data-cites="cooley1965">(<a href="references.html#ref-cooley1965" role="doc-biblioref">Cooley and Tukey 1965</a>)</span>. Гаусс болон бусад өмнөх судлаачдынхтай төстэй энэ схемийг Кули–Тукигийн алгоритм гэдэг. Өнөөдөр энэ аргаас салбарласан олон өөр хандлага бий. Дараа тайлбарлахчлан Python-ы SciPy модуль DFT-г тооцоолоход ийм үр ашигтай алгоритм ашигладаг <code>fft</code> функцийг санал болгоно.</p>
 </section>
 <section id="sec-16-5-2" class="level3" data-number="16.5.2">
 <h3 data-number="16.5.2" class="anchored" data-anchor-id="sec-16-5-2"><span class="header-section-number">16.5.2</span> Python SciPy функц: <code>fft</code></h3>
@@ -1829,6 +1848,158 @@ f(t) = 1.5 + 1.8\cos(2\pi\, 12t) + 0.8\sin(2\pi\, 20t) - 1.25\cos(2\pi\, 28t)
 <p><strong>16.18</strong> Байгаль дахь үет төлөвийг илрүүлж шинжлэх нь чухал ажил бөгөөд Фурьегийн шинжилгээ өгөгдлийг харах цонх нээнэ. Өгөгдлийг янз бүрийн эх сурвалжаас авах боломжтой. Жишээлбэл, <a href="https://www.nhc.noaa.gov/climo/images/AtlanticStormTotalsTable.pdf" class="uri">https://www.nhc.noaa.gov/climo/images/AtlanticStormTotalsTable.pdf</a> хаягт Атлантын сав газрын нэр өгөгдсөн хар салхины жилийн тоо 1851 оноос хойш бий. Фурьегийн хувиргалтаар ач холбогдол бүхий мөчлөгийн давтамжуудыг илчилнэ үү. <a href="#sec-16-7" class="quarto-xref"><span>Хэсэг 16.7</span></a> -ийн тохиолдлын судалгаанд үзүүлсэнчлэн өгөгдөл дэх урт хугацааны шугаман хандлагыг нөхөн тооцно уу.</p>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-anscombe1973" class="csl-entry" role="listitem">
+Anscombe, F. J. 1973. <span>«Graphs in Statistical Analysis»</span>. <em>Am. Stat.</em> 27 (1): 17–21.
+</div>
+<div id="ref-bird2007" class="csl-entry" role="listitem">
+Bird, R. B., W. E. Stewart, and E. N. Lightfoot. 2007. <em>Transport Phenomena</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-bogacki1989" class="csl-entry" role="listitem">
+Bogacki, P., and L. F. Shampine. 1989. <span>«A 3(2) Pair of Runge-Kutta Formulas»</span>. <em>Appl. Math. Lett.</em> 2: 1–9.
+</div>
+<div id="ref-box2015" class="csl-entry" role="listitem">
+<span class="nocase">Box, G. E. P. et al.</span> 2015. <em>Time Series Analysis: Forecasting and Control</em>. 5-p ed. Wiley.
+</div>
+<div id="ref-brent1973" class="csl-entry" role="listitem">
+Brent, R. P. 1973. <em>Algorithms for Minimization Without Derivatives</em>. Prentice Hall.
+</div>
+<div id="ref-butcher1964" class="csl-entry" role="listitem">
+Butcher, J. C. 1964. <span>«On Runge-Kutta Processes of Higher Order»</span>. <em>J. Austral. Math. Soc.</em> 4: 179.
+</div>
+<div id="ref-carnahan1969" class="csl-entry" role="listitem">
+Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
+</div>
+<div id="ref-chapra2010" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2010. <em>Numerical Methods for Engineers</em>. 6-p ed. McGraw-Hill.
+</div>
+<div id="ref-chapra2021" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2021. <em>Numerical Methods for Engineers</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-cooley1965" class="csl-entry" role="listitem">
+Cooley, J. W., and J. W. Tukey. 1965. <span>«An Algorithm for the Machine Calculation of Complex Fourier Series»</span>. <em>Math. Comput.</em> 19: 297–301.
+</div>
+<div id="ref-dekker1969" class="csl-entry" role="listitem">
+Dekker, T. J. 1969. <span>«Finding a Zero by Means of Successive Linear Interpolation»</span>. In <em>Constructive Aspects of the Fundamental Theorem of Algebra</em>, edited by B. Dejon and P. Henrici. Wiley-Interscience.
+</div>
+<div id="ref-devaney1990" class="csl-entry" role="listitem">
+Devaney, R. L. 1990. <em>Chaos, Fractals, and Dynamics: Computer Experiments in Mathematics</em>. Addison-Wesley.
+</div>
+<div id="ref-devert2014" class="csl-entry" role="listitem">
+Devert, A. 2014. <em>matplotlib Plotting Cookbook</em>. Packt Publishing.
+</div>
+<div id="ref-dormand1980" class="csl-entry" role="listitem">
+Dormand, J. R., and P. J. Prince. 1980. <span>«A Family of Embedded Runge-Kutta Formulae»</span>. <em>J. Comp. Appl. Math.</em> 6: 19–26.
+</div>
+<div id="ref-draper1981" class="csl-entry" role="listitem">
+Draper, N. R., and H. Smith. 1981. <em>Applied Regression Analysis</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-fadeev1963" class="csl-entry" role="listitem">
+Fadeev, D. K., and V. N. Fadeeva. 1963. <em>Computational Methods of Linear Algebra</em>. Freeman.
+</div>
+<div id="ref-forsythe1977" class="csl-entry" role="listitem">
+Forsythe, G. E., M. A. Malcolm, and C. B. Moler. 1977. <em>Computer Methods for Mathematical Computation</em>. Prentice Hall.
+</div>
+<div id="ref-gabel1987" class="csl-entry" role="listitem">
+Gabel, R. A., and R. A. Roberts. 1987. <em>Signals and Linear Systems</em>. 3-p ed. Wiley.
+</div>
+<div id="ref-gander2000" class="csl-entry" role="listitem">
+Gander, W., and W. Gautschi. 2000. <span>«Adaptive Quadrature-Revisited»</span>. <em>BIT Num. Math.</em> 40: 84–101.
+</div>
+<div id="ref-gear1969" class="csl-entry" role="listitem">
+Gear, C. W. 1969. <span>«The Automatic Integration of Stiff Ordinary Differential Equations»</span>. In <em>Information Processing 68</em>, edited by A. J. H. Morell. North Holland.
+</div>
+<div id="ref-gerald1998" class="csl-entry" role="listitem">
+Gerald, C. F., and P. O. Wheatley. 1998. <em>Applied Numerical Analysis</em>. 6-p ed. Addison-Wesley.
+</div>
+<div id="ref-hayt1986" class="csl-entry" role="listitem">
+Hayt, W. H., and J. E. Kemmerly. 1986. <em>Engineering Circuit Analysis</em>. McGraw-Hill.
+</div>
+<div id="ref-heideman1984" class="csl-entry" role="listitem">
+Heideman, M. T., D. H. Johnson, and C. S. Burrus. 1984. <span>«Gauss and the History of the Fast Fourier Transform»</span>. <em>IEEE ASSP Mag.</em> 1 (4): 14–21.
+</div>
+<div id="ref-hill2015" class="csl-entry" role="listitem">
+Hill, C. 2015. <em>Learning Scientific Programming with <span>Python</span></em>. Cambridge University Press.
+</div>
+<div id="ref-himmelblau1970" class="csl-entry" role="listitem">
+Himmelblau, D. M. 1970. <em>Process Analysis by Statistical Methods</em>. Wiley.
+</div>
+<div id="ref-hornbeck1975" class="csl-entry" role="listitem">
+Hornbeck, R. W. 1975. <em>Numerical Methods</em>. Quantum.
+</div>
+<div id="ref-james1985" class="csl-entry" role="listitem">
+James, M. L., G. M. Smith, and J. C. Wolford. 1985. <em>Applied Numerical Methods for Digital Computations with <span>FORTRAN</span> and <span>CSMP</span></em>. 3-p ed. Harper &amp; Row.
+</div>
+<div id="ref-moler2004" class="csl-entry" role="listitem">
+Moler, C. B. 2004. <em>Numerical Computing with <span>MATLAB</span></em>. SIAM.
+</div>
+<div id="ref-montgomery2014" class="csl-entry" role="listitem">
+Montgomery, D. C., and G. C. Runger. 2014. <em>Applied Statistics and Probability for Engineers</em>. 6-p ed. Wiley.
+</div>
+<div id="ref-munson2013" class="csl-entry" role="listitem">
+Munson, B. R., D. F. Young, T. H. Okiishi, and W. D. Huebsch. 2013. <em>Fundamentals of Fluid Mechanics</em>. 7-p ed. Wiley.
+</div>
+<div id="ref-nagar2018" class="csl-entry" role="listitem">
+Nagar, S. 2018. <em>Introduction to <span>Python</span> for Engineers and Scientists</em>. Apress-Springer.
+</div>
+<div id="ref-ortega1972" class="csl-entry" role="listitem">
+Ortega, J. M. 1972. <em>Numerical Analysis-A Second Course</em>. Academic Press.
+</div>
+<div id="ref-pollock1993" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1993. <em>Smoothing with Cubic Splines</em>. Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-pollock1994" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1994. <em>Smoothing with Cubic Splines</em>. Paper No. 291. Dept. of Economics, Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-press1992" class="csl-entry" role="listitem">
+Press, W. H., S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery. 1992. <em>Numerical Recipes in <span>Fortran</span>: The Art of Scientific Computing</em>. Cambridge University Press.
+</div>
+<div id="ref-ralston1962" class="csl-entry" role="listitem">
+Ralston, A. 1962. <span>«Runge-Kutta Methods with Minimum Error Bounds»</span>. <em>Math. Comp.</em> 16: 431.
+</div>
+<div id="ref-ralston1978" class="csl-entry" role="listitem">
+Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</em>. 2-p ed. McGraw-Hill.
+</div>
+<div id="ref-ramalho2015" class="csl-entry" role="listitem">
+Ramalho, L. 2015. <em>Fluent <span>Python</span></em>. O’Reilly.
+</div>
+<div id="ref-ramirez1985" class="csl-entry" role="listitem">
+Ramirez, R. W. 1985. <em>The <span>FFT</span>, Fundamentals and Concepts</em>. Prentice Hall.
+</div>
+<div id="ref-recktenwald2000" class="csl-entry" role="listitem">
+Recktenwald, G. 2000. <em>Numerical Methods with <span>MATLAB</span></em>. Prentice Hall.
+</div>
+<div id="ref-scarborough1966" class="csl-entry" role="listitem">
+Scarborough, J. B. 1966. <em>Numerical Mathematical Analysis</em>. 6-p ed. The Johns Hopkins University Press.
+</div>
+<div id="ref-shampine1994" class="csl-entry" role="listitem">
+Shampine, L. F. 1994. <em>Numerical Solution of Ordinary Differential Equations</em>. Chapman &amp; Hall.
+</div>
+<div id="ref-svirbely1961" class="csl-entry" role="listitem">
+Svirbely, W. J., and J. A. Blauer. 1961. <span>«The Kinetics of Three-step Competitive Consecutive Second-order Reactions. <span>II</span>»</span>. <em>J. Am. Chem. Soc.</em> 83 (20): 4115–18.
+</div>
+<div id="ref-tale2016" class="csl-entry" role="listitem">
+Tale, S. 2016. <em><span>Python</span> - The Ultimate Beginners Guide</em>. Create Space.
+</div>
+<div id="ref-tale2017" class="csl-entry" role="listitem">
+Tale, S. 2017. <em><span>Python</span> 3 - The Ultimate Beginners Guide for <span>Python</span> 3 Programming</em>. Create Space.
+</div>
+<div id="ref-tukey1971" class="csl-entry" role="listitem">
+Tukey, J. W. 1971. <em>Exploratory Data Analysis</em>. Addison-Wesley.
+</div>
+<div id="ref-vanvalkenburg1974" class="csl-entry" role="listitem">
+Van Valkenburg, M. E. 1974. <em>Network Analysis</em>. Prentice Hall.
+</div>
+<div id="ref-vanderplas2017" class="csl-entry" role="listitem">
+VanderPlas, J. 2017. <em><span>Python</span> Data Science Handbook</em>. O’Reilly.
+</div>
+<div id="ref-white2015" class="csl-entry" role="listitem">
+White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-wood2015" class="csl-entry" role="listitem">
+Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

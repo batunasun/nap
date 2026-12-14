@@ -61,7 +61,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -85,9 +104,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -971,7 +990,7 @@ f_1(x) = x \qquad \text{ба} \qquad f_2(x) = e^{-x}
 </figcaption>
 </figure>
 </div>
-<p>Үл хөдлөх цэгийн давталтын үйл явцыг ойлгохын тулд онолын гаргалгааг ашиглаж болно. Chapra болон Canale (2021)-д тайлбарласанчлан аливаа давталтын алдаа нь өмнөх давталтын алдааг <span class="math inline">\(g(x)\)</span>-ийн налалтын абсолют утгаар үржүүлсэнтэй шугаман пропорциональ болохыг харуулж болно, өөрөөр хэлбэл:</p>
+<p>Үл хөдлөх цэгийн давталтын үйл явцыг ойлгохын тулд онолын гаргалгааг ашиглаж болно. Chapra болон Canale <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">2021</a>)</span>-д тайлбарласанчлан аливаа давталтын алдаа нь өмнөх давталтын алдааг <span class="math inline">\(g(x)\)</span>-ийн налалтын абсолют утгаар үржүүлсэнтэй шугаман пропорциональ болохыг харуулж болно, өөрөөр хэлбэл:</p>
 <p><span id="eq-6-4"><span class="math display">\[
 E_{i+1} = E_i |g'(\xi)|
 \tag{6.4}\]</span></span></p>
@@ -1390,12 +1409,12 @@ x_{i+1} = x_i - \frac{x_i - e^{-x_i}}{1 + e^{-x_i}}
 <p>Схем язгуур руу хэр хурдан нийлж байгааг ажиглана уу. Жинхэнэ абсолют алдаа нь үл хөдлөх цэгийн давталтаас хамаагүй хурдан, тэр ч байтугай Вегштейний аргаас ч бага зэрэг хурдан буурч байгааг анзаарна уу (Жишээ 6.1 ба 6.2-той харьцуулна уу).</p>
 </div>
 </div>
-<p>Язгуур олох бусад аргуудын нэгэн адил <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a> -ийг зогсоох шалгуур болгон ашиглаж болно. Нэмж дурдахад, онолын шинжилгээ (Chapra and Canale, 2021) нь нийлэлтийн хурдны талаар дараах илэрхийллээр ойлголт өгдөг:</p>
+<p>Язгуур олох бусад аргуудын нэгэн адил <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a> -ийг зогсоох шалгуур болгон ашиглаж болно. Нэмж дурдахад, онолын шинжилгээ <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span> нь нийлэлтийн хурдны талаар дараах илэрхийллээр ойлголт өгдөг:</p>
 <p><span id="eq-6-7"><span class="math display">\[
 E_{t,i+1} = \frac{-f''(x_r)}{2f'(x_r)} E_{t,i}^2
 \tag{6.7}\]</span></span></p>
 <p><a href="#eq-6-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.7</span></a> нь алдаа өмнөх алдааны квадраттай ойролцоогоор пропорциональ байх ёстойг харуулж байна. Өөрөөр хэлбэл, нарийвчлалын утга бүхий оронгийн тоо давталт бүрд ойролцоогоор хоёр дахин нэмэгддэг. Энэ шинж чанарыг <em>квадрат нийлэлт (quadratic convergence)</em> гэж нэрлэх бөгөөд энэ нь уг арга алдартай болсны гол шалтгаануудын нэг юм.</p>
-<p>Ньютон-Рафсоны арга нь ихэвчлэн маш үр ашигтай боловч муу ажиллах тохиолдлууд байдаг. Онцгой тохиолдол болох давхар язгуурыг өөр эх сурвалжид авч үзсэн болно (Chapra and Canale, 2021). Гэвч энгийн язгууртай ажиллах үед ч хүндрэл гарч болно. Үүнийг дараах жишээнд харуулав.</p>
+<p>Ньютон-Рафсоны арга нь ихэвчлэн маш үр ашигтай боловч муу ажиллах тохиолдлууд байдаг. Онцгой тохиолдол болох давхар язгуурыг өөр эх сурвалжид авч үзсэн болно <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span>. Гэвч энгийн язгууртай ажиллах үед ч хүндрэл гарч болно. Үүнийг дараах жишээнд харуулав.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1796,7 +1815,7 @@ x_2 = 88.3993 - \frac{10^{-6} \times 88.3993(-1.69220770)}{(-1.69220351) - (-1.6
 </section>
 <section id="sec-6-5" class="level2" data-number="6.5">
 <h2 data-number="6.5" class="anchored" data-anchor-id="sec-6-5"><span class="header-section-number">6.5</span> Брентийн арга</h2>
-<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан эрлийз (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент (1973)<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Теодорус Декерийн (1969) өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
+<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан эрлийз (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Теодорус Декерийн <span class="citation" data-cites="dekker1969">(<a href="references.html#ref-dekker1969" role="doc-biblioref">1969</a>)</span> өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
 <p>Хаших аргаар найдвартай таллан хуваах аргыг (5.4-р хэсэг) ашигладаг бол хоёр өөр нээлттэй аргыг хэрэглэдэг. Эхнийх нь <a href="#sec-6-4" class="quarto-xref"><span>Хэсэг 6.4</span></a> -т тайлбарласан огтлогчийн арга юм. Дараагийн дэд хэсэгт тайлбарлах хоёр дахь нь урвуу квадрат интерполяци юм.</p>
 <section id="sec-6-5-1" class="level3" data-number="6.5.1">
 <h3 data-number="6.5.1" class="anchored" data-anchor-id="sec-6-5-1"><span class="header-section-number">6.5.1</span> Урвуу квадрат интерполяци</h3>
@@ -1894,7 +1913,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <section id="sec-6-5-2" class="level3" data-number="6.5.2">
 <h3 data-number="6.5.2" class="anchored" data-anchor-id="sec-6-5-2"><span class="header-section-number">6.5.2</span> Брентийн аргын алгоритм</h3>
 <p>Брентийн язгуур олох аргын ерөнхий санаа нь боломжтой бүх үед хурдан, нээлттэй аргуудын нэгийг ашиглах явдал юм. Хэрэв эдгээр нь хүлээн зөвшөөрөгдөхгүй үр дүн гаргавал, жишээлбэл язгуурын үнэлгээ хашсан завсраас гадуур гарвал алгоритм нь илүү найдвартай таллан хуваах арга руу буцдаг. Таллан хуваах арга нь удаан байж болох ч хашсан завсар дотор заавал орох үнэлгээг гарган авдаг. Язгуурыг зөвшөөрөгдөх нарийвчлалын хүрээнд олох хүртэл энэ үйл явцыг давтана. Хүлээгдэж буйчлан эхэндээ таллан хуваах арга давамгайлдаг боловч язгуурт ойртох тусам арга нь илүү хурдан нээлттэй аргууд руу шилждэг.</p>
-<p><a href="#fig-6-14" class="quarto-xref">Зураг&nbsp;<span>6.14</span></a> -т Клив Молерийн (Cleve Moler, 2004) боловсруулсан MATLAB m-файл дээр суурилсан <code>brentsimp</code> Python функцийг харуулав. Энэ нь Брентийн аргын хялбаршуулсан хувилбарыг илэрхийлнэ. Бид дараагийн хэсэгт Python-ийн SciPy модулиас авах боломжтой илүү боловсронгуй <code>brentq</code> функцийг танилцуулах болно.</p>
+<p><a href="#fig-6-14" class="quarto-xref">Зураг&nbsp;<span>6.14</span></a> -т Клив Молерийн <span class="citation" data-cites="moler2004">(Cleve <a href="references.html#ref-moler2004" role="doc-biblioref">Moler 2004</a>)</span> боловсруулсан MATLAB m-файл дээр суурилсан <code>brentsimp</code> Python функцийг харуулав. Энэ нь Брентийн аргын хялбаршуулсан хувилбарыг илэрхийлнэ. Бид дараагийн хэсэгт Python-ийн SciPy модулиас авах боломжтой илүү боловсронгуй <code>brentq</code> функцийг танилцуулах болно.</p>
 <div id="fig-6-14" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1975,7 +1994,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <p>алдааны мэдэгдэл гарна:</p>
 <pre class="text"><code>ValueError: f(a) and f(b) must have different signs</code></pre>
 <p><code>brentq</code> функц нь эхлээд анхны таамгууд шийдийг хашиж байгаа эсэхийг шалгадаг. Хэрэв тийм биш бол дээр харуулсан шиг алдааны мэдэгдэл гаргана. Үүний дараа шинэ язгуурын үнэлгээ анхны хашсан завсраас гадуур гарах зэрэг хүлээн зөвшөөрөгдөхгүй үр дүн гарахгүй л бол хурдан аргууд болох огтлогчийн арга болон урвуу квадрат интерполяцийг ашигладаг.</p>
-<p><code>brentq</code> функцийг дуудахдаа нэмэлт аргументууд оруулж болно. Эдгээрийг SciPy модулийн «Help» баримт бичигт тайлбарласан байх бөгөөд хамгийн их давталтын тоог тохируулах (анхдагч утга <span class="math inline">\(= 300\)</span>) болон нийлэлтийн нарийвчлалыг (<span class="math inline">\(10^{-12}\)</span> ба <span class="math inline">\(10^{-16}\)</span> гэж маш өндөр тохируулсан) зааж өгөх зэрэг орно. Уг алгоритм нь Брент (1973)-ийн ном болон Пресс ба бусад (1992)-ийн Fortran код дээр суурилсан.</p>
+<p><code>brentq</code> функцийг дуудахдаа нэмэлт аргументууд оруулж болно. Эдгээрийг SciPy модулийн «Help» баримт бичигт тайлбарласан байх бөгөөд хамгийн их давталтын тоог тохируулах (анхдагч утга <span class="math inline">\(= 300\)</span>) болон нийлэлтийн нарийвчлалыг (<span class="math inline">\(10^{-12}\)</span> ба <span class="math inline">\(10^{-16}\)</span> гэж маш өндөр тохируулсан) зааж өгөх зэрэг орно. Уг алгоритм нь Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span>-ийн ном болон Пресс ба бусад <span class="citation" data-cites="press1992">(<a href="references.html#ref-press1992" role="doc-biblioref">1992</a>)</span>-ийн Fortran код дээр суурилсан.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2540,7 +2559,7 @@ e^{0.5x} = 5 - 5x
 \]</span></p>
 <p>Хамгийн сайн тоон аргыг сонгоно уу. Сонголтоо үндэслэнэ үү. Уг аргыг ашиглан язгуурыг тодорхойлно уу. Бүх эерэг анхны таамгийн хувьд үл хөдлөх цэгийн давталтаас бусад бүх арга эцэстээ нийлдэг болохыг мэдэж байгаа. Абсолют харьцангуй алдаа <span class="math inline">\(2\%\)</span>-аас доош ортол давталт хийнэ үү. Хэрэв та хаших арга ашиглавал <span class="math inline">\(x\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2\)</span>-ыг авна уу. Ньютон-Рафсоны эсвэл өөрчилсөн огтлогчийн аргын хувьд <span class="math inline">\(0.7\)</span> анхны таамгийг авна уу. Хэрэв та огтлогчийн арга ашиглавал <span class="math inline">\(0\)</span> ба <span class="math inline">\(1\)</span>-ийг анхны таамаг болгон ашиглана уу.</p>
 <p><strong>6.30</strong> (a) <a href="#sec-6-5-2" class="quarto-xref"><span>Хэсэг 6.5.2</span></a> дахь <code>brentsimp</code> функцийг аргументууддаа абсолют харьцангуй алдааны шаардлага (анхдагч утга <span class="math inline">\(1 \times 10^{-7}\)</span>) болон давталтын хязгаар (анхдагч утга <span class="math inline">\(30\)</span>) агуулахаар өөрчилнө үү. Машины эпсилон <code>eps</code>-д суурилсан нарийвчлалыг алдааны аргументаар орлуулах, мөн харгалзах аргументын дагуу давталтын тоог тоолж хязгаарлах байдлаар кодыг өөрчилнө үү. Түүнчлэн анхны таамгууд шийдийг хашихгүй байх үед алдааг барьж авч, алдааны мэдэгдэл буцаадаг код нэмнэ үү. (b) Жишээ 5.6 дахь функцийн язгуурыг харьцангуй алдаа <span class="math inline">\(1 \times 10^{-5}\)</span>, давталтын хязгаар <span class="math inline">\(20\)</span> гэж зааж өгөн өөрийн функцээрээ бодож шалгана уу.</p>
-<p><strong>6.31</strong> <a href="#fig-p6-31" class="quarto-xref">Зураг&nbsp;<span>6.20</span></a> -д урсаж буй суваг дахь өргөн хяртай далангийн (broad-crested weir) хажуугийн харагдацыг дүрслэв. Зурагт харуулсан тэмдэглэгээнүүд нь <span class="math inline">\(H_w =\)</span> далангийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H_h =\)</span> усны түвшин буурах нөлөөллийн дээд талд далангаас дээш орших усны түрэлтийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> далангийн дээд талын голын гүн (<span class="math inline">\(\text{м}\)</span>) болон <span class="math inline">\(Q_w =\)</span> далан дээгүүр давах сувгийн урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>) гэж тодорхойлогдоно. Урсгалын зарцуулалтыг дараах томьёогоор тооцоолж болно (Munson et al., 2013):</p>
+<p><strong>6.31</strong> <a href="#fig-p6-31" class="quarto-xref">Зураг&nbsp;<span>6.20</span></a> -д урсаж буй суваг дахь өргөн хяртай далангийн (broad-crested weir) хажуугийн харагдацыг дүрслэв. Зурагт харуулсан тэмдэглэгээнүүд нь <span class="math inline">\(H_w =\)</span> далангийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H_h =\)</span> усны түвшин буурах нөлөөллийн дээд талд далангаас дээш орших усны түрэлтийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> далангийн дээд талын голын гүн (<span class="math inline">\(\text{м}\)</span>) болон <span class="math inline">\(Q_w =\)</span> далан дээгүүр давах сувгийн урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>) гэж тодорхойлогдоно. Урсгалын зарцуулалтыг дараах томьёогоор тооцоолж болно <span class="citation" data-cites="munson2013">(<a href="references.html#ref-munson2013" role="doc-biblioref">Munson et al. 2013</a>)</span>:</p>
 <p><span class="math display">\[
 Q_w = C_w B_w \sqrt{g} \left(\frac{2}{3} H_h\right)^{3/2}
 \]</span></p>
@@ -2706,6 +2725,158 @@ gh - \frac{v^2}{2} = f_M \left(\frac{L + h}{d} + \frac{L_e}{d} + \frac{L_v}{d}\r
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-anscombe1973" class="csl-entry" role="listitem">
+Anscombe, F. J. 1973. <span>«Graphs in Statistical Analysis»</span>. <em>Am. Stat.</em> 27 (1): 17–21.
+</div>
+<div id="ref-bird2007" class="csl-entry" role="listitem">
+Bird, R. B., W. E. Stewart, and E. N. Lightfoot. 2007. <em>Transport Phenomena</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-bogacki1989" class="csl-entry" role="listitem">
+Bogacki, P., and L. F. Shampine. 1989. <span>«A 3(2) Pair of Runge-Kutta Formulas»</span>. <em>Appl. Math. Lett.</em> 2: 1–9.
+</div>
+<div id="ref-box2015" class="csl-entry" role="listitem">
+<span class="nocase">Box, G. E. P. et al.</span> 2015. <em>Time Series Analysis: Forecasting and Control</em>. 5-p ed. Wiley.
+</div>
+<div id="ref-brent1973" class="csl-entry" role="listitem">
+Brent, R. P. 1973. <em>Algorithms for Minimization Without Derivatives</em>. Prentice Hall.
+</div>
+<div id="ref-butcher1964" class="csl-entry" role="listitem">
+Butcher, J. C. 1964. <span>«On Runge-Kutta Processes of Higher Order»</span>. <em>J. Austral. Math. Soc.</em> 4: 179.
+</div>
+<div id="ref-carnahan1969" class="csl-entry" role="listitem">
+Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
+</div>
+<div id="ref-chapra2010" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2010. <em>Numerical Methods for Engineers</em>. 6-p ed. McGraw-Hill.
+</div>
+<div id="ref-chapra2021" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2021. <em>Numerical Methods for Engineers</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-cooley1965" class="csl-entry" role="listitem">
+Cooley, J. W., and J. W. Tukey. 1965. <span>«An Algorithm for the Machine Calculation of Complex Fourier Series»</span>. <em>Math. Comput.</em> 19: 297–301.
+</div>
+<div id="ref-dekker1969" class="csl-entry" role="listitem">
+Dekker, T. J. 1969. <span>«Finding a Zero by Means of Successive Linear Interpolation»</span>. In <em>Constructive Aspects of the Fundamental Theorem of Algebra</em>, edited by B. Dejon and P. Henrici. Wiley-Interscience.
+</div>
+<div id="ref-devaney1990" class="csl-entry" role="listitem">
+Devaney, R. L. 1990. <em>Chaos, Fractals, and Dynamics: Computer Experiments in Mathematics</em>. Addison-Wesley.
+</div>
+<div id="ref-devert2014" class="csl-entry" role="listitem">
+Devert, A. 2014. <em>matplotlib Plotting Cookbook</em>. Packt Publishing.
+</div>
+<div id="ref-dormand1980" class="csl-entry" role="listitem">
+Dormand, J. R., and P. J. Prince. 1980. <span>«A Family of Embedded Runge-Kutta Formulae»</span>. <em>J. Comp. Appl. Math.</em> 6: 19–26.
+</div>
+<div id="ref-draper1981" class="csl-entry" role="listitem">
+Draper, N. R., and H. Smith. 1981. <em>Applied Regression Analysis</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-fadeev1963" class="csl-entry" role="listitem">
+Fadeev, D. K., and V. N. Fadeeva. 1963. <em>Computational Methods of Linear Algebra</em>. Freeman.
+</div>
+<div id="ref-forsythe1977" class="csl-entry" role="listitem">
+Forsythe, G. E., M. A. Malcolm, and C. B. Moler. 1977. <em>Computer Methods for Mathematical Computation</em>. Prentice Hall.
+</div>
+<div id="ref-gabel1987" class="csl-entry" role="listitem">
+Gabel, R. A., and R. A. Roberts. 1987. <em>Signals and Linear Systems</em>. 3-p ed. Wiley.
+</div>
+<div id="ref-gander2000" class="csl-entry" role="listitem">
+Gander, W., and W. Gautschi. 2000. <span>«Adaptive Quadrature-Revisited»</span>. <em>BIT Num. Math.</em> 40: 84–101.
+</div>
+<div id="ref-gear1969" class="csl-entry" role="listitem">
+Gear, C. W. 1969. <span>«The Automatic Integration of Stiff Ordinary Differential Equations»</span>. In <em>Information Processing 68</em>, edited by A. J. H. Morell. North Holland.
+</div>
+<div id="ref-gerald1998" class="csl-entry" role="listitem">
+Gerald, C. F., and P. O. Wheatley. 1998. <em>Applied Numerical Analysis</em>. 6-p ed. Addison-Wesley.
+</div>
+<div id="ref-hayt1986" class="csl-entry" role="listitem">
+Hayt, W. H., and J. E. Kemmerly. 1986. <em>Engineering Circuit Analysis</em>. McGraw-Hill.
+</div>
+<div id="ref-heideman1984" class="csl-entry" role="listitem">
+Heideman, M. T., D. H. Johnson, and C. S. Burrus. 1984. <span>«Gauss and the History of the Fast Fourier Transform»</span>. <em>IEEE ASSP Mag.</em> 1 (4): 14–21.
+</div>
+<div id="ref-hill2015" class="csl-entry" role="listitem">
+Hill, C. 2015. <em>Learning Scientific Programming with <span>Python</span></em>. Cambridge University Press.
+</div>
+<div id="ref-himmelblau1970" class="csl-entry" role="listitem">
+Himmelblau, D. M. 1970. <em>Process Analysis by Statistical Methods</em>. Wiley.
+</div>
+<div id="ref-hornbeck1975" class="csl-entry" role="listitem">
+Hornbeck, R. W. 1975. <em>Numerical Methods</em>. Quantum.
+</div>
+<div id="ref-james1985" class="csl-entry" role="listitem">
+James, M. L., G. M. Smith, and J. C. Wolford. 1985. <em>Applied Numerical Methods for Digital Computations with <span>FORTRAN</span> and <span>CSMP</span></em>. 3-p ed. Harper &amp; Row.
+</div>
+<div id="ref-moler2004" class="csl-entry" role="listitem">
+Moler, C. B. 2004. <em>Numerical Computing with <span>MATLAB</span></em>. SIAM.
+</div>
+<div id="ref-montgomery2014" class="csl-entry" role="listitem">
+Montgomery, D. C., and G. C. Runger. 2014. <em>Applied Statistics and Probability for Engineers</em>. 6-p ed. Wiley.
+</div>
+<div id="ref-munson2013" class="csl-entry" role="listitem">
+Munson, B. R., D. F. Young, T. H. Okiishi, and W. D. Huebsch. 2013. <em>Fundamentals of Fluid Mechanics</em>. 7-p ed. Wiley.
+</div>
+<div id="ref-nagar2018" class="csl-entry" role="listitem">
+Nagar, S. 2018. <em>Introduction to <span>Python</span> for Engineers and Scientists</em>. Apress-Springer.
+</div>
+<div id="ref-ortega1972" class="csl-entry" role="listitem">
+Ortega, J. M. 1972. <em>Numerical Analysis-A Second Course</em>. Academic Press.
+</div>
+<div id="ref-pollock1993" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1993. <em>Smoothing with Cubic Splines</em>. Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-pollock1994" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1994. <em>Smoothing with Cubic Splines</em>. Paper No. 291. Dept. of Economics, Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-press1992" class="csl-entry" role="listitem">
+Press, W. H., S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery. 1992. <em>Numerical Recipes in <span>Fortran</span>: The Art of Scientific Computing</em>. Cambridge University Press.
+</div>
+<div id="ref-ralston1962" class="csl-entry" role="listitem">
+Ralston, A. 1962. <span>«Runge-Kutta Methods with Minimum Error Bounds»</span>. <em>Math. Comp.</em> 16: 431.
+</div>
+<div id="ref-ralston1978" class="csl-entry" role="listitem">
+Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</em>. 2-p ed. McGraw-Hill.
+</div>
+<div id="ref-ramalho2015" class="csl-entry" role="listitem">
+Ramalho, L. 2015. <em>Fluent <span>Python</span></em>. O’Reilly.
+</div>
+<div id="ref-ramirez1985" class="csl-entry" role="listitem">
+Ramirez, R. W. 1985. <em>The <span>FFT</span>, Fundamentals and Concepts</em>. Prentice Hall.
+</div>
+<div id="ref-recktenwald2000" class="csl-entry" role="listitem">
+Recktenwald, G. 2000. <em>Numerical Methods with <span>MATLAB</span></em>. Prentice Hall.
+</div>
+<div id="ref-scarborough1966" class="csl-entry" role="listitem">
+Scarborough, J. B. 1966. <em>Numerical Mathematical Analysis</em>. 6-p ed. The Johns Hopkins University Press.
+</div>
+<div id="ref-shampine1994" class="csl-entry" role="listitem">
+Shampine, L. F. 1994. <em>Numerical Solution of Ordinary Differential Equations</em>. Chapman &amp; Hall.
+</div>
+<div id="ref-svirbely1961" class="csl-entry" role="listitem">
+Svirbely, W. J., and J. A. Blauer. 1961. <span>«The Kinetics of Three-step Competitive Consecutive Second-order Reactions. <span>II</span>»</span>. <em>J. Am. Chem. Soc.</em> 83 (20): 4115–18.
+</div>
+<div id="ref-tale2016" class="csl-entry" role="listitem">
+Tale, S. 2016. <em><span>Python</span> - The Ultimate Beginners Guide</em>. Create Space.
+</div>
+<div id="ref-tale2017" class="csl-entry" role="listitem">
+Tale, S. 2017. <em><span>Python</span> 3 - The Ultimate Beginners Guide for <span>Python</span> 3 Programming</em>. Create Space.
+</div>
+<div id="ref-tukey1971" class="csl-entry" role="listitem">
+Tukey, J. W. 1971. <em>Exploratory Data Analysis</em>. Addison-Wesley.
+</div>
+<div id="ref-vanvalkenburg1974" class="csl-entry" role="listitem">
+Van Valkenburg, M. E. 1974. <em>Network Analysis</em>. Prentice Hall.
+</div>
+<div id="ref-vanderplas2017" class="csl-entry" role="listitem">
+VanderPlas, J. 2017. <em><span>Python</span> Data Science Handbook</em>. O’Reilly.
+</div>
+<div id="ref-white2015" class="csl-entry" role="listitem">
+White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-wood2015" class="csl-entry" role="listitem">
+Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
+</div>
+</div>
 </section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
@@ -2713,7 +2884,7 @@ gh - \frac{v^2}{2} = f_M \left(\frac{L + h}{d} + \frac{L_e}{d} + \frac{L_v}{d}\r
 <li id="fn1"><p>Энэ аргыг Ж. Х. Вегштейн боловсруулсан. <em>Communications of the ACM</em>, 1: 9–13, 1958.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn2"><p>Ричард Пирс Брент (Richard Peirce Brent, 1946 онд Мельбурнд төрсөн) нь Австралийн математикч, компьютерийн эрдэмтэн юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn3"><p>https://pythonhosted.org/pypol_/<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p>Ньютоны шингэний хувьд нэгж талбайд үйлчлэх зүсэх хүч нь хурдны градиентийн сөргийн утгад пропорционал бөгөөд пропорциональ коэффициент нь зуурамтгай чанар байдаг. Молекулын жин нь 5,000-аас бага хий болон шингэнүүд ерөнхийдөө Ньютоны шинжтэй. Полимер шингэн, хатуу тоосонцортой суспенз, зуурмаг, шавар зэрэг холимог нарийн төвөгтэй шингэнүүдэд энэ пропорциональ байдал биелэхгүй бөгөөд тэдгээрийг Ньютоны бус гэнэ. Bird нар (2007)-ийг үзнэ үү.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Ньютоны шингэний хувьд нэгж талбайд үйлчлэх зүсэх хүч нь хурдны градиентийн сөргийн утгад пропорционал бөгөөд пропорциональ коэффициент нь зуурамтгай чанар байдаг. Молекулын жин нь 5,000-аас бага хий болон шингэнүүд ерөнхийдөө Ньютоны шинжтэй. Полимер шингэн, хатуу тоосонцортой суспенз, зуурмаг, шавар зэрэг холимог нарийн төвөгтэй шингэнүүдэд энэ пропорциональ байдал биелэхгүй бөгөөд тэдгээрийг Ньютоны бус гэнэ. Bird нар <span class="citation" data-cites="bird2007">(<a href="references.html#ref-bird2007" role="doc-biblioref">2007</a>)</span>-ийг үзнэ үү.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn5"><p>Тэмдэглэл: Паскаль (Па) нь даралтын SI нэгж бөгөөд Н/м²-тэй тэнцүү. Ньютон хүч нь кг·м/с²-тэй тэнцүү тул зуурамтгай чанарын нэгжийг кг/(м·с) гэж бас бичиж болно. Англи системд зуурамтгай чанарыг пуаз (poise) эсвэл сантипуаз (сП)-оор түгээмэл хэмждэг. 1 сП нь <span class="math inline">\(0.001\text{ Па}\cdot\text{с}\)</span>-тэй тэнцүү. Усны зуурамтгай чанар ойролцоогоор 1 сП байдаг.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn6"><p>Ламинар урсгалын үед сувгийн шингэний хурд нэг байрлалаас нөгөөд жигд өөрчлөгддөг. Турбулент урсгалын үед цэг дэх хурд эмх замбараагүй хэлбэлздэг. Ерөнхийдөө Рейнольдсын тоо нь ойролцоогоор 2,100-аас бага Ньютоны урсгал ламинар байдаг. Үүнээс дээш бол турбулент урсгал руу хурдан шилждэг.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn7"><p>Дэлхий даяар жилд ойролцоогоор 80 сая метрийн тонн метанол үйлдвэрлэдэг. Энэ нь өдөр бүр 6,600 цистерн ачааны машиныг дүүргэхэд хүрэлцэх хэмжээ бөгөөд тэднийг бампер бампертаа хүртэл эгнүүлбэл 81 км үргэлжилнэ. Тийм ээ, өдөр бүр!<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
