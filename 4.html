@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -464,7 +464,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#sec-4-5-1" id="toc-sec-4-5-1" class="nav-link" data-scroll-target="#sec-4-5-1"><span class="header-section-number">4.5.1</span> Бүдүүлэг алдаанууд (Blunders)</a></li>
   <li><a href="#sec-4-5-2" id="toc-sec-4-5-2" class="nav-link" data-scroll-target="#sec-4-5-2"><span class="header-section-number">4.5.2</span> Загварын алдаанууд (Model Errors)</a></li>
-  <li><a href="#sec-4-5-3" id="toc-sec-4-5-3" class="nav-link" data-scroll-target="#sec-4-5-3"><span class="header-section-number">4.5.3</span> 4.5.3 Өгөгдлийн тодорхойгүй байдал (Data Uncertainty)</a></li>
+  <li><a href="#sec-4-5-3" id="toc-sec-4-5-3" class="nav-link" data-scroll-target="#sec-4-5-3"><span class="header-section-number">4.5.3</span> Өгөгдлийн тодорхойгүй байдал (Data Uncertainty)</a></li>
   </ul></li>
   <li><a href="#sec-ch4-problems" id="toc-sec-ch4-problems" class="nav-link" data-scroll-target="#sec-ch4-problems"><span class="header-section-number">4.6</span> Бодлогууд</a></li>
   </ul>
@@ -775,11 +775,11 @@ e^x \cong \sum_{i=0}^{n} \frac{x^i}{i!}
 <section id="sec-4-2-1" class="level3" data-number="4.2.1">
 <h3 data-number="4.2.1" class="anchored" data-anchor-id="sec-4-2-1"><span class="header-section-number">4.2.1</span> Компьютерт тоог дүрслэх нь</h3>
 <p>Тоймлолтын алдаа нь компьютерт тоонуудыг хэрхэн хадгалдагтай шууд холбоотой. Мэдээллийг дүрслэх үндсэн нэгжийг <em>үг</em> (word) гэх бөгөөд энэ нь хоёртын цифрүүд буюу <em>битүүд</em> (bits)-ийн дарааллаас тогтоно. Орчин үеийн компьютерт түгээмэл хэрэглэгддэг 8 битийн нэгжийг <em>байт</em> (byte) гэдэг. Тоонууд ихэвчлэн хэд хэдэн байтад хадгалагддаг. Үүнийг ойлгохын тулд тооллын системүүдийн тухай үндсэн ойлголтыг сэргээн саная.</p>
-<p>Тооллын систем нь хэмжигдэхүүнийг дүрслэх тогтсон дүрэм юм. Бид 10 хуруутай тул хамгийн сайн мэддэг систем нь <em>аравтын</em> (decimal буюу суурь-10) тооллын систем бөгөөд <span class="math inline">\(0, 1, 2, 3, 4, 5, 6, 7, 8, 9\)</span> гэсэн 10 цифрийг ашигладаг. Илүү том тоог дүрслэхийн тулд цифрүүдийн <em>байрлалын утга</em> (place value)-ыг ашиглана. Жишээлбэл, <span class="math inline">\(8642.9\)</span> тоог байрлалын тэмдэглэгээгээр (positional notation) бичвэл:</p>
+<p>Тооллын систем нь хэмжигдэхүүнийг дүрслэх тогтсон дүрэм юм. Бид 10 хуруу, 10 хөлийн хуруутай<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> тул хамгийн сайн мэддэг систем нь <em>аравтын</em> (decimal буюу суурь-10) тооллын систем юм. <em>Суурь</em> (base) гэдэг нь системийг байгуулахад жишиг болгож авсан тоо юм. Суурь-10 систем нь <span class="math inline">\(0, 1, 2, 3, 4, 5, 6, 7, 8, 9\)</span> гэсэн 10 цифрийг ашиглан тоог дүрсэлнэ. Эдгээр цифр нь 0-ээс 9 хүртэл тоолоход хангалттай. Илүү том хэмжигдэхүүнийг дүрслэхэд эдгээр үндсэн цифрүүдийн хослолыг ашиглаж, цифрийн байрлал буюу <em>байрлалын утга</em> (place value) нь хэмжээг тодорхойлно. Бүхэл тооны хамгийн баруун цифр 0-ээс 9 хүртэлх тоог, баруунаас хоёр дахь цифр 0, 10, 20, …, 90 буюу үндсэн цифрийн 10-ын үржвэрийг, гурав дахь цифр 100-ын үржвэрийг заана. Жишээлбэл, <span class="math inline">\(8642.9\)</span> тоо нь 1000-ын 8 бүлэг, 100-ын 6 бүлэг, 10-ын 4 бүлэг, 1-ийн 2 бүлэг, 0.1-ийн 9 бүлгээс тогтоно. Үүнийг байрлалын тэмдэглэгээ (positional notation) гэнэ:</p>
 <p><span class="math display">\[
 (8 \times 10^3) + (6 \times 10^2) + (4 \times 10^1) + (2 \times 10^0) + (9 \times 10^{-1}) = 8642.9
 \]</span></p>
-<p>Аравтын системээс гадна өөр суурьтай системүүд байж болно (жишээ нь наймтын буюу суурь-8). Дижитал компьютерийн үндсэн логик хэлхээнүүд нь асах/унтрах (0 эсвэл 1) гэсэн хоёр төлөвтэй тул компьютерт тоог <em>хоёртын</em> (binary буюу суурь-2) системээр дүрсэлдэг. Хоёртын <span class="math inline">\(101.1_2\)</span> тоог байрлалын тэмдэглэгээгээр аравтын системд шилжүүлбэл:</p>
+<p>Аравтын систем бидэнд маш танил учраас өөр систем байж болохыг бид ихэнхдээ анзаардаггүй. Жишээлбэл, хэрэв хүн төрөлхтөн эрхий хуруу эсвэл том хуруугүй, эсвэл 8 хуруу, хөлийн хуруутай байсан бол бид наймтын (суурь-8) дүрслэлийг бүрдүүлэх нь дамжиггүй. Үүнтэй адил компьютер нь 0 эсвэл 1 (бас унтарсан эсвэл асаалттай, 0 вольт эсвэл 3 вольт) гэсэн хоёр төлөвтэй хоёр хуруут амьтан шиг. Энэ нь дижитал компьютерийн үндсэн логик хэлхээнүүд асах/унтрах цахилгаан элементүүд байдагтай холбоотой. Тиймээс компьютерт тоог <em>хоёртын</em> (binary буюу суурь-2) системээр дүрсэлдэг. Аравтын системийн адил хоёртын системд ч байрлалын тэмдэглэгээгээр хэмжигдэхүүнийг дүрсэлж болно. Жишээлбэл, хоёртын <span class="math inline">\(101.1_2\)</span> тоо дараахтай тэнцүү:</p>
 <p><span class="math display">\[
 (1 \times 2^2) + (0 \times 2^1) + (1 \times 2^0) + (1 \times 2^{-1}) = 101.1_2
 \]</span></p>
@@ -787,16 +787,16 @@ e^x \cong \sum_{i=0}^{n} \frac{x^i}{i!}
 <p><span class="math display">\[
 4 + 0 + 1 + 0.5 = 5.5_{10}
 \]</span></p>
-<p><em>(Тэмдэглэл: Тооллын системийн суурийг тодорхой болгохын тулд 2 болон 10 гэсэн доод индексийг ашиглав.)</em></p>
+<p><em>(Тэмдэглэл: Тооллын системийн суурийг тодорхой болгож, будлиангүй болгохын тулд 2 болон 10 гэсэн доод индексийг ашиглав.)</em></p>
 <section id="бүхэл-тооны-дүрслэл-integer-representation" class="level4" data-number="4.2.1.1">
 <h4 data-number="4.2.1.1" class="anchored" data-anchor-id="бүхэл-тооны-дүрслэл-integer-representation"><span class="header-section-number">4.2.1.1</span> Бүхэл тооны дүрслэл (Integer Representation)</h4>
 <p>Компьютерт бүхэл тоо хадгалахад хоёр зүйлийг шийдэх шаардлагатай: (1) ашиглах байтын тооны хязгаар (1 байт бол 8 бит, 4 байт бол 32 бит), (2) сөрөг тоог хэрхэн дүрслэх вэ?</p>
-<p>1 байтын (8 битийн) урттай үгийн хувьд нийт <span class="math inline">\(2^8 = 256\)</span> ширхэг тоо дүрсэлж чадна. Тэгээс (<code>00000000</code>) эхлэн дээш тоолоход хамгийн сүүлийн <code>11111111</code> тоон дээр 1 нэмбэл сүүлийн шилжүүлэг хаягдаж буцаад <code>00000000</code> болно. Иймээс энэ системийг багана бус <strong>тойрог</strong> хэлбэрээр дүрслэх нь зохимжтой (<a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a>).</p>
+<p>1 байтын (8 битийн) урттай үгийн хувьд нийт <span class="math inline">\(2^8 = 256\)</span> ширхэг тоо дүрсэлж чадна. Тэгээс (<code>00000000</code>) эхлэн дээш тоолоход хамгийн сүүлийн <code>11111111</code> тоон дээр 1 нэмбэл сүүлийн шилжүүлэг хаягдаж<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> буцаад <code>00000000</code> болно. Иймээс энэ системийг багана бус <strong>тойрог</strong> хэлбэрээр дүрслэх нь зохимжтой (<a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a>).</p>
 <ul>
 <li>Тойргийн зүүн талд байрлах тоонуудын хамгийн эхний бит нь <code>1</code> байх бөгөөд үүнийг <em>тэмдгийн бит</em> (sign bit) гэнэ (<code>0</code> бол эерэг, <code>1</code> бол сөрөг).</li>
 <li><code>00000001</code> (+1) ба <code>11111111</code> (-1)-ийн нийлбэр <code>00000000</code> (0) болно.</li>
 <li>Тойргийн хамгийн доод цэгт байх <code>10000000</code> нь өөр дээрээ нэмэгдэхэд 0 болдог бөгөөд тэмдгийн бит нь <code>1</code> тул сөрөг тоо (<code>-128</code>) гэж тооцдог. Энэ түгээмэл аргыг <em>хоёртын гүйцээлт</em> (2’s complement) дүрслэл гэнэ.</li>
-<li>Ийнхүү 1 байт бүхэл тоо аравтын системд <span class="math inline">\(-128\)</span>-аас <span class="math inline">\(127\)</span> хүртэлх утгыг авна (сөрөг муж нь эерэг мужаасаа нэгээр илүү).</li>
+<li>Ийнхүү 1 байт бүхэл тоо аравтын системд <span class="math inline">\(-128\)</span>-аас <span class="math inline">\(127\)</span> хүртэлх утгыг авна (сөрөг муж нь эерэг мужаасаа нэгээр илүү). Тойргийн баруун талын, дээд цэгийг оруулаад тоонууд нь 0-ээс 127, зүүн талын, доод цэгийг оруулаад тоонууд нь <span class="math inline">\(-1\)</span>-ээс <span class="math inline">\(-128\)</span> байна.</li>
 </ul>
 <div id="fig-4-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -808,7 +808,7 @@ e^x \cong \sum_{i=0}^{n} \frac{x^i}{i!}
 </figcaption>
 </figure>
 </div>
-<p>Програмчлалын системүүдэд 2 байт болон 4 байт (“long integer”) бүхэл тоо түгээмэл хэрэглэгддэг. Харин <strong>Python</strong> нь маш сонирхолтой шийдэлтэй: бүхэл тоо томрох тусам (эерэг эсвэл сөрөг аль нь ч бай) Python шаардлагатай байтын тоог автоматаар өргөтгөдөг тул Python-д бүхэл тооны мужид хязгаар байдаггүй. Гэвч хөвөгч таслалтай тоонуудын хувьд эдгээр хязгаарлалт чухал үүрэгтэй.</p>
+<p>Програмчлалын системүүдэд ихэвчлэн 2 байт болон 4 байт (“long integer”) бүхэл тоо хэрэглэдэг. 4 байтын төрөл нь тоолоход шаардлагатай хэмжээнээс хавьгүй өргөн мужтай. 2 байтын дүрслэл нь санах ойг хагас л шаарддаг ч мужийн хувьд хязгаарлагдмал байх давуу талтай. Харин <strong>Python</strong> нь маш сонирхолтой шийдэлтэй: бүхэл тоо томрох тусам (эерэг эсвэл сөрөг аль нь ч бай) Python шаардлагатай байтын тоог автоматаар өргөтгөдөг тул Python-д бүхэл тооны мужид хязгаар байдаггүй. Гэвч хөвөгч таслалтай тоонуудын хувьд эдгээр хязгаарлалт чухал үүрэгтэй.</p>
 </section>
 <section id="хөвөгч-таслалтай-тооны-дүрслэл-floating-point-representation" class="level4" data-number="4.2.1.2">
 <h4 data-number="4.2.1.2" class="anchored" data-anchor-id="хөвөгч-таслалтай-тооны-дүрслэл-floating-point-representation"><span class="header-section-number">4.2.1.2</span> Хөвөгч таслалтай тооны дүрслэл (Floating-Point Representation)</h4>
@@ -836,9 +836,10 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 <p>үүнд <span class="math inline">\(s_0, s_1\)</span> нь тэмдэг, <span class="math inline">\(d_0\)</span> нь зэргийн утга, <span class="math inline">\(d_1 d_2\)</span> нь мантиссын цифрүүд.</p>
 <ul>
 <li><strong>Хамгийн их эерэг тоо:</strong> <span class="math inline">\(+9.9 \times 10^{+9}\)</span> (ойролцоогоор 10 тэрбум). Энэ системд Авогадрогийн тоо (<span class="math inline">\(6.022 \times 10^{23}\)</span>) зэрэг том тогтмолыг дүрслэх боломжгүй.</li>
-<li><strong>Хамгийн бага эерэг тоо:</strong> <span class="math inline">\(+0.1 \times 10^{-9}\)</span> (эсвэл нормчилсноор <span class="math inline">\(+1.0 \times 10^{-9}\)</span>). Планкийн тогтмол (<span class="math inline">\(6.626 \times 10^{-34}\text{ Ж}\cdot\text{с}\)</span>) зэрэг маш бага тоог дүрслэх боломжгүй.</li>
+<li><strong>Хамгийн бага эерэг тоо:</strong> <span class="math inline">\(+0.1 \times 10^{-9}\)</span>. Энэ утга бага мэт санагдаж болох ч Планкийн тогтмол (<span class="math inline">\(6.626 \times 10^{-34}\text{ Ж}\cdot\text{с}\)</span>) зэрэг хэмжигдэхүүнийг дүрслэхэд ашиглах боломжгүй.</li>
 </ul>
-<p>Энэхүү мужийг <a href="#fig-4-4" class="quarto-xref">Зураг&nbsp;<span>4.4</span></a> -т үзүүлэв. Мужаас хэтэрсэн том тоонууд <em>хэт дүүрэлтийн алдаа</em> (overflow error) үүсгэнэ. Харин тэгийн орчимд маш бага тоонуудыг дүрслэх боломжгүй “нүх” (underflow / hole at zero) үүсэх ба тийм тоонууд тэг болж хувирна.</p>
+<p>Үүнтэй төстэй сөрөг утгуудыг ч тодорхойлж болно. Үр дүнгийн мужийг <a href="#fig-4-4" class="quarto-xref">Зураг&nbsp;<span>4.4</span></a> -т харуулав.</p>
+<p>Мужаас гадуурх том эерэг ба сөрөг тоонууд <em>хэт дүүрэлтийн алдаа</em> (overflow error) үүсгэнэ. Үүнтэй адил маш бага эерэг ба сөрөг хэмжигдэхүүнүүдийн хувьд тэг дээр “нүх” үүсэх ба тийм бага тоонууд тэг болж хувирна.</p>
 <div id="fig-4-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -849,7 +850,8 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 </figcaption>
 </figure>
 </div>
-<p>Мужийн хязгаарыг голчлон <strong>зэрэг</strong> тодорхойлдог (мантиссыг 1 оронгоор нэмбэл дээд хязгаар <span class="math inline">\(+9.99 \times 10^{+9}\)</span> болж бага зэрэг өсөх бол зэргийг 1 оронгоор нэмбэл <span class="math inline">\(+9.9 \times 10^{+99}\)</span> болж 90 эрэмбээр өснө!). Харин <strong>нарийвчлалыг</strong> голчлон <strong>мантисс</strong> тодорхойлно. <a href="#fig-4-5" class="quarto-xref">Зураг&nbsp;<span>4.5</span></a> -д үзүүлснээр утгуудын хооронд ч завсар буюу “нүхнүүд” үүсдэг.</p>
+<p>Эдгээр мужийн хязгаарыг голчлон <strong>зэрэг</strong> тодорхойлдог гэдгийг анхаараарай. Жишээлбэл, мантиссын талбарыг нэг оронгоор нэмбэл дээд утга бага зэрэг өсөж <span class="math inline">\(+9.99 \times 10^{+9}\)</span> болно. Харин зэргийн талбарыг нэг оронгоор нэмбэл дээд утга 90 эрэмбээр өсч <span class="math inline">\(+9.9 \times 10^{+99}\)</span> болно!</p>
+<p>Харин нарийвчлалын хувьд нөхцөл эсрэгээрээ. Мантисс нь мужийг тодорхойлоход бага үүрэгтэй ч нарийвчлалыг тодорхойлоход асар их нөлөөтэй. Энэ жишээнд мантиссыг ердөө хоёр цифрээр хязгаарласан тул үүнийг тод харж болно. <a href="#fig-4-5" class="quarto-xref">Зураг&nbsp;<span>4.5</span></a> -д үзүүлснээр тэг дээрх “нүх” шиг утгуудын хооронд ч “нүх” буюу завсар байна.</p>
 <div id="fig-4-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -864,13 +866,16 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 <p><span class="math display">\[
 \frac{0.03125 - 0.031}{0.03125} \times 100 = 0.8\%
 \]</span></p>
-<p>Төгсгөлгүй олон оронтой <span class="math inline">\(\pi = 3.14159\dots\)</span> тоог <span class="math inline">\(3.1 \times 10^0\)</span> гэж хадгалахад алдаа нь:</p>
+<p><span class="math inline">\(0.03125\)</span> гэх мэт тоог мантиссын орныг нэмэгдүүлэн яг хадгалж болох ч төгсгөлгүй олон оронтой хэмжигдэхүүнийг үргэлж ойролцоолон дүрсэлнэ. Жишээлбэл, түгээмэл хэрэглэгддэг <span class="math inline">\(\pi = 3.14159\dots\)</span> тогтмолыг <span class="math inline">\(3.1 \times 10^0\)</span> гэж дүрсэлнэ. Энэ тохиолдолд харьцангуй хувьчилсан алдаа:</p>
 <p><span class="math display">\[
 \frac{3.14159\dots - 3.1}{3.14159\dots} \times 100 \cong 1.32\%
 \]</span></p>
+<p>Мантиссын орныг нэмснээр ойролцоолол сайжирч болох ч ийм тоо компьютерт хадгалагдахдаа үргэлж тодорхой тоймлолтын алдаатай байна.</p>
 <p><a href="#fig-4-5" class="quarto-xref">Зураг&nbsp;<span>4.5</span></a> -аас харахад тооны эрэмбэ өсөх тусам хоёр хөрш тооны хоорондох зай мөн өсдөг (<span class="math inline">\(0.1\)</span>-ээс <span class="math inline">\(1\)</span> хооронд алхам <span class="math inline">\(0.01\)</span> байсан бол <span class="math inline">\(1\)</span>-ээс <span class="math inline">\(10\)</span> хооронд <span class="math inline">\(0.1\)</span> болно). Энэ нь тоймлолтын алдаа тооны хэмжээст пропорциональ байх ба харьцангуй алдаа нь дээд хязгаартай болохыг харуулна. Манай жишээнд хамгийн их харьцангуй алдаа <span class="math inline">\(0.05\)</span> бөгөөд үүнийг <em>машины эпсилон</em> (machine epsilon буюу machine precision) гэдэг.</p>
 </div>
 </div>
+<p>4.2-р жишээнээс харахад зэрэг, мантисс хоёулаа төгсгөлөг тооны оронтой тул хөвөгч таслалтай дүрслэлд муж болон нарийвчлалын хязгаар байх нь тодорхой боллоо. Одоо бодит компьютерт хөвөгч таслалтай хэмжигдэхүүнийг хоёртын тооллоор яг хэрхэн дүрсэлдгийг авч үзье.</p>
+<p>Эхлээд нормчлолыг хараарай. Өмнө тайлбарласнаар хоёртын тоо зөвхөн 0 ба 1-ээс тогтдог тул нормчлоход давуу тал гарна. Өөрөөр хэлбэл хоёртын таслалын зүүн талын бит үргэлж нэг байна! Энэ нь тэргүүлэх битийг хадгалах шаардлагагүй гэсэн үг.</p>
 </section>
 <section id="ieee-754-давхар-нарийвчлалын-стандарт" class="level4" data-number="4.2.1.3">
 <h4 data-number="4.2.1.3" class="anchored" data-anchor-id="ieee-754-давхар-нарийвчлалын-стандарт"><span class="header-section-number">4.2.1.3</span> IEEE 754 давхар нарийвчлалын стандарт</h4>
@@ -878,11 +883,11 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 <p><span class="math display">\[
 \pm (1 + f) \times 2^e
 \]</span></p>
-<p>хэлбэрээр илэрхийлнэ (үүнд <span class="math inline">\(f\)</span> нь нормчилсон мантиссын бутархай хэсэг; жишээ нь <span class="math inline">\(1101.1_2 = 1.1011 \times 2^3 = (1 + 0.1011) \times 2^3\)</span> бөгөөд зөвхөн <code>1011</code> гэсэн 4 битийг хадгална).</p>
-<p>Python нь хөвөгч таслалтай тоог <strong>IEEE 754 давхар нарийвчлалын стандарт</strong> (double-precision standard)-аар 8 байт буюу <strong>64 битэд</strong> хадгалдаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>):</p>
+<p>хэлбэрээр илэрхийлнэ (үүнд <span class="math inline">\(f\)</span> нь нормчилсон мантиссын бутархай хэсэг; жишээ нь <span class="math inline">\(1101.1_2\)</span>-ыг нормчилбол <span class="math inline">\(1.1011 \times 2^3 = (1 + 0.1011) \times 2^3\)</span> болно). Анхны тоо таван утгатай бит агуулж байгаа ч бидэнд зөвхөн бутархай хэсгийн дөрвөн бит буюу <code>1011</code>-ийг хадгалахад хангалттай.</p>
+<p>Python нь хөвөгч таслалтай тоог <strong>IEEE 754 давхар нарийвчлалын стандарт</strong> (double-precision standard)-аар хадгалдаг бөгөөд энэ нь олон программ хангамжид баталгаажсан схем юм. Хөвөгч таслалтай нэг тоог 8 байт буюу <strong>64 битээр</strong> дүрсэлнэ. <a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a> -д харуулснаар зүүн талын эхний бит тооны тэмдэгт зориулагдсан (<code>0</code> бол эерэг, <code>1</code> бол сөрөг). Бүхэл тоог хадгалахтай төстэй байдлаар зэрэг ба түүний тэмдэг дараагийн 11 бит-д хадгалагдана. Эцэст нь 52 бит мантисст зориулагдсан. Гэхдээ нормчлолын улмаас эхний бит нь үргэлж 1 тул бодит байдалд 53 бит дүрслэгдэнэ:</p>
 <ul>
 <li><strong>1 бит</strong> — тэмдэг (<code>0</code> бол эерэг, <code>1</code> бол сөрөг).</li>
-<li><strong>11 бит</strong> — тэмдэгтэй зэрэг (<em>biased</em> буюу <em>offset-zero</em> форматаар хадгална; <code>00000000000</code> ба <code>11111111111</code> нь тусгай зориулалттай).</li>
+<li><strong>11 бит</strong> — тэмдэгтэй зэрэг. IEEE стандартаар зэргийг хоёртын гүйцээлт биш, <em>biased</em> буюу <em>offset-zero</em> форматаар хадгална. Доорх хүснэгт үүнийг харуулна. <code>00000000000</code> ба <code>11111111111</code> утгууд тусгай зориулалттай<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> бөгөөд тоон зэргийг илэрхийлэхэд ашиглагддаггүй.</li>
 <li><strong>52 бит</strong> — мантисс (нормчлолын ачаар далд <code>1</code>-тэйгээ нийлээд 53 битийн нарийвчлал өгнө).</li>
 </ul>
 <div id="fig-4-6" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -934,17 +939,23 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 </tr>
 </tbody>
 </table>
-<p><strong>Муж (Range):</strong> 11 бит нь <span class="math inline">\(-1022\)</span>-оос <span class="math inline">\(1023\)</span> хүртэлх зэргийг илэрхийлнэ (нийт <span class="math inline">\(2^{11}-1 = 2047\)</span> утга).</p>
+<p>4.2-р жишээнийх шиг энэ нь хадгалагдах тоонууд хязгаарлагдмал муж болон нарийвчлалтай болохыг илтгэнэ. Гэхдээ IEEE формат нь хавьгүй олон бит ашигладаг тул үр дүнгийн тооллын систем нь инженер, шинжлэх ухааны тооцоолол болон тоон аргуудад практикт тохиромжтой.</p>
+<p><strong>Муж (Range):</strong> 11 бит нь <span class="math inline">\(-1022\)</span>-оос <span class="math inline">\(1023\)</span> хүртэлх зэргийг илэрхийлнэ (нийт <span class="math inline">\(2^{11}-1 = 2047\)</span> утга; тэгийг оруулаад тэгт хоёр талаараа тэгш хэмтэй).</p>
 <ul>
-<li>Хамгийн их эерэг тоо: <span class="math inline">\(+1.111\dots111 \times 2^{+1023} = (2 - 2^{-52}) \times 2^{1023} \cong 1.7977 \times 10^{308}\)</span></li>
+<li>Хамгийн их эерэг тоо: <span class="math inline">\(+1.111\dots111 \times 2^{+1023}\)</span>. Мантиссын бутархай хэсэгт хоёртын таслалын баруун талд 52 ширхэг нэгж байна. Энэ нь аравтын 2 (буюу хоёртын 10)-оос бага зэрэг доош утга бөгөөд яг <span class="math inline">\(2 - 2^{-52} \cong 2\)</span> юм. Үүнийг аравтын системд шилжүүлбэл <span class="math inline">\((2 - 2^{-52}) \times 2^{1023} \cong 1.7977 \times 10^{308}\)</span>.</li>
 <li>Хамгийн бага эерэг тоо: <span class="math inline">\(+1.000\dots000 \times 2^{-1022} = 2^{-1022} \cong 2.2251 \times 10^{-308}\)</span></li>
 </ul>
-<p><strong>Нарийвчлал (Precision):</strong> Мантиссын 52 бит нь аравтын системд ойролцоогоор <strong>15–16 утгатай орон</strong> болно (<span class="math inline">\(2^{52} \cong 4.5036 \times 10^{15}\)</span>). IEEE 64-бит стандартын <em>машины эпсилон</em> нь <span class="math inline">\(2^{-52} \cong 2.2204 \times 10^{-16}\)</span> байна. NumPy модулиар эдгээр утгыг шууд харж болно:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).<span class="bu">max</span>)  <span class="co"># 1.7976931348623157e+308</span></span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).<span class="bu">min</span>)  <span class="co"># -1.7976931348623157e+308</span></span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).eps)  <span class="co"># 2.220446049250313e-16</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Таны харж байгаагаар IEEE 64 битийн стандартаар олгогдох муж нь инженер, шинжлэх ухааны тооцоололд хэрэгцээнээс илүү хангалттай.</p>
+<p><strong>Нарийвчлал (Precision):</strong> Мантиссын 52 бит нь аравтын системд ойролцоогоор <strong>15–16 утгатай орон</strong> болно. <span class="math inline">\(2^{52} \cong 4.5036 \times 10^{15}\)</span> тул нарийвчлал нь ойролцоогоор <span class="math inline">\(4.5 \times 10^{15}\)</span>-ны нэг хэсэг юм. Python 16 утгатай цифр харуулдаг. Жишээлбэл, <span class="math inline">\(\pi\)</span>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(math.pi)  <span class="co"># 3.141592653589793</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>IEEE 64-бит стандартын <em>машины эпсилон</em> нь <span class="math inline">\(2^{-52} \cong 2.2204 \times 10^{-16}\)</span> байна. NumPy модулиар хамгийн их, хамгийн бага эерэг тоо болон машины эпсилоныг шууд олж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).<span class="bu">max</span>)  <span class="co"># 1.7976931348623157e+308</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).<span class="bu">min</span>)  <span class="co"># -1.7976931348623157e+308</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(np.finfo(<span class="bu">float</span>).eps)  <span class="co"># 2.220446049250313e-16</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Эдгээр утгыг шаардлагатай бол хувьсагчид оноож болно.</p>
 </section>
 </section>
 <section id="sec-4-2-2" class="level3" data-number="4.2.2">
@@ -969,29 +980,29 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 0.001 \times 10^2
 \end{array}
 \]</span></p>
-<p>Нормчилсны дараа <span class="math inline">\(1.000 \times 10^{-1}\)</span> болж зөвхөн <strong>ганцхан</strong> утгатай оронтой үлдэнэ! Бараг тэнцүү хоёр тоог хооронд нь хасахад нарийвчлал ийнхүү огцом алдагдах үзэгдлийг <em>хасах үйлдлийн усталт</em> (subtractive cancellation) гэнэ. Энгийнээр хэлбэл, хоёр том тоог хасаж жижиг үр дүн гаргах тооцоололд маш болгоомжтой хандах шаардлагатай.</p>
+<p>Нормчилсны дараа <span class="math inline">\(1.000 \times 10^{-1}\)</span> болж зөвхөн <strong>ганцхан</strong> утгатай оронтой үлдэнэ! Бараг тэнцүү хоёр тоог хооронд нь хасахад нарийвчлал ийнхүү огцом алдагдах үзэгдлийг <em>хасах үйлдлийн усталт</em> (subtractive cancellation) гэнэ. Энэ нь компьютер математикийг хэрхэн гүйцэтгэдгээс тоон асуудал үүсэх сонгодог жишээ юм. Энгийнээр хэлбэл, нэг том тооноос өөр нэг том тоог хасаж жижиг үр дүн гаргах тооцоололд анхаарах хэрэгтэй. Асуудал үүсгэх бусад тооцоолол дараах байдалтай байна.</p>
 <section id="том-хэмжээний-тооцоолол-large-computations" class="level4" data-number="4.2.2.1">
 <h4 data-number="4.2.2.1" class="anchored" data-anchor-id="том-хэмжээний-тооцоолол-large-computations"><span class="header-section-number">4.2.2.1</span> Том хэмжээний тооцоолол (Large Computations)</h4>
 <p>Зарим тоон арга нь эцсийн үр дүндээ хүрэхийн тулд асар олон арифметик үйлдэл гүйцэтгэхийг шаарддаг. Үүнээс гадна эдгээр тооцоолол нь ихэвчлэн хоорондоо хамааралтай байдаг буюу дараагийн алхам нь өмнөх алхмын үр дүнгээс шалтгаалдаг. Иймээс ганц нэг тоймлолтын алдаа маш бага байсан ч урт хугацааны тооцооллын явцад хуримтлагдах нөлөө нь мэдэгдэхүйц болж болно. Хамгийн энгийн жишээ бол аравтын системд тэгшхэн боловч хоёртын системд яг дүрслэгддэггүй тоог олон удаа нэмэх явдал юм. Дараах Python функцийг авч үзье:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sumdemo():</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10000</span>):</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>        s <span class="op">=</span> s <span class="op">+</span> <span class="fl">0.0001</span></span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s</span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(sumdemo())</span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 0.9999999999999062</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><span class="math inline">\(10000 \times 0.0001 = 1\)</span> тул бид нийлбэрийг яг 1 гарна гэж хүлээнэ. Гэвч <span class="math inline">\(0.0001\)</span> нь аравтын системд төгсгөлөг сайхан тоо боловч хоёртын системд яг дүрслэгдэхгүй. Хоёртын системд <span class="math inline">\(0.0001\)</span>-ээс хэтрэхгүйгээр ойртуулан бичихэд:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sumdemo():</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">10000</span>):</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>        s <span class="op">=</span> s <span class="op">+</span> <span class="fl">0.0001</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Энэ функцийг ажиллуулж дуудахад:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(sumdemo())</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 0.9999999999999062</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><span class="math inline">\(10000 \times 0.0001 = 1\)</span> тул бид нийлбэрийг яг 1 гарна гэж хүлээнэ. Гэвч <span class="math inline">\(0.0001\)</span> нь аравтын системд төгсгөлөг сайхан тоо боловч хоёртын системд яг дүрслэгдэхгүй. Хоёртын системд <span class="math inline">\(0.0001\)</span>-ийг ойролцоолж, түүнээс хэтрүүлэлгүй хоёртын 1 цифрүүдийг оруулбал:</p>
 <p><span class="math display">\[
 0.0000000000000110100011\dots_2
 \]</span></p>
-<p>болж төгсгөлгүй үргэлжлэх бөгөөд энэ таслагдсан хоёртын бутархай нь аравтын системд <span class="math inline">\(0.0000998973846435547_{10}\)</span>-тэй тэнцүү байна.</p>
-<p>Гэхдээ Python-д ийм алдааг багасгахад зориулагдсан боломжууд байдгийг тэмдэглэх нь зүйтэй. Жишээлбэл, NumPy-ийн <code>arange</code> ашиглан массив үүсгэвэл:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> np.arange(<span class="dv">0</span>, <span class="fl">1.0001</span>, <span class="fl">0.0001</span>)</span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(s[<span class="dv">10000</span>])</span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 1.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>болж төгсгөлгүй үргэлжлэх бөгөөд яг <span class="math inline">\(0.000110\dots\)</span>-тэй хэзээ ч тэнцэхгүй. Энэ хоёртын бутархай нь аравтын системд <span class="math inline">\(0.0000998973846435547_{10}\)</span>-тэй тэнцүү байна.</p>
+<p>Гэхдээ Python-д ийм алдааг багасгахад зориулагдсан боломжууд байдгийг тэмдэглэх нь зүйтэй. Жишээлбэл, дараах байдлаар массив үүсгэсэн гэе. Дээрх <code>sumdemo</code> функцийн ойролцооллоос ялгаатай нь энэ тохиолдолд:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> np.arange(<span class="dv">0</span>, <span class="fl">1.0001</span>, <span class="fl">0.0001</span>)</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(s[<span class="dv">10000</span>])</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 1.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="том-ба-жижиг-тоог-нэмэх-adding-a-large-and-a-small-number" class="level4" data-number="4.2.2.2">
 <h4 data-number="4.2.2.2" class="anchored" data-anchor-id="том-ба-жижиг-тоог-нэмэх-adding-a-large-and-a-small-number"><span class="header-section-number">4.2.2.2</span> Том ба жижиг тоог нэмэх (Adding a Large and a Small Number)</h4>
@@ -1004,7 +1015,7 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 4.000001 \times 10^3
 \end{array}
 \]</span></p>
-<p>Хязгаарлагдмал мантисстай системд энэ нь буцаад <span class="math inline">\(4.000 \times 10^3\)</span> болно — өөрөөр хэлбэл нэмэх үйлдэл огт хийгдээгүйтэй ижил! Ийм төрлийн алдаа нь төгсгөлгүй цувааны ойролцоо утгыг бодоход ихэвчлэн гардаг. Цувааны эхний гишүүд нь хожмын гишүүдтэй харьцуулахад хамаагүй том байдаг тул хэд хэдэн гишүүн нэмсний дараа том нийлбэр дээр маш жижиг тоо нэмэх нөхцөл үүсдэг. Үүнийг багасгах нэг арга бол цувааг <strong>урвуу дарааллаар</strong> (хамгийн жижиг гишүүнээс нь эхлэн) нэмэх явдал юм. Ингэснээр шинээр нэмэгдэж буй гишүүн бүр хуримтлагдсан нийлбэртэйгээ ойролцоо хэмжээстэй байна (гэхдээ энэ үед хэд дэх гишүүнээс эхлэхээ урьдчилан шийдэх шаардлагатай болно).</p>
+<p>Хязгаарлагдмал тоон системд энэ нь <span class="math inline">\(4.000 \times 10^3\)</span> болно. Өөрөөр хэлбэл нэмэх үйлдлийг хийгээгүйтэй адил! Ийм төрлийн алдаа нь төгсгөлгүй цувааны ойролцоо утгыг бодоход гарч болно. Цувааны эхний гишүүд нь хожмын гишүүдтэй харьцуулахад хамаагүй том байдаг тул хэд хэдэн гишүүн нэмсний дараа том нийлбэр дээр маш жижиг тоо нэмэх нөхцөл үүсдэг. Үүнийг багасгах нэг арга бол цувааг <strong>урвуу дарааллаар</strong> (хамгийн жижиг гишүүнээс нь эхлэн) нэмэх явдал юм. Ингэснээр шинээр нэмэгдэж буй гишүүн бүр хуримтлагдсан нийлбэртэйгээ ойролцоо хэмжээстэй байна (гэхдээ энэ үед хэд дэх гишүүнээс эхлэхээ урьдчилан шийдэх шаардлагатай болно).</p>
 </section>
 <section id="тархалт-буюу-бүдгэрэлт-smearing" class="level4" data-number="4.2.2.3">
 <h4 data-number="4.2.2.3" class="anchored" data-anchor-id="тархалт-буюу-бүдгэрэлт-smearing"><span class="header-section-number">4.2.2.3</span> Тархалт буюу бүдгэрэлт (Smearing)</h4>
@@ -1012,7 +1023,7 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 </section>
 <section id="дотоод-үржвэр-inner-products" class="level4" data-number="4.2.2.4">
 <h4 data-number="4.2.2.4" class="anchored" data-anchor-id="дотоод-үржвэр-inner-products"><span class="header-section-number">4.2.2.4</span> Дотоод үржвэр (Inner Products)</h4>
-<p>Дээрхээс харахад зарим төгсгөлгүй цуваа тоймлолтын алдаанд маш эмзэг байдаг. Тоон аргуудад цуваа бодохоос хамаагүй илүү түгээмэл тохиолддог үйлдэл бол хоёр векторын <em>дотоод үржвэр</em> (inner product) юм:</p>
+<p>Өмнөх хэсгүүдээс харахад зарим төгсгөлгүй цувааны ойролцоолол тоймлолтын алдаанд ялангуяа өртөмтгий. Аз болоход цувааны тооцоолол нь тоон аргуудын түгээмэл үйлдлийн нэг биш. Харин хоёр векторын <em>дотоод үржвэр</em> (inner product)-ийн тооцоолол хавьгүй өргөн тохиолддог:</p>
 <p><span class="math display">\[
 \mathbf{x}'\mathbf{y} = \sum_{i=1}^{n} x_i y_i = x_1 y_1 + x_2 y_2 + \cdots + x_n y_n
 \]</span></p>
@@ -1030,7 +1041,7 @@ s_1 d_1 . d_2 \times 10^{s_0 d_0}
 <p>Ялгаврын тэгшитгэл нь уламжлалын жинхэнэ утгыг зөвхөн ойролцоолж байгаа тул тоон шийдэд таслалтын алдаа орж ирнэ (<a href="1.html#fig-1-3" class="quarto-xref">Зураг&nbsp;<span>1.3</span></a> -ийг санана уу). Ийм алдааны шинж чанарыг гүнзгий ойлгохын тулд тоон аргуудад функцийг ойролцоолон илэрхийлэхэд өргөн хэрэглэгддэг математик хэрэгсэл болох <em>Тейлорын цувааг</em> авч үзье.</p>
 <section id="sec-4-3-1" class="level3" data-number="4.3.1">
 <h3 data-number="4.3.1" class="anchored" data-anchor-id="sec-4-3-1"><span class="header-section-number">4.3.1</span> Тейлорын цуваа</h3>
-<p><em>Тейлорын теорем</em> болон түүнтэй холбоотой <em>Тейлорын цуваа</em> нь тоон аргуудыг судлахад асар их ач холбогдолтой. Нэг үл хамаарах хувьсагч <span class="math inline">\(x\)</span>-ийн функцийн хувьд үүнийг дараах байдлаар товч томьёолж болно:</p>
+<p><em>Тейлорын теорем</em> болон түүнтэй холбоотой <em>Тейлорын цуваа</em><a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> нь тоон аргуудыг судлахад асар их ач холбогдолтой. Нэг үл хамаарах хувьсагч <span class="math inline">\(x\)</span>-ийн функцийн хувьд үүнийг дараах байдлаар товч томьёолж болно:</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1049,11 +1060,11 @@ f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2}h^2 + \frac{f^{(3)}(x_i)}{3!}
 <p><span id="eq-4-10"><span class="math display">\[
 R_n = \frac{f^{(n+1)}(\xi)}{(n+1)!}h^{n+1}
 \tag{4.11}\]</span></span></p>
-<p>байна. Доод индексийн <span class="math inline">\(n\)</span> нь <span class="math inline">\(n\)</span>-р эрэмбийн ойролцооллын үлдэгдэл болохыг илтгэх ба <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд орших <span class="math inline">\(x\)</span>-ийн ямар нэгэн утга юм.</p>
+<p>байна. Доод индексийн <span class="math inline">\(n\)</span> нь <span class="math inline">\(n\)</span>-р эрэмбийн ойролцооллын үлдэгдэл болохыг илтгэх ба <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд орших<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <span class="math inline">\(x\)</span>-ийн ямар нэгэн утга юм.</p>
 </div>
 </div>
 <p>Суурь цэг <span class="math inline">\(x_i\)</span> дээрх функц болон түүний уламжлалуудын утга нь тогтмол тоонууд гэдгийг анзаарвал, Тейлорын теорем нь <strong>аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болно</strong> гэсэн санааг илэрхийлж байгаа юм.</p>
-<p>Тейлорын цувааны мөн чанарыг ойлгохын тулд түүнийг гишүүн бүрээр нь бүтээж үзье. Таныг нүдийг тань боогоод уруу харсан толгодын бэлд авчирч зогсоосон гэж төсөөлье (<a href="#fig-4-7" class="quarto-xref">Зураг&nbsp;<span>4.7</span></a>). Таны хэвтээ байрлал <span class="math inline">\(x_i\)</span>, толгодын ёроолоос дээшх өндөр тань <span class="math inline">\(f(x_i)\)</span> байг. Танд өөрөөсөө хэвтээ чиглэлд <span class="math inline">\(h\)</span> зайд орших <span class="math inline">\(x_{i+1}\)</span> цэгийн өндрийг урьдчилан таамаглах даалгавар өгчээ.</p>
+<p>Тейлорын цувааны мөн чанарыг ойлгохын тулд түүнийг гишүүн бүрээр нь бүтээж үзье. Таны нүдийг боогоод, налуу уруудсан толгодын энгэрийн нэг цэгт авчирч зогсоосон гэж төсөөлье (<a href="#fig-4-7" class="quarto-xref">Зураг&nbsp;<span>4.7</span></a>). Таны хэвтээ байрлалыг <span class="math inline">\(x_i\)</span>, толгодын ёроолоос дээшх босоо зайг <span class="math inline">\(f(x_i)\)</span> гэе. Танд өөрөөсөө хэвтээ чиглэлд <span class="math inline">\(h\)</span> зайд орших <span class="math inline">\(x_{i+1}\)</span> байрлал дахь өндрийг таамаглах даалгавар өгчээ.</p>
 <div id="fig-4-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1064,37 +1075,38 @@ R_n = \frac{f^{(n+1)}(\xi)}{(n+1)!}h^{n+1}
 </figcaption>
 </figure>
 </div>
-<p><strong>Тэг эрэмбийн ойролцоолол:</strong> Эхлээд та ямар ч налууг мэдрэх боломжгүй тэгш тавцан дээр зогсож байгаа бол <span class="math inline">\(x_{i+1}\)</span> цэгийн өндрийн хамгийн сайн таамаглал нь одоо зогсож буй өндөртэйгөө ижил байна:</p>
+<p><strong>Тэг эрэмбийн ойролцоолол:</strong> Эхлээд таныг бүрэн хэвтээ тавцан дээр байрлуулсан тул толгод таны өмнө налуу уруудаж байгааг огт мэдэхгүй. Энэ үед <span class="math inline">\(x_{i+1}\)</span> цэгийн өндрийн хамгийн сайн таамаглал юу вэ? Хэрэв та өмнө нь юу байгааг огт мэдэхгүй гэдгээ санавал хамгийн сайн таамаглал нь одоо зогсож буй өндөртэйгөө ижил байх явдал юм! Үүнийг математикаар дараах байдлаар илэрхийлнэ:</p>
 <p><span id="eq-4-11"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i)
 \tag{4.12}\]</span></span></p>
-<p>Энэхүү <em>тэг эрэмбийн ойролцоолол</em> нь зөвхөн функц тогтмол (тэгш талбай) байх үед л яг үнэн байна. Хэрэв функц өөрчлөгдөж байвал илүү сайн таамаглал гаргахын тулд нэмэлт гишүүд хэрэгтэй.</p>
-<p><strong>Нэгдүгээр эрэмбийн ойролцоолол:</strong> Одоо та толгодын гадаргуу дээр нэг хөлөө урагш, нөгөө хөлөө хойш тавьж зогсоод өндрийн зөрүү <span class="math inline">\(\Delta f\)</span>-ийг хөл хоорондын зай <span class="math inline">\(\Delta x\)</span>-д хуваан налууг үнэлж чадлаа гэж үзье. Тэгвэл шулуун шугамаар урагш сунган таамаглал гаргаж болно:</p>
+<p>Энэ хамаарлыг <em>тэг эрэмбийн ойролцоолол</em> (zero-order approximation) гэх бөгөөд шинэ цэг дэх <span class="math inline">\(f\)</span>-ийн утга хуучин цэг дэх утгатай ижил гэдгийг заана. <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span> ойрхон бол шинэ утга хуучин утгатай төстэй байх магадлалтай тул энэ үр дүн ойлгомжтой. Ойролцооллох функц тогтмол бол <a href="#eq-4-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> төгс үнэлгээ өгнө. Бидний бодлогод та яг хавтгай өндөрлөг дээр зогссон тохиолдолд л зөв байх байсан. Гэвч завсарт функц ямар нэг хэмжээгээр өөрчлөгдвөл илүү сайн таамаглал гаргахын тулд Тейлорын цувааны нэмэлт гишүүд хэрэгтэй.</p>
+<p><strong>Нэгдүгээр эрэмбийн ойролцоолол:</strong> Одоо та тавцангаас бууж толгодын гадаргуу дээр зогсоод нэг хөлөө өмнө, нөгөө хөлөө ард тавив. Өмнөх хөл ард байгаа хөлөөс доогуур байгааг та шууд мэдэрнэ. Өндрийн зөрүү <span class="math inline">\(\Delta f\)</span>-ийг хоёр хөлийн хоорондох зай <span class="math inline">\(\Delta x\)</span>-д хуваан налууг тоон утгаар үнэлж чадна. Энэ нэмэлт мэдээллээр та <span class="math inline">\(x_{i+1}\)</span> дэх өндрийг таамаглахад илүү сайн байдалд орно. Үндсэндээ налууны үнэлгээгээр <span class="math inline">\(x_{i+1}\)</span> хүртэл шулуун шугам татна:</p>
 <p><span id="eq-4-12"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i) + \frac{\Delta f}{\Delta x}h
 \tag{4.13}\]</span></span></p>
-<p>Хэрэв бид налуугийн яг утга болох нэгдүгээр уламжлал <span class="math inline">\(f'(x_i)\)</span>-ийг мэдэж байвал <a href="#eq-4-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.13</span></a> -ийг илүү товчоор бичнэ:</p>
+<p>Энд <span class="math inline">\(\Delta f/\Delta x\)</span> нь <span class="math inline">\(x_i\)</span> цэг дэх <span class="math inline">\(x\)</span>-ийн хувьд <span class="math inline">\(f\)</span>-ийн нэгдүгээр уламжлалын үнэлгээ юм. Хэрэв налууг төгс үнэлж чадвал (<span class="math inline">\(\Delta f/\Delta x \to df/dx\)</span> буюу <span class="math inline">\(f'(x_i)\)</span>) <a href="#eq-4-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.13</span></a> -ийг илүү товчоор бичнэ:</p>
 <p><span id="eq-4-13"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i) + f'(x_i)h
 \tag{4.14}\]</span></span></p>
-<p>Энэхүү <em>нэгдүгээр эрэмбийн ойролцоолол</em> нь шугаман чиг хандлагыг (өсөлт эсвэл бууралтыг) таамаглаж чадах боловч зөвхөн шулуун шугамын хувьд л яг байна.</p>
-<p><strong>Хоёрдугаар эрэмбийн ойролцоолол:</strong> Илүү сайн таамаглал гаргахын тулд ар талын налуу (<span class="math inline">\(f'_b\)</span>) болон урд талын налууг (<span class="math inline">\(f'_f\)</span>) хэмжье:</p>
+<p>Нэмэлт нэгдүгээр эрэмбийн гишүүн нь налуу <span class="math inline">\(f'(x_i)\)</span>-ийг <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хүртэлх зай <span class="math inline">\(h\)</span>-аар үржүүлсэн үржвэр тул үүнийг <em>нэгдүгээр эрэмбийн ойролцоолол</em> (first-order approximation) гэнэ. Ингэснээр илэрхийлэл <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хооронд функцийн өсөлт эсвэл бууралтыг таамаглаж чадах шулуун шугамын хэлбэртэй болно. Гэхдээ <a href="#eq-4-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.14</span></a> өөрчлөлтийг таамаглаж чадах ч зөвхөн шулуун шугамын функц буюу шугаман хандлагын хувьд л яг байна. Илүү сайн таамаглал гаргахын тулд тэгшитгэлд илүү олон гишүүн нэмэх хэрэгтэй.</p>
+<p><strong>Хоёрдугаар эрэмбийн ойролцоолол:</strong> Одоо та толгод дээр зогсоод хоёр хэмжилт хийнэ. Эхлээд нэг хөлөө <span class="math inline">\(x_i\)</span> дээр тогтоож, нөгөө хөлөө <span class="math inline">\(\Delta x\)</span>-ээр хойш аваачиж ар талын налууг (<span class="math inline">\(f'_b\)</span>) үнэлнэ. Дараа нь нэг хөлөө <span class="math inline">\(x_i\)</span> дээр тогтоож, нөгөө хөлөө <span class="math inline">\(\Delta x\)</span>-ээр урагш аваачиж урд талын налууг (<span class="math inline">\(f'_f\)</span>) үнэлнэ:</p>
 <p><span class="math display">\[
 f'_b(x_i - \Delta x) = \frac{f(x_i) - f(x_{i-1})}{\Delta x}, \qquad f'_f(x_i + \Delta x) = \frac{f(x_{i+1}) - f(x_i)}{\Delta x}
 \]</span></p>
-<p>Урд талын уруудалт ар талынхаасаа илүү огцом байгаа нь өндрийн бууралт “хурдасч” байгааг илтгэнэ. Үүнийг хоёрдугаар уламжлалаар (уламжлалын уламжлал) илэрхийлбэл:</p>
+<p>Ар талын налуу урд талынхаасаа зөөлөн болохыг та шууд ойлгоно. Урд талд өндрийн бууралт “хурдсаж” байгаа нь тодорхой тул <span class="math inline">\(f(x_{i+1})\)</span> нь өмнөх шугаман таамаглалаас ч доогуур байх магадлалтай. Энэ таамаглалын хэмжээг тоолохын тулд ар болон урд налууг ашиглан хоёрдугаар уламжлалыг “уламжлалын уламжлал” хэлбэрээр үнэлж болно:</p>
 <p><span id="eq-4-14"><span class="math display">\[
 f''(x_i) \cong \frac{\dfrac{f(x_{i+1}) - f(x_i)}{\Delta x} - \dfrac{f(x_i) - f(x_{i-1})}{\Delta x}}{\Delta x} = \frac{f(x_{i+1}) - 2f(x_i) + f(x_{i-1})}{(\Delta x)^2}
 \tag{4.15}\]</span></span></p>
-<p><a href="#eq-4-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.10</span></a> ёсоор хоёрдугаар эрэмбийн гишүүнийг нэмбэл муруйн хотгорыг тусгасан парабол ойролцоолол гарна:</p>
+<p><a href="#eq-4-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.10</span></a> ёсоор таамаглалын тэгшитгэлд хоёрдугаар эрэмбийн гишүүнийг нэмье:</p>
 <p><span id="eq-4-15"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2}h^2
 \tag{4.16}\]</span></span></p>
-<p>Цааш нь уламжлалуудыг хязгааргүй нэмснээр Тейлорын бүрэн цувааны задаргаа гарна (бүрэн цуваа тул <span class="math inline">\(\cong\)</span>-ийн оронд <span class="math inline">\(=\)</span> тэмдэг тавина):</p>
+<p>Ийнхүү бид Тейлорын цувааг ашиглан толгодын налууны доош муруйлтын зарим хэсгийг тусгасан парабол томьёолж, илүү сайн таамаглал гаргалаа. Мөн Тейлорын теоремоор аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болох, Тейлорын цуваа энэ санааг математикаар илэрхийлэх арга болох нь ойлгомжтой болно.</p>
+<p>Мэдээж функцийн муруйлтыг илүү сайн тусгахын тулд уламжлалуудыг цааш нэмсээр байж болно. Ингэснээр Тейлорын цувааны бүрэн задаргаа гарна. Энэ тэгшитгэл төгсгөлгүй цувааг илэрхийлдэг тул доод эрэмбийн ойролцооллын (<span class="math inline">\(\cong\)</span>) оронд <span class="math inline">\(=\)</span> тэмдэг ашиглана <a href="#eq-4-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a>:</p>
 <p><span id="eq-4-16"><span class="math display">\[
 f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \frac{f^{(4)}(x_i)}{4!}h^4 + \cdots
 \tag{4.17}\]</span></span></p>
-<p>Ерөнхийдөө <span class="math inline">\(n\)</span>-р эрэмбийн олон гишүүнтийн хувьд <span class="math inline">\(n\)</span>-р эрэмбийн Тейлорын задаргаа нь <strong>яг</strong> байна. Харин экспоненциал, синусоид зэрэг бусад тасралтгүй функцүүдийн хувьд төгсгөлөг тооны гишүүн яг утга өгөхгүй боловч гишүүн нэмэх бүрд ойролцоолол сайжирна. Практикт цөөн хэдэн гишүүн авахад л хангалттай ойр утга гардаг бөгөөд хэдэн гишүүн хангалттайг үлдэгдэл гишүүнээр үнэлдэг:</p>
+<p>Ерөнхийдөө <span class="math inline">\(n\)</span>-р эрэмбийн олон гишүүнтийн хувьд <span class="math inline">\(n\)</span>-р эрэмбийн Тейлорын задаргаа нь <strong>яг</strong> байна. Харин экспоненциал, синусоид зэрэг бусад тасралтгүй функцүүдийн хувьд төгсгөлөг тооны гишүүн яг утга өгөхгүй боловч гишүүн нэмэх бүрд ойролцоолол сайжирна. Төгсгөлгүй тооны гишүүн нэмсэн тохиолдолд л цуваа яг үр дүн өгнө. Гэхдээ Тейлорын задаргааны үнэ цэнэ нь ихэнх тохиолдолд цөөн хэдэн гишүүн оруулахад бодит утгад практик зорилгод хангалттай ойр ойролцоолол гардагт оршино. “Хангалттай ойр” байхад хэдэн гишүүн шаардлагатайг задаргааны үлдэгдэл гишүүнээр үнэлдэг:</p>
 <p><span id="eq-4-17"><span class="math display">\[
 R_n = \frac{f^{(n+1)}(\xi)}{(n+1)!}h^{n+1}
 \tag{4.18}\]</span></span></p>
@@ -1102,7 +1114,8 @@ R_n = \frac{f^{(n+1)}(\xi)}{(n+1)!}h^{n+1}
 <p><span class="math display">\[
 R_n = O(h^{n+1})
 \]</span></p>
-<p>Энэ нь таслалтын алдаа <span class="math inline">\(h^{n+1}\)</span>-д пропорциональ болохыг илтгэнэ. Жишээлбэл, алдаа <span class="math inline">\(O(h)\)</span> бол алхмыг 2 дахин багасгахад алдаа 2 дахин багасна; харин алдаа <span class="math inline">\(O(h^2)\)</span> бол алхмыг 2 дахин багасгахад алдаа <strong>4 дахин</strong> багасна.</p>
+<p>Энд <span class="math inline">\(O(h^{n+1})\)</span> гэдэг нь таслалтын алдаа <span class="math inline">\(h^{n+1}\)</span> эрэмбийнх, өөрөөр хэлбэл алдаа нь алхмын хэмжээ <span class="math inline">\(h\)</span>-ийн <span class="math inline">\((n+1)\)</span> зэргэнд пропорциональ гэсэн үг. Энэ ойролцоолол нь <span class="math inline">\(h^{n+1}\)</span>-ийг үржүүлэх уламжлалуудын хэмжээний талаар юу ч хэлэхгүй ч Тейлорын цуваан дээр суурилсан тоон аргуудын харьцангуй алдааг дүгнэхэд маш хэрэгтэй. Жишээлбэл, алдаа <span class="math inline">\(O(h)\)</span> бол алхмыг 2 дахин багасгахад алдаа 2 дахин багасна; харин алдаа <span class="math inline">\(O(h^2)\)</span> бол алхмыг 2 дахин багасгахад алдаа <strong>4 дахин</strong> багасна.</p>
+<p>Ерөнхийдөө Тейлорын цувааны гишүүн нэмэх нь таслалтын алдааг бууруулна гэж үзэж болно. Олон тохиолдолд <span class="math inline">\(h\)</span> хангалттай бага бол нэгдүгээр болон бусад доод эрэмбийн гишүүд алдааны үлэмж хувийг эзэлдэг. Иймд хангалттай ойролцоолол авахад цөөн гишүүн л хэрэгтэй. Үүнийг дараах жишээгээр харуулав.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1183,7 +1196,7 @@ f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) - \sin\left(\fr
 </tr>
 </tbody>
 </table>
-<p>Энд уламжлалууд олон гишүүнт шиг тэг болохгүй боловч эхний хэдхэн гишүүн дээр л хамгийн их сайжруулалт гарч байна. Гуравдугаар эрэмбийн гишүүнийг нэмэхэд л алдаа <span class="math inline">\(0.0262\%\)</span> болж жинхэнэ утгын <span class="math inline">\(99.974\%\)</span>-д хүрчээ.</p>
+<p>Уламжлалууд олон гишүүнтийн адил тэг рүү тэмүүлэхгүй гэдгийг анзаараарай. Гишүүн нэмэх бүрд ойролцоолол тодорхой хэмжээгээр сайжирч байгааг харна уу. Гэхдээ сайжруулалтын ихэнх нь эхний цөөн гишүүнд ногдож байна. Энэ тохиолдолд гуравдугаар эрэмбийн гишүүнийг нэмэхэд алдаа <span class="math inline">\(0.0262\%\)</span> болтлоо буурч, жинхэнэ утгын <span class="math inline">\(99.974\%\)</span>-д хүрсэн. Иймд илүү олон гишүүн нэмэх нь алдааг цаашид бууруулах боловч сайжруулалт үл ойлгогдох хэмжээнд хүрнэ.</p>
 </div>
 </div>
 </section>
@@ -1207,7 +1220,7 @@ R_0 = f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \frac{f^{\prime\prime\prime}(x_i)}{3!}
 <p><span id="eq-4-18"><span class="math display">\[
 R_0 \cong f'(x_i)h
 \tag{4.19}\]</span></span></p>
-<p>Гэвч <a href="#eq-4-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.19</span></a> нь хоёрдугаар ба түүнээс дээш эрэмбийн гишүүдийг орхисон тул ойролцоо тэнцэтгэл (<span class="math inline">\(\cong\)</span>) юм. Үүнийг <strong>яг тэнцэтгэл</strong> болгон хувиргахын тулд <em>уламжлалын дундаж утгын теорем</em> (derivative mean-value theorem)-ыг ашигладаг (<a href="#fig-4-9" class="quarto-xref">Зураг&nbsp;<span>4.9</span></a>). Уг теоремоор: хэрэв <span class="math inline">\(f(x)\)</span> болон түүний нэгдүгээр уламжлал <span class="math inline">\([x_i, x_{i+1}]\)</span> завсарт тасралтгүй бол <span class="math inline">\(\{x_i, f(x_i)\}\)</span> ба <span class="math inline">\(\{x_{i+1}, f(x_{i+1})\}\)</span> цэгүүдийг холбосон шулуунтай параллель налуу <span class="math inline">\(f'(\xi)\)</span> бүхий дор хаяж нэг <span class="math inline">\(\xi\)</span> цэг энэ завсарт оршин байна. (Физик утгаар нь авч үзвэл, та хоёр цэгийн хооронд ямар нэг дундаж хурдтай явсан бол аяллын туршид яг тэр дундаж хурдтай явсан дор хаяж нэг агшин заавал байна.)</p>
+<p>Гэвч <a href="#eq-4-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.19</span></a> нь хоёрдугаар ба түүнээс дээш эрэмбийн гишүүдийг орхисон тул ойролцоо тэнцэтгэл (<span class="math inline">\(\cong\)</span>) юм. Үүнийг <strong>яг тэнцэтгэл</strong> болгон хувиргахын тулд <em>уламжлалын дундаж утгын теорем</em> (derivative mean-value theorem)-ыг ашигладаг (<a href="#fig-4-9" class="quarto-xref">Зураг&nbsp;<span>4.9</span></a>). Уг теоремоор: хэрэв <span class="math inline">\(f(x)\)</span> болон түүний нэгдүгээр уламжлал <span class="math inline">\([x_i, x_{i+1}]\)</span> завсарт тасралтгүй бол <span class="math inline">\(\{x_i, f(x_i)\}\)</span> ба <span class="math inline">\(\{x_{i+1}, f(x_{i+1})\}\)</span> цэгүүдийг холбосон шулуунтай параллель налуу <span class="math inline">\(f'(\xi)\)</span> бүхий дор хаяж нэг <span class="math inline">\(\xi\)</span> цэг энэ завсарт оршин байна. (Физик утгаар нь авч үзвэл, та хоёр цэгийн хооронд ямар нэг дундаж хурдтай явсан бол аяллын туршид яг тэр дундаж хурдтай явсан дор хаяж нэг агшин заавал байна.) <span class="math inline">\(\xi\)</span> нь өвөрмөц биш байж болно, өөрөөр хэлбэл ийм цэг нэгээс олон байж болно. Гол нь завсарт алдааны үнэлгээ яг болох <span class="math inline">\(x\)</span>-ийн утга дор хаяж нэг байдаг явдал юм.</p>
 <div id="fig-4-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1460,31 +1473,31 @@ f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
 \]</span></p>
 <p>функцийн <span class="math inline">\(x = 0.5\)</span> цэг дэх нэгдүгээр уламжлалыг үнэлсэн. <span class="math inline">\(h = 1\)</span>-ээс эхлэн алхмын хэмжээг дараалан 10 дахин багасгаж, алхмын хэмжээ жижгэрэх тусам тоймлолтын алдаа хэрхэн давамгайлж эхэлдгийг харуул. Үр дүнгээ <a href="#eq-4-32" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.34</span></a> -той холбон тайлбарла. Уламжлалын жинхэнэ утга <span class="math inline">\(-0.9125\)</span> болохыг санана уу.</p>
 <p><strong>Бодолт.</strong> Тооцооллыг гүйцэтгэж үр дүнг нь хэвлэх Python функц болон скриптийг дараах байдлаар бичиж болно. Энд функцийн нэр болон түүний аналитик уламжлалын функцийн нэрийг хоёуланг нь аргумент болгон дамжуулж байгааг анхаарна уу:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> diffex(func, dfunc, x, n):</span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    dftrue <span class="op">=</span> dfunc(x)</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> <span class="dv">1</span></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    H <span class="op">=</span> np.zeros(n)</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    D <span class="op">=</span> np.zeros(n)</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    E <span class="op">=</span> np.zeros(n)</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    H[<span class="dv">0</span>] <span class="op">=</span> h</span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    D[<span class="dv">0</span>] <span class="op">=</span> (func(x <span class="op">+</span> h) <span class="op">-</span> func(x <span class="op">-</span> h)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> h)</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>    E[<span class="dv">0</span>] <span class="op">=</span> <span class="bu">abs</span>(dftrue <span class="op">-</span> D[<span class="dv">0</span>])</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n):</span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>        h <span class="op">=</span> h <span class="op">/</span> <span class="dv">10</span></span>
-<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>        H[i] <span class="op">=</span> h</span>
-<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>        D[i] <span class="op">=</span> (func(x <span class="op">+</span> h) <span class="op">-</span> func(x <span class="op">-</span> h)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> h)</span>
-<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>        E[i] <span class="op">=</span> <span class="bu">abs</span>(dftrue <span class="op">-</span> D[i])</span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> H, D, E</span>
-<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>ff <span class="op">=</span> <span class="kw">lambda</span> x: <span class="op">-</span><span class="fl">0.1</span><span class="op">*</span>x<span class="op">**</span><span class="dv">4</span> <span class="op">-</span> <span class="fl">0.15</span><span class="op">*</span>x<span class="op">**</span><span class="dv">3</span> <span class="op">-</span> <span class="fl">0.5</span><span class="op">*</span>x<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> <span class="fl">0.25</span><span class="op">*</span>x <span class="op">+</span> <span class="fl">1.2</span></span>
-<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> <span class="kw">lambda</span> x: <span class="op">-</span><span class="fl">0.4</span><span class="op">*</span>x<span class="op">**</span><span class="dv">3</span> <span class="op">-</span> <span class="fl">0.45</span><span class="op">*</span>x<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> x <span class="op">-</span> <span class="fl">0.25</span></span>
-<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>H, D, E <span class="op">=</span> diffex(ff, df, <span class="fl">0.5</span>, <span class="dv">11</span>)</span>
-<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'   step size       finite difference       true error'</span>)</span>
-<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">11</span>):</span>
-<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:14.10f}</span><span class="st"> </span><span class="sc">{1:16.14f}</span><span class="st"> </span><span class="sc">{2:16.13f}</span><span class="st">'</span>.<span class="bu">format</span>(H[i], D[i], E[i]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> diffex(func, dfunc, x, n):</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    dftrue <span class="op">=</span> dfunc(x)</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    H <span class="op">=</span> np.zeros(n)</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    D <span class="op">=</span> np.zeros(n)</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>    E <span class="op">=</span> np.zeros(n)</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    H[<span class="dv">0</span>] <span class="op">=</span> h</span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>    D[<span class="dv">0</span>] <span class="op">=</span> (func(x <span class="op">+</span> h) <span class="op">-</span> func(x <span class="op">-</span> h)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> h)</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    E[<span class="dv">0</span>] <span class="op">=</span> <span class="bu">abs</span>(dftrue <span class="op">-</span> D[<span class="dv">0</span>])</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, n):</span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>        h <span class="op">=</span> h <span class="op">/</span> <span class="dv">10</span></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>        H[i] <span class="op">=</span> h</span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>        D[i] <span class="op">=</span> (func(x <span class="op">+</span> h) <span class="op">-</span> func(x <span class="op">-</span> h)) <span class="op">/</span> (<span class="dv">2</span> <span class="op">*</span> h)</span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>        E[i] <span class="op">=</span> <span class="bu">abs</span>(dftrue <span class="op">-</span> D[i])</span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> H, D, E</span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>ff <span class="op">=</span> <span class="kw">lambda</span> x: <span class="op">-</span><span class="fl">0.1</span><span class="op">*</span>x<span class="op">**</span><span class="dv">4</span> <span class="op">-</span> <span class="fl">0.15</span><span class="op">*</span>x<span class="op">**</span><span class="dv">3</span> <span class="op">-</span> <span class="fl">0.5</span><span class="op">*</span>x<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> <span class="fl">0.25</span><span class="op">*</span>x <span class="op">+</span> <span class="fl">1.2</span></span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> <span class="kw">lambda</span> x: <span class="op">-</span><span class="fl">0.4</span><span class="op">*</span>x<span class="op">**</span><span class="dv">3</span> <span class="op">-</span> <span class="fl">0.45</span><span class="op">*</span>x<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> x <span class="op">-</span> <span class="fl">0.25</span></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>H, D, E <span class="op">=</span> diffex(ff, df, <span class="fl">0.5</span>, <span class="dv">11</span>)</span>
+<span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'   step size       finite difference       true error'</span>)</span>
+<span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">11</span>):</span>
+<span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:14.10f}</span><span class="st"> </span><span class="sc">{1:16.14f}</span><span class="st"> </span><span class="sc">{2:16.13f}</span><span class="st">'</span>.<span class="bu">format</span>(H[i], D[i], E[i]))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Скриптийг ажиллуулахад дараах үр дүн гарна:</p>
 <pre class="text"><code>   step size       finite difference       true error
   1.0000000000 -1.26250000000000  0.3500000000000
@@ -1524,7 +1537,7 @@ h_{\text{opt}} = \sqrt[3]{\frac{3(1 \times 10^{-16})}{2.1}} = 5.2 \times 10^{-6}
 <section id="sec-4-4-2" class="level3" data-number="4.4.2">
 <h3 data-number="4.4.2" class="anchored" data-anchor-id="sec-4-4-2"><span class="header-section-number">4.4.2</span> Тоон алдааг хянах нь</h3>
 <p>Ихэнх практик тохиолдолд бид тоон аргуудтай холбоотой яг алдааг мэддэггүй (хэрэв яг шийдийг нь мэддэг байсан бол тоон ойролцоолол хийх шаардлагагүй байх байсан). Тиймээс инженерчлэл, шинжлэх ухааны хэрэглээнд бид тооцооллын алдааны ямар нэг үнэлгээнд тулгуурлахаас өөр аргагүй.</p>
-<p>Бүх бодлогод тохирох тоон алдааг үнэлэх нэгдсэн, системтэй арга гэж байхгүй бөгөөд олон тохиолдолд инженер, эрдэмтний туршлага, дүгнэлтэд суурилдаг. Гэвч програмчлалын дараах практик зөвлөмжүүдийг баримталж болно:</p>
+<p>Бүх бодлогод тохирох тоон алдааг үнэлэх нэгдсэн, системтэй арга гэж байхгүй бөгөөд олон тохиолдолд инженер, эрдэмтний туршлага, дүгнэлтэд суурилдаг. Гэвч программчлалын дараах практик зөвлөмжүүдийг баримталж болно:</p>
 <ul>
 <li><strong>Бараг тэнцүү хоёр тоог хасахаас зайлсхийх:</strong> Ийм үед утгатай оронгийн алдагдал (хасах үйлдлийн усталт) бараг үргэлж гардаг тул боломжтой бол бодлогыг өөр хэлбэрээр томьёолох.</li>
 <li><strong>Тоонуудыг эрэмбэлж багаас нь эхлэн нэмэх:</strong> Олон тоо нэмж хасахдаа эхлээд хамгийн бага тоонуудтай ажиллах нь утгатай орон алдагдахаас сэргийлнэ.</li>
@@ -1532,8 +1545,10 @@ h_{\text{opt}} = \sqrt[3]{\frac{3(1 \times 10^{-16})}{2.1}} = 5.2 \times 10^{-6}
 <li><strong>Онолын үнэлгээ:</strong> Тейлорын цуваа нь нийт тоон алдааг шинжлэх гол хэрэгсэл боловч дунд зэргийн хэмжээтэй бодлогод ч маш төвөгтэй бөгөөд хэт гутранги үнэлгээ өгөх хандлагатай тул ихэвчлэн жижиг бодлогуудад ашиглагддаг.</li>
 <li><strong>Үр дүнг шалгах:</strong> Гарсан хариугаа анхны тэгшитгэл эсвэл ямар нэг нөхцөлд буцаан орлуулж шалгах.</li>
 <li><strong>Тоон туршилт хийх:</strong> Өөр алхмын хэмжээ эсвэл өөр аргаар давтан бодож харьцуулах, мөн загварын параметр болон оролтын утгыг өөрчлөхөд шийд хэрхэн хувьсахыг судлах (мэдрэмжийн шинжилгээ — sensitivity analysis).</li>
-<li><strong>Хөндлөнгийн баталгаажуулалт:</strong> Хүний амь нас, аюулгүй байдал эсвэл эдийн засгийн ноцтой үр дагавартай маш чухал тооцоололд хоёр буюу түүнээс дээш бие даасан баг нэг бодлогыг тусдаа бодож үр дүнгээ харьцуулан баталгаажуулдаг.</li>
+<li><strong>Хөндлөнгийн баталгаажуулалт:</strong> Тоон тооцооллын үр дүн маш чухал бөгөөд аюулгүй байдал, хүний амь нас эсвэл эдийн засгийн ноцтой үр дагавартай бол тусгай урьдчилан сэргийлэх арга хэмжээ авах нь зүйтэй. Жишээлбэл, хоёр буюу түүнээс дээш бие даасан баг нэг бодлогыг тусдаа бодож үр дүнгээ харьцуулан баталгаажуулж болно.</li>
+<li><strong>Шийдлийн алгоритмуудыг харьцуулах:</strong> Онолын үндэс, тооцооллын стратеги, нийлэлт, тогтвортой байдлын шинж чанар нь ялгаатай өөр өөр тоон алгоритмыг туршиж үзэж болно.</li>
 </ul>
+<p>Алдааны үүрэг энэ номын бүх хэсэгт анхаарал татах сэдэв байх бөгөөд бид эдгээр судалгааг тодорхой хэсгүүдэд үлдээе.</p>
 <hr>
 </section>
 </section>
@@ -1542,14 +1557,14 @@ h_{\text{opt}} = \sqrt[3]{\frac{3(1 \times 10^{-16})}{2.1}} = 5.2 \times 10^{-6}
 <p>Дараах алдааны эх үүсвэрүүд нь тоон аргуудтай шууд холбоогүй боловч бодит амьдралын загварчлалын амжилтад асар их нөлөө үзүүлдэг тул үргэлж анхаарч байх ёстой.</p>
 <section id="sec-4-5-1" class="level3" data-number="4.5.1">
 <h3 data-number="4.5.1" class="anchored" data-anchor-id="sec-4-5-1"><span class="header-section-number">4.5.1</span> Бүдүүлэг алдаанууд (Blunders)</h3>
-<p>Компьютерийн хөгжлийн эхэн үед зарим алдаа нь компьютерийн салангид эд ангийн доголдлоос үүддэг байсан бол өндөр интеграцитай микропроцессорын эрин үед ийм алдаа бараг үгүй болж, ихэнх бүдүүлэг алдаа нь <strong>хүний алдаанаас</strong> үүдэлтэй болсон. Хэдийгээр хүний алдааг бүрэн арилгах боломжгүй ч <a href="3.html" class="quarto-xref"><span>Chapter 3</span></a> -т дурдсан програмчлалын сайн дадлуудыг хэвшүүлэх болон үр дүнгээ энгийн аргаар шалгаж байх нь ийм алдааг эрс багасгадаг.</p>
+<p>Компьютерийн хөгжлийн эхэн үед зарим алдаа нь компьютерийн салангид эд ангийн доголдлоос үүддэг байсан бол өндөр интеграцитай микропроцессорын эрин үед ийм алдаа бараг үгүй болж, ихэнх бүдүүлэг алдаа нь <strong>хүний алдаанаас</strong> үүдэлтэй болсон. Хэдийгээр хүний алдааг бүрэн арилгах боломжгүй ч <a href="3.html" class="quarto-xref"><span>Chapter 3</span></a> -т дурдсан программчлалын сайн дадлуудыг хэвшүүлэх болон үр дүнгээ энгийн аргаар шалгаж байх нь ийм алдааг эрс багасгадаг.</p>
 </section>
 <section id="sec-4-5-2" class="level3" data-number="4.5.2">
 <h3 data-number="4.5.2" class="anchored" data-anchor-id="sec-4-5-2"><span class="header-section-number">4.5.2</span> Загварын алдаанууд (Model Errors)</h3>
 <p><em>Загварын алдаа</em> нь дутуу эсвэл буруу боловсруулсан математик загвараас үүдэлтэй хазайлтыг хэлнэ. Жишээлбэл, Ньютоны хуулийг харьцангуйн онолын нөлөөгүйгээр ашиглах нь Жишээ 1.1-ийн хувьд үл тоомсорлож болохуйц загварын алдаа юм. Харин хэрэв агаарын эсэргүүцэл хурдны квадратад пропорциональ биш байсан, эсвэл салхины хүчтэй нөлөөг загвартаа тусгаагүй бол <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> -д гаргасан аналитик болон тоон шийд хоёулаа загварын алдаанаас болж буруу гарна. Муу боловсруулсан загвар дээр ямар ч сайн тоон арга зөв үр дүн өгөхгүй.</p>
 </section>
 <section id="sec-4-5-3" class="level3" data-number="4.5.3">
-<h3 data-number="4.5.3" class="anchored" data-anchor-id="sec-4-5-3"><span class="header-section-number">4.5.3</span> 4.5.3 Өгөгдлийн тодорхойгүй байдал (Data Uncertainty)</h3>
+<h3 data-number="4.5.3" class="anchored" data-anchor-id="sec-4-5-3"><span class="header-section-number">4.5.3</span> Өгөгдлийн тодорхойгүй байдал (Data Uncertainty)</h3>
 <p>Загварын суурь болсон физик өгөгдлийн тодорхойгүй байдлаас болж шинжилгээнд алдаа орж ирдэг. Жишээлбэл, банжи үсрэгчийн хурдыг олон удаа хэмжихэд хэмжилтийн багаж болон хүний үйлдлээс шалтгаалан <em>хазайлтын алдаа</em> (bias error / системтэй алдаа) болон <em>санамсаргүй алдаа</em> (random error / шуугиан) гарна. Хазайлтыг багажийг стандарттай харьцуулан шалгалт тохируулга (calibration) хийж засаж болдог.</p>
 <p>Хэмжилтийн алдааг тоон утгаар илэрхийлэхдээ өгөгдлийн (1) төвлөрлийн хандлага (central tendency) болон (2) тархалт буюу сарнилтыг (dispersion) илэрхийлэх статистик үзүүлэлтүүдийг ашигладаг (үүнийг номын Дөрөвдүгээр хэсэгт регрессийн сэдвээр дэлгэрүүлэн үзнэ). Энэхүү номын ихэнх хэсэгт бид бүдүүлэг алдаа гаргаагүй, зөв загвартай бөгөөд хэмжилтийн өгөгдөл алдаагүй гэж үзэн тоон алдааг дангаар нь судлах болно.</p>
 <hr>
@@ -1594,13 +1609,13 @@ x_{i+1} = \frac{x_i + a/x_i}{2}
 <p><strong>4.10</strong> Косинусын Маклорены цуваа <span class="math inline">\(\cos(x) = 1 - \frac{x^2}{2} + \frac{x^4}{4!} - \frac{x^6}{6!} + \frac{x^8}{8!} - \cdots\)</span> өгөгджээ. Хамгийн энгийн <span class="math inline">\(\cos(x) \cong 1\)</span> хэлбэрээс эхлэн гишүүн нэг бүрээр нэмж <span class="math inline">\(\cos(\pi/3)\)</span>-ийг үнэл. Гишүүн нэмэх бүрд жинхэнэ болон ойролцоо харьцангуй хувьчилсан алдааг бод. Ойролцоо алдаа 3 утгатай оронгийн шалгуураас бага болтол гишүүн нэм.</p>
 <p><strong>4.11</strong> Бодлого 4.10-тай ижил тооцооллыг синусын Маклорены цуваа <span class="math inline">\(\sin(x) = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots\)</span> ашиглан <span class="math inline">\(\sin(\pi/3)\)</span>-ийн хувьд хий.</p>
 <p><strong>4.12</strong> <span class="math inline">\(x = 1\)</span> суурь цэгээс <span class="math inline">\(f(x) = 25x^3 - 6x^2 + 7x - 88\)</span> функцийн <span class="math inline">\(f(3)\)</span> утгыг тэгээс гуравдугаар эрэмбийн Тейлорын цуваагаар таамаглаж, тус бүрийн жинхэнэ харьцангуй хувьчилсан алдааг харьцуул.</p>
-<p><strong>4.13</strong> Хэрэв <span class="math inline">\(f(x) = ax^2 + bx + c\)</span> бол хоёрдугаар эрэмбийн Тейлорын ойролцоолол (<a href="#eq-4-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.16</span></a>) нь <span class="math inline">\(x\)</span>-ийн бүх утгад яг болохыг батал. <em>(Тэмдэглэл: Анхны эхэд Eq. (4.12) гэж хэвлэгдсэн боловч квадрат функцийн хувьд хоёрдугаар эрэмбийн задаргаа яг байна.)</em></p>
+<p><strong>4.13</strong> Хэрэв <span class="math inline">\(f(x) = ax^2 + bx + c\)</span> бол хоёрдугаар эрэмбийн Тейлорын ойролцоолол (<a href="#eq-4-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.16</span></a>) нь <span class="math inline">\(x\)</span>-ийн бүх утгад яг болохыг батал. <em>(Орчуулагчийн тэмдэглэл: англи эхэд энэ бодлогод Eq. (4.12) гэж заасан боловч квадрат функцэд яг байх ойролцоолол нь хоёрдугаар эрэмбийн задаргаа тул <a href="#eq-4-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.16</span></a> -ыг заав.)</em></p>
 <p><strong>4.14</strong> <span class="math inline">\(x = 1\)</span> суурь цэгээс <span class="math inline">\(f(x) = \ln(x)\)</span> функцийн <span class="math inline">\(f(2)\)</span> утгыг тэгээс дөрөвдүгээр эрэмбийн Тейлорын цуваагаар таамагла. Ойролцоолол бүрийн <span class="math inline">\(\varepsilon_t\)</span>-г бодож, үр дүнгийн утгыг тайлбарла.</p>
 <p><strong>4.15</strong> Бодлого 4.12-ын функцийн <span class="math inline">\(x = 2\)</span> цэг дэх нэгдүгээр уламжлалыг <span class="math inline">\(h = 0.25\)</span> алхмаар <span class="math inline">\(O(h)\)</span> эрэмбийн урагш, хойш ялгавар болон <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгавраар үнэл. Жинхэнэ утгатай нь харьцуулж, Тейлорын цувааны үлдэгдэл гишүүнээр тайлбарла.</p>
 <p><strong>4.16</strong> Бодлого 4.12-ын функцийн <span class="math inline">\(x = 2\)</span> цэг дэх хоёрдугаар уламжлалыг <span class="math inline">\(h = 0.2\)</span> болон <span class="math inline">\(0.1\)</span> алхмуудаар <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгавраар үнэлж, жинхэнэ утгатай нь харьцуулан үлдэгдэл гишүүнээр тайлбарла.</p>
 <p><strong>4.17</strong> <span class="math inline">\(|x| &lt; 1\)</span> үед <span class="math inline">\(\dfrac{1}{1 - x} = 1 + x + x^2 + x^3 + \cdots\)</span> байдаг. <span class="math inline">\(x = 0.1\)</span> үед энэ цуваан дээр Бодлого 4.10-ыг давт.</p>
 <p><strong>4.18</strong> Гаригийн огторгуйн координатыг олохын тулд <span class="math inline">\(f(x) = x - 1 - 0.5\sin(x)\)</span> функцийг бодох шаардлагатай. <span class="math inline">\([0, \pi]\)</span> завсарт <span class="math inline">\(a = x_i = \pi/2\)</span> суурь цэгтэй үед уг завсар дээрх хамгийн их алдаа нь <span class="math inline">\(0.015\)</span>-аас хэтрэхгүй байх хамгийн бага эрэмбийн Тейлорын цувааг ол (<em>Зөвлөмж:</em> Графикаар бод).</p>
-<p><strong>4.19</strong> <span class="math inline">\(f(x) = x^3 - 2x + 4\)</span> функцийг <span class="math inline">\([-2, 2]\)</span> завсарт <span class="math inline">\(h = 0.25\)</span> алхмаар авч үз. Нэгдүгээр болон хоёрдугаар уламжлалын урагш, хойш, төвийн ялгаврын ойролцооллуудыг онолын яг уламжлалтай нь хамт графикаар зурж аль нь хамгийн нарийвчлалтай болохыг харуул.</p>
+<p><strong>4.19</strong> <span class="math inline">\(f(x) = x^3 - 2x + 4\)</span> функцийг <span class="math inline">\([-2, 2]\)</span> завсарт <span class="math inline">\(h = 0.25\)</span> алхмаар авч үз. Нэгдүгээр болон хоёрдугаар уламжлалын урагш, хойш, төвийн ялгаврын ойролцооллуудыг ашиглан аль ойролцоолол хамгийн нарийвчлалтай болохыг графикаар харуул. Нэгдүгээр уламжлалын гурван ялгаврын ойролцоолол бүрийг онолын (яг) уламжлалын хамт нэг графикт зур. Хоёрдугаар уламжлалын хувьд мөн адил хий.</p>
 <p><strong>4.20</strong> <a href="#eq-4-32" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.34</span></a> томьёог гарган батал.</p>
 <p><strong>4.21</strong> Жишээ 4.5-ыг <span class="math inline">\(f(x) = \cos(x)\)</span> функцийн <span class="math inline">\(x = \pi/6\)</span> цэг дээр давт.</p>
 <p><strong>4.22</strong> Жишээ 4.5-ыг урагш ялгаврын ойролцооллоор <a href="#eq-4-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.25</span></a> давт.</p>
@@ -1622,6 +1637,16 @@ x = \frac{-2c}{b \pm \sqrt{b^2 - 4ac}}
 </ul>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Англи хэлний <em>digit</em> (цифр) гэдэг үгийн нэг утга нь (эрхий хуруу оруулан) гарын эсвэл хөлийн хуруу юм.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Ярианы хэлээр сүүлийн шилжүүлэг (carry) нь “bit bucket” буюу хоёртын цифрүүдийн нэгэн төрлийн хогийн сав руу орно гэж хэлдэг.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>IEEE стандартаар <code>11111111111</code> нь “NaN” буюу “тоо биш” утгыг илэрхийлнэ. Энэ нь тоон тооцооллын үр дүн хязгааргүй болсон үед гарч болно. <code>00000000000</code> зэргийг “тэмдэгтэй тэг” (signed zero) гэсэн онцгой зориулалтаар ашигладаг. Дэлгэрэнгүйг https://en.wikipedia.org/wiki/Double-precision_floating-point_format хаягаас үзнэ үү.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Британийн математикч Брүүк Тейлорын нэрээр нэрлэгдсэн бөгөөд тэрээр үүнийг 1712 онд томьёолсон.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Энэ нь Грек цагаан толгойн <span class="math inline">\(\xi\)</span> (Кси) үсэг бөгөөд <span class="math inline">\(\zeta\)</span> (дзета) биш. Орчин үеийн Грек хэлэнд “кси” гэж дууддаг, Грек цагаан толгойн 14-р үсэг юм.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->

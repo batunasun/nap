@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -804,7 +804,7 @@ E_{i+1} = E_i |g'(\xi)|
 </figure>
 </div>
 <p>Зургийг дараах байдлаар тайлбарлая. Хоёр анхны таамаг <span class="math inline">\(x_0\)</span> ба <span class="math inline">\(x_1\)</span> шаардагдах боловч таллан хуваах аргаас ялгаатай нь тэдгээр нь язгуурыг хаших шаардлагагүй. <span class="math inline">\([x_0, g(x_0)]\)</span> болон <span class="math inline">\([x_1, g(x_1)]\)</span> цэгүүдийг дайрсан шулуун шугамыг <span class="math inline">\(45^\circ\)</span>-ийн шулуунтай огтлолцох цэг хүртэл нь проекцлоно. Энэ нь <span class="math inline">\(x_2\)</span>-ийн байрлалыг тогтооно. Энэ үйл явцыг давтах боловч одоо <span class="math inline">\([x_1, g(x_1)]\)</span> ба <span class="math inline">\([x_2, g(x_2)]\)</span> цэгүүдийг ашиглан <span class="math inline">\(x_3\)</span>-ийг олно. Давталт бүрд язгуурын сүүлийн хоёр үнэлгээ болох <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i-1}\)</span>-ийг ашиглан дараагийн үнэлгээ <span class="math inline">\(x_{i+1}\)</span>-ийг тодорхойлно. Зураг дээр язгуур руу хурдан нийлж байгаа нь харагдаж байна.</p>
-<p>Вегштейний аргыг хэрхэн алгоритм хэлбэрээр илэрхийлэх вэ? Бид <span class="math inline">\([x_i, g(x_i)]\)</span> болон <span class="math inline">\([x_{i-1}, g(x_{i-1})]\)</span> цэгүүдийн хоорондох шулуун шугамын ерөнхий хэлбэрийг бичихээс эхэлнэ:</p>
+<p>Вегштейний аргыг хэрхэн алгоритм хэлбэрээр илэрхийлэх вэ?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Бид <span class="math inline">\([x_i, g(x_i)]\)</span> болон <span class="math inline">\([x_{i-1}, g(x_{i-1})]\)</span> цэгүүдийн хоорондох шулуун шугамын ерөнхий хэлбэрийг бичихээс эхэлнэ:</p>
 <p><span class="math display">\[
 \frac{x - x_i}{g(x) - g(x_i)} = \frac{x - x_{i-1}}{g(x) - g(x_{i-1})}
 \]</span></p>
@@ -992,7 +992,7 @@ x_2 = \frac{0.25(1) - 0(0.7780)}{0.25 - 0 - 0.7780 + 1} = 0.53056
 <p>Энэ тооцооллын хувьд үл хөдлөх цэгийн давталт сарнидаг байсныг санаарай. Вегштейний арга нь байгалиасаа тогтворгүй тойрог тооцооллыг нийлэхэд «хүчилж» байна.</p>
 </div>
 </div>
-<p>Жишээ 6.2-оор батлагдсан шалтгаануудын улмаас тойрог тооцоолол байнга тохиолддог арилжааны програм хангамжуудад Вегштейний аргыг илүүд үзэж, түгээмэл хэрэгжүүлдэг.</p>
+<p>Жишээ 6.2-оор батлагдсан шалтгаануудын улмаас тойрог тооцоолол байнга тохиолддог арилжааны программ хангамжуудад Вегштейний аргыг илүүд үзэж, түгээмэл хэрэгжүүлдэг.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1348,7 +1348,7 @@ x_{i+1} = x_i - \frac{x_i^{10} - 1}{10 x_i^9}
 </figcaption>
 </figure>
 </div>
-<p>Ньютон-Рафсоны аргын нийлэлтийн ерөнхий шалгуур байдаггүй. Түүний нийлэлт нь функцийн шинж чанар болон анхны таамгийн нарийвчлалаас хамаардаг. Гол арга зам нь шийдэд хангалттай ойр орчинд байрлах анхны таамагтай байх явдал юм. Харин зарим функцийн хувьд ямар ч таамаг ажиллахгүй! Сайн таамгуудыг ихэвчлэн физик бодлогын нөхцөлийн талаарх мэдлэг дээр тулгуурлан эсвэл функцийн шинж чанар, шийдийн талаар ойлголт өгөх график зэрэг хэрэгслийг ашиглан сонгодог. Өмнө дурдсанчлан, хэрэв Ньютон-Рафсоны арга нь түүнийг олон удаа дууддаг өөр тооцоололд шингэсэн байвал өмнөх удаагийн шийд нь дараагийн удаад маш сайн анхны таамаг болно. Энэ нь мөн сайн компьютерын програм хангамж удаан нийлэлт эсвэл сарнилтын асуудлыг таньж мэдэхээр бүтээгдсэн байх ёстойг харуулж байна.</p>
+<p>Ньютон-Рафсоны аргын нийлэлтийн ерөнхий шалгуур байдаггүй. Түүний нийлэлт нь функцийн шинж чанар болон анхны таамгийн нарийвчлалаас хамаардаг. Гол арга зам нь шийдэд хангалттай ойр орчинд байрлах анхны таамагтай байх явдал юм. Харин зарим функцийн хувьд ямар ч таамаг ажиллахгүй! Сайн таамгуудыг ихэвчлэн физик бодлогын нөхцөлийн талаарх мэдлэг дээр тулгуурлан эсвэл функцийн шинж чанар, шийдийн талаар ойлголт өгөх график зэрэг хэрэгслийг ашиглан сонгодог. Өмнө дурдсанчлан, хэрэв Ньютон-Рафсоны арга нь түүнийг олон удаа дууддаг өөр тооцоололд шингэсэн байвал өмнөх удаагийн шийд нь дараагийн удаад маш сайн анхны таамаг болно. Энэ нь мөн сайн компьютерын программ хангамж удаан нийлэлт эсвэл сарнилтын асуудлыг таньж мэдэхээр бүтээгдсэн байх ёстойг харуулж байна.</p>
 <section id="sec-6-3-1" class="level3" data-number="6.3.1">
 <h3 data-number="6.3.1" class="anchored" data-anchor-id="sec-6-3-1"><span class="header-section-number">6.3.1</span> Python функц: <code>newtraph</code></h3>
 <p>Ньютон-Рафсоны аргын алгоритмыг Python функц болгон хялбархан боловсруулж болно (<a href="#fig-6-11" class="quarto-xref">Зураг&nbsp;<span>6.11</span></a>). <code>newtraph</code> функц нь <span class="math inline">\(f(x)\)</span> болон <span class="math inline">\(f'(x)\)</span>-ийн хувьд <code>f</code> болон <code>fp</code> функцүүдийн аль алинд нь хандах боломжтой байх ёстойг анхаарна уу. Эдгээр нь тусдаа функцийн тодорхойлолт (<code>def</code>) эсвэл аргументуудад шууд оруулсан <code>lambda</code> функцүүд байж болно. Жишээлбэл, <span class="math inline">\(x_0 = 5\)</span> анхны таамагтайгаар <span class="math inline">\(f(x) = x^2 - 9\)</span> функцийн язгуурыг бодвол:</p>
@@ -1598,11 +1598,11 @@ x_2 = 88.3993 - \frac{10^{-6} \times 88.3993(-1.69220770)}{(-1.69220351) - (-1.6
 </div>
 </div>
 <p><span class="math inline">\(\delta\)</span>-ийн тохиромжтой утгыг сонгох нь автомат биш юм. Хэрэв <span class="math inline">\(\delta\)</span> хэт бага бол <a href="#eq-6-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.11</span></a> -ийн хуваарьт ойролцоо хэмжигдэхүүнүүдийг хасах үед үүсэх тоймлолын алдаанаас болж арга бүтэлгүйтэж болно. Хэрэв хэт том бол <span class="math inline">\(f'(x)\)</span>-ийн үнэлгээ маш муу болох тул арга үр ашиггүй, бүр сарнидаг болж болно. Гэсэн хэдий ч зөв сонгосон тохиолдолд уламжлалыг тооцоолоход хүндрэлтэй бөгөөд хоёр анхны таамаг гаргахад төвөгтэй үед энэ нь тохиромжтой хувилбар болдог.</p>
-<p>Цаашлаад, хамгийн ерөнхий утгаараа нэг хувьсагчийн функц гэдэг нь өөрт нь дамжуулсан утгуудад ганц утга буцаадаг объект төдий юм. Ингэж харвал функцүүд нь энэ бүлгийн өмнөх жишээнүүдэд бодсон нэг мөр тэгшитгэл шиг үргэлж энгийн томьёо байдаггүй. Жишээлбэл, функц нь тооцоолоход ихээхэн хугацаа шаардагдах олон мөр кодоос бүрдэж болно. Зарим тохиолдолд функц нь бүр тусдаа програм хангамжийг ч төлөөлж болно. Ийм нөхцөлд огтлогчийн болон өөрчилсөн огтлогчийн аргууд маш үнэ цэнтэй болох нь батлагддаг.</p>
+<p>Цаашлаад, хамгийн ерөнхий утгаараа нэг хувьсагчийн функц гэдэг нь өөрт нь дамжуулсан утгуудад ганц утга буцаадаг объект төдий юм. Ингэж харвал функцүүд нь энэ бүлгийн өмнөх жишээнүүдэд бодсон нэг мөр тэгшитгэл шиг үргэлж энгийн томьёо байдаггүй. Жишээлбэл, функц нь тооцоолоход ихээхэн хугацаа шаардагдах олон мөр кодоос бүрдэж болно. Зарим тохиолдолд функц нь бүр тусдаа программ хангамжийг ч төлөөлж болно. Ийм нөхцөлд огтлогчийн болон өөрчилсөн огтлогчийн аргууд маш үнэ цэнтэй болох нь батлагддаг.</p>
 </section>
 <section id="sec-6-5" class="level2" data-number="6.5">
 <h2 data-number="6.5" class="anchored" data-anchor-id="sec-6-5"><span class="header-section-number">6.5</span> Брентийн арга</h2>
-<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан эрлийз (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент (1973) Теодорус Декерийн (1969) өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
+<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан эрлийз (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент (1973)<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Теодорус Декерийн (1969) өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
 <p>Хаших аргаар найдвартай таллан хуваах аргыг (5.4-р хэсэг) ашигладаг бол хоёр өөр нээлттэй аргыг хэрэглэдэг. Эхнийх нь <a href="#sec-6-4" class="quarto-xref"><span>Хэсэг 6.4</span></a> -т тайлбарласан огтлогчийн арга юм. Дараагийн дэд хэсэгт тайлбарлах хоёр дахь нь урвуу квадрат интерполяци юм.</p>
 <section id="sec-6-5-1" class="level3" data-number="6.5.1">
 <h3 data-number="6.5.1" class="anchored" data-anchor-id="sec-6-5-1"><span class="header-section-number">6.5.1</span> Урвуу квадрат интерполяци</h3>
@@ -1770,12 +1770,12 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentq(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">2</span><span class="op">-</span><span class="dv">9</span>,<span class="dv">0</span>,<span class="dv">4</span>)</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution is '</span>,xsoln)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Үр дүн нь:</p>
-<pre class="text"><code>Solution is 3.0000000000000002</code></pre>
+<pre class="text"><code>Solution is 3.000000000000002</code></pre>
 <p>Эсвэл өөрөөр:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentq(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">2</span><span class="op">-</span><span class="dv">9</span>,<span class="op">-</span><span class="dv">4</span>,<span class="dv">0</span>)</span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution is '</span>,xsoln)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>хариу нь дараах байдлаар харагдана:</p>
-<pre class="text"><code>Solution is -3.0000000000000002</code></pre>
+<pre class="text"><code>Solution is -3.000000000000002</code></pre>
 <p>Хэрэв бид дараах байдлаар оролдвол:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentq(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">2</span><span class="op">-</span><span class="dv">9</span>,<span class="op">-</span><span class="dv">4</span>,<span class="dv">4</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>алдааны мэдэгдэл гарна:</p>
@@ -1826,7 +1826,7 @@ f_n(x) = a_1 x^n + a_2 x^{n-1} + \cdots + a_{n-1} x^2 + a_n x + a_{n+1}
 <li>ганц язгуур олохыг зэрэг бууруулахтай (deflation) хослуулах</li>
 <li>хувийн утга (eigenvalue) тодорхойлох</li>
 </ol>
-<p>Эхний ангилалд <em>Мюллерийн арга (Muller’s method)</em> хэмээх бодох аргыг зэрэг бууруулах аргатай хослуулдаг. <em>Мюллерийн арга</em> нь квадрат интерполяци дээр суурилдаг (урвуу биш) бөгөөд бараг глобал нийлэлтэд хүрч, бодит болон комплекс язгууруудын аль алиныг нь олдог. Нэг язгуур олдсоны дараа «зэрэг бууруулах» (deflation) техник ашиглан олон гишүүнтээс түүнийг үржигдэхүүн болгон ялгаж авдаг. Олон гишүүнтийн зэрэг гурав эсвэл дөрөв болоход үлдсэн язгууруудыг олоход битүү хэлбэрийн (closed-form) аргууд хэрэглэгдэх тул зэрэг бууруулахыг зогсооно. Олон алгоритмууд Мюллерийн аргаар язгууруудыг тодорхойлсны дараа тэдгээрийг «өнгөлөхийн» (polish) тулд Ньютон-Рафсоны арга (эсвэл өөрчилсөн огтлогчийн арга) ашигладаг. Python-д зориулсан «PyPol» хэмээх маш сайн модуль байдаг бөгөөд энэ нь олон гишүүнтийн язгуурыг олох Мюллерийн аргын хэрэгжүүлэлтийг багтаасан байдаг.</p>
+<p>Эхний ангилалд <em>Мюллерийн арга (Muller’s method)</em> хэмээх бодох аргыг зэрэг бууруулах аргатай хослуулдаг. <em>Мюллерийн арга</em> нь квадрат интерполяци дээр суурилдаг (урвуу биш) бөгөөд бараг глобал нийлэлтэд хүрч, бодит болон комплекс язгууруудын аль алиныг нь олдог. Нэг язгуур олдсоны дараа «зэрэг бууруулах» (deflation) техник ашиглан олон гишүүнтээс түүнийг үржигдэхүүн болгон ялгаж авдаг. Олон гишүүнтийн зэрэг гурав эсвэл дөрөв болоход үлдсэн язгууруудыг олоход битүү хэлбэрийн (closed-form) аргууд хэрэглэгдэх тул зэрэг бууруулахыг зогсооно. Олон алгоритмууд Мюллерийн аргаар язгууруудыг тодорхойлсны дараа тэдгээрийг «өнгөлөхийн» (polish) тулд Ньютон-Рафсоны арга (эсвэл өөрчилсөн огтлогчийн арга) ашигладаг. Python-д зориулсан «PyPol» хэмээх<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> маш сайн модуль байдаг бөгөөд энэ нь олон гишүүнтийн язгуурыг олох Мюллерийн аргын хэрэгжүүлэлтийг багтаасан байдаг.</p>
 <p>Хоёр дахь ангилал нь матрицын хувийн утгуудыг олох хэрэглээний шугаман алгебрын аргуудын давуу талыг ашигладаг. Олон гишүүнтийн язгуур олох бодлогыг хувийн утгын бодлого болгон хувиргах боломжтой. Бид хувийн утгын бодлогыг номын дараагийн хэсгүүдэд дэлгэрэнгүй тайлбарлах тул энд зөвхөн товч тойм өгье.</p>
 <p>Бидэнд дараах ерөнхий олон гишүүнт өгөгдсөн гэж үзье:</p>
 <p><span id="eq-6-13"><span class="math display">\[
@@ -1948,7 +1948,7 @@ Remainder =
 <h2 data-number="6.8" class="anchored" data-anchor-id="sec-6-8"><span class="header-section-number">6.8</span> Тохиолдлын судалгаа: Хоолойн үрэлт</h2>
 <section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
-<p>Хоолойгоор дамжих шингэний урсгалыг судлах нь ус дамжуулах зургаан фут диаметртэй том хоолойноос эхлээд цус урсах нарийхан хялгасан судас хүртэл инженерчлэл болон шинжлэх ухааны олон хэрэглээнд чухал ач холбогдолтой. Шингэнүүд нь шинж чанарынхаа хувьд хайлсан полимерээс хий хүртэл өргөн хүрээг хамардаг. Бүх урсгал сувгийн ханатай үрэлцэх замаар эсэргүүцэлтэй тулгардаг. Шингэнүүдийг ерөнхийд нь Ньютоны болон Ньютоны бус гэж ангилдаг бол урсгалын горимыг ламинар эсвэл турбулент гэж ангилдаг. Хоолой, гуурс болон бусад сувгуудыг тэдгээрийн хэмжээ, хөндлөн огтлолын хэлбэр болон гадаргуугийн барзгаржилтаар нь тодорхойлдог.</p>
+<p>Хоолойгоор дамжих шингэний урсгалыг судлах нь ус дамжуулах зургаан фут диаметртэй том хоолойноос эхлээд цус урсах нарийхан хялгасан судас хүртэл инженерчлэл болон шинжлэх ухааны олон хэрэглээнд чухал ач холбогдолтой. Шингэнүүд нь шинж чанарынхаа хувьд хайлсан полимерээс хий хүртэл өргөн хүрээг хамардаг. Бүх урсгал сувгийн ханатай үрэлцэх замаар эсэргүүцэлтэй тулгардаг. Шингэнүүдийг ерөнхийд нь Ньютоны болон Ньютоны бус гэж ангилдаг<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> бол урсгалын горимыг ламинар эсвэл турбулент гэж ангилдаг. Хоолой, гуурс болон бусад сувгуудыг тэдгээрийн хэмжээ, хөндлөн огтлолын хэлбэр болон гадаргуугийн барзгаржилтаар нь тодорхойлдог.</p>
 <p>Ийм суваг дахь урсгалын эсэргүүцлийг <em>үрэлтийн коэффициент (friction factor)</em> гэж нэрлэгддэг хэмжээсгүй хэмжигдэхүүнээр параметрчилдэг. Үрэлтийн коэффициентийн түгээмэл хэрэглэгддэг хоёр хэлбэр байдаг: Муди (Moody, мөн Дарси гэж нэрлэдэг) болон Фэннинг (Fanning). Эдгээр нь 4 дахин ялгаатай холбоотой байдаг:</p>
 <p><span class="math display">\[
 f_{\text{Moody}} = 4 f_{\text{Fanning}}
@@ -1958,7 +1958,7 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}}
 <p><span class="math display">\[
 \text{Re} = \frac{\rho v D}{\mu}
 \]</span></p>
-<p>энд жишээ нэгжүүдтэйгээр <span class="math inline">\(\rho =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>). Рейнольдсын тоонд үндэслэсэн Фэннингийн үрэлтийн коэффициентийн олон тайлбар байдаг. Ламинар урсгалын хувьд онолын үндэслэлээр:</p>
+<p>энд жишээ нэгжүүдтэйгээр <span class="math inline">\(\rho =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>).<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Рейнольдсын тоонд үндэслэсэн Фэннингийн үрэлтийн коэффициентийн олон тайлбар байдаг. Ламинар урсгалын хувьд<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> онолын үндэслэлээр:</p>
 <p><span class="math display">\[
 f = \frac{16}{\text{Re}}
 \]</span></p>
@@ -2167,7 +2167,7 @@ c_p = 0.99403 + 0.1671\left(\frac{T}{1000}\right) + 0.097215\left(\frac{T}{1000}
 <li><span class="math inline">\(0\)</span>-ээс <span class="math inline">\(1200\text{ К}\)</span> мужид <span class="math inline">\(c_p\)</span>-ийн <span class="math inline">\(T\)</span>-ээс хамаарах графикийг байгуулах Python скрипт бичнэ үү.</li>
 <li>NumPy-ийн олон гишүүнтийн <code>roots</code> функцийг ашиглан <span class="math inline">\(1.1\text{ кДж}/(\text{кг}\cdot\text{К})\)</span> дулаан багтаамжид харгалзах температурыг тодорхойлно уу.</li>
 </ol>
-<p><strong>6.14</strong> Аж үйлдвэрийн нэгэн чухал химийн урвал бол нүүрстөрөгчийн дутуу исэл (<span class="math inline">\(\text{CO}\)</span>) болон устөрөгчийн (<span class="math inline">\(\text{H}_2\)</span>) холимог болох «синтез хий» (syngas)-ээс метанол (<span class="math inline">\(\text{CH}_3\text{OH}\)</span>, мөн <span class="math inline">\(\text{MeOH}\)</span> гэж бичдэг) үйлдвэрлэх явдал юм:</p>
+<p><strong>6.14</strong> Аж үйлдвэрийн нэгэн чухал химийн урвал бол нүүрстөрөгчийн дутуу исэл (<span class="math inline">\(\text{CO}\)</span>) болон устөрөгчийн (<span class="math inline">\(\text{H}_2\)</span>) холимог болох «синтез хий» (syngas)-ээс метанол (<span class="math inline">\(\text{CH}_3\text{OH}\)</span>, мөн <span class="math inline">\(\text{MeOH}\)</span> гэж бичдэг) үйлдвэрлэх<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> явдал юм:</p>
 <p><span class="math display">\[
 \text{CO} + 2\text{H}_2 \rightleftarrows \text{CH}_3\text{OH}
 \]</span></p>
@@ -2251,7 +2251,7 @@ I = 9 e^{-t} \sin(2\pi t)
 <p><span class="math display">\[
 \frac{1}{Z} = \sqrt{\frac{1}{R^2} + \left(\omega C - \frac{1}{\omega L}\right)^2}
 \]</span></p>
-<p>энд <span class="math inline">\(Z =\)</span> бүрэн эсэргүүцэл (<span class="math inline">\(\Omega\)</span>), <span class="math inline">\(\omega\)</span> нь өнцөг давтамж (<span class="math inline">\(1/\text{с}\)</span>). <span class="math inline">\(R = 225\ \Omega\)</span>, <span class="math inline">\(C = 0.6 \times 10^{-6}\text{ Ф}\)</span> болон <span class="math inline">\(L = 0.5\text{ Гн}\)</span> параметрийн утгуудын хувьд <span class="math inline">\(1\)</span> ба <span class="math inline">\(1000\)</span> анхны таамгуудтайгаар <code>brentq</code> функцийг ашиглан <span class="math inline">\(100\ \Omega\)</span> бүрэн эсэргүүцэл үүсгэх <span class="math inline">\(\omega\)</span>-ийг олно уу.</p>
+<p>энд <span class="math inline">\(Z =\)</span> бүрэн эсэргүүцэл (<span class="math inline">\(\Omega\)</span>)<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>, <span class="math inline">\(\omega\)</span> нь өнцөг давтамж (<span class="math inline">\(1/\text{с}\)</span>). <span class="math inline">\(R = 225\ \Omega\)</span>, <span class="math inline">\(C = 0.6 \times 10^{-6}\text{ Ф}\)</span> болон <span class="math inline">\(L = 0.5\text{ Гн}\)</span> параметрийн утгуудын хувьд <span class="math inline">\(1\)</span> ба <span class="math inline">\(1000\)</span> анхны таамгуудтайгаар <code>brentq</code> функцийг ашиглан <span class="math inline">\(100\ \Omega\)</span> бүрэн эсэргүүцэл үүсгэх <span class="math inline">\(\omega\)</span>-ийг олно уу.</p>
 <div id="fig-p6-19" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p6-19-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2281,7 +2281,7 @@ F = -\left(k_1 d + k_2 d^{3/2}\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>6.21</strong> Агаарын хөлөг, сансрын инженерүүд пуужин зэрэг шидэгдсэн биетийн траекторыг тооцоолдог. Үүнтэй төстэй нэг бодлого бол гольфийн бөмбөгийг 100 ярд орчим зайд байрлах талбай (green) руу цохих үеийн траектор юм. Энэ траектор нь <a href="#fig-p6-21" class="quarto-xref">Зураг&nbsp;<span>6.18</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(\{x, y\}\)</span> координатаар тодорхойлогдоно. Хэрэв бид агаарын эсэргүүцэл зэрэг хүчин зүйлсийг тооцохгүй бол траекторыг энгийн кинематикт үндэслэн дараах тэгшитгэлээр загварчилж болно:</p>
+<p><strong>6.21</strong> Агаарын хөлөг, сансрын инженерүүд пуужин зэрэг шидэгдсэн биетийн траекторыг тооцоолдог. Үүнтэй төстэй нэг бодлого бол гольфийн бөмбөгийг 100 ярд орчим зайд байрлах талбай (green) руу цохих үеийн траектор юм. Энэ траектор нь <a href="#fig-p6-21" class="quarto-xref">Зураг&nbsp;<span>6.18</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(\{x, y\}\)</span> координатаар тодорхойлогдоно. Хэрэв бид агаарын эсэргүүцэл зэрэг хүчин зүйлсийг тооцохгүй бол<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> траекторыг энгийн кинематикт үндэслэн дараах тэгшитгэлээр загварчилж болно:</p>
 <p><span class="math display">\[
 y = \tan(\theta_0)x - \frac{g}{2 v_0^2 \cos^2(\theta_0)} x^2 + y_0
 \]</span></p>
@@ -2429,7 +2429,7 @@ f(\beta) = \tan(\theta) - \frac{2\cot(\beta)\left(M^2\sin^2(\beta) - 1\right)}{M
 \]</span></p>
 <p>Дараа нь далавчны гадаргуу дээрх даралт <span class="math inline">\(p_a\ (\text{кПа})\)</span>-ийг дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
-p_a = p\left(\frac{2k}{k+1}\left(M\sin^2(\beta)\right) - \frac{k-1}{k+1}\right)
+p_a = p\left(\frac{2k}{k+1}\left(M\sin(\beta)\right)^2 - \frac{k-1}{k+1}\right)
 \]</span></p>
 <p>Далавч нь <span class="math inline">\(4\ ^\circ\text{C}\)</span> температур, <span class="math inline">\(85\text{ кПа}\)</span> даралттай агаарт <span class="math inline">\(v = 625\text{ м/с}\)</span> хурдтай нисэж буй онгоцонд бэхлэгдсэн бөгөөд <span class="math inline">\(\theta_u = 4^\circ\)</span> гэж үзье. (a) <span class="math inline">\(2^\circ\)</span>-аас <span class="math inline">\(88^\circ\)</span> хүртэлх мужид <span class="math inline">\(f(\beta_u)\)</span>-ийн <span class="math inline">\(\beta_u\)</span>-ээс хамаарах графикийг байгуулах, мөн өгөгдсөн нөхцөлд далавчны дээд гадаргуу дээрх даралтыг тооцоолох Python скрипт боловсруулна уу.</p>
 <div id="fig-p6-36" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2512,6 +2512,20 @@ gh - \frac{v^2}{2} = f_M \left(\frac{L + h}{d} + \frac{L_e}{d} + \frac{L_v}{d}\r
 </div>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Энэ аргыг Ж. Х. Вегштейн боловсруулсан. <em>Communications of the ACM</em>, 1: 9–13, 1958.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Ричард Пирс Брент (Richard Peirce Brent, 1946 онд Мельбурнд төрсөн) нь Австралийн математикч, компьютерийн эрдэмтэн юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>https://pythonhosted.org/pypol_/<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Ньютоны шингэний хувьд нэгж талбайд үйлчлэх зүсэх хүч нь хурдны градиентийн сөргийн утгад пропорционал бөгөөд пропорциональ коэффициент нь зуурамтгай чанар байдаг. Молекулын жин нь 5,000-аас бага хий болон шингэнүүд ерөнхийдөө Ньютоны шинжтэй. Полимер шингэн, хатуу тоосонцортой суспенз, зуурмаг, шавар зэрэг холимог нарийн төвөгтэй шингэнүүдэд энэ пропорциональ байдал биелэхгүй бөгөөд тэдгээрийг Ньютоны бус гэнэ. Bird нар (2007)-ийг үзнэ үү.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Тэмдэглэл: Паскаль (Па) нь даралтын SI нэгж бөгөөд Н/м²-тэй тэнцүү. Ньютон хүч нь кг·м/с²-тэй тэнцүү тул зуурамтгай чанарын нэгжийг кг/(м·с) гэж бас бичиж болно. Англи системд зуурамтгай чанарыг пуаз (poise) эсвэл сантипуаз (сП)-оор түгээмэл хэмждэг. 1 сП нь <span class="math inline">\(0.001\text{ Па}\cdot\text{с}\)</span>-тэй тэнцүү. Усны зуурамтгай чанар ойролцоогоор 1 сП байдаг.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Ламинар урсгалын үед сувгийн шингэний хурд нэг байрлалаас нөгөөд жигд өөрчлөгддөг. Турбулент урсгалын үед цэг дэх хурд эмх замбараагүй хэлбэлздэг. Ерөнхийдөө Рейнольдсын тоо нь ойролцоогоор 2,100-аас бага Ньютоны урсгал ламинар байдаг. Үүнээс дээш бол турбулент урсгал руу хурдан шилждэг.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Дэлхий даяар жилд ойролцоогоор 80 сая метрийн тонн метанол үйлдвэрлэдэг. Энэ нь өдөр бүр 6,600 цистерн ачааны машиныг дүүргэхэд хүрэлцэх хэмжээ бөгөөд тэднийг бампер бампертаа хүртэл эгнүүлбэл 81 км үргэлжилнэ. Тийм ээ, өдөр бүр!<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Импеданс нь хувьсах гүйдэлд өртсөн хэлхээний үр дүнтэй эсэргүүцэл юм.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Агаарын эсэргүүцэл, бөмбөгийн эргэлт, бөмбөгийн гадаргуугийн жижиг нүхнүүд чухал боловч эдгээр нөлөөг агуулсан загвар илүү төвөгтэй тул номын дараагийн хэсэгт авч үзнэ.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->

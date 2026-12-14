@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -698,7 +698,7 @@ f(m) = \sqrt{\frac{mg}{c_d}} \tanh\left(\sqrt{\frac{c_d g}{m}} t\right) - v(t)
 </section>
 <section id="sec-5-3" class="level2" data-number="5.3">
 <h2 data-number="5.3" class="anchored" data-anchor-id="sec-5-3"><span class="header-section-number">5.3</span> Хаших аргууд ба анхны таамаг</h2>
-<p>Автомат компьютерын эрин үеэс өмнө язгуур олох бодлого тулгарвал гараар эсвэл логарифм шугам (slide rule) ашиглан туршиж шалгах аргаар боддог байв. Функцийн утга тэгд хангалттай ойртох хүртэл таамаглалаа дахин дахин давтан хийдэг байлаа. Хүснэгтэн тооцооллын программ (spreadsheet) зэрэг програм хангамжийн хэрэгслүүд гарч ирснээр энэ үйл явц ихээхэн хялбаршсан. Олон таамаглалыг хурдан шалгах боломжийг олгосноор ийм хэрэгслүүд нь зарим бодлогод, ялангуяа ганц эсвэл цөөн удаа бодох шаардлагатай үед туршиж шалгах аргыг хэрэглэхэд таатай болгодог.</p>
+<p>Автомат компьютерын эрин үеэс өмнө язгуур олох бодлого тулгарвал гараар эсвэл логарифм шугам (slide rule) ашиглан туршиж шалгах аргаар боддог байв. Функцийн утга тэгд хангалттай ойртох хүртэл таамаглалаа дахин дахин давтан хийдэг байлаа. Хүснэгтэн тооцооллын программ (spreadsheet) зэрэг программ хангамжийн хэрэгслүүд гарч ирснээр энэ үйл явц ихээхэн хялбаршсан. Олон таамаглалыг хурдан шалгах боломжийг олгосноор ийм хэрэгслүүд нь зарим бодлогод, ялангуяа ганц эсвэл цөөн удаа бодох шаардлагатай үед туршиж шалгах аргыг хэрэглэхэд таатай болгодог.</p>
 <p>Гэвч бусад олон бодлого бодох нөхцөлд зөв шийдийг автоматаар гарган авдаг аргууд илүү тохиромжтой, бүр зайлшгүй шаардлагатай байдаг. Сонирхолтой нь, туршиж шалгах аргын нэгэн адил эдгээр арга нь эхлүүлэхийн тулд дор хаяж нэг анхны шийдийн үнэлгээ буюу «таамаг» (guess) шаарддаг. Дараа нь тэдгээр нь давталттайгаар (iterative fashion) язгуур руу системтэйгээр дөхдөг.</p>
 <p>Боломжит аргуудын хоёр үндсэн ангилал нь анхны таамаг эсвэл таамгуудын төрлөөрөө ялгагддаг. Үүнд:</p>
 <ul>
@@ -729,8 +729,7 @@ f(x_l)f(x_u) &lt; 0
 <div id="fig-5-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="d3d76131" class="cell" data-execution_count="1">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> incsearch(func, xmin, xmax, ns<span class="op">=</span><span class="dv">50</span>):</span>
@@ -764,8 +763,7 @@ f(x_l)f(x_u) &lt; 0
 <span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> nb <span class="op">==</span> <span class="dv">0</span>:</span>
 <span id="cb18-33"><a href="#cb18-33" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">"no brackets found"</span></span>
 <span id="cb18-34"><a href="#cb18-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
-<span id="cb18-35"><a href="#cb18-35" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> nb, xb  <span class="co"># Энд одоо байгаа кодоо оруулна</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
+<span id="cb18-35"><a href="#cb18-35" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> nb, xb  <span class="co"># Олдсон дэд завсрын тоо ба жагсаалтыг буцаана</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Зураг&nbsp;5.4: Алхамт хайлтыг хэрэгжүүлэх Python функц
@@ -1019,7 +1017,7 @@ E_a^1 = \frac{\Delta x^0}{2}
 <p><span class="math display">\[
 E_a^n = \frac{\Delta x^0}{2^n}
 \]</span></p>
-<p>Үүний үр дүнд арван давталтын дараа анхны тодорхойгүй байдлын завсар <span class="math inline">\(2^{10} = 1024\)</span> дахин буюу ойролцоогоор мянга дахин багасна. Харин хорин давталтын дараа <span class="math inline">\(2^{20} = 1,048,576\)</span> дахин буюу ойролцоогоор нэг сая дахин багасна. Практикийн олон бодлогын хувьд язгуурын үнэлгээг анхны завсрын саяны нэг хэсгийн нарийвчлалтайгаар гарган авах баталгаа хангалттай байдаг. Энэ нь давталтын тоог 20 гэж тогтоох боломжийг олгож, алгоритмыг хэрэгжүүлэх ажлыг хялбарчилдаг.</p>
+<p>Үүний үр дүнд арван давталтын дараа анхны тодорхойгүй байдлын завсар <span class="math inline">\(2^{10} = 1024\)</span> дахин<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> буюу ойролцоогоор мянга дахин багасна. Харин хорин давталтын дараа <span class="math inline">\(2^{20} = 1,048,576\)</span> дахин буюу ойролцоогоор нэг сая дахин багасна. Практикийн олон бодлогын хувьд язгуурын үнэлгээг анхны завсрын саяны нэг хэсгийн нарийвчлалтайгаар гарган авах баталгаа хангалттай байдаг. Энэ нь давталтын тоог 20 гэж тогтоох боломжийг олгож, алгоритмыг хэрэгжүүлэх ажлыг хялбарчилдаг.</p>
 <p>Хэрэв алдааны хүссэн шаардлага <span class="math inline">\(E_{a,d}\)</span> өгөгдсөн бол өмнөх тэгшитгэлийг 2 суурьтай логарифм ашиглан <span class="math inline">\(n\)</span>-ийн хувьд бодож болно:</p>
 <p><span id="eq-5-6"><span class="math display">\[
 n \cong \log_2\left(\frac{\Delta x^0}{E_{a,d}}\right)
@@ -1082,7 +1080,7 @@ n \cong \log_2\left(\frac{150}{0.01}\right) = \frac{\log_{10}\left(\frac{150}{0.
 <span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> bisect1(f,<span class="dv">50</span>,<span class="dv">200</span>)</span>
 <span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'mass = </span><span class="sc">{0:7.3f}</span><span class="st"> kg'</span>.<span class="bu">format</span>(m))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>mass = 142.738 kg</code></pre>
-<p>Эсвэл бид харьцангуй алдааны шалгуурт суурилсан бөгөөд хэт олон давталт хийхээс сэргийлсэн хамгаалалттай Python функц бичиж болно. Үүнийг <a href="#fig-5-8" class="quarto-xref">Зураг&nbsp;<span>5.8</span></a> -д үзүүлэв.</p>
+<p>Эсвэл бид харьцангуй алдааны шалгуурт суурилсан бөгөөд хэт олон давталт хийхээс сэргийлсэн хамгаалалттай Python функц бичиж болно.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Үүнийг <a href="#fig-5-8" class="quarto-xref">Зураг&nbsp;<span>5.8</span></a> -д үзүүлэв.</p>
 <div id="fig-5-8" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-5-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1310,7 +1308,7 @@ iterations = 28</code></pre>
 <h2 data-number="5.6" class="anchored" data-anchor-id="sec-5-6"><span class="header-section-number">5.6</span> Тохиолдлын судалгаа: Хүлэмжийн хий ба борооны ус</h2>
 <section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
-<p>Сүүлийн 50 жилийн хугацаанд «хүлэмжийн хий» хэмээн нэрлэгддэг хэд хэдэн хийн агаар мандал дахь түвшин нэмэгдэж байгаа нь сайн баримтжуулагдсан. Жишээлбэл, <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> -д 1959-өөс 2019 он хүртэл Хавайн Мауна Лоа (Mauna Loa, Hawai’i) ажиглалтын станцад цуглуулсан дээжүүдээс гарган авсан нүүрстөрөгчийн давхар ислийн (<span class="math inline">\(\text{CO}_2\)</span>) парциал даралтын өгөгдлийг харуулсан байна. Эдгээр өгөгдлийн хандлага нь шулуун шугамаас дээш бага зэрэг муруйсан байдалтай бөгөөд хоёрдугаар эрэмбийн олон гишүүнтээр маш сайн тааруулагдаж (fit) болдог:</p>
+<p>Сүүлийн 50 жилийн хугацаанд «хүлэмжийн хий» хэмээн нэрлэгддэг хэд хэдэн хийн агаар мандал дахь түвшин нэмэгдэж байгаа нь сайн баримтжуулагдсан. Жишээлбэл, <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> -д 1959-өөс 2019 он хүртэл Хавайн Мауна Лоа (Mauna Loa, Hawai’i) ажиглалтын станцад цуглуулсан дээжүүдээс гарган авсан нүүрстөрөгчийн давхар ислийн (<span class="math inline">\(\text{CO}_2\)</span>) парциал даралтын<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> өгөгдлийг харуулсан байна.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Эдгээр өгөгдлийн хандлага нь шулуун шугамаас дээш бага зэрэг муруйсан байдалтай бөгөөд хоёрдугаар эрэмбийн олон гишүүнтээр маш сайн тааруулагдаж (fit) болдог:<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
 <p><span class="math display">\[
 p_{\text{CO}_2} = 0.012772(t - 1983)^2 + 1.4272(t - 1983) + 342.35
 \]</span></p>
@@ -1539,7 +1537,7 @@ A_c = \frac{1}{2}(B + W)y
 <p><span class="math display">\[
 A_c = (B + y)y
 \]</span></p>
-<p>Ийм сувгийн критик гүн <span class="math inline">\(y\)</span> нь дараах тэгшитгэлийг хангах ёстой:</p>
+<p>Ийм сувгийн критик гүн<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <span class="math inline">\(y\)</span> нь дараах тэгшитгэлийг хангах ёстой:</p>
 <p><span class="math display">\[
 \frac{V}{\sqrt{gy}} = 1 \qquad \text{эсвэл} \qquad \frac{Q}{A_c\sqrt{gy}} = 1 \qquad \text{эсвэл} \qquad \frac{Q}{(B + y)y\sqrt{gy}} = 1
 \]</span></p>
@@ -1665,7 +1663,7 @@ F = \frac{1}{4\pi e_0} \frac{qQx}{(x^2 + a^2)^{3/2}}
 </figcaption>
 </figure>
 </div>
-<p><strong>5.20</strong> Хоолой дахь хуйларсан (турбулент) урсгалын хувьд үрэлтийг хэмжээсгүй тоо <span class="math inline">\(f\)</span> буюу Фэннингийн үрэлтийн коэффициентоор (Fanning friction factor) дүрсэлж болно. Энэ хэмжигдэхүүн нь хоолой болон шингэнтэй холбоотой хэд хэдэн параметрээс хамаардаг. Үүнд хоолойн диаметр <span class="math inline">\(D\)</span>, ханын барзгаржилт <span class="math inline">\(\varepsilon\)</span> болон урсгалын горимыг тодорхойлох Рейнольдсын тоо <span class="math inline">\(\text{Re}\)</span> орно. Рейнольдсын тоо нь:</p>
+<p><strong>5.20</strong> Хоолой дахь хуйларсан (турбулент) урсгалын хувьд үрэлтийг хэмжээсгүй тоо <span class="math inline">\(f\)</span> буюу Фэннингийн үрэлтийн коэффициентоор (Fanning friction factor)<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> дүрсэлж болно. Энэ хэмжигдэхүүн нь хоолой болон шингэнтэй холбоотой хэд хэдэн параметрээс хамаардаг. Үүнд хоолойн диаметр <span class="math inline">\(D\)</span>, ханын барзгаржилт <span class="math inline">\(\varepsilon\)</span> болон урсгалын горимыг тодорхойлох Рейнольдсын тоо <span class="math inline">\(\text{Re}\)</span> орно. Рейнольдсын тоо нь:</p>
 <p><span class="math display">\[
 \text{Re} = \frac{\rho V D}{\mu}
 \]</span></p>
@@ -1743,6 +1741,18 @@ V = \frac{\pi h}{3}(r_1^2 + r_2^2 + r_1 r_2)
 </div>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Компьютерийн хэллэгээр <span class="math inline">\(2^{10}\)</span> байт нь килобайт, <span class="math inline">\(2^{20}\)</span> байт нь мегабайт, <span class="math inline">\(2^{30}\)</span> байт нь гигабайт гэх мэтчилэн нэрлэгдэнэ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Энэ функц нь Рекенвальдын (Recktenwald, 2000) анх танилцуулсан MATLAB функцийн загвараар бичигдсэн.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Парциал даралт нь хийн хольц дахь тодорхой бүрдлийн концентрацийг хэмжих хэмжигдэхүүн юм. Тухайн эзлэхүүн (жишээлбэл нэг шоометр) хольцтой хийн хувьд, энд агаар мандалд, <span class="math inline">\(\text{CO}_2\)</span>-ийн моль тоо <span class="math inline">\(n_{\text{CO}_2}\)</span>-ийг нийт моль тоо <span class="math inline">\(n_T\)</span>-д хуваасныг нийт даралт <span class="math inline">\(P_T\)</span>-ээр үржүүлбэл парциал даралт гарна. Өөрөөр хэлбэл <span class="math inline">\(p_{\text{CO}_2} = (n_{\text{CO}_2}/n_T)P_T\)</span>.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Эдгээр өгөгдлийг текст файл хэлбэрээр ftp://aftp.cmdl.noaa.gov/products/trends/co2/co2_annmean_mlo.txt хаягаас авч болно.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Дөрөвдүгээр хэсэгт бид ийм олон гишүүнтийг өгөгдөлд хэрхэн “тааруулах”-ыг үзнэ.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Критик гүн гэдэг нь критик урсгалыг үүсгэх гүн юм. Критик урсгалын үед сувгийн гадаргуу дээрх долгион урсгалын хурдтай ижил хурдаар хөдөлдөг. Үүнийг Фрудын тоо (Froude number) гэдэг хэмжээсгүй хэмжигдэхүүнээр тодорхойлох бөгөөд критик урсгалын үед <span class="math inline">\(\text{Fr} = 1\)</span> байна. <span class="math inline">\(\text{Fr} &lt; 1\)</span> үед сувгийн урсгал докритик буюу харьцангуй тайван, удаан байна. <span class="math inline">\(\text{Fr} &gt; 1\)</span> үед суперкритик буюу хурдан, хуйларсан байна.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Фэннингийн үрэлтийн коэффициентийг химийн инженерүүд түгээмэл ашигладаг. Механик инженерүүд ихэвчлэн Муди (Moody)-ийн үрэлтийн коэффициентийг ашигладаг бөгөөд энэ нь Фэннингийнхээс дөрөв дахин их байдаг.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->

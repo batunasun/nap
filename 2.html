@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -503,7 +503,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Энэ бүлгийн зорилго нь тоон тооцоололд зориулан Python хэлний үндсийг танилцуулах явдал юм. IPython Console-оор дамжуулан Python-ыг тооны машин шиг интерактив горимд хэрхэн ашиглахыг, мөн Spyder-ийн Editor цонхонд код бичиж ажиллуулахыг үзүүлнэ. Үүнд дараах зүйлс багтана:</p>
+<p>Энэ бүлгийн зорилго нь тоон тооцоололд зориулан Python хэлний үндсийг танилцуулах явдал юм. IPython Console-оор дамжуулан Python-ыг тооны машин шиг интерактив горимд хэрхэн ашиглахыг, мөн Spyder-ийн Editor цонхонд код бичиж ажиллуулахыг үзүүлнэ. Үүнд дараах зүйлс багтана:<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 <ul>
 <li>Python-ийн хөгжүүлэлтийн орчинд тоон болон шинжлэх ухааны тооцоололд хэрэгтэй гол модулиудыг холбох.</li>
 <li>Бодит ба комплекс тоог хувьсагчид оноох.</li>
@@ -574,7 +574,7 @@ c_d = \frac{mg}{v_t^2}
 <ul>
 <li><strong>Editor цонх:</strong> Кодын блок, скрипт бичиж ажиллуулах хэсэг. Бүлгийн сүүлийн хэсэгт код бичихдээ үүнийг ашиглана.</li>
 <li><strong>Explorer цонх:</strong> Хувьсагчийн хөтөч (<code>Variable Explorer</code>), график (<code>Plots</code>), тусламжийн мэдээлэл (<code>Help</code>) харах хэсэг.</li>
-<li><strong>IPython Console цонх:</strong> Командыг мөр мөрөөр бичихэд команд бүрийн үр дүн шууд гарч ирэх тул тооны машин шиг ажилладаг. Энэ бүлгийн эхний хэсэгт бид командыг энд оруулна.</li>
+<li><strong>IPython Console цонх:</strong> Командыг мөр мөрөөр бичихэд команд бүрийн үр дүн шууд гарч ирэх тул тооны машин шиг ажилладаг.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Энэ бүлгийн эхний хэсэгт бид командыг энд оруулна.</li>
 </ul>
 <div id="fig-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -600,7 +600,7 @@ c_d = \frac{mg}{v_t^2}
 <li><strong>Том, жижиг үсгийг ялгана:</strong> <code>a = 4</code> ба <code>A = 6</code> нь хоёр тусдаа хувьсагч.</li>
 <li><strong>Нэг мөрөнд хэд хэдэн утга оноох:</strong> Цэгтэй таслал (<code>;</code>)-аар тусгаарлана (жишээ нь: <code>y = -3; z = 25</code>).</li>
 <li><strong>Комплекс тоо:</strong> Python комплекс тооны тооцоог автоматаар гүйцэтгэдэг. Хуурмаг нэгж <span class="math inline">\(\sqrt{-1}\)</span>-ийг тоон хэсгийн дараа <code>j</code> үсгээр тэмдэглэнэ (жишээ нь: <code>c = 2 + 4j</code>, <code>c</code>-г бичвэл <code>(2+4j)</code> гарна).</li>
-<li><strong>Тогтмолууд:</strong> <code>import math</code> командаар <code>math</code> модулийг холбоход <span class="math inline">\(\pi\)</span> (<code>math.pi</code>), Эйлерийн тоо <span class="math inline">\(e\)</span> (<code>math.e</code>) зэрэг тогтмол ашиглах боломжтой болно (дотоод нарийвчлал нь 16 оронтой). Планкийн тогтмол зэрэг физикийн тогтмолыг <code>scipy.constants</code> модулиас авна.</li>
+<li><strong>Тогтмолууд:</strong> <code>import math</code> командаар <code>math</code> модулийг холбоход <span class="math inline">\(\pi\)</span> (<code>math.pi</code>), Эйлерийн тоо <span class="math inline">\(e\)</span> (<code>math.e</code>)<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> зэрэг тогтмол ашиглах боломжтой болно (дотоод нарийвчлал нь 16 оронтой)<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. Планкийн тогтмол зэрэг физикийн тогтмолыг <code>scipy.constants</code> модулиас авна.</li>
 <li><strong>Гаралтын формат:</strong> Python тоог ихэвчлэн хамгийн их нарийвчлалтайгаар харуулдаг. Хүссэн оронгийн нарийвчлалтайгаар харуулахын тулд <code>.format()</code> аргыг хэрэглэнэ. <code>'{0:7.4f}'</code> гэдэгт <code>0</code> нь эхний форматлагдах утга, <code>7</code> нь талбайн хамгийн бага өргөн (тэмдэгтээр), <code>4</code> нь таслалаас хойших орны тоо, <code>f</code> нь тогтмол таслалтай харуулахыг заана. Үр дүн нь тоон бус, <strong>тэмдэгт мөр</strong> хэлбэртэй гарна гэдгийг анхаарна уу:</li>
 </ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
@@ -711,7 +711,7 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Математикийн тэмдэглэгээ болон MATLAB, Fortran-аас ялгаатай нь Python-д массив, матрицын индекс (дугаар) <strong>0-ээс</strong> эхэлдэг. Энэ нь C хэл болон Excel-ийн VBA-тай адил. Жишээлбэл, <code>A[0, 1]</code> нь 1-р мөр, 2-р баганын элементийг заана. Индексийг дөрвөлжин хаалтад бичнэ.</p>
+<p>Математикийн тэмдэглэгээ болон MATLAB, Fortran-аас ялгаатай нь Python-д массив, матрицын индекс (дугаар) <strong>0-ээс</strong> эхэлдэг. Энэ нь C хэл болон Excel-ийн VBA-тай адил.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Жишээлбэл, <code>A[0, 1]</code> нь 1-р мөр, 2-р баганын элементийг заана. Индексийг дөрвөлжин хаалтад бичнэ.</p>
 </div>
 </div>
 </section>
@@ -972,7 +972,7 @@ c_d = \frac{mg}{v_t^2}
 <li><code>round(x)</code> — бодит тоог хамгийн ойрын бүхэл тоо болгон тоймлоно. Хоёр бүхэл тооны яг дунд байвал тэгш тоо руу тоймлоно: <code>round(-7.6)</code> нь <code>-8</code>, <code>round(4.5)</code> нь <code>4</code>.</li>
 <li><code>max(•)</code>, <code>min(•)</code> — хэд хэдэн аргумент эсвэл массиваас хамгийн их, хамгийн бага утгыг олно. Жишээ нь <code>max(14, 22)</code> нь <code>22</code>, <code>a = np.array([2, 7, 3, -4, 3.5])</code> үед <code>min(a)</code> нь <code>-4.0</code>, <code>max(a)</code> нь <code>7.0</code>.</li>
 </ul>
-<p>Шинжлэх ухааны тоон тооцоололд хэрэгтэй функцүүдийн ихэнхийг <strong><code>math</code></strong> болон <strong><code>cmath</code></strong> (комплекс аргументтай функц) гэсэн хоёр модуль олгодог. <code>import math</code> команд өгсний дараа дараах функцүүд ашиглагдах боломжтой болох ба тус бүрийн өмнө <code>math.</code> угтвар бичнэ, жишээлбэл <code>math.exp(x)</code> (<a href="#tbl-2-4" class="quarto-xref"><span>2.4</span></a>-р хүснэгт):</p>
+<p>Шинжлэх ухааны тоон тооцоололд хэрэгтэй функцүүдийн ихэнхийг <strong><code>math</code></strong> болон <strong><code>cmath</code></strong> (комплекс аргументтай функц) гэсэн хоёр модуль олгодог. <code>import math</code> команд өгсний дараа<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> дараах функцүүд ашиглагдах боломжтой болох ба тус бүрийн өмнө <code>math.</code> угтвар бичнэ, жишээлбэл <code>math.exp(x)</code> (<a href="#tbl-2-4" class="quarto-xref"><span>2.4</span></a>-р хүснэгт):</p>
 <div id="tbl-2-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1045,7 +1045,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
 <span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>bungee(<span class="dv">10</span>)  <span class="co"># 49.42136691869133</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Одоо NumPy-ийн тусламжтайгаар Python-д векторчлалыг (vectorization) үзүүлье. 0-ээс 20 хүртэл 2-ын алхамтай утгуудтай массив үүсгэж (<code>np.arange(0, 22, 2)</code>-ээр ч болно) параметрүүдийн утгыг оноож, хэрэглэгчийн функцэд ашигласан <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг хэрэглэнэ. Ингэснээр томьёо векторчлагдаж, <code>tm</code> массив <code>v</code> массив болж хувирна. Векторчлал нь <code>np.matrix</code> объектод ч ажилладаг. Хугацааны массиваас мөр матриц үүсгэж, <code>.transpose()</code>-оор баганан вектор болгоод тооцоолбол үр дүн нь баганан матриц болно:</p>
+<p>Одоо NumPy-ийн тусламжтайгаар Python-д векторчлалыг (vectorization) үзүүлье. 0-ээс 20 хүртэл 2-ын алхамтай утгуудтай массив үүсгэж (<code>np.arange(0, 22, 2)</code>-ээр ч болно) параметрүүдийн утгыг оноож, хэрэглэгчийн функцэд ашигласан <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг хэрэглэнэ.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> Ингэснээр томьёо векторчлагдаж, <code>tm</code> массив <code>v</code> массив болж хувирна. Векторчлал нь <code>np.matrix</code> объектод ч ажилладаг. Хугацааны массиваас мөр матриц үүсгэж, <code>.transpose()</code>-оор баганан вектор болгоод тооцоолбол үр дүн нь баганан матриц болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1378,7 +1378,7 @@ f(x) = \frac{1}{(x - 0.3)^2 + 0.01} + \frac{1}{(x - 0.9)^2 + 0.04} - 6
 <p><span class="math display">\[
 V(t) = V_0 e^{-(R/2L)t}\cos\left(\sqrt{\frac{1}{LC} - \left(\frac{R}{2L}\right)^2}\,t\right)
 \]</span></p>
-<p>үүнд <span class="math inline">\(t\)</span> — хугацаа (с), <span class="math inline">\(V_0\)</span> — анхны хүчдэл (В), <span class="math inline">\(R\)</span> — эсэргүүцэл (<span class="math inline">\(\Omega\)</span>), <span class="math inline">\(L\)</span> — индукцлэл (Гн), <span class="math inline">\(C\)</span> — багтаамж (Ф). <span class="math inline">\(V_0 = 10\text{ В}\)</span>, <span class="math inline">\(R = 60\ \Omega\)</span>, <span class="math inline">\(L = 9\text{ Гн}\)</span>, <span class="math inline">\(C = 50\ \mu\text{Ф}\)</span> гэж өгөгдсөн бол Python ашиглан энэ функцийн <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.8\text{ с}\)</span> хүртэлх графикийг байгуул.</p>
+<p>үүнд <span class="math inline">\(t\)</span> — хугацаа (с), <span class="math inline">\(V_0\)</span> — анхны хүчдэл (В), <span class="math inline">\(R\)</span> — эсэргүүцэл (<span class="math inline">\(\Omega\)</span>), <span class="math inline">\(L\)</span> — индукцлэл (Гн), <span class="math inline">\(C\)</span> — багтаамж (Ф).<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> <span class="math inline">\(V_0 = 10\text{ В}\)</span>, <span class="math inline">\(R = 60\ \Omega\)</span>, <span class="math inline">\(L = 9\text{ Гн}\)</span>, <span class="math inline">\(C = 50\ \mu\text{Ф}\)</span> гэж өгөгдсөн бол Python ашиглан энэ функцийн <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.8\text{ с}\)</span> хүртэлх графикийг байгуул.</p>
 <div id="fig-p2-11" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p2-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1558,6 +1558,19 @@ r = e^{\sin(\theta)} - 2\cos(4\theta) - \sin^5\left(\frac{2\theta - \pi}{24}\rig
 <p><span class="math inline">\(0 \le \theta \le 8\pi\)</span> мужид <span class="math inline">\(\Delta\theta = \pi/32\)</span> алхмаар <span class="math inline">\(r\)</span>-ийг тооцоолж, <code>pylab.polar</code> функцээр цэнхэр тасархай шугамаар, тортойгоор туйлын график байгуул (<code>help</code> ашиглан <code>polar</code> функцийн боломжуудыг судал).</p>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Энэ бүлгийг “унших” хамгийн сайн арга бол “хийж” үзэх явдал юм. Бүлгийг уншиж явахдаа бүх жишээг Spyder орчинд өөрөө гүйцэтгээрэй.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>IPython Console мөрүүдийг <code>In[n]:</code> угтвараар автоматаар дугаарлаж, үр дүнг нь харгалзах <code>Out[n]:</code> угтвартайгаар гаргана. Үр дүнгийн мөрийн дараа хоосон мөр оруулагдана. Шаардлагатай бол Console-оос үр дүнг хуулж өөр баримт бичиг, жишээлбэл Microsoft Word эсвэл PowerPoint-д буулгаж болно.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Мөн Неперийн тогтмол гэж нэрлэдэг.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Python нь хөвөх таслалтай тоог 8 байт хоёртын тооллоор илэрхийлэх IEEE стандартыг ашигладаг. Энэ нь ойролцоогоор <span class="math inline">\(10^{-308}\)</span>-аас <span class="math inline">\(10^{308}\)</span> хүртэлх муж, 15–16 бутархай орны нарийвчлалыг хангана.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>VBA-д <code>Option Base 1</code> тодорхойлолтыг ашигласнаар массивын индексийн эхлэлийг 1 болгож болно.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><code>math</code> модулийн бүх функцийн бүрэн жагсаалтыг https://docs.python.org/3/library/math.html хаягаас үзнэ үү.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><code>math</code> модулийн функцүүд векторчлалыг дэмждэггүй бол NumPy модулийн харгалзах функцүүд дэмждэг.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Ом, генри, фарадын SI үндсэн нэгжүүд нь харгалзан ом = кг·м²·с⁻³·А⁻², генри = кг·м²·с⁻²·А⁻², фарад = А²·с⁴·кг⁻¹·м⁻² юм. Иймээс <span class="math inline">\(R/L\)</span>-ийн нэгж нь 1/с, <span class="math inline">\(LC\)</span>-ийн нэгж нь с² болно. А тэмдэг нь гүйдлийг ампераар илэрхийлнэ.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->

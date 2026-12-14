@@ -84,9 +84,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -911,10 +911,10 @@ x_1 &amp;= \frac{1 - 1(0.66667)}{1} = 0.33333
 </section>
 <section id="sec-10-2-2" class="level3" data-number="10.2.2">
 <h3 data-number="10.2.2" class="anchored" data-anchor-id="sec-10-2-2"><span class="header-section-number">10.2.2</span> Python ашиглан <span class="math inline">\(LU\)</span> задаргаа хийх нь</h3>
-<p>Python дээр байдаг SciPy модулийн <code>linalg</code> дэд модульд <span class="math inline">\(LU\)</span> задаргааг тооцоолдог суурилагдсан функц байдаг. Түүний ерөнхий синтакс нь:</p>
+<p>Python дээр байдаг SciPy модулийн <code>linalg</code> дэд модульд <span class="math inline">\(LU\)</span> задаргааг тооцоолдог суурилагдсан функц байдаг.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Түүний ерөнхий синтакс нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.linalg <span class="im">import</span> lu</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>P,L,U <span class="op">=</span> lu(A)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>энд <code>P</code> нь сэлгэмлийн матриц, <code>L</code> нь доод гурвалжин матриц, <code>U</code> нь дээд гурвалжин матриц юм. Сэлгэмлийн матриц нь мөрүүдийн байр солигдсоныг харуулахаар багануудаар байрлагдсан байдаг. Энэ функц нь тэгд хуваахаас зайлсхийхийн тулд хэсэгчилсэн гол элемент сонголтыг ашигладаг бөгөөд <code>P</code> матриц нь аль мөрүүдийн байр солигдсоныг заана. Дараах жишээнд Жишээ 10.1 болон 10.2-т бодсон бодлогын хувьд <span class="math inline">\(LU\)</span> задаргаа болон шийдийг хоёуланг нь гарган авахад үүнийг хэрхэн ашиглахыг харуулав.</p>
+<p>энд <code>P</code> нь сэлгэмлийн матриц, <code>L</code> нь доод гурвалжин матриц, <code>U</code> нь дээд гурвалжин матриц юм. Сэлгэмлийн матриц нь мөрүүдийн байр солигдсоныг харуулахаар багануудаар байрлагдсан байдаг. Энэ функц нь тэгд хуваахаас зайлсхийхийн тулд хэсэгчилсэн гол элемент сонголтыг ашигладаг бөгөөд <code>P</code> матриц нь аль мөрүүдийн байр солигдсоныг заана. Дараах жишээнд Жишээ 10.1 болон 10.2-т бодсон бодлогын хувьд <span class="math inline">\(LU\)</span> задаргаа болон шийдийг хоёуланг нь гарган авахад үүнийг хэрхэн ашиглахыг харуулав.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1127,7 +1127,7 @@ A = \begin{bmatrix}
 <section id="sec-10-4" class="level2" data-number="10.4">
 <h2 data-number="10.4" class="anchored" data-anchor-id="sec-10-4"><span class="header-section-number">10.4</span> Python-ийн <code>np.linalg.solve</code> функц</h2>
 <p>Бид өмнө нь NumPy-ийн <code>linalg</code> дэд модулийн <code>solve</code> функцийг хэрхэн ажилладаг талаар тодорхой тайлбар өгөхгүйгээр танилцуулж ашигласан. Одоо матрицын бодолтын аргуудын талаар тодорхой суурь мэдлэгтэй болсон тул түүний ажиллагааны хялбаршуулсан тайлбарыг өгч болно.</p>
-<p><code>solve</code> функц нь LAPACK сангийн өөр нэгэн процедур дээр суурилдаг. Энэ нь энэ бүлэгт танилцуулсанчлан хэсэгчилсэн гол элемент сонголттой <span class="math inline">\(LU\)</span> задаргааг ашиглан <span class="math inline">\(P \times L \times U\)</span> матрицын үржвэр нь коэффициентүүдийн матриц <span class="math inline">\(A\)</span>-г дахин үүсгэх <span class="math inline">\(P\)</span>, <span class="math inline">\(L\)</span> болон <span class="math inline">\(U\)</span> гэсэн гурван матрицыг гарган авдаг. LAPACK нь <strong>L</strong>inear <strong>A</strong>lgebra <strong>Pack</strong>age гэсэн үгийн товчлол бөгөөд тоон шугаман алгебрын програм хангамжийн сан юм. Энэ сан нь 1970-аад оноос эхэлсэн баялаг, урт түүхтэй бөгөөд анх Fortran хэл дээр бичигдсэн байдаг.</p>
+<p><code>solve</code> функц нь LAPACK сангийн өөр нэгэн процедур дээр суурилдаг. Энэ нь энэ бүлэгт танилцуулсанчлан хэсэгчилсэн гол элемент сонголттой <span class="math inline">\(LU\)</span> задаргааг ашиглан <span class="math inline">\(P \times L \times U\)</span> матрицын үржвэр нь коэффициентүүдийн матриц <span class="math inline">\(A\)</span>-г дахин үүсгэх <span class="math inline">\(P\)</span>, <span class="math inline">\(L\)</span> болон <span class="math inline">\(U\)</span> гэсэн гурван матрицыг гарган авдаг. LAPACK нь <strong>L</strong>inear <strong>A</strong>lgebra <strong>Pack</strong>age гэсэн үгийн товчлол бөгөөд тоон шугаман алгебрын программ хангамжийн сан юм. Энэ сан нь 1970-аад оноос эхэлсэн баялаг, урт түүхтэй бөгөөд анх Fortran хэл дээр бичигдсэн байдаг.</p>
 <p>Мөн SciPy-ийн <code>linalg</code> дэд модульд <code>lu_solve</code> нэртэй функц байдаг бөгөөд үүний өмнө <code>lu_factor</code> функцийг дуудсанаар <span class="math inline">\(LU\)</span> задаргаагаар шугаман тэгшитгэлийн системийг бодож болно.</p>
 </section>
 <section id="sec-10-problems" class="level2" data-number="10.5">
@@ -1232,6 +1232,13 @@ A = \begin{bmatrix}
 <p>Таны үр дүн <a href="#eq-10-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>10.15</span></a> болон <a href="#eq-10-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>10.16</span></a> -ийн хувьд утга учиртай байна уу?</p>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Хэрэв таны Python код NumPy модулийг эхэлж импортолсон бол NumPy-ийн <code>linalg</code> модультай зөрчилдөх тул SciPy-ийн <code>linalg</code> модулийг кодод шууд дуудаж чадахгүй байж болно. Иймд <code>lu</code> функцийг <code>from</code> командаар тусад нь импортолсон.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Хэрэв <span class="math inline">\(A\)</span> нь квадрат биш бол үүнийг нэгж (унитар)/ортогональ матриц ба дээд гурвалжин матриц болгон задлахыг QR алгоритм гүйцэтгэдэг. SciPy модуль, <code>linalg</code> дэд модульд энэ функц нь <code>qr</code> юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
