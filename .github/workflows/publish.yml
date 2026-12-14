@@ -14,36 +14,40 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # 1. Repository-г татах
       - name: Check out repository
         uses: actions/checkout@v4
 
+      # 2. Python 3.12 тохируулах
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 3. Python сангуудыг суулгах
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install \
+            jupyter \
+            ipykernel \
+            numpy \
+            scipy \
+            pandas \
+            matplotlib \
+            sympy
+
+      # 4. Quarto суулгах
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      # Ирээдүйд R код ажиллуулах ном хийвэл доорх мөрүүдийн урд талын '#' тэмдгийг авч идэвхжүүлнэ:
-      # - name: Set up R
-      #   uses: r-lib/actions/setup-r@v2
-      #   with:
-      #     use-public-rspm: true
-      #
-      # - name: Install R dependencies
-      #   run: Rscript -e 'install.packages(c("rmarkdown", "knitr", "tidyverse", "fpp3", "forecast", "tseries", "urca", "zoo", "xts", "astsa", "TSA"))'
-
-      - name: Ensure gh-pages branch exists
+      # 5. Python орчныг шалгах
+      - name: Check Python environment
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
-            git checkout --orphan gh-pages
-            git reset --hard
-            git commit --allow-empty -m "Initialize gh-pages branch"
-            git push origin gh-pages
-            git checkout main
-          fi
+          python --version
+          python -m jupyter --version
+          quarto check jupyter
 
-      - name: Render and Publish to gh-pages
-        uses: quarto-dev/quarto-actions/publish@v2
-        with:
-          target: gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # 6. Ирээдүйд R код ашиглах бол идэвхжүүлнэ
+      # - name: Set up R
+      #   uses: r
