@@ -16,20 +16,28 @@ book:
 
   chapters:
     - index.qmd
-    - 1.qmd
-    - 2.qmd
-    - 3.qmd
-    - 4.qmd
-    - 5.qmd
-    - 6.qmd
-    - 7.qmd
-    - 8.qmd
-    - 9.qmd
-    - 10.qmd
-    - 11.qmd
-    - 12.qmd
-    - 13.qmd
-    - 14.qmd
+    - part: part-1.qmd
+      chapters:
+        - 1.qmd
+        - 2.qmd
+        - 3.qmd
+        - 4.qmd
+    - part: part-2.qmd
+      chapters:
+        - 5.qmd
+        - 6.qmd
+        - 7.qmd
+    - part: part-3.qmd
+      chapters:
+        - 8.qmd
+        - 9.qmd
+        - 10.qmd
+        - 11.qmd
+        - 12.qmd
+        - 13.qmd
+    - part: part-4.qmd
+      chapters:
+        - 14.qmd
     # - appendix.qmd
 
 format:
