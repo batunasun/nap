@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>11&nbsp; Урвуу матриц ба нөхцөлдсөн байдал – Хэрэглээний Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./12.html" rel="next">
+<link href="./10.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./11.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Хэрэглээний Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр програмчлах</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Тоймлолтын ба таслалтын алдаанууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Хувийн утгууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Шулуун шугамын шугаман регресс</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-11-1" id="toc-sec-11-1" class="nav-link active" data-scroll-target="#sec-11-1"><span class="header-section-number">11.1</span> Урвуу матриц</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-1-1" id="toc-sec-11-1-1" class="nav-link" data-scroll-target="#sec-11-1-1"><span class="header-section-number">11.1.1</span> Урвуу матрицыг тооцоолох нь</a></li>
+  <li><a href="#sec-11-1-2" id="toc-sec-11-1-2" class="nav-link" data-scroll-target="#sec-11-1-2"><span class="header-section-number">11.1.2</span> Өдөөлт-хариу үйлдлийн тооцоолол</a></li>
+  </ul></li>
+  <li><a href="#sec-11-2" id="toc-sec-11-2" class="nav-link" data-scroll-target="#sec-11-2"><span class="header-section-number">11.2</span> Алдааны шинжилгээ ба системийн нөхцөлдсөн байдал</a>
+  <ul class="collapse">
+  <li><a href="#sec-11-2-1" id="toc-sec-11-2-1" class="nav-link" data-scroll-target="#sec-11-2-1"><span class="header-section-number">11.2.1</span> Вектор ба матрицын нормууд</a></li>
+  <li><a href="#sec-11-2-2" id="toc-sec-11-2-2" class="nav-link" data-scroll-target="#sec-11-2-2"><span class="header-section-number">11.2.2</span> Матрицын нөхцөлдсөн байдлын тоо</a></li>
+  <li><a href="#sec-11-2-3" id="toc-sec-11-2-3" class="nav-link" data-scroll-target="#sec-11-2-3"><span class="header-section-number">11.2.3</span> Python ашиглан норм ба нөхцөлдсөн байдлын тоог олох нь</a></li>
+  </ul></li>
+  <li><a href="#sec-11-3" id="toc-sec-11-3" class="nav-link" data-scroll-target="#sec-11-3"><span class="header-section-number">11.3</span> Тохиолдлын судалгаа: Дотоод орчны агаарын бохирдол</a>
+  <ul class="collapse">
+  <li><a href="#ерөнхий-мэдээлэл" id="toc-ерөнхий-мэдээлэл" class="nav-link" data-scroll-target="#ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</a></li>
+  <li><a href="#бодлогын-өгөгдөл" id="toc-бодлогын-өгөгдөл" class="nav-link" data-scroll-target="#бодлогын-өгөгдөл">Бодлогын өгөгдөл</a></li>
+  <li><a href="#бодолт" id="toc-бодолт" class="nav-link" data-scroll-target="#бодолт">Бодолт</a></li>
+  </ul></li>
+  <li><a href="#sec-11-problems" id="toc-sec-11-problems" class="nav-link" data-scroll-target="#sec-11-problems"><span class="header-section-number">11.4</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-11" class="quarto-section-identifier"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Бүлгийн зорилго
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэхүү бүлгийн үндсэн зорилго нь урвуу матрицыг хэрхэн тооцоолохыг харуулах болон инженерчлэл, шинжлэх ухаанд тохиолддог нарийн төвөгтэй шугаман системүүдийг шинжлэхэд үүнийг хэрхэн ашиглаж болохыг тайлбарлахад оршино. Нэмж дурдахад, матрицын шийдийн тоймлолын алдаанд хэр мэдрэмтгий байгааг үнэлэх аргыг тайлбарлана. Тодруулбал, дараах сэдэв, зорилгуудыг хамарна:</p>
+<ul>
+<li><span class="math inline">\(LU\)</span> задаргаанд үндэслэн урвуу матрицыг үр ашигтай аргаар хэрхэн тодорхойлохыг мэдэх.</li>
+<li>Инженерийн системүүдийн өдөөлт-хариу үйлдлийн (stimulus-response) шинж чанарыг үнэлэхэд урвуу матрицыг хэрхэн ашиглаж болохыг ойлгох.</li>
+<li>Матриц болон векторын нормуудын (norms) утга учир болон тэдгээрийг хэрхэн тооцоолохыг ойлгох.</li>
+<li>Матрицын нөхцөлдсөн байдлын тоог (matrix condition number) тооцоолоход нормуудыг хэрхэн ашиглахыг мэдэх.</li>
+<li>Шугаман алгебрын тэгшитгэлийн шийдийн нарийвчлалыг үнэлэхэд нөхцөлдсөн байдлын тооны хэмжээг хэрхэн ашиглаж болохыг ойлгох.</li>
+</ul>
+</div>
+</div>
+<section id="sec-11-1" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="sec-11-1"><span class="header-section-number">11.1</span> Урвуу матриц</h2>
+<p>Матрицын үйлдлүүдийн тухай хэлэлцүүлэгтээ (8.1.2-р дэд хэсэг) бид хэрэв <span class="math inline">\([A]\)</span> матриц нь квадрат бол <span class="math inline">\([A]\)</span>-ийн урвуу матриц гэж нэрлэгдэх <span class="math inline">\([A]^{-1}\)</span> матриц оршин байж болох бөгөөд дараах нөхцөлийг хангадаг тухай ойлголтыг танилцуулсан:</p>
+<p><span id="eq-11-1"><span class="math display">\[
+[A][A]^{-1} = [A]^{-1}[A] = [I]
+\tag{11.1}\]</span></span></p>
+<p>Одоо бид урвуу матрицыг тоон аргаар хэрхэн тооцоолж болоход анхаарлаа хандуулна. Дараа нь үүнийг инженерийн шинжилгээнд хэрхэн ашиглаж болохыг судлах болно.</p>
+<section id="sec-11-1-1" class="level3" data-number="11.1.1">
+<h3 data-number="11.1.1" class="anchored" data-anchor-id="sec-11-1-1"><span class="header-section-number">11.1.1</span> Урвуу матрицыг тооцоолох нь</h3>
+<p>Баруун гар талын тогтмолуудаар нэгж векторуудыг авч шийдүүдийг үүсгэх замаар урвуу матрицыг багана баганаар нь тооцоолж болно. Жишээлбэл, хэрэв баруун гар талын тогтмол нь эхний байрлалд 1, бусад бүх байрлалд тэгтэй байвал:</p>
+<p><span id="eq-11-2"><span class="math display">\[
+\{b\} = \begin{Bmatrix} 1 \\ 0 \\ 0 \end{Bmatrix}
+\tag{11.2}\]</span></span></p>
+<p>гарах шийд нь урвуу матрицын эхний багана болно. Үүнтэй адилаар хоёрдугаар мөрөнд 1-тэй нэгж вектор ашиглавал:</p>
+<p><span id="eq-11-3"><span class="math display">\[
+\{b\} = \begin{Bmatrix} 0 \\ 1 \\ 0 \end{Bmatrix}
+\tag{11.3}\]</span></span></p>
+<p>үр дүн нь урвуу матрицын хоёрдугаар багана болно.</p>
+<p>Ийм тооцооллыг хэрэгжүүлэх хамгийн сайн арга бол <span class="math inline">\(LU\)</span> задаргаа юм. <span class="math inline">\(LU\)</span> задаргааны нэг том давуу тал нь олон тооны баруун гар талын векторыг маш үр ашигтай тооцоолох боломж олгодог гэдгийг санаарай. Иймд энэ нь урвуу матрицыг тооцоолоход шаардагдах олон тооны нэгж векторуудыг бодоход хамгийн тохиромжтой.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 11.1: Матрицын урвууг олох
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Жишээ 10.1 дэх системийн урвуу матрицыг тодорхойлохын тулд <span class="math inline">\(LU\)</span> задаргааг ашиглана уу:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix}
+3 &amp; -0.1 &amp; -0.2 \\
+0.1 &amp; 7 &amp; -0.3 \\
+0.3 &amp; -0.2 &amp; 10
+\end{bmatrix}
+\]</span></p>
+<p>Задаргааны үр дүнд дараах доод болон дээд гурвалжин матрицууд гарсныг эргэн санана уу:</p>
+<p><span class="math display">\[
+[U] = \begin{bmatrix}
+3 &amp; -0.1 &amp; -0.2 \\
+0 &amp; 7.00333 &amp; -0.293333 \\
+0 &amp; 0 &amp; 10.0120
+\end{bmatrix}
+\qquad
+[L] = \begin{bmatrix}
+1 &amp; 0 &amp; 0 \\
+0.0333333 &amp; 1 &amp; 0 \\
+0.100000 &amp; -0.0271300 &amp; 1
+\end{bmatrix}
+\]</span></p>
+<p><strong>Бодолт</strong></p>
+<p>Урвуу матрицын эхний баганыг баруун гар талын вектороор нэгж вектор (эхний мөрөнд 1-тэй) авч шууд орлуулалтын процедурыг гүйцэтгэн тодорхойлж болно. Иймд доод гурвалжин системийг дараах байдлаар бичиж болно (10.8-р тэгшитгэлийг санаарай):</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1 &amp; 0 &amp; 0 \\
+0.0333333 &amp; 1 &amp; 0 \\
+0.100000 &amp; -0.0271300 &amp; 1
+\end{bmatrix}
+\begin{Bmatrix} d_1 \\ d_2 \\ d_3 \end{Bmatrix}
+=
+\begin{Bmatrix} 1 \\ 0 \\ 0 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг шууд орлуулалтаар бодвол <span class="math inline">\(\{d\}^T = \lfloor 1 \quad -0.03333 \quad -0.1009 \rfloor\)</span> гарна. Энэ векторыг дараа нь дээд гурвалжин системийн баруун гар тал болгон ашиглаж болно (10.3-р тэгшитгэлийг санаарай):</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+3 &amp; -0.1 &amp; -0.2 \\
+0 &amp; 7.00333 &amp; -0.293333 \\
+0 &amp; 0 &amp; 10.0120
+\end{bmatrix}
+\begin{Bmatrix} x_1 \\ x_2 \\ x_3 \end{Bmatrix}
+=
+\begin{Bmatrix} 1 \\ -0.03333 \\ -0.1009 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг буцаан орлуулалтаар бодвол <span class="math inline">\(\{x\}^T = \lfloor 0.33249 \quad -0.00518 \quad -0.01008 \rfloor\)</span> гарах бөгөөд энэ нь урвуу матрицын эхний багана юм:</p>
+<p><span class="math display">\[
+[A]^{-1} = \begin{bmatrix}
+0.33249 &amp; 0 &amp; 0 \\
+-0.00518 &amp; 0 &amp; 0 \\
+-0.01008 &amp; 0 &amp; 0
+\end{bmatrix}
+\]</span></p>
+<p>Хоёрдугаар баганыг тодорхойлохын тулд 10.8-р тэгшитгэлийг дараах байдлаар томьёолно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1 &amp; 0 &amp; 0 \\
+0.0333333 &amp; 1 &amp; 0 \\
+0.100000 &amp; -0.0271300 &amp; 1
+\end{bmatrix}
+\begin{Bmatrix} d_1 \\ d_2 \\ d_3 \end{Bmatrix}
+=
+\begin{Bmatrix} 0 \\ 1 \\ 0 \end{Bmatrix}
+\]</span></p>
+<p>Үүнийг <span class="math inline">\(\{d\}\)</span>-ийн хувьд бодож, үр дүнг нь 10.3-р тэгшитгэлд ашиглан <span class="math inline">\(\{x\}^T = \lfloor 0.004944 \quad 0.142903 \quad 0.002710 \rfloor\)</span>-ийг тодорхойлох бөгөөд энэ нь урвуу матрицын хоёрдугаар багана юм:</p>
+<p><span class="math display">\[
+[A]^{-1} = \begin{bmatrix}
+0.33249 &amp; 0.004944 &amp; 0 \\
+-0.00518 &amp; 0.142903 &amp; 0 \\
+-0.01008 &amp; 0.002710 &amp; 0
+\end{bmatrix}
+\]</span></p>
+<p>Эцэст нь ижил процедурыг <span class="math inline">\(\{b\}^T = \lfloor 0 \quad 0 \quad 1 \rfloor\)</span>-тэй хэрэгжүүлж <span class="math inline">\(\{x\}^T = \lfloor 0.006798 \quad 0.004183 \quad 0.099880 \rfloor\)</span>-ийг бодож гаргах ба энэ нь урвуу матрицын сүүлийн багана болно:</p>
+<p><span class="math display">\[
+[A]^{-1} = \begin{bmatrix}
+0.33249 &amp; 0.004944 &amp; 0.006798 \\
+-0.00518 &amp; 0.142903 &amp; 0.004183 \\
+-0.01008 &amp; 0.002710 &amp; 0.099880
+\end{bmatrix}
+\]</span></p>
+<p>Энэ үр дүнгийн зөв эсэхийг <span class="math inline">\([A][A]^{-1} = [I]\)</span> болохыг шалган баталгаажуулж болно.</p>
+</div>
+</div>
+</section>
+<section id="sec-11-1-2" class="level3" data-number="11.1.2">
+<h3 data-number="11.1.2" class="anchored" data-anchor-id="sec-11-1-2"><span class="header-section-number">11.1.2</span> Өдөөлт-хариу үйлдлийн тооцоолол</h3>
+<p>3.1-р хэсэгт (PT 3.1) авч үзсэнчлэн инженерчлэл болон шинжлэх ухаанд үүсдэг шугаман тэгшитгэлийн олон системүүд хадгалагдах хуулиудаас гарган авагддаг. Эдгээр хуулийн математик илэрхийлэл нь тодорхой нэг шинж чанар — масс, хүч, дулаан, импульс, цахилгаан статик потенциал — хадгалагдаж байгааг баталгаажуулах балансын тэгшитгэлийн ямар нэгэн хэлбэр байдаг. Бүтээцийн хүчний балансын хувьд эдгээр шинж чанарууд нь бүтээцийн зангилаа бүр дээр үйлчилж буй хүчнүүдийн хэвтээ эсвэл босоо бүрэлдэхүүн хэсгүүд байж болно. Массын балансын хувьд эдгээр нь химийн процессын реактор бүр дэх масс байж болно. Инженерчлэл болон шинжлэх ухааны бусад салбарууд ч үүнтэй төстэй жишээнүүдийг өгдөг.</p>
+<p>Системийн хэсэг бүрийн хувьд ганц балансын тэгшитгэл бичиж болох бөгөөд үр дүнд нь бүхэл системийн шинж чанарын төлөв байдлыг тодорхойлох тэгшитгэлийн систем үүснэ. Тэгшитгэл бүр бусад тэгшитгэлүүдийн нэг буюу хэд хэдэн хувьсагчийг агуулж болох тул эдгээр тэгшитгэл нь хоорондоо уялдаатай буюу холбоотой (coupled) байна. Олон тохиолдолд эдгээр систем нь шугаман бөгөөд тиймээс яг энэ бүлэгт авч үзэж буй хэлбэртэй байдаг:</p>
+<p><span id="eq-11-4"><span class="math display">\[
+[A]\{x\} = \{b\}
+\tag{11.4}\]</span></span></p>
+<p>Одоо балансын тэгшитгэлүүдийн хувьд <a href="#eq-11-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>11.4</span></a> -ийн гишүүд нь тодорхой физик утгатай. Жишээлбэл, <span class="math inline">\(\{x\}\)</span>-ийн элементүүд нь системийн хэсэг бүрийн хувьд тэнцвэржүүлж буй шинж чанарын түвшин юм. Бүтээцийн хүчний балансад тэдгээр нь гишүүн бүр дэх хэвтээ болон босоо хүчнүүдийг илэрхийлнэ. Массын балансын хувьд тэдгээр нь реактор бүр дэх химийн бодисын масс юм. Аль ч тохиолдолд тэдгээр нь бидний тодорхойлохыг зорьж буй системийн <em>төлөв (state)</em> буюу <em>хариу үйлдлийг (response)</em> илэрхийлнэ.</p>
+<p>Баруун гар талын вектор <span class="math inline">\(\{b\}\)</span> нь системийн төлөв байдлаас үл хамаарах балансын элементүүдийг агуулдаг — өөрөөр хэлбэл, тэдгээр нь тогтмолууд юм. Олон бодлогод тэдгээр нь системийг хөдөлгөгч <em>үйлчлэх функцүүд (forcing functions)</em> буюу <em>гадаад өдөөлтүүдийг (external stimuli)</em> илэрхийлнэ.</p>
+<p>Эцэст нь коэффициентүүдийн матриц <span class="math inline">\([A]\)</span> нь системийн хэсгүүд хэрхэн <em>харилцан үйлчлэлцэж</em> эсвэл холбогдож байгааг илэрхийлэх <em>параметрүүдийг</em> ихэвчлэн агуулдаг. Иймд <a href="#eq-11-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>11.4</span></a> -ийг дараах байдлаар дахин илэрхийлж болно:</p>
+<p><span class="math display">\[
+[\text{Харилцан үйлчлэл}]\{\text{хариу үйлдэл}\} = \{\text{өдөөлтүүд}\}
+\]</span></p>
+<p>Өмнөх бүлгүүдээс мэдэж буйчлан <a href="#eq-11-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>11.4</span></a> -ийг бодох олон янзын арга бий. Гэвч урвуу матрицыг ашиглах нь онцгой сонирхолтой үр дүнг өгдөг. Албан ёсны шийдийг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\{x\} = [A]^{-1}\{b\}
+\]</span></p>
+<p>буюу (8.1.2-р дэд хэсгийн матрицын үржвэрийн тодорхойлолтыг эргэн санавал):</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_1 &amp;= a_{11}^{-1} b_1 + a_{12}^{-1} b_2 + a_{13}^{-1} b_3 \\
+x_2 &amp;= a_{21}^{-1} b_1 + a_{22}^{-1} b_2 + a_{23}^{-1} b_3 \\
+x_3 &amp;= a_{31}^{-1} b_1 + a_{32}^{-1} b_2 + a_{33}^{-1} b_3
+\end{aligned}
+\]</span></p>
+<p>Ийнхүү урвуу матриц нь өөрөө шийд өгөхөөс гадна туйлын ашигтай шинж чанаруудтай болохыг бид харж байна. Өөрөөр хэлбэл, түүний элемент бүр нь системийн өөр аль нэг хэсэгт өгсөн нэгж өдөөлтөд системийн ганц хэсгийн үзүүлэх хариу үйлдлийг илэрхийлдэг.</p>
+<p>Эдгээр томьёолол нь шугаман тул суперпозици (superposition) болон пропорциональ байдал (proportionality) биелдгийг анхаарна уу. <em>Суперпозици</em> гэдэг нь хэрэв систем хэд хэдэн өөр өдөөлтөд (<span class="math inline">\(b\)</span>-үүдэд) өртвөл хариу үйлдлүүдийг тус тусад нь тооцоолж, нийлбэрийг нь авснаар нийт хариу үйлдлийг гарган авч болно гэсэн үг юм. <em>Пропорциональ байдал</em> гэдэг нь өдөөлтүүдийг ямар нэгэн хэмжигдэхүүнээр үржүүлэхэд тэдгээр өдөөлтөд үзүүлэх хариу үйлдэл мөн ижил хэмжигдэхүүнээр үржигдэнэ гэсэн үг юм. Иймд <span class="math inline">\(a_{11}^{-1}\)</span> коэффициент нь <span class="math inline">\(b_1\)</span>-ийн нэгж түвшнээс үүдэн гарах <span class="math inline">\(x_1\)</span>-ийн утгыг өгөх пропорционалийн тогтмол юм. Энэ үр дүн нь харгалзан <span class="math inline">\(a_{12}^{-1}\)</span> ба <span class="math inline">\(a_{13}^{-1}\)</span> коэффициентүүдэд тусгагдсан <span class="math inline">\(b_2\)</span> ба <span class="math inline">\(b_3\)</span>-ийн <span class="math inline">\(x_1\)</span>-д үзүүлэх нөлөөллөөс үл хамаарна. Тиймээс бид урвуу матрицын <span class="math inline">\(a_{ij}^{-1}\)</span> элемент нь <span class="math inline">\(b_j\)</span>-ийн нэгж хэмжээнээс үүдэн гарах <span class="math inline">\(x_i\)</span>-ийн утгыг илэрхийлдэг гэсэн ерөнхий дүгнэлтэд хүрч чадна.</p>
+<p>Бүтээцийн жишээг ашиглавал, урвуу матрицын <span class="math inline">\(a_{ij}^{-1}\)</span> элемент нь <span class="math inline">\(j\)</span>-р зангилаанд үйлчилсэн нэгж гадаад хүчнээс үүдэн <span class="math inline">\(i\)</span>-р гишүүнд үүсэх хүчийг илэрхийлнэ. Жижиг системүүдийн хувьд ч өдөөлт-хариу үйлдлийн ийм тусдаа харилцан үйлчлэлийн төлөв байдал нь зөн совингоор шууд тодорхой байдаггүй. Иймд урвуу матриц нь нарийн төвөгтэй системүүдийн бүрэлдэхүүн хэсгүүдийн хоорондын харилцан хамаарлыг ойлгох хүчирхэг арга хэрэгсэл болдог.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 11.2: Банжи үсрэгчийн бодлогыг шинжлэх нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>8-р бүлгийн эхэнд бид банжи олсоор холбогдсон, босоо байдлаар дүүжлэгдсэн гурван хүнтэй бодлогыг авч үзсэн. Үсрэгч бүр дээрх хүчний балансад үндэслэн бид дараах шугаман алгебрын тэгшитгэлийн системийг гарган авсан:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+150 &amp; -100 &amp; 0 \\
+-100 &amp; 150 &amp; -50 \\
+0 &amp; -50 &amp; 50
+\end{bmatrix}
+\begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix}
+=
+\begin{bmatrix} 588.6 \\ 686.7 \\ 784.8 \end{bmatrix}
+\]</span></p>
+<p>Жишээ 8.2-т бид үсрэгчдийн босоо байрлалуудыг (<span class="math inline">\(x\)</span>-үүдийг) олохын тулд энэ системийг Python ашиглан бодсон. Энэ жишээнд Python ашиглан урвуу матрицыг тооцоолж, түүний утга учрыг тайлбарлана уу.</p>
+<p><strong>Бодолт</strong></p>
+<p>Урвуу матрицыг тооцоолох Python код болон үр дүн нь:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">' 150. -100. 0. ; -100. 150. -50. ; 0. -50. 50. '</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>Ainv <span class="op">=</span> np.linalg.inv(A)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(Ainv)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>[[0.02 0.02 0.02]
+ [0.02 0.03 0.03]
+ [0.02 0.03 0.05]]</code></pre>
+<p>Урвуу матрицын элемент бүр болох <span class="math inline">\(ainv_{ij}\)</span> нь <span class="math inline">\(j\)</span>-р үсрэгчид үйлчилсэн хүчний нэгж өөрчлөлтөд (Ньютоноор) хариу болж <span class="math inline">\(i\)</span>-р үсрэгчийн босоо байрлалд гарах өөрчлөлтийг (метрээр) илэрхийлнэ.</p>
+<p>Эхлээд эхний багана дахь (<span class="math inline">\(j = 1\)</span>) тоонуудыг ажиглавал, хэрэв эхний үсрэгч дээрх хүчийг <span class="math inline">\(1\text{ Н}\)</span>-оор нэмэгдүүлбэл гурван үсрэгчийн байрлал бүгд <span class="math inline">\(0.02\text{ м}\)</span> (<span class="math inline">\(20\text{ см}\)</span>)-ээр нэмэгдэнэ гэдгийг харуулж байна. Нэмэлт хүч зөвхөн эхний олсыг л тэр хэмжээгээр сунгах тул энэ нь бүрэн утга учиртай.</p>
+<p>Харин хоёрдугаар багана дахь (<span class="math inline">\(j = 2\)</span>) тоонууд нь хоёрдугаар үсрэгчид <span class="math inline">\(1\text{ Н}\)</span> хүч үйлчлүүлэхэд эхний үсрэгчийг <span class="math inline">\(0.02\text{ м}\)</span>-ээр, харин хоёр болон гуравдугаар үсрэгчдийг <span class="math inline">\(0.03\text{ м}\)</span>-ээр доош шилжүүлнэ гэдгийг харуулж байна. Хүчийг эхний эсвэл хоёрдугаар үсрэгчийн алинд нь үйлчлүүлснээс үл хамааран эхний олс нэмэлт <span class="math inline">\(1\text{ Н}\)</span> хүчинд өртөх тул эхний үсрэгчийн <span class="math inline">\(0.02\text{ м}\)</span> суналт нь ойлгомжтой. Харин хоёрдугаар үсрэгчийн хувьд нэмэлт хүчний улмаас эхний олсноос гадна хоёрдугаар олс мөн сунах тул суналт нь одоо <span class="math inline">\(0.03\text{ м}\)</span> болно. Мэдээж гуравдугаар үсрэгчийг тэдгээртэй холбодог гуравдугаар олсонд нэмэлт хүч үйлчлэхгүй тул гуравдугаар үсрэгч хоёрдугаар үсрэгчтэй яг ижил шилжилт хийнэ.</p>
+<p>Хүлээгдэж байсанчлан гуравдугаар багана (<span class="math inline">\(j = 3\)</span>) нь гуравдугаар үсрэгчид <span class="math inline">\(1\text{ Н}\)</span> хүч үйлчлүүлэхэд эхний болон хоёрдугаар үсрэгчид хүчийг хоёрдугаар үсрэгчид үйлчлүүлсэн үеийнхтэй яг ижил зайд шилжихийг харуулж байна. Гэвч одоо гуравдугаар олсны нэмэлт суналтаас болж гуравдугаар үсрэгч илүү доош шилжинэ.</p>
+<p>Эхний, хоёрдугаар болон гуравдугаар үсрэгчдэд харгалзан <span class="math inline">\(10\)</span>, <span class="math inline">\(50\)</span> болон <span class="math inline">\(20\text{ Н}\)</span> нэмэлт хүч үйлчлүүлбэл гуравдугаар үсрэгч хэр их нэмж шилжихийг урвуу матриц ашиглан тодорхойлсноор суперпозици болон пропорциональ байдлыг харуулж болно. Үүнийг урвуу матрицын гуравдугаар мөрийн харгалзах элементүүдийг ашиглан хялбархан тооцоолж болно:</p>
+<p><span class="math display">\[
+\Delta x_3 = kinv_{31}\Delta F_1 + kinv_{32}\Delta F_2 + kinv_{33}\Delta F_3 = 0.02 \cdot 10 + 0.03 \cdot 50 + 0.05 \cdot 20 \cong 2.7\text{ м}
+\]</span></p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-11-2" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="sec-11-2"><span class="header-section-number">11.2</span> Алдааны шинжилгээ ба системийн нөхцөлдсөн байдал</h2>
+<p>Инженерчлэл болон шинжлэх ухааны хэрэглээнээсээ гадна урвуу матриц нь системүүд муу нөхцөлдсөн (ill-conditioned) эсэхийг ялган таних хэрэгсэл болдог. Энэ зорилгоор гурван шууд аргыг ашиглаж болно:</p>
+<ol type="1">
+<li>Коэффициентүүдийн матриц <span class="math inline">\([A]\)</span>-г мөр бүрийн хамгийн их элемент нь 1 байхаар масштаблана (scale). Масштаблагдсан матрицын урвууг олж, хэрэв <span class="math inline">\([A]^{-1}\)</span>-ийн элементүүд дунд нэгээс хэд хэдэн эрэмбээр их утгатай элемент байвал систем муу нөхцөлдсөн байх магадлалтай.</li>
+<li>Урвуу матрицыг анхны коэффициентүүдийн матрицаар үржүүлж, үр дүн нь нэгж матрицад ойр байгаа эсэхийг үнэлнэ. Хэрэв үгүй бол энэ нь муу нөхцөлдсөн байдлыг илтгэнэ.</li>
+<li>Урвуу матрицын урвууг дахин олж, үр дүн нь анхны коэффициентүүдийн матрицад хангалттай ойр байгаа эсэхийг үнэлнэ. Хэрэв үгүй бол энэ нь мөн адил муу нөхцөлдсөн байдлыг илтгэнэ.</li>
+</ol>
+<p>Хэдийгээр эдгээр арга нь муу нөхцөлдсөн байдлыг илтгэж чадах ч уг асуудлын үзүүлэлт болж чадах ганц тоо гарган авах нь илүү тохиромжтой байх болно. Ийм матрицын нөхцөлдсөн байдлын тоог (matrix condition number) томьёолох оролдлогууд нь <em>норм (norm)</em> хэмээх математик ойлголт дээр суурилдаг.</p>
+<section id="sec-11-2-1" class="level3" data-number="11.2.1">
+<h3 data-number="11.2.1" class="anchored" data-anchor-id="sec-11-2-1"><span class="header-section-number">11.2.1</span> Вектор ба матрицын нормууд</h3>
+<p><em>Норм (norm)</em> нь вектор болон матриц зэрэг олон бүрэлдэхүүн хэсэгтэй математик объектуудын хэмжээ буюу «урт»-ыг хэмжих бодит утгатай функц юм.</p>
+<p>Энгийн жишээ бол гурван хэмжээст Евклидийн огторгуй дахь вектор (<a href="#fig-11-1" class="quarto-xref">Зураг&nbsp;<span>11.1</span></a>) бөгөөд үүнийг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\lfloor F \rfloor = \lfloor a \quad b \quad c \rfloor
+\]</span></p>
+<p>энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> болон <span class="math inline">\(c\)</span> нь харгалзан <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> болон <span class="math inline">\(z\)</span> тэнхлэгийн дагуух зайнууд юм. Энэ векторын урт — өөрөөр хэлбэл, <span class="math inline">\((0, 0, 0)\)</span> координатаас <span class="math inline">\((a, b, c)\)</span> хүртэлх зай — дараах байдлаар хялбархан тооцоологдоно:</p>
+<p><span class="math display">\[
+\|F\|_e = \sqrt{a^2 + b^2 + c^2}
+\]</span></p>
+<p>энд <span class="math inline">\(\|F\|_e\)</span> тэмдэглэгээ нь энэ уртыг <span class="math inline">\([F]\)</span>-ийн <em>Евклидийн норм (Euclidean norm)</em> гэж нэрлэдгийг заана.</p>
+<div id="fig-11-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-11-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.1: Евклидийн огторгуй дахь векторын график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p>Үүнтэй адилаар <span class="math inline">\(n\)</span> хэмжээст вектор <span class="math inline">\(\lfloor X \rfloor = \lfloor x_1 \quad x_2 \quad \cdots \quad x_n \rfloor\)</span>-ийн хувьд Евклидийн нормыг дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+\|X\|_e = \sqrt{\sum_{i=1}^{n} x_i^2}
+\]</span></p>
+<p>Энэ ойлголтыг <span class="math inline">\([A]\)</span> матрицад цааш өргөтгөн хэрэглэвэл:</p>
+<p><span id="eq-11-5"><span class="math display">\[
+\|A\|_f = \sqrt{\sum_{i=1}^{n} \sum_{j=1}^{n} a_{ij}^2}
+\tag{11.5}\]</span></span></p>
+<p>болох ба үүнд <em>Фробениусын норм (Frobenius norm)</em> гэсэн тусгай нэр өгдөг. Бусад векторын нормуудын нэгэн адил энэ нь <span class="math inline">\([A]\)</span>-ийн «хэмжээ»-г тоон утгаар илэрхийлэх ганц утгыг өгдөг.</p>
+<p>Евклидийн болон Фробениусын нормуудаас өөр хувилбарууд байдгийг тэмдэглэх хэрэгтэй. Векторуудын хувьд ерөнхийд нь дараах байдлаар илэрхийлж болох <em><span class="math inline">\(p\)</span>-нормууд (<span class="math inline">\(p\)</span> norms)</em> гэж нэрлэгдэх хувилбарууд бий:</p>
+<p><span class="math display">\[
+\|X\|_p = \left(\sum_{i=1}^{n} |x_i|^p\right)^{1/p}
+\]</span></p>
+<p>Векторуудын хувьд Евклидийн норм болон 2-норм <span class="math inline">\(\|X\|_2\)</span> нь хоорондоо яг ижил байгааг бид харж байна. Бусад чухал жишээнүүд бол (<span class="math inline">\(p = 1\)</span>):</p>
+<p><span class="math display">\[
+\|X\|_1 = \sum_{i=1}^{n} |x_i|
+\]</span></p>
+<p>энэ нь нормыг элементүүдийн абсолют утгуудын нийлбэрээр илэрхийлнэ. Өөр нэг жишээ бол хамгийн их хэмжээний буюу жигд-векторын норм (<span class="math inline">\(p = \infty\)</span>):</p>
+<p><span class="math display">\[
+\|X\|_\infty = \max_{1 \le i \le n} |x_i|
+\]</span></p>
+<p>энэ нь нормыг хамгийн их абсолют утгатай элементээр тодорхойлно.</p>
+<p>Ижил хандлагыг ашиглан матрицуудад зориулсан нормуудыг боловсруулж болно. Жишээлбэл:</p>
+<p><span class="math display">\[
+\|A\|_1 = \max_{1 \le j \le n} \sum_{i=1}^{n} |a_{ij}|
+\]</span></p>
+<p>Өөрөөр хэлбэл, багана бүрийн хувьд коэффициентүүдийн абсолют утгуудын нийлбэрийг бодож, эдгээр нийлбэрүүдээс хамгийн ихийг нь норм болгон авна. Үүнийг <em>баганын нийлбэрийн норм (column-sum norm)</em> гэж нэрлэдэг.</p>
+<p>Мөрүүдийн хувьд ижил тодорхойлолт хийснээр жигд-матрицын буюу <em>мөрийн нийлбэрийн норм (row-sum norm)</em> гарна:</p>
+<p><span class="math display">\[
+\|A\|_\infty = \max_{1 \le i \le n} \sum_{j=1}^{n} |a_{ij}|
+\]</span></p>
+<p>Векторуудаас ялгаатай нь матрицын хувьд 2-норм болон Фробениусын норм нь ижил биш гэдгийг анхаарах хэрэгтэй. Фробениусын норм <span class="math inline">\(\|A\|_f\)</span>-ийг <a href="#eq-11-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>11.5</span></a> -аар хялбархан тодорхойлж болдог бол матрицын 2-норм <span class="math inline">\(\|A\|_2\)</span>-ыг дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+\|A\|_2 = (\mu_{\max})^{1/2}
+\]</span></p>
+<p>энд <span class="math inline">\(\mu_{\max}\)</span> нь <span class="math inline">\([A]^T[A]\)</span> матрицын хамгийн их хувийн утга (eigenvalue) юм. 13-р бүлэгт бид хувийн утгуудын тухай илүү дэлгэрэнгүй үзэх болно. Одоохондоо хамгийн чухал зүйл бол <span class="math inline">\(\|A\|_2\)</span> буюу <em>спектрийн норм (spectral norm)</em> нь хамгийн бага норм тул хэмжээний хамгийн нарийн хэмжүүрийг өгдөг явдал юм (Ortega, 1972).</p>
+</section>
+<section id="sec-11-2-2" class="level3" data-number="11.2.2">
+<h3 data-number="11.2.2" class="anchored" data-anchor-id="sec-11-2-2"><span class="header-section-number">11.2.2</span> Матрицын нөхцөлдсөн байдлын тоо</h3>
+<p>Одоо бид нормын ойлголтыг танилцуулсан тул үүнийг ашиглан дараах хэмжигдэхүүнийг тодорхойлж болно:</p>
+<p><span class="math display">\[
+\text{Cond}[A] = \|A\|\,\|A^{-1}\|
+\]</span></p>
+<p>энд <span class="math inline">\(\text{Cond}[A]\)</span>-г <em>матрицын нөхцөлдсөн байдлын тоо (matrix condition number)</em> гэж нэрлэдэг. <span class="math inline">\([A]\)</span> матрицын хувьд энэ тоо нь 1-ээс их буюу тэнцүү байх болно гэдгийг анхаарна уу. Дараах тэнцэтгэл биш биелдгийг баталж болно (Ralston and Rabinowitz, 1978; Gerald and Wheatley, 1989):</p>
+<p><span class="math display">\[
+\frac{\|\Delta X\|}{\|X\|} \le \text{Cond}[A] \frac{\|\Delta A\|}{\|A\|}
+\]</span></p>
+<p>Өөрөөр хэлбэл, тооцоолсон шийдийн нормын харьцангуй алдаа нь <span class="math inline">\([A]\)</span>-ийн коэффициентүүдийн нормын харьцангуй алдааг нөхцөлдсөн байдлын тоогоор үржүүлсэнтэй тэнцүү хүртэл том байж болно. Жишээлбэл, хэрэв <span class="math inline">\([A]\)</span>-ийн коэффициентүүд <span class="math inline">\(t\)</span> оронгийн нарийвчлалтай мэдэгдэж байгаа (өөрөөр хэлбэл, тоймлолын алдаа нь <span class="math inline">\(10^{-t}\)</span> эрэмбийн) бөгөөд <span class="math inline">\(\text{Cond}[A] = 10^c\)</span> бол <span class="math inline">\([X]\)</span> шийд нь зөвхөн <span class="math inline">\(t - c\)</span> оронгийн нарийвчлалтай (тоймлолын алдаа <span class="math inline">\(\approx 10^{c-t}\)</span>) байж болно.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 11.3: Матрицын нөхцөлдсөн байдлыг үнэлэх нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Маш муу нөхцөлдсөн гэдгээрээ алдартай Гильбертийн матрицыг (Hilbert matrix) ерөнхийд нь дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1 &amp; \dfrac{1}{2} &amp; \dfrac{1}{3} &amp; \cdots &amp; \dfrac{1}{n} \\[6pt]
+\dfrac{1}{2} &amp; \dfrac{1}{3} &amp; \dfrac{1}{4} &amp; \cdots &amp; \dfrac{1}{n+1} \\[6pt]
+\vdots &amp; \vdots &amp; \vdots &amp; &amp; \vdots \\[6pt]
+\dfrac{1}{n} &amp; \dfrac{1}{n+1} &amp; \dfrac{1}{n+2} &amp; \cdots &amp; \dfrac{1}{2n-1}
+\end{bmatrix}
+\]</span></p>
+<p>Мөрийн нийлбэрийн нормыг ашиглан <span class="math inline">\(3 \times 3\)</span> Гильбертийн матрицын нөхцөлдсөн байдлын тоог үнэлнэ үү:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix}
+1 &amp; \dfrac{1}{2} &amp; \dfrac{1}{3} \\[6pt]
+\dfrac{1}{2} &amp; \dfrac{1}{3} &amp; \dfrac{1}{4} \\[6pt]
+\dfrac{1}{3} &amp; \dfrac{1}{4} &amp; \dfrac{1}{5}
+\end{bmatrix}
+\]</span></p>
+<p><strong>Бодолт</strong></p>
+<p>Эхлээд мөр бүрийн хамгийн их элемент нь 1 байхаар матрицыг нормчилж болно:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix}
+1 &amp; \dfrac{1}{2} &amp; \dfrac{1}{3} \\[6pt]
+1 &amp; \dfrac{2}{3} &amp; \dfrac{1}{2} \\[6pt]
+1 &amp; \dfrac{3}{4} &amp; \dfrac{3}{5}
+\end{bmatrix}
+\]</span></p>
+<p>Мөр бүрийн элементүүдийг нэмэхэд <span class="math inline">\(1.833\)</span>, <span class="math inline">\(2.1667\)</span> болон <span class="math inline">\(2.35\)</span> гарна. Иймд гуравдугаар мөр хамгийн их нийлбэртэй тул мөрийн нийлбэрийн норм нь:</p>
+<p><span class="math display">\[
+\|A\|_\infty = 1 + \frac{3}{4} + \frac{3}{5} = 2.35
+\]</span></p>
+<p>Масштаблагдсан матрицын урвууг дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+[A]^{-1} = \begin{bmatrix}
+9 &amp; -18 &amp; 10 \\
+-36 &amp; 96 &amp; -60 \\
+30 &amp; -90 &amp; 60
+\end{bmatrix}
+\]</span></p>
+<p>Энэ матрицын элементүүд анхны матрицын элементүүдээс илүү том байгааг анхаарна уу. Энэ нь мөн түүний мөрийн нийлбэрийн нормд тусгагдаж байгаа бөгөөд дараах байдлаар тооцоологдоно:</p>
+<p><span class="math display">\[
+\|A^{-1}\|_\infty = |-36| + |96| + |-60| = 192
+\]</span></p>
+<p>Ийнхүү нөхцөлдсөн байдлын тоог дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+\text{Cond}[A] = 2.35(192) = 451.2
+\]</span></p>
+<p>Нөхцөлдсөн байдлын тоо нь нэгээс хамаагүй их байгаа нь систем муу нөхцөлдсөн болохыг илтгэнэ. Муу нөхцөлдсөн байдлын хэмжээг <span class="math inline">\(c = \log 451.2 = 2.65\)</span> гэж тооцоолон тоон утгаар илэрхийлж болно. Иймд шийдийн сүүлийн гурван утга бүхий оронд тоймлолын алдаа илэрч болзошгүй. Ийм үнэлгээнүүд нь бодит алдааг бараг үргэлж хэтрүүлэн тооцдог болохыг анхаарна уу. Гэсэн хэдий ч эдгээр нь тоймлолын алдаа мэдэгдэхүйц байж болзошгүйг танд анхааруулахад тустай.</p>
+</div>
+</div>
+</section>
+<section id="sec-11-2-3" class="level3" data-number="11.2.3">
+<h3 data-number="11.2.3" class="anchored" data-anchor-id="sec-11-2-3"><span class="header-section-number">11.2.3</span> Python ашиглан норм ба нөхцөлдсөн байдлын тоог олох нь</h3>
+<p>Python-ийн NumPy модуль нь норм болон нөхцөлдсөн байдлын тоог харгалзан тооцоолдог <code>linalg.norm</code> болон <code>linalg.cond</code> гэсэн хоёр функцтэй. Тэдгээрийн синтакс нь:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>norm(x)      <span class="co"># эсвэл      norm(x,ord)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>болон</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>cond(x)      <span class="co"># эсвэл      cond(x,p)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Тохиолдол бүрд <code>x</code> нь матриц эсвэл вектор байж болно. Нэмэлт аргумент болох <code>ord</code> эсвэл <code>p</code>-г нормын төрлийг заахад ашиглаж болно. Анхдагч утга нь матрицуудын хувьд Фробениусын норм (<code>'fro'</code>), векторуудын хувьд 2-норм байдаг. Мөн <code>1</code>, <code>2</code>, <code>np.inf</code> болон бусад сонголтууд байдаг.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 11.4: Python ашиглан матрицын нөхцөлдсөн байдлыг үнэлэх нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Өмнө нь Жишээ 11.3-т шинжилсэн масштаблагдсан Гильбертийн матрицын хувьд норм болон нөхцөлдсөн байдлын тоог хоёуланг нь тооцоолоход Python ашиглана уу:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix}
+1 &amp; \dfrac{1}{2} &amp; \dfrac{1}{3} \\[6pt]
+1 &amp; \dfrac{2}{3} &amp; \dfrac{1}{2} \\[6pt]
+1 &amp; \dfrac{3}{4} &amp; \dfrac{3}{5}
+\end{bmatrix}
+\]</span></p>
+<ol type="a">
+<li>Жишээ 11.3-ын нэгэн адил эхлээд мөрийн нийлбэрийн хувилбаруудыг (<code>np.inf</code> сонголт) тооцоолно уу.</li>
+<li>Мөн Фробениусын болон 2-нормын нөхцөлдсөн байдлын тоонуудыг тооцоолно уу.</li>
+</ol>
+<p><strong>Бодолт</strong></p>
+<ol type="a">
+<li></li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix([ [<span class="fl">1.</span>, <span class="dv">1</span><span class="op">/</span><span class="dv">2</span>, <span class="dv">1</span><span class="op">/</span><span class="dv">3</span>] , [<span class="fl">1.</span>, <span class="dv">2</span><span class="op">/</span><span class="dv">3</span>, <span class="dv">1</span><span class="op">/</span><span class="dv">2</span>] , [<span class="fl">1.</span>, <span class="dv">3</span><span class="op">/</span><span class="dv">4</span>, <span class="dv">3</span><span class="op">/</span><span class="dv">5</span>] ])</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'inf norm = '</span>,np.linalg.norm(A,np.inf))</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cond no. = '</span>,np.linalg.cond(A,np.inf))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>inf norm =  2.35
+cond no. =  451.2000000000025</code></pre>
+<p>Эдгээр үр дүн нь Жишээ 11.3-т гараар тооцоолсон үр дүнтэй тохирч байна.</p>
+<ol start="2" type="a">
+<li></li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Frobenius norm = '</span>,np.linalg.norm(A,<span class="st">'fro'</span>))</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cond no. = '</span>,np.linalg.cond(A,<span class="st">'fro'</span>))</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'2-norm = '</span>,np.linalg.norm(A,<span class="dv">2</span>))</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cond no. = '</span>,np.linalg.cond(A,<span class="dv">2</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Frobenius norm =  2.231155654712498
+cond no. =  368.08659043159537
+2-norm =  2.221599755938623
+cond no. =  366.35032323670333</code></pre>
+<p>Мөн <code>'fro'</code> нь анхдагч утга тул дараах код нь ижил үр дүн өгдгийг анхаарна уу:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Frobenius norm = '</span>,np.linalg.norm(A))</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cond no. = '</span>,np.linalg.cond(A))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Frobenius norm =  2.231155654712498
+cond no. =  366.35032323670333</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-11-3" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="sec-11-3"><span class="header-section-number">11.3</span> Тохиолдлын судалгаа: Дотоод орчны агаарын бохирдол</h2>
+<section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
+<p>Нэрнээс нь харахад дотоод орчны агаарын бохирдол нь гэр орон, албан тасалгаа болон худалдааны талбай зэрэг битүү орон зай дахь агаарын бохирдлыг судалдаг. Та найман эгнээ бүхий хурдны замын хажууд байрлах «Bubba’s Gas ’N Guzzle» хэмээх ачааны машины зогсоолын рестораны агааржуулалтын системийг судалж байна гэж үзье.</p>
+<p><a href="#fig-11-2" class="quarto-xref">Зураг&nbsp;<span>11.2</span></a> -т дүрсэлсэнчлэн рестораны үйлчилгээний хэсэг нь тамхи татдаг хүмүүст зориулсан өрөө, хүүхэдтэй гэр бүлүүдэд зориулсан өрөө болон нэг урт өрөөнөөс бүрдэнэ. 1-р өрөө болон 3-р хэсэгт харгалзан тамхичид болон гэмтэлтэй мах шарагчаас (grill) үүдэлтэй нүүрстөрөгчийн дутуу ислийн (<span class="math inline">\(\text{CO}\)</span>) эх үүсвэрүүд бий. Нэмж дурдахад, 1 болон 2-р өрөөнүүд нь харамсалтай нь хурдны замын дагуу байрлуулсан агаар оруулах хоолойнуудаас нүүрстөрөгчийн дутуу исэл авдаг.</p>
+<div id="fig-11-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-11-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-11-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-11-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.2: Рестораны өрөөнүүдийн байгуулалтын зураг. Нэг чиглэлтэй сумнууд нь агаарын эзлэхүүний урсгалыг, харин хоёр чиглэлтэй сумнууд нь дисперсийн холилдолтыг илэрхийлнэ. Тамхи болон мах шарагчийн ачаалал нь системд нүүрстөрөгчийн дутуу ислийн масс нэмэх боловч агаарын урсгалд үзүүлэх нөлөө нь өчүүхэн бага байна.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="бодлогын-өгөгдөл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодлогын-өгөгдөл">Бодлогын өгөгдөл</h3>
+<p>Өрөө бүрийн хувьд тогтворжсон төлөвийн массын балансыг бичиж, үүсэх шугаман алгебрын тэгшитгэлүүдийг бодон өрөө бүр дэх нүүрстөрөгчийн дутуу ислийн концентрацийг олно уу. Нэмж дурдахад, урвуу матрицыг гарган авч, янз бүрийн эх үүсвэрүүд гэр бүл/хүүхдийн өрөөнд хэрхэн нөлөөлж байгааг шинжлэхэд ашиглана уу. Жишээлбэл, уг өрөөнд байгаа нүүрстөрөгчийн дутуу ислийн хэдэн хувь нь (1) тамхичдаас, (2) мах шарагчаас болон (3) агаар оруулах хоолойноос үүдэлтэй болохыг тодорхойлно уу. Мөн тамхи татахыг хориглож, мах шарагчийг засварласнаар нүүрстөрөгчийн дутуу ислийн ачааллыг бууруулбал гэр бүл/хүүхдийн хэсгийн концентраци хэр сайжрахыг тооцоолно уу. Эцэст нь, 2 болон 4-р хэсгүүдийн хоорондох агаарын солилцоог <span class="math inline">\(5\text{ м}^3/\text{цаг}\)</span> болгон бууруулах хаалт барьвал хүүхдийн хэсгийн концентраци хэрхэн өөрчлөгдөхийг шинжилнэ үү.</p>
+</section>
+<section id="бодолт" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодолт">Бодолт</h3>
+<p>Өрөө бүрийн хувьд тогтворжсон төлөвийн массын балансыг бичиж болно. Жишээлбэл, тамхи татах хэсгийн (1-р өрөө) баланс нь:</p>
+<p><span class="math display">\[
+0 = W_{\text{smoker}} + Q_a c_a - Q_a c_1 + E_{13}(c_3 - c_1)
+\]</span></p>
+<p>Үлдсэн гурван өрөөний хувьд ижил балансуудыг бичиж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+0 &amp;= Q_b c_b + (Q_a - Q_d)c_4 - Q_c c_2 + E_{24}(c_4 - c_2) \\
+0 &amp;= W_{\text{grill}} + Q_a c_1 + E_{13}(c_1 - c_3) + E_{34}(c_4 - c_3) - Q_a c_3 \\
+0 &amp;= Q_a c_3 + E_{34}(c_3 - c_4) + E_{24}(c_2 - c_4) - Q_a c_4
+\end{aligned}
+\]</span></p>
+<p>Дөрвөн шугаман тэгшитгэлийн системийг матрицын хэлбэрт дараах байдлаар оруулж болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+Q_a + E_{13} &amp; 0 &amp; -E_{13} &amp; 0 \\
+0 &amp; Q_c + E_{24} &amp; 0 &amp; -(Q_a - Q_d + E_{24}) \\
+-(Q_a + E_{13}) &amp; 0 &amp; E_{13} + E_{34} + Q_a &amp; -E_{34} \\
+0 &amp; -E_{24} &amp; -(Q_a + E_{34}) &amp; E_{34} + E_{24} + Q_a
+\end{bmatrix}
+\begin{bmatrix} c_1 \\ c_2 \\ c_3 \\ c_4 \end{bmatrix}
+=
+\begin{bmatrix} W_{\text{smoker}} + Q_a c_a \\ Q_b c_b \\ W_{\text{grill}} \\ 0 \end{bmatrix}
+\]</span></p>
+<p><a href="#fig-11-2" class="quarto-xref">Зураг&nbsp;<span>11.2</span></a> -оос параметрийн утгуудыг орлуулбал:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+225 &amp; 0 &amp; -25 &amp; 0 \\
+0 &amp; 175 &amp; 0 &amp; -125 \\
+-225 &amp; 0 &amp; 275 &amp; -50 \\
+0 &amp; -25 &amp; -250 &amp; 275
+\end{bmatrix}
+\begin{bmatrix} c_1 \\ c_2 \\ c_3 \\ c_4 \end{bmatrix}
+=
+\begin{bmatrix} 1400 \\ 100 \\ 2000 \\ 0 \end{bmatrix}
+\]</span></p>
+<p>Шийдийг гарган авахын тулд Python ашиглаж болно. Эхлээд бид урвуу матрицыг тооцоолъё:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>Qa <span class="op">=</span> <span class="dv">200</span> <span class="op">;</span> Qb <span class="op">=</span> <span class="dv">50</span> <span class="op">;</span> Qc <span class="op">=</span> <span class="dv">150</span> <span class="op">;</span> Qd <span class="op">=</span> <span class="dv">100</span> <span class="co"># m3/hr</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>E13 <span class="op">=</span> <span class="dv">25</span> <span class="op">;</span> E24 <span class="op">=</span> <span class="dv">25</span> <span class="op">;</span> E34 <span class="op">=</span> <span class="dv">50</span> <span class="co"># m3/hr</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>Wsm <span class="op">=</span> <span class="dv">1000</span> <span class="op">;</span> Wgr <span class="op">=</span> <span class="dv">2000</span> <span class="co"># mg/hr</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>ca <span class="op">=</span> <span class="dv">2</span> <span class="op">;</span> cb <span class="op">=</span> <span class="dv">2</span> <span class="co"># mg/m3</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix([[Qa<span class="op">+</span>E13, <span class="dv">0</span>, <span class="op">-</span>E13, <span class="dv">0</span>],</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>               [<span class="dv">0</span>, Qc<span class="op">+</span>E24, <span class="dv">0</span>, <span class="op">-</span>(Qa<span class="op">-</span>Qd<span class="op">+</span>E24)],</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>               [<span class="op">-</span>(Qa<span class="op">+</span>E13), <span class="dv">0</span>, E13<span class="op">+</span>E34<span class="op">+</span>Qa, <span class="op">-</span>E34],</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>               [<span class="dv">0</span>, <span class="op">-</span>E24, <span class="op">-</span>(Qa<span class="op">+</span>E34), E34<span class="op">+</span>E24<span class="op">+</span>Qa]])</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.matrix([[Wsm<span class="op">+</span>Qa<span class="op">*</span>ca],</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>               [Qb<span class="op">*</span>cb],</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>               [Wgr],</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>               [<span class="dv">0</span>]])</span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>Ainv <span class="op">=</span> np.linalg.inv(A)</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Inverse of A is</span><span class="ch">\n</span><span class="st">'</span>,Ainv)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Inverse of A is
+[[4.9962e-03 1.5326e-05 5.5172e-04 1.0728e-04]
+ [3.4483e-03 6.2069e-03 3.4483e-03 3.4483e-03]
+ [4.9655e-03 1.3793e-04 4.9655e-03 9.6552e-04]
+ [4.8276e-03 6.8966e-04 4.8276e-03 4.8276e-03]]</code></pre>
+<p>Гаралт дээр харагдах аравтын бутархайн оронгийн тоог хянахын тулд бид <code>set_printoptions</code> функцийг ашигласныг та анзаарсан байх.</p>
+<p>Дараа нь шийдийг дараах байдлаар гарган авч болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> Ainv<span class="op">*</span>b</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution is</span><span class="ch">\n</span><span class="st">'</span>,c)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Solution is
+[[ 8.0996]
+ [12.3448]
+ [16.8966]
+ [16.4828]]</code></pre>
+<p>Бид гайхалтай үр дүн ажиглаж байна. Тамхи татах өрөө нь <span class="math inline">\(\text{CO}\)</span>-ийн хамгийн бага түвшинтэй байна. Хамгийн өндөр концентраци 3 болон 4-р өрөөнүүдэд үүсэж байгаа бөгөөд гэр бүл/хүүхдийн өрөө нь тамхи татах өрөөнөөс хоёр дахин их концентрацитай байна! Эдгээр үр дүн нь (a) нүүрстөрөгчийн дутуу исэл нь задардаггүй (хадгалагддаг) болон (b) агаар гадагшлуулах цорын ганц хоолойнууд 2 болон 4-р хэсгүүдэд (<span class="math inline">\(Q_c\)</span> ба <span class="math inline">\(Q_d\)</span>) байрладагтай холбоотой. 3-р өрөө нь гэмтэлтэй мах шарагчийн ачааллыг аваад зогсохгүй 1-р өрөөнөөс ирэх бохирдолтыг мөн хүлээн авдаг тул онцгой муу байна.</p>
+<p>Хэдийгээр дээрх зүйл сонирхолтой боловч шугаман системүүдийн жинхэнэ хүч нь системийн хэсгүүд хэрхэн харилцан үйлчлэлцдэгийг ойлгохын тулд урвуу матрицын элементүүдийг ашиглахад оршино. Жишээлбэл, гэр бүл/хүүхдийн хэсэг дэх <span class="math inline">\(\text{CO}\)</span>-ийн хэдэн хувь нь эх үүсвэр бүрээс үүдэлтэй болохыг урвуу матриц ашиглан тодорхойлж болно:</p>
+<p>Тамхины эх үүсвэр:</p>
+<p><span class="math display">\[
+\begin{aligned}
+c_{2,\text{smoker}} &amp;= ainv_{21}\, W_{\text{smoker}} \cong 3.4483 \\
+\%_{\text{smoker}} &amp;\cong \frac{3.4483}{12.345} 100 \cong 28\%
+\end{aligned}
+\]</span></p>
+<p>Мах шарагчийн эх үүсвэр:</p>
+<p><span class="math display">\[
+\begin{aligned}
+c_{2,\text{grill}} &amp;= ainv_{23}\, W_{\text{grill}} \cong 6.897 \\
+\%_{\text{grill}} &amp;\cong \frac{6.897}{12.345} 100 \cong 56\%
+\end{aligned}
+\]</span></p>
+<p>Агаар оруулах хоолойнууд (<span class="math inline">\(100\%\)</span>-аас хасаж олбол):</p>
+<p><span class="math display">\[
+\%_{\text{intakes}} = 100 - 28 - 56 = 16\%
+\]</span></p>
+<p>Гэмтэлтэй мах шарагч хамгийн гол эх үүсвэр болох нь тодорхой байна.</p>
+<p>Урвуу матрицыг мөн тамхи татахыг хориглох, мах шарагчийг засах зэрэг санал болгосон арга хэмжээнүүдийн нөлөөллийг тодорхойлоход ашиглаж болно. Загвар нь шугаман тул суперпозици биелэх бөгөөд үр дүнгүүдийг тус тусад нь тооцоолоод нэмж болно:</p>
+<p><span class="math display">\[
+\Delta c_2 = ainv_{21}\, W_{\text{smoker}} + ainv_{23}\, W_{\text{grill}} \cong -3.45 - 6.90 = -10.35\text{ мг/м}^3
+\]</span></p>
+<p>Хоёр арга хэмжээг хоёуланг нь хэрэгжүүлснээр гэр бүл/хүүхдийн өрөөний концентрацийг <span class="math inline">\(10.35\text{ мг/м}^3\)</span>-ээр бууруулж, <span class="math inline">\(2\text{ мг/м}^3\)</span> түвшинд хүргэнэ. Тамхи болон мах шарагчийн ачаалал байхгүй үед цорын ганц эх үүсвэр нь <span class="math inline">\(2\text{ мг/м}^3\)</span> концентрацитай агаар оруулах хоолойнууд үлдэх тул энэ нь бүрэн утга учиртай.</p>
+<p>Дээрх бүх тооцоолол нь үйлчлэх функцүүдийг (баруун гар талыг) өөрчлөхтэй холбоотой байсан тул шийдийг дахин бодох шаардлагагүй байсан. Гэвч хэрэв хүүхдийн хэсэг болон 4-р өрөөний хоорондох холилдолтыг <span class="math inline">\(25\)</span>-аас <span class="math inline">\(5\text{ м}^3/\text{цаг}\)</span> болгон бууруулбал коэффициентүүдийн матриц өөрчлөгдөх бөгөөд бидэнд шинэ шийд шаардлагатай болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>Qa <span class="op">=</span> <span class="dv">200</span> <span class="op">;</span> Qb <span class="op">=</span> <span class="dv">50</span> <span class="op">;</span> Qc <span class="op">=</span> <span class="dv">150</span> <span class="op">;</span> Qd <span class="op">=</span> <span class="dv">100</span> <span class="co"># m3/hr</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>E13 <span class="op">=</span> <span class="dv">25</span> <span class="op">;</span> E24 <span class="op">=</span> <span class="dv">5</span> <span class="op">;</span> E34 <span class="op">=</span> <span class="dv">50</span> <span class="co"># m3/hr</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>Wsm <span class="op">=</span> <span class="dv">1000</span> <span class="op">;</span> Wgr <span class="op">=</span> <span class="dv">2000</span> <span class="co"># mg/hr</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>ca <span class="op">=</span> <span class="dv">2</span> <span class="op">;</span> cb <span class="op">=</span> <span class="dv">2</span> <span class="co"># mg/m3</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix([[Qa<span class="op">+</span>E13, <span class="dv">0</span>, <span class="op">-</span>E13, <span class="dv">0</span>],</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>               [<span class="dv">0</span>, Qc<span class="op">+</span>E24, <span class="dv">0</span>, <span class="op">-</span>(Qa<span class="op">-</span>Qd<span class="op">+</span>E24)],</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>               [<span class="op">-</span>(Qa<span class="op">+</span>E13), <span class="dv">0</span>, E13<span class="op">+</span>E34<span class="op">+</span>Qa, <span class="op">-</span>E34],</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>               [<span class="dv">0</span>, <span class="op">-</span>E24, <span class="op">-</span>(Qa<span class="op">+</span>E34), E34<span class="op">+</span>E24<span class="op">+</span>Qa]])</span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.matrix([[Wsm<span class="op">+</span>Qa<span class="op">*</span>ca], [Qb<span class="op">*</span>cb], [Wgr], [<span class="dv">0</span>]])</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>Ainv <span class="op">=</span> np.linalg.inv(A)</span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Inverse of A is</span><span class="ch">\n</span><span class="st">'</span>,Ainv)</span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> Ainv<span class="op">*</span>b</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution is</span><span class="ch">\n</span><span class="st">'</span>,c)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Solution is
+[[ 8.1084]
+ [12.08  ]
+ [16.976 ]
+ [16.88  ]]</code></pre>
+<p>Иймд энэ арга хэмжээ нь гэр бүл/хүүхдийн өрөөний концентрацид ердөө <span class="math inline">\(0.27\text{ мг/м}^3\)</span> орчим багахан нөлөө үзүүлэх байна.</p>
+<p>Хэрэв бидний цорын ганц зорилго тэгшитгэлийн системийг бодох байсан бол урвуу матрицыг тооцоолж тогтмол вектороор үржүүлэхээс илүү үр ашигтай <code>np.linalg.solve</code> функцийг ашиглах байсныг анхаарна уу. Гэвч бид үйлчлэх функцүүдийн нөлөөллийг судлахыг сонирхож байсан тул урвуу матрицтай байх нь ихээхэн ач холбогдолтой байлаа.</p>
+</section>
+</section>
+<section id="sec-11-problems" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="sec-11-problems"><span class="header-section-number">11.4</span> Бодлогууд</h2>
+<p><strong>11.1</strong> Дараах системийн урвуу матрицыг тодорхойлно уу:</p>
+<p><span class="math display">\[
+\begin{aligned}
+10x_1 + 2x_2 - x_3 &amp;= 27 \\
+-3x_1 - 6x_2 + 2x_3 &amp;= -61.5 \\
+x_1 + x_2 + 5x_3 &amp;= -21.5
+\end{aligned}
+\]</span></p>
+<p><span class="math inline">\(A^{-1} A = I\)</span> болохыг баталгаажуулан үр дүнгээ шалгана уу. Гол элемент сонгох стратеги бүү ашиглаарай.</p>
+<p><strong>11.2</strong> Дараах системийн урвуу матрицыг тодорхойлно уу:</p>
+<p><span class="math display">\[
+\begin{aligned}
+-8x_1 + x_2 - 2x_3 &amp;= -20 \\
+2x_1 - 6x_2 - x_3 &amp;= -38 \\
+-3x_1 - x_2 + 7x_3 &amp;= -34
+\end{aligned}
+\]</span></p>
+<p><strong>11.3</strong> Дараах тэгшитгэлийн систем нь холбоотой, сайн холигдсон савнуудын цуваа дахь концентрациудыг (<span class="math inline">\(c\)</span>-үүд <span class="math inline">\(\text{г/м}^3\)</span>-ээр) сав тус бүр рүү орох массын оролтын функцээр тодорхойлоход зориулагдсан. Доорх тэгшитгэлүүдийн баруун гар талууд нь эдгээр оролтыг <span class="math inline">\(\text{г/өдөр}\)</span>-өөр илэрхийлнэ:</p>
+<p><span class="math display">\[
+\begin{aligned}
+15c_1 - 3c_2 - c_3 &amp;= 4000 \\
+-3c_1 + 18c_2 - 6c_3 &amp;= 1200 \\
+-4c_1 - c_2 + 12c_3 &amp;= 2350
+\end{aligned}
+\]</span></p>
+<ol type="a">
+<li>Коэффициентүүдийн матрицын урвууг тодорхойлно уу.</li>
+<li>Уг урвуу матрицыг ашиглан шийдийг тодорхойлно уу.</li>
+<li>1-р савны концентрацийг <span class="math inline">\(10\text{ г/м}^3\)</span>-ээр өсгөхийн тулд 3-р сав руу орох массын оролтын хурдыг хэр их нэмэгдүүлэх ёстойг тодорхойлно уу.</li>
+<li>Хэрэв 1 болон 2-р сав руу орох массын оролтын хурдыг харгалзан <span class="math inline">\(500\)</span> болон <span class="math inline">\(250\text{ г/өдөр}\)</span>-өөр бууруулбал 3-р савны концентраци хэр их буурах вэ?</li>
+</ol>
+<p><strong>11.4</strong> Бодлого 8.9-д тайлбарласан системийн урвуу матрицыг тодорхойлно уу. Хэрэв орох урсгалын концентрациудыг <span class="math inline">\(c_{01} = 20\)</span> болон <span class="math inline">\(c_{03} = 50\)</span> болгон өөрчилбөл 5-р савны концентрацийг урвуу матриц ашиглан тодорхойлно уу.</p>
+<p><strong>11.5</strong> Бодлого 8.10-д тайлбарласан системийн урвуу матрицыг тодорхойлно уу. Хэрэв 1-р зангилаа дээрх босоо ачааллыг хоёр дахин нэмэгдүүлж <span class="math inline">\(F_{1,v} = -2000\text{ Н}\)</span> болгоод, 3-р зангилаанд <span class="math inline">\(F_{3,h} = -500\text{ Н}\)</span> хэвтээ ачаалал үйлчлүүлбэл гурван гишүүн дэх хүчийг (<span class="math inline">\(F_1, F_2\)</span> болон <span class="math inline">\(F_3\)</span>) урвуу матриц ашиглан тодорхойлно уу.</p>
+<p><strong>11.6</strong> Дараах матрицын хувьд <span class="math inline">\(\|A\|_f\)</span>, <span class="math inline">\(\|A\|_1\)</span> болон <span class="math inline">\(\|A\|_\infty\)</span>-ийг тодорхойлно уу:</p>
+<p><span class="math display">\[
+A = \begin{bmatrix}
+8 &amp; 2 &amp; -10 \\
+-9 &amp; 1 &amp; 3 \\
+15 &amp; -1 &amp; 6
+\end{bmatrix}
+\]</span></p>
+<p>Эдгээр нормыг тодорхойлохоосоо өмнө мөр бүрийн абсолют утгаараа хамгийн их элементийг <span class="math inline">\(1\)</span> эсвэл <span class="math inline">\(-1\)</span> байхаар матрицыг масштаблаарай.</p>
+<p><strong>11.7</strong> Бодлого 11.2 болон 11.3 дахь системүүдийн хувьд Фробениусын болон мөрийн нийлбэрийн нормуудыг тодорхойлно уу.</p>
+<p><strong>11.8</strong> Python ашиглан дараах матрицын спектрийн нөхцөлдсөн байдлын тоог тодорхойлно уу. Матрицыг бүү нормчлоорой:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1 &amp; 4 &amp; 9 &amp; 16 &amp; 25 \\
+4 &amp; 9 &amp; 16 &amp; 25 &amp; 36 \\
+9 &amp; 16 &amp; 25 &amp; 36 &amp; 49 \\
+16 &amp; 25 &amp; 36 &amp; 49 &amp; 64 \\
+25 &amp; 36 &amp; 49 &amp; 64 &amp; 81
+\end{bmatrix}
+\]</span></p>
+<p><strong>11.9</strong> Гильбертийн матрицаас гадна байгалиасаа муу нөхцөлдсөн өөр матрицууд байдаг. Эдгээрийн нэг нь <span class="math inline">\(3 \times 3\)</span> матрицын хувьд дараах хэлбэртэй <em>Вандермондын матриц (Vandermonde matrix)</em> юм:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+x_1^2 &amp; x_1 &amp; 1 \\
+x_2^2 &amp; x_2 &amp; 1 \\
+x_3^2 &amp; x_3 &amp; 1
+\end{bmatrix}
+\]</span></p>
+<ol type="a">
+<li><span class="math inline">\(x_1 = 4\)</span>, <span class="math inline">\(x_2 = 2\)</span> болон <span class="math inline">\(x_3 = 7\)</span> тохиолдлын хувьд мөрийн нийлбэрийн норм дээр үндэслэсэн нөхцөлдсөн байдлын тоог тодорхойлно уу.</li>
+<li>Спектрийн болон Фробениусын нөхцөлдсөн байдлын тоонуудыг тооцоолоход Python ашиглана уу.</li>
+</ol>
+<p><strong>11.10</strong> Python ашиглан 10 хэмжээст Гильбертийн матрицын спектрийн нөхцөлдсөн байдлын тоог тодорхойлно уу. Муу нөхцөлдсөн байдлын улмаас нарийвчлалын хэдэн орон алдагдах төлөвтэй байна вэ? Тогтмол вектор <span class="math inline">\(b\)</span>-ийн элемент бүр нь тухайн мөрийн коэффициентүүдийн нийлбэрээс бүрдэх тохиолдолд энэ системийн шийдийг тодорхойлно уу. Өөрөөр хэлбэл, бүх үл мэдэгдэгч яг нэгтэй тэнцүү байх тохиолдлыг бодно уу. Гарсан алдаануудыг нөхцөлдсөн байдлын тоонд үндэслэн хүлээгдэж байсан алдаатай харьцуулна уу.</p>
+<p><strong>11.11</strong> Бодлого 11.10-ыг зургаан хэмжээст Вандермондын матрицын (Бодлого 11.9-ийг үзнэ үү) хувьд <span class="math inline">\(x_1 = 4\)</span>, <span class="math inline">\(x_2 = 2\)</span>, <span class="math inline">\(x_3 = 7\)</span>, <span class="math inline">\(x_4 = 10\)</span>, <span class="math inline">\(x_5 = 3\)</span> болон <span class="math inline">\(x_6 = 5\)</span> үед давтан хийнэ үү.</p>
+<p><strong>11.12</strong> Доод Колорадо гол нь <a href="#fig-p11-12" class="quarto-xref">Зураг&nbsp;<span>11.3</span></a> -т харуулсанчлан дөрвөн томоохон усан сангийн цуваанаас бүрдэнэ. Усан сан бүрийн хувьд массын балансыг бичсэнээр дараах шугаман алгебрын тэгшитгэлийн систем үүснэ:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+13.422 &amp; 0 &amp; 0 &amp; 0 \\
+-13.422 &amp; 12.252 &amp; 0 &amp; 0 \\
+0 &amp; -12.252 &amp; 12.377 &amp; 0 \\
+0 &amp; 0 &amp; -12.377 &amp; 11.797
+\end{bmatrix}
+\begin{bmatrix} c_1 \\ c_2 \\ c_3 \\ c_4 \end{bmatrix}
+=
+\begin{bmatrix} 750.5 \\ 300 \\ 102 \\ 30 \end{bmatrix}
+\]</span></p>
+<p>энд тогтмол вектор нь дөрвөн нуур тус бүр рүү орох хлоридын ионы ачааллуудаас бүрдэх ба үл мэдэгдэгч <span class="math inline">\(c\)</span>-үүд нь харгалзан Пауэлл, Мид, Мохаве болон Хавасу нууруудын хлоридын концентрациуд юм.</p>
+<ol type="a">
+<li>Дөрвөн нуур тус бүрийн концентрацийг олохын тулд урвуу матрицыг ашиглана уу.</li>
+<li>Хавасу нуурын концентраци <span class="math inline">\(75\)</span> болохын тулд Пауэлл нуур руу орох ачааллыг хэр их бууруулах ёстой вэ?</li>
+<li>Баганын нийлбэрийн нормыг ашиглан нөхцөлдсөн байдлын тоо болон энэ системийг бодоход хэдэн эргэлзээтэй орон үүсэхийг тооцоолно уу.</li>
+</ol>
+<div id="fig-p11-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p11-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p11-12.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p11-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.3: Доод Колорадо гол.
+</figcaption>
+</figure>
+</div>
+<p><strong>11.13</strong> (a) Доорх матрицыг «тойрог» (circular) матриц гэж нэрлэдэг. Урвуу матриц болон нөхцөлдсөн байдлын тоог тодорхойлно уу. (b) <span class="math inline">\(a_{33}\)</span>-ийг бага зэрэг өөрчилж <span class="math inline">\(9.1\)</span> болгоод (a)-г давтана уу. Тойрог матрицуудын талаар та ямар дүгнэлт хийх вэ?</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1 &amp; 2 &amp; 3 \\
+4 &amp; 5 &amp; 6 \\
+7 &amp; 8 &amp; 9
+\end{bmatrix}
+\]</span></p>
+<p><strong>11.14</strong> Олон гишүүнтийн интерполяци нь <span class="math inline">\(n\)</span> өгөгдлийн цэгийг яг дайран өнгөрөх цорын ганц <span class="math inline">\((n - 1)\)</span>-р эрэмбийн олон гишүүнтийг тодорхойлоход оршино. Ийм олон гишүүнтүүд нь дараах ерөнхий хэлбэртэй байна:</p>
+<p><span id="eq-p11-14"><span class="math display">\[
+y = p_1 x^{n-1} + p_2 x^{n-2} + \cdots + p_{n-1} x + p_n
+\tag{11.6}\]</span></span></p>
+<p>энд <span class="math inline">\(p\)</span>-үүд нь тогтмол коэффициентүүд юм. Коэффициентүүдийг тооцоолох шууд арга бол бидний зэрэгцүүлэн бодож болох <span class="math inline">\(n\)</span> шугаман алгебрын тэгшитгэл үүсгэх явдал юм. Дараах хүснэгтэд <span class="math inline">\(20\ ^\circ\text{C}\)</span> дахь метанол-усны уусмалын янз бүрийн жингийн хувийн (%-wt.) метанолын концентраци дахь нягтыг харуулав.</p>
+<table class="caption-top table">
+<caption><span class="math inline">\(20\ ^\circ\text{C}\)</span> дахь метанол-усны уусмалын нягт</caption>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Жингийн % Метанол</th>
+<th style="text-align: center;">Нягт (<span class="math inline">\(\text{кг/м}^3\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">998.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">981.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">966.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">951.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">934.5</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр хос бүрийг <a href="#eq-p11-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>11.6</span></a> -т орлуулснаар таван үл мэдэгдэгчтэй (<span class="math inline">\(p\)</span>-үүдтэй) таван шугаман тэгшитгэлийн систем үүснэ. Коэффициентүүдийг олохдоо энэ аргыг ашиглана уу. Гарах интерполяцийн олон гишүүнтээ ашиглан <span class="math inline">\(25\%\)</span> (эх сурвалжид <span class="math inline">\(25\ ^\circ\text{C}\)</span> гэж бичигдсэн) үеийн нягтыг урьдчилан таамаглана уу. Нэмж дурдахад, коэффициентүүдийн матрицын нөхцөлдсөн байдлын тоог тодорхойлж тайлбарлана уу.</p>
+<p><strong>11.15</strong> Химийн бүрэлдэхүүн хэсэг нь <a href="#fig-p11-15" class="quarto-xref">Зураг&nbsp;<span>11.4</span></a> -д дүрсэлсэнчлэн реакторууд гэж нэрлэгдэх сайн холигдсон гурван савны хооронд урсана. Нэгдүгээр эрэмбийн кинетикээр урвалд ордог бодисын хувьд тогтворжсон төлөвийн массын балансыг бичиж болно. Жишээлбэл, 1-р реактор дахь массын баланс нь:</p>
+<p><span class="math display">\[
+Q_{1,\text{in}} c_{1,\text{in}} - Q_{1,2} c_1 - Q_{1,3} c_1 + Q_{2,1} c_2 - k V_1 c_1 = 0
+\]</span></p>
+<p>энд <span class="math inline">\(Q_{1,\text{in}} =\)</span> 1-р реактор руу орох эзлэхүүний урсгал (<span class="math inline">\(\text{л/мин}\)</span>), <span class="math inline">\(c_{1,\text{in}} =\)</span> 1-р реактор руу орох массын концентраци (<span class="math inline">\(\text{г/л}\)</span>), <span class="math inline">\(Q_{i,j} = i\)</span>-р реактораас <span class="math inline">\(j\)</span>-р реактор руу урсах эзлэхүүний урсгал (<span class="math inline">\(\text{л/мин}\)</span>), <span class="math inline">\(c_i = i\)</span>-р реактор дахь концентраци (<span class="math inline">\(\text{г/л}\)</span>), <span class="math inline">\(k =\)</span> нэгдүгээр эрэмбийн задралын хурд (<span class="math inline">\(\text{мин}^{-1}\)</span>) болон <span class="math inline">\(V_i = i\)</span>-р реакторын эзлэхүүн (<span class="math inline">\(\text{л}\)</span>).</p>
+<ol type="a">
+<li>2 болон 3-р реакторуудын массын балансыг бичнэ үү.</li>
+<li>Хэрэв <span class="math inline">\(k = 0.1\text{ мин}^{-1}\)</span> бол гурван реакторын массын балансуудыг шугаман алгебрын тэгшитгэлийн систем болгон бичнэ үү.</li>
+<li>Энэ системийн <span class="math inline">\(LU\)</span> задаргааг тооцоолно уу.</li>
+<li><span class="math inline">\(LU\)</span> задаргааг ашиглан урвуу матрицыг тооцоолно уу.</li>
+<li>Урвуу матрицыг ашиглан дараах асуултуудад хариулна уу:
+<ol type="i">
+<li>Гурван реактор дахь тогтворжсон төлөвийн концентрациуд хэд вэ?</li>
+<li>Хэрэв хоёрдугаар реактор руу орох урсгалыг тэг болговол 1-р реакторын концентраци хэр их буурах вэ?</li>
+<li>Хэрэв 1-р реактор руу орох урсгалын концентрацийг хоёр дахин нэмэгдүүлж, 2-р реактор руу орох урсгалын концентрацийг хоёр дахин багасгавал 3-р реакторын концентраци хэд болох вэ?</li>
+</ol></li>
+</ol>
+<div id="fig-p11-15" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p11-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p11-15.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p11-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.4: Сайн холигдсон гурван реактор.
+</figcaption>
+</figure>
+</div>
+<p><strong>11.16</strong> Жишээ 8.2 болон 11.2-т тайлбарласанчлан урвуу матрицыг ашиглан дараах асуултуудад хариулна уу:</p>
+<ol type="a">
+<li>Хэрэв гуравдугаар үсрэгчийн массыг <span class="math inline">\(100\text{ кг}\)</span> болгон нэмэгдүүлбэл эхний үсрэгчийн байрлалын өөрчлөлтийг тодорхойлно уу.</li>
+<li>Гуравдугаар үсрэгчийн эцсийн байрлал <span class="math inline">\(140\text{ м}\)</span> байхын тулд уг үсрэгчид ямар хүч үйлчлүүлэх ёстой вэ?</li>
+</ol>
+<p><strong>11.17</strong> 8.3-р хэсэгт томьёолсон цахилгаан хэлхээний урвуу матрицыг тодорхойлно уу. Хэрэв 6-р зангилаанд <span class="math inline">\(200\text{ В}\)</span> хүчдэл өгч, 1-р зангилааны хүчдэлийг хоёр дахин багасгавал 3-р зангилааны шинэ хүчдэлийг урвуу матриц ашиглан тодорхойлно уу.</p>
+<p><strong>11.18</strong> (a) <a href="#sec-11-3" class="quarto-xref"><span>Хэсэг 11.3</span></a> -т тайлбарласантай ижил аргыг ашиглан <a href="#fig-p11-18" class="quarto-xref">Зураг&nbsp;<span>11.5</span></a> -д дүрсэлсэн өрөөний зохион байгуулалтын хувьд тогтворжсон төлөвийн массын балансуудыг гарган авна уу. (b) Урвуу матрицыг тодорхойлж, түүнийг ашиглан өрөөнүүд дэх концентрациудыг тооцоолно уу. (c) 2-р өрөөнд <span class="math inline">\(20\text{ мг/м}^3\)</span> концентрацийг хадгалахын тулд 4-р өрөөний ачааллыг хэр их бууруулах ёстойг урвуу матриц ашиглан тодорхойлно уу.</p>
+<div id="fig-p11-18" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p11-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p11-18.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p11-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.5: Дөрвөн өрөөний зохион байгуулалт.
+</figcaption>
+</figure>
+</div>
+<p><strong>11.19</strong> <span class="math inline">\(m \times n\)</span> матрицын Фробениусын нормыг тооцоолох өөрийн сайн бүтэцтэй <code>fronorm</code> нэртэй Python функц бичнэ үү. <code>for</code> давталт ашиглаарай. Функцээ дараах матриц дээр шалгана уу:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+5 &amp; 7 &amp; -9 \\
+1 &amp; 8 &amp; 4 \\
+7 &amp; 6 &amp; 2
+\end{bmatrix}
+\]</span></p>
+<p><strong>11.20</strong> <a href="#fig-p11-20" class="quarto-xref">Зураг&nbsp;<span>11.6</span></a> -д статик тодорхойлогдсон фермийг харуулав. Энэ төрлийн бүтээцийг зураг дээрх зангилаа бүр дээр чөлөөт биеийн хүчний диаграмм байгуулах замаар холбоотой шугаман алгебрын тэгшитгэлийн системээр дүрсэлж болно. Систем тайван төлөвт байгаа тул хэвтээ болон босоо чиглэлийн хүчнүүдийн нийлбэр хоёулаа тэгтэй тэнцүү байх ёстой.</p>
+<div id="fig-p11-20" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p11-20-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p11-20.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p11-20-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.6: Статик тодорхойлогдсон ферм дээрх хүчнүүд.
+</figcaption>
+</figure>
+</div>
+<p>Иймд 1-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = -F_1\cos(30^\circ) + F_3\cos(60^\circ) + F_{1h} \\
+\sum F_V &amp;= 0 = -F_1\sin(30^\circ) - F_3\sin(60^\circ) + F_{1v}
+\end{aligned}
+\]</span></p>
+<p>2-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = F_2 + F_1\cos(30^\circ) + F_{2h} + H_2 \\
+\sum F_V &amp;= 0 = F_1\sin(30^\circ) + F_{2v} + V_2
+\end{aligned}
+\]</span></p>
+<p>болон 3-р зангилааны хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\sum F_H &amp;= 0 = -F_2 - F_3\cos(60^\circ) + F_{3h} \\
+\sum F_V &amp;= 0 = F_3\sin(60^\circ) + F_{3v} + V_3
+\end{aligned}
+\]</span></p>
+<p>энд <span class="math inline">\(F_{ih}\)</span> нь <span class="math inline">\(i\)</span>-р зангилаанд үйлчилж буй гадаад хэвтээ хүч (баруун тийш эерэг), <span class="math inline">\(F_{iv}\)</span> нь <span class="math inline">\(i\)</span>-р зангилаанд үйлчилж буй гадаад босоо хүч (дээш эерэг). Иймд энэ бодлогод 1-р зангилаа дээрх доош чиглэсэн <span class="math inline">\(1000\text{ Н}\)</span> хүч нь <span class="math inline">\(F_{1v} = -1000\)</span>-д харгалзана. Энэ тохиолдлын хувьд бусад бүх <span class="math inline">\(F_{iv}\)</span> болон <span class="math inline">\(F_{ih}\)</span> нь тэг байна. Дотоод хүч болон тулгуурын реакцийн чиглэлүүд үл мэдэгдэх гэдгийг анхаарна уу. Ньютоны хуулиудыг зөв хэрэглэхийн тулд зөвхөн чиглэлийн хувьд нэгдсэн тохиролцоотой байхад л хангалттай. Мөн энэ бодлогод бүх гишүүн дэх хүчнүүд суналтад (tension) орсон бөгөөд зэргэлдээх зангилаануудыг татах байдлаар үйлчилдэг гэж үзсэнийг анхаарна уу. Тиймээс сөрөг шийд нь шахалтад (compression) харгалзана. Гадаад хүчнүүдийн тоон утгуудыг орлуулж, тригонометрийн функцүүдийг бодсоноор энэ бодлого нь зургаан үл мэдэгдэгчтэй зургаан шугаман алгебрын тэгшитгэлийн системд шилжинэ.</p>
+<ol type="a">
+<li><a href="#fig-p11-20" class="quarto-xref">Зураг&nbsp;<span>11.6</span></a> -д үзүүлсэн тохиолдлын хувьд хүчнүүд болон реакцуудыг бодож олно уу.</li>
+<li>Системийн урвуу матрицыг тодорхойлно уу. Урвуу матрицын хоёрдугаар мөр дэх тэгүүдийг та хэрхэн тайлбарлах вэ?</li>
+<li>Урвуу матрицын элементүүдийг ашиглан дараах асуултуудад хариулна уу:
+<ol type="i">
+<li>Хэрэв 1-р зангилаа дээрх хүчийг эсрэг чиглэлд буюу дээш чиглүүлбэл <span class="math inline">\(H_2\)</span> болон <span class="math inline">\(V_2\)</span>-т үзүүлэх нөлөөллийг тооцоолно уу.</li>
+<li>Хэрэв 1-р зангилаа дээрх босоо хүчийг тэг болгож, 1 болон 2-р зангилаануудад <span class="math inline">\(1500\text{ Н}\)</span> хэвтээ хүчнүүд (<span class="math inline">\(F_{1h} = F_{2h} = 1500\)</span>) үйлчлүүлбэл 3-р зангилаа дахь босоо реакц (<span class="math inline">\(V_3\)</span>) хэд болох вэ?</li>
+</ol></li>
+</ol>
+<p><strong>11.21</strong> Бодлого 11.20-той ижил хандлагыг ашиглан:</p>
+<ol type="a">
+<li><a href="#fig-p11-21" class="quarto-xref">Зураг&nbsp;<span>11.7</span></a> -д дүрсэлсэн фермийн гишүүд болон тулгууруудын хүч, реакцуудыг тооцоолно уу.</li>
+<li>Урвуу матрицыг тооцоолно уу.</li>
+<li>Орой дээрх хүчийг дээш чиглүүлбэл хоёр тулгуур дээрх реакцуудад гарах өөрчлөлтийг тодорхойлно уу.</li>
+</ol>
+<div id="fig-p11-21" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p11-21-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p11-21.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p11-21-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;11.7: Бодлого 11.21-ийн ферм.
+</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./10.html" class="pagination-link" aria-label="$LU$ задаргаа">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./12.html" class="pagination-link" aria-label="Давталтын аргууд">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
