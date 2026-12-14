@@ -246,7 +246,7 @@ $$
 | 34 | 17.4 | 74 | 16.8 | 114 | 17.1 | 154 | 17.2 | 194 | 17.8 |
 | 35 | 17.4 | 75 | 16.9 | 115 | 17.1 | 155 | 16.9 | 195 | 17.7 |
 
-: Python-ы гөлгөршүүлэх алгоритмуудыг турших химийн концентрацийн шуугиантай хэмжилт, $c$ (г/л) (Box нар, 2015). № нь дээжийн дугаар. {#tbl-b-1}
+: Python-ы гөлгөршүүлэх алгоритмуудыг турших химийн концентрацийн шуугиантай хэмжилт, $c$ (г/л) [@box2015]. № нь дээжийн дугаар. {#tbl-b-1}
 
 ::: {.callout-note}
 Бидний ашигласан эх хувилбарт хүснэгтийн доод хэсэг тасарсан тул 36–40, 76–80, 116–120, 156–160 дугаартай болон 195-аас хойших дээжүүд энд ороогүй болно.
@@ -257,4 +257,4 @@ $$
 * Pollock, D. S. G. *Smoothing with cubic splines.* Tech. rep., Queen Mary and Westfield College, University of London, London, 1993.
 * Pollock, D. S. G. *Smoothing with Cubic Splines.* Dept. of Economics, Queen Mary and Westfield College, University of London, London, Paper No. 291, 1994.
 
-[^b-1]: Pollock, D. S. G. *Smoothing with cubic splines* (1993, 1994). Энэ хавсралтын төгсгөлийн жагсаалтыг үзнэ үү.
+[^b-1]: @pollock1993; @pollock1994. Энэ хавсралтын төгсгөлийн жагсаалтыг үзнэ үү.
