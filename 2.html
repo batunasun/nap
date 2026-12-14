@@ -442,7 +442,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#sec-2-2-1" id="toc-sec-2-2-1" class="nav-link" data-scroll-target="#sec-2-2-1"><span class="header-section-number">2.2.1</span> Скаляр хэмжигдэхүүнүүд</a></li>
   <li><a href="#sec-2-2-2" id="toc-sec-2-2-2" class="nav-link" data-scroll-target="#sec-2-2-2"><span class="header-section-number">2.2.2</span> Массив, вектор ба матрицууд</a></li>
-  <li><a href="#sec-2-2-3" id="toc-sec-2-2-3" class="nav-link" data-scroll-target="#sec-2-2-3"><span class="header-section-number">2.2.3</span> 2.2.3 Тодорхойлох цэг (<code>:</code>) ба индексийн муж</a></li>
+  <li><a href="#sec-2-2-3" id="toc-sec-2-2-3" class="nav-link" data-scroll-target="#sec-2-2-3"><span class="header-section-number">2.2.3</span> Хоёр цэг (<code>:</code>) ба индексийн муж</a></li>
   <li><a href="#sec-2-2-4" id="toc-sec-2-2-4" class="nav-link" data-scroll-target="#sec-2-2-4"><span class="header-section-number">2.2.4</span> <code>arange</code>, <code>linspace</code> ба <code>logspace</code> функцүүд</a></li>
   <li><a href="#sec-2-2-5" id="toc-sec-2-2-5" class="nav-link" data-scroll-target="#sec-2-2-5"><span class="header-section-number">2.2.5</span> Тэмдэгт мөрүүд (Character Strings)</a></li>
   </ul></li>
@@ -503,22 +503,24 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Энэ бүлэг нь тоон тооцоололд Python хэлийг хэрхэн ашиглах суурь мэдлэгийг олгоно. Үүнд:</p>
+<p>Энэ бүлгийн зорилго нь тоон тооцоололд зориулан Python хэлний үндсийг танилцуулах явдал юм. IPython Console-оор дамжуулан Python-ыг тооны машин шиг интерактив горимд хэрхэн ашиглахыг, мөн Spyder-ийн Editor цонхонд код бичиж ажиллуулахыг үзүүлнэ. Үүнд дараах зүйлс багтана:</p>
 <ul>
-<li>Spyder болон IPython орчинд интерактив болон скрипт хэлбэрээр ажиллах.</li>
-<li>Бодит болон комплекс тоо, мөн NumPy ашиглан вектор, матриц үүсгэх (<code>arange</code>, <code>linspace</code>, <code>logspace</code>).</li>
-<li>Математик илэрхийлэл бичих, үйлдлийн дарааллыг ойлгох.</li>
-<li><code>math</code>, <code>numpy</code>, <code>pylab</code> зэрэг үндсэн модулиудыг ашиглан тооцоолол хийх, энгийн график байгуулах.</li>
+<li>Python-ийн хөгжүүлэлтийн орчинд тоон болон шинжлэх ухааны тооцоололд хэрэгтэй гол модулиудыг холбох.</li>
+<li>Бодит ба комплекс тоог хувьсагчид оноох.</li>
+<li>Вектор, матрицад утга оноох, түүний дотор NumPy модулийн <code>arange</code>, <code>linspace</code>, <code>logspace</code> функцээр тоон дараалал үүсгэх.</li>
+<li>Математик илэрхийлэл зохиох, үйлдлийн эрэмбийн дүрмийг ойлгох.</li>
+<li><code>math</code>, <code>numpy</code> модулиар дамжуулан ашиглагддаг Python-ийн суурилуулсан функцүүдийн талаар ерөнхий ойлголт авах, Help-ээс тэдгээрийн мэдээллийг хайх.</li>
+<li><code>pylab</code> модулиар тэгшитгэлээс энгийн шугаман график байгуулах.</li>
 </ul>
 </div>
 </div>
 <section id="эхлэх-бодлогын-санаа" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="эхлэх-бодлогын-санаа">Эхлэх бодлогын санаа</h2>
-<p>1-р бүлэгт гаргасан чөлөөтэй унаж буй биеийн хязгаарын хурдны томьёог (<span class="math inline">\(v_t = \sqrt{mg/c_d}\)</span>) хувирган бичвэл эсэргүүцлийн коэффициентыг дараах байдлаар тооцоолж болно:</p>
+<p>1-р бүлэгт бид хүчний тэнцвэрээр банжи үсрэгч шиг чөлөөтэй унаж буй биеийн хязгаарын хурдыг <span class="math inline">\(v_t = \sqrt{mg/c_d}\)</span> гэж гаргасан. Үүнд <span class="math inline">\(v_t\)</span> — хязгаарын хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (ойролцоогоор <span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м). Хязгаарын хурдыг урьдчилан тооцоолохоос гадна энэ тэгшитгэлийг хувиргаж эсэргүүцлийн коэффициентыг олж болно:</p>
 <p><span id="eq-2-1"><span class="math display">\[
 c_d = \frac{mg}{v_t^2}
 \tag{2.1}\]</span></span></p>
-<p>Хэд хэдэн үсрэгчийн масс (<span class="math inline">\(m\)</span>) болон хязгаарын хурдны (<span class="math inline">\(v_t\)</span>) хэмжилтийн өгөгдлийг <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> хүснэгтэд үзүүлэв. Python болон <code>pylab</code> модулиар эдгээр өгөгдлийг хэрхэн боловсруулж, дүн шинжилгээ хийхийг энэ бүлэгт судална.</p>
+<p>Иймд масс нь мэдэгдэж буй хэд хэдэн үсрэгчийн хязгаарын хурдыг хэмжвэл энэ тэгшитгэлээр эсэргүүцлийн коэффициентыг үнэлэх боломжтой. Энэ зорилгоор цуглуулсан өгөгдлийг <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтэд үзүүлэв. Энэ бүлэгт Python-оор ийм өгөгдлийг хэрхэн шинжлэхийг үзнэ. Мөн эсэргүүцлийн коэффициент зэрэг хэмжигдэхүүнийг тооцоолохоос гадна <code>pylab</code> модулийн график боломжууд шинжилгээнд нэмэлт ойлголт өгдгийг харуулна.</p>
 <div id="tbl-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -568,11 +570,11 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="sec-2-1" class="level2" data-number="2.1">
 <h2 data-number="2.1" class="anchored" data-anchor-id="sec-2-1"><span class="header-section-number">2.1</span> Spyder ба IPython орчин</h2>
-<p>Python нь нээлттэй эхийн, үнэ төлбөргүй програмчлалын хэл бөгөөд ихэнх хэрэглэгч код бичихдээ тусгай хөгжүүлэлтийн орчин (IDE) ашигладаг. Шинжлэх ухааны тооцоололд <strong>Anaconda</strong> багцад багтдаг <strong>Spyder</strong> орчин өргөн хэрэглэгддэг бөгөөд дараах үндсэн цонхнуудаас бүрдэнэ (<a href="#fig-2-1" class="quarto-xref">Зураг&nbsp;<span>2.1</span></a>):</p>
+<p>Python нь нээлттэй эхийн, үнэ төлбөргүй программчлалын хэл юм. Программыг Windows-ийн Notepad шиг энгийн текст засварлагчаар бичиж, энгийн командын цонхонд ажиллуулж болох ч ихэнх программист хөгжүүлэлтийн нэгдсэн орчин (IDE) ашиглахыг илүүд үздэг. Бид хамгийн түгээмэл орчнуудын нэг болох <strong>Anaconda</strong> багцад багтдаг, IPython Console-той <strong>Spyder</strong>-ийг сонгосон. Үүнийг https://www.anaconda.com/distribution/ хаягаас татаж авч болно. Spyder орчин (<a href="#fig-2-1" class="quarto-xref">Зураг&nbsp;<span>2.1</span></a>) дараах үндсэн цонхнуудаас бүрдэнэ:</p>
 <ul>
-<li><strong>Редактор цонх (Editor Window):</strong> Кодын блок, скрипт бичиж ажиллуулах хэсэг.</li>
-<li><strong>Explorer цонх (Explorer Window):</strong> Хувьсагчдын утга (<code>Variable Explorer</code>), файл болон тусламжийн мэдээлэл харах хэсэг.</li>
-<li><strong>IPython Console цонх:</strong> Командыг мөр мөрөөр нь бичиж, тооны машин шиг шууд үр дүнг нь харах хэсэг.</li>
+<li><strong>Editor цонх:</strong> Кодын блок, скрипт бичиж ажиллуулах хэсэг. Бүлгийн сүүлийн хэсэгт код бичихдээ үүнийг ашиглана.</li>
+<li><strong>Explorer цонх:</strong> Хувьсагчийн хөтөч (<code>Variable Explorer</code>), график (<code>Plots</code>), тусламжийн мэдээлэл (<code>Help</code>) харах хэсэг.</li>
+<li><strong>IPython Console цонх:</strong> Командыг мөр мөрөөр бичихэд команд бүрийн үр дүн шууд гарч ирэх тул тооны машин шиг ажилладаг. Энэ бүлгийн эхний хэсэгт бид командыг энд оруулна.</li>
 </ul>
 <div id="fig-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -584,7 +586,7 @@ c_d = \frac{mg}{v_t^2}
 </figcaption>
 </figure>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тооны машины горимоор ашиглах жишээ:</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Тооны машины горим:</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dv">55</span> <span class="op">-</span> <span class="dv">16</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 39</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
@@ -593,23 +595,24 @@ c_d = \frac{mg}{v_t^2}
 <h2 data-number="2.2" class="anchored" data-anchor-id="sec-2-2"><span class="header-section-number">2.2</span> Утга оноох (Assignment)</h2>
 <section id="sec-2-2-1" class="level3" data-number="2.2.1">
 <h3 data-number="2.2.1" class="anchored" data-anchor-id="sec-2-2-1"><span class="header-section-number">2.2.1</span> Скаляр хэмжигдэхүүнүүд</h3>
-<p>Хувьсагчид утга оноохдоо <code>=</code> тэмдгийг ашиглана. Python хэлний гол онцлогууд:</p>
+<p>Утга оноох гэдэг нь хувьсагчийн нэрт утга хуваарилах үйлдэл бөгөөд утга нь тухайн нэрт харгалзах санах ойн байрлалд хадгалагдана. Скаляр хувьсагчид утга оноохдоо <code>=</code> тэмдгийг ашиглана. Жишээлбэл, <code>a = 4</code> гэж бичихэд Console ямар нэг үр дүн хэвлэхгүй, дараагийн мөрөнд шилжинэ. Харин хувьсагчийн утгыг нэрийг нь бичээд харж болно. Python хэлний гол онцлогууд:</p>
 <ul>
-<li><strong>Том, жижиг үсэг ялгана:</strong> <code>a = 4</code> болон <code>A = 6</code> нь хоёр тусдаа хувьсагч болно.</li>
-<li><strong>Нэг мөрөнд олон утга оноох:</strong> Цэгтэй таслал (<code>;</code>) ашиглан тусгаарлана (жишээ нь: <code>y = -3; z = 25</code>).</li>
-<li><strong>Комплекс тоо:</strong> Хуурмаг нэгжийг (<span class="math inline">\(\sqrt{-1}\)</span>) <code>j</code> үсгээр тэмдэглэнэ (жишээ нь: <code>c = 2 + 4j</code>).</li>
-<li><strong>Тогтмолууд:</strong> <code>math</code> модулиас <span class="math inline">\(\pi\)</span> (<code>math.pi</code>), Эйлерийн тоо <span class="math inline">\(e\)</span> (<code>math.e</code>), харин <code>scipy.constants</code> модулиас Планкийн тогтмол зэрэг физикийн тогтмолуудыг дуудаж ашиглана.</li>
-<li><strong>Гаралт форматлах:</strong> Тоог хүссэн оронгийн нарийвчлалтайгаар тэмдэгт мөр болгон хэвлэхдээ <code>.format()</code> аргыг ашиглаж болно:</li>
+<li><strong>Том, жижиг үсгийг ялгана:</strong> <code>a = 4</code> ба <code>A = 6</code> нь хоёр тусдаа хувьсагч.</li>
+<li><strong>Нэг мөрөнд хэд хэдэн утга оноох:</strong> Цэгтэй таслал (<code>;</code>)-аар тусгаарлана (жишээ нь: <code>y = -3; z = 25</code>).</li>
+<li><strong>Комплекс тоо:</strong> Python комплекс тооны тооцоог автоматаар гүйцэтгэдэг. Хуурмаг нэгж <span class="math inline">\(\sqrt{-1}\)</span>-ийг тоон хэсгийн дараа <code>j</code> үсгээр тэмдэглэнэ (жишээ нь: <code>c = 2 + 4j</code>, <code>c</code>-г бичвэл <code>(2+4j)</code> гарна).</li>
+<li><strong>Тогтмолууд:</strong> <code>import math</code> командаар <code>math</code> модулийг холбоход <span class="math inline">\(\pi\)</span> (<code>math.pi</code>), Эйлерийн тоо <span class="math inline">\(e\)</span> (<code>math.e</code>) зэрэг тогтмол ашиглах боломжтой болно (дотоод нарийвчлал нь 16 оронтой). Планкийн тогтмол зэрэг физикийн тогтмолыг <code>scipy.constants</code> модулиас авна.</li>
+<li><strong>Гаралтын формат:</strong> Python тоог ихэвчлэн хамгийн их нарийвчлалтайгаар харуулдаг. Хүссэн оронгийн нарийвчлалтайгаар харуулахын тулд <code>.format()</code> аргыг хэрэглэнэ. <code>'{0:7.4f}'</code> гэдэгт <code>0</code> нь эхний форматлагдах утга, <code>7</code> нь талбайн хамгийн бага өргөн (тэмдэгтээр), <code>4</code> нь таслалаас хойших орны тоо, <code>f</code> нь тогтмол таслалтай харуулахыг заана. Үр дүн нь тоон бус, <strong>тэмдэгт мөр</strong> хэлбэртэй гарна гэдгийг анхаарна уу:</li>
 </ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.constants <span class="im">as</span> pc</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">'{0:7.4f}'</span>.<span class="bu">format</span>(math.pi)   <span class="co"># Таслалаас хойш 4 оронтой: ' 3.1416'</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">'{0:12.4e}'</span>.<span class="bu">format</span>(pc.h)     <span class="co"># Экспоненциал хэлбэр: '  6.6261e-34'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">'{0:12.4e}'</span>.<span class="bu">format</span>(pc.h)     <span class="co"># Экспоненциал хэлбэр: '  6.6261e-34'</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co"># pc нь scipy.constants-ийн товчилсон нэр</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="sec-2-2-2" class="level3" data-number="2.2.2">
 <h3 data-number="2.2.2" class="anchored" data-anchor-id="sec-2-2-2"><span class="header-section-number">2.2.2</span> Массив, вектор ба матрицууд</h3>
-<p>Python-д өгөгдлийн цуглуулга хадгалах үндсэн төрлүүд:</p>
+<p>Python-д тоо зэрэг мэдээллийн цуглуулгыг хэд хэдэн хэлбэрээр илэрхийлдэг. Бид зөвхөн тоон өгөгдлийн цуглуулгад анхаарна. Python-ийн цуглуулгын төрлүүд:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -626,23 +629,23 @@ c_d = \frac{mg}{v_t^2}
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><code>list</code></td>
-<td style="text-align: left;">Янз бүрийн төрлийн өгөгдөл агуулж болох өөрчлөгдөх жагсаалт</td>
+<td style="text-align: left;">Янз бүрийн төрлийн өгөгдөл агуулж болох жагсаалт (дөрвөлжин хаалт)</td>
 <td style="text-align: left;"><code>[2, False, 'oats', 0.618]</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>tuple</code></td>
-<td style="text-align: left;">Элементийг нь өөрчлөх боломжгүй жагсаалт</td>
+<td style="text-align: left;">Нэмэх, хасах, элементийг нь солих боломжгүй жагсаалт (дугуй хаалт)</td>
 <td style="text-align: left;"><code>(2, False, 'oats', 0.618)</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>set</code></td>
-<td style="text-align: left;">Давхардалгүй, эрэмбэгүй олонлог</td>
+<td style="text-align: left;">Давхардалгүй, эрэмбэгүй объектуудын цуглуулга (авсаархан хаалт <code>{}</code>)</td>
 <td style="text-align: left;"><code>{2, False, 'oats', 0.618}</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>dict</code></td>
-<td style="text-align: left;">Түлхүүр–утгын хослол бүхий толь бичиг</td>
-<td style="text-align: left;"><code>{'Elbert': 4401.2}</code></td>
+<td style="text-align: left;">Тоон индексийн оронд түлхүүрээр тодорхойлогдох объектуудын цуглуулга (толь бичиг)</td>
+<td style="text-align: left;"><code>{'Elbert': 4401.2, 'Massive': 4398.}</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>array</code></td>
@@ -651,7 +654,7 @@ c_d = \frac{mg}{v_t^2}
 </tr>
 </tbody>
 </table>
-<p>Тоон шинжилгээнд <strong>NumPy</strong> модулийн <code>np.array</code> болон шугаман алгебрын үйлдэлд тохиромжтой <code>np.matrix</code> объектуудыг түлхүү ашиглана. <code>np.matrix</code> нь мөр болон баганан векторыг ялгаж хадгалдаг.</p>
+<p>Эдгээрийн дотор энэ номд хамгийн чухал нь <strong>NumPy</strong> модулийн <code>array</code> юм. Энэ нь бүхэл тоон индексээр хаягласан, нэг төрлийн өгөгдлийн цуглуулга бөгөөд тоон арга ба статистикийн тооцоонд зориулагдсан. <code>array</code> (ndarray)-г жагсаалт эсвэл tuple-аас <code>np.array</code> функцээр үүсгэнэ. Мөн шугаман алгебрын үйлдлийг хөнгөвчлөхөд зориулсан <code>np.matrix</code> объект бий. Түүнийг MATLAB-ийн хэв маягаар, тэмдэгт мөрөөр үүсгэж болох ба <code>np.array</code>-аас ялгаатай нь мөр, баганан векторыг ялгадаг.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1 ба 2 хэмжээст массив үүсгэх</span></span>
@@ -662,7 +665,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>M <span class="op">=</span> np.matrix(<span class="st">'2 4; 1 3'</span>)</span>
 <span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>col_vec <span class="op">=</span> np.matrix(<span class="st">'12.2; 10.9; 13.6; 8.4; 11.1'</span>)</span>
 <span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Тусгай массивууд: тэг, нэгж болон нэгж диагональ матриц</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Тусгай массивууд: тэг, нэг болон нэгж матриц</span></span>
 <span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>Z <span class="op">=</span> np.zeros((<span class="dv">5</span>, <span class="dv">3</span>))</span>
 <span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>O <span class="op">=</span> np.ones((<span class="dv">2</span>, <span class="dv">3</span>))</span>
 <span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>I <span class="op">=</span> np.eye(<span class="dv">3</span>, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -676,42 +679,43 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Математикийн тэмдэглэгээ болон MATLAB-аас ялгаатай нь Python-д массив, матрицын индекс <strong>0-ээс</strong> эхэлдэг. Жишээлбэл, <code>A[0, 1]</code> нь 1-р мөр, 2-р баганын элементийг заана.</p>
+<p>Математикийн тэмдэглэгээ болон MATLAB, Fortran-аас ялгаатай нь Python-д массив, матрицын индекс (дугаар) <strong>0-ээс</strong> эхэлдэг. Энэ нь C хэл болон Excel-ийн VBA-тай адил. Жишээлбэл, <code>A[0, 1]</code> нь 1-р мөр, 2-р баганын элементийг заана. Индексийг дөрвөлжин хаалтад бичнэ.</p>
 </div>
 </div>
 </section>
 <section id="sec-2-2-3" class="level3" data-number="2.2.3">
-<h3 data-number="2.2.3" class="anchored" data-anchor-id="sec-2-2-3"><span class="header-section-number">2.2.3</span> 2.2.3 Тодорхойлох цэг (<code>:</code>) ба индексийн муж</h3>
-<p>Матрицын бүх мөр, багана эсвэл тодорхой хэсгийг сонгохдоо <code>:</code> тэмдгийг ашиглана:</p>
+<h3 data-number="2.2.3" class="anchored" data-anchor-id="sec-2-2-3"><span class="header-section-number">2.2.3</span> Хоёр цэг (<code>:</code>) ба индексийн муж</h3>
+<p>Матрицын бүх мөр эсвэл бүх баганыг сонгохдоо хоёр цэг (<code>:</code>)-ийг ашиглана:</p>
 <ul>
 <li><code>A[0, :]</code> — эхний мөрийн бүх багана.</li>
 <li><code>A[:, 1]</code> — бүх мөрийн хоёр дахь багана.</li>
 <li><code>x[0, 0:2]</code> — эхний мөрийн 0 болон 1-р индекс бүхий эхний 2 элемент.</li>
 </ul>
-<p><em>Анхаарах зүйл:</em> <code>0:2</code> гэх мэт мужийг заахад <strong>дээд хязгаар болох <code>2</code> нь өөрөө орохгүй</strong> (зөвхөн <code>0</code> ба <code>1</code> орно).</p>
+<p>Мөр, баганын индексийг заавал хоёуланг нь бичих ёстой, вектор байсан ч гэсэн.</p>
+<p><em>Анхаарах зүйл:</em> Энэ нь Python жагсаалтын онцлог юм. <code>0:2</code> гэх мэт мужийг заахад <strong>дээд хязгаар болох <code>2</code> нь орохгүй</strong>, өөрөөр хэлбэл зөвхөн <code>0</code> ба <code>1</code> орно.</p>
 </section>
 <section id="sec-2-2-4" class="level3" data-number="2.2.4">
 <h3 data-number="2.2.4" class="anchored" data-anchor-id="sec-2-2-4"><span class="header-section-number">2.2.4</span> <code>arange</code>, <code>linspace</code> ба <code>logspace</code> функцүүд</h3>
-<p>Тоон дараалал бүхий массив үүсгэхэд NumPy-ийн дараах гурван функц хамгийн өргөн хэрэглэгдэнэ:</p>
+<p>NumPy модулийн дараах гурван функцийг тоон дараалалтай массив (эсвэл матриц) үүсгэхэд байнга хэрэглэнэ:</p>
 <ul>
-<li><strong><code>np.arange(x1, x2, dx)</code></strong>: <code>x1</code>-ээс эхлэн <code>dx</code> алхмаар <code>x2</code> хүртэл (гэхдээ <code>x2</code>-ыг оруулахгүйгээр) дараалал үүсгэнэ. Хязгаарыг оруулахын тулд <code>x2 + dx</code> гэж бичиж болно.</li>
-<li><strong><code>np.linspace(x1, x2, n)</code></strong>: <code>x1</code>-ээс <code>x2</code> хүртэл ижил зайтай <code>n</code> ширхэг цэг үүсгэнэ (<code>n</code>-ийг орхивол анхдагчаар 50 байна).</li>
-<li><strong><code>np.logspace(logx1, logx2, n)</code></strong>: Логарифм масштабаар ижил зайтай <code>n</code> ширхэг цэг үүсгэнэ. Анхдагч суурь нь 10 байдаг ч <code>base=2.0</code> гэх мэтээр өөрчилж болно.</li>
+<li><strong><code>np.arange(x1, x2, dx)</code></strong>: <code>x1</code>-ээс эхэлж <code>dx</code> алхмаар <code>x2</code> хүртэл (гэхдээ дарааллын сүүлийн тоог оруулахгүй) дараалал үүсгэнэ. Дээд хязгаарыг оруулахын тулд <code>np.arange(x1, x2 + dx, dx)</code> гэж бичнэ.</li>
+<li><strong><code>np.linspace(x1, x2, n)</code></strong>: <code>x1</code>-ээс <code>x2</code> хүртэл ижил зайтай <code>n</code> цэг үүсгэнэ (хоёр хязгаар хоёулаа орно). <code>n</code>-ийг орхивол анхдагч утга нь 50.</li>
+<li><strong><code>np.logspace(logx1, logx2, n)</code></strong>: Логарифмаараа ижил зайтай <code>n</code> цэг үүсгэнэ. Анхдагч суурь нь 10 бөгөөд <code>base=2.0</code> гэх мэтээр өөрчилж болно. <code>n</code>-ийг орхивол анхдагч утга нь 50.</li>
 </ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>np.arange(<span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">0.1</span>)           <span class="co"># 0.0-ээс 0.9 хүртэл</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>np.linspace(<span class="dv">1</span>, <span class="dv">100</span>, <span class="dv">8</span>)         <span class="co"># 1-ээс 100 хүртэл 8 цэг</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>)          <span class="co"># [0.1, 1., 10., 100.]</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>np.linspace(<span class="dv">1</span>, <span class="dv">100</span>, <span class="dv">8</span>)         <span class="co"># 1-ээс 100 хүртэл ижил зайтай 8 цэг</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>)          <span class="co"># 10^-1-ээс 10^2 хүртэл 4 цэг: [0.1, 1., 10., 100.]</span></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="dv">1</span>, <span class="dv">6</span>, <span class="dv">6</span>, base<span class="op">=</span><span class="fl">2.0</span>) <span class="co"># [2., 4., 8., 16., 32., 64.]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="sec-2-2-5" class="level3" data-number="2.2.5">
 <h3 data-number="2.2.5" class="anchored" data-anchor-id="sec-2-2-5"><span class="header-section-number">2.2.5</span> Тэмдэгт мөрүүд (Character Strings)</h3>
-<p>Текст өгөгдлийг дан (<code>'...'</code>) эсвэл давхар (<code>"..."</code>) хашилтад бичиж тэмдэгт мөр үүсгэнэ.</p>
+<p>Текст өгөгдөл Python-ийн ерөнхий хэрэглээнд чухал үүрэгтэй. Үсэг, тооноос бүрдэх тэмдэгт мөрийг дан (<code>'...'</code>) эсвэл давхар (<code>"..."</code>) хашилтад бичиж үүсгэнэ (жишээ нь <code>f = 'Alison'</code>, <code>s = 'Krauss'</code>).</p>
 <ul>
-<li><strong>Индекслэх:</strong> Тэмдэгт мөр нь тэмдэгтүүдийн массив тул <code>s[2]</code> гэж 3 дахь тэмдэгтийг авч болно.</li>
-<li><strong>Залгах:</strong> Хоёр мөрийг <code>+</code> тэмдгээр холбоно (жишээ нь: <code>f + ' ' + s</code>).</li>
-<li><strong>Урт мөр хуваах:</strong> Урт код эсвэл урт тэмдэгт мөрийг олон мөрөнд хувааж бичихдээ мөрийн төгсгөлд <code>\</code> тэмдэг тавих эсвэл бүхэлд нь дугуй хаалтад <code>(...)</code> хийж бичнэ.</li>
+<li><strong>Индекслэх:</strong> Тэмдэгт мөр нь тэмдэгтүүдийн массив тул индексээр хандаж болно. Жишээлбэл, <code>s[2]</code> нь <code>'a'</code> (индекс 0-ээс эхэлдэг тул 3 дахь тэмдэгт).</li>
+<li><strong>Залгах:</strong> Мөрүүдийг <code>+</code> тэмдгээр залгана. Жишээлбэл, <code>f + s</code> нь <code>'AlisonKrauss'</code>, харин <code>f + ' ' + s</code> нь <code>'Alison Krauss'</code> болно.</li>
+<li><strong>Урт мөрийг хуваах:</strong> Python кодын урт мөрийг дугуй хаалтад хийх эсвэл мөрийн төгсгөлд <code>\</code> (backslash) тавьж хоёр ба түүнээс олон мөрөнд хувааж болно. Харин урт тэмдэгт мөрийг хуваахад мөр дотор <code>\</code> тавьснаар болохгүй. Тэмдэгт мөрийг хэсэг болгон хувааж, хэсэг бүрийг хашилтад бичээд <code>\</code> эсвэл дугуй хаалтаар холбоно.</li>
 </ul>
-<p>Тэмдэгт мөртэй ажиллахад Python-д суурилуулсан функцүүд болон <code>s.аргын_нэр()</code> хэлбэрээр дуудагддаг аргууд (methods) ашиглагддаг (<a href="#tbl-2-2" class="quarto-xref">Хүснэгт&nbsp;<span>2.2</span></a>):</p>
+<p>Тэмдэгт мөртэй ажиллахад зориулсан Python-ийн суурилуулсан функц ба аргууд (methods) олон бий. Хамгийн түгээмэл хэрэглэгддэг цөөнийг <a href="#tbl-2-2" class="quarto-xref"><span>2.2</span></a>-р хүснэгтэд жагсаав. Аргыг <code>s.аргын_нэр(•)</code> хэлбэрээр дуудна.</p>
 <div id="tbl-2-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -777,7 +781,7 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </figure>
 </div>
-<p>Тэмдэгт мөрийг хашилтгүйгээр хэвлэхдээ <code>print()</code> командыг ашиглах ба шинэ мөрөнд шилжүүлэхийн тулд <code>\n</code> тусгай тэмдэгтийг оруулна.</p>
+<p>Тэмдэгт мөрийг хашилтгүйгээр хэвлэхдээ <code>print()</code> командыг ашиглана. Нэрсийг тусдаа мөрөнд гаргахын тулд <code>\n</code> (шинэ мөр) тусгай тэмдэгтийг оруулна.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">len</span>(<span class="st">'How long is this string?'</span>)  <span class="co"># 24</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">float</span>(<span class="st">'3.14159'</span>)                 <span class="co"># 3.14159</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co">'abcde'</span>.upper()                  <span class="co"># 'ABCDE'</span></span>
@@ -792,7 +796,7 @@ c_d = \frac{mg}{v_t^2}
 <h2 data-number="2.3" class="anchored" data-anchor-id="sec-2-3"><span class="header-section-number">2.3</span> Математик үйлдлүүд</h2>
 <section id="арифметик-операторууд-ба-үйлдлийн-дараалал" class="level3" data-number="2.3.1">
 <h3 data-number="2.3.1" class="anchored" data-anchor-id="арифметик-операторууд-ба-үйлдлийн-дараалал"><span class="header-section-number">2.3.1</span> Арифметик операторууд ба үйлдлийн дараалал</h3>
-<p>Python-ийн үндсэн арифметик операторууд болон тэдгээрийн гүйцэтгэгдэх дараалал (өндрөөс бага руу, <a href="#tbl-2-3" class="quarto-xref">Хүснэгт&nbsp;<span>2.3</span></a>):</p>
+<p>Скаляр тоон хэмжигдэхүүнтэй хийх үйлдэл бусад программчлалын хэлтэй төстэй, энгийн. Python-ийн арифметик операторууд нь нэмэх (<code>+</code>), хасах ба тэмдэг өөрчлөх (<code>-</code>), үржих (<code>*</code>), бодит хуваах (<code>/</code>), бүхэл хуваах (<code>//</code>), үлдэгдэл (<code>%</code>), зэрэгт дэвшүүлэх (<code>**</code>) юм. Илэрхийллийг ерөнхийдөө зүүнээс баруун тийш, хаалтан доторх хэсгийг түрүүлж бодно. Түүнчлэн аль үйлдэл нь бусдаасаа өмнө хийгдэхийг, өөрөөр хэлбэл үйлдлийн эрэмбийг (өндрөөс нам руу) мэдэх нь чухал (<a href="#tbl-2-3" class="quarto-xref"><span>2.3</span></a>-р хүснэгт):</p>
 <div id="tbl-2-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -844,16 +848,18 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>(<span class="op">-</span>x) <span class="op">**</span> y      <span class="co"># 9   (хаалтаар дарааллыг өөрчлөв)</span></span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">**</span> y <span class="op">**</span> z    <span class="co"># 22.3616 (баруунаас зүүн тийш: x ** (y ** z))</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>(x <span class="op">**</span> y) <span class="op">**</span> z  <span class="co"># 27.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Комплекс тоон дээрх арифметик үйлдлүүд (үржих, хуваах, зэрэгт дэвшүүлэх) мөн автоматаар гүйцэтгэгдэж, үр дүн нь хаалт дотор харагдана (жишээ нь <code>(2+4j)**2</code> нь <code>(-12+16j)</code> өгнө).</p>
+<p>Эдгээр оператор нь IPython Console-д тооны машин шиг ажиллана. Жишээлбэл, <code>np.pi * 0.5**2 / 4</code> нь <code>0.19634954084936207</code> өгнө. Үйлдлийн эрэмбээр эхлээд <code>0.5**2</code>, дараа нь <code>np.pi</code>-г үр дүнд үржүүлж, эцэст нь 4-д хуваана. Түлхүүр хэмжигдэхүүнийг хувьсагчид хадгалах нь гар тооны машины санах ойн регистр ашиглахтай адил тохиромжтой.</p>
+<p>Комплекс тоонд ч мөн ингэж тооцоолно. <span class="math inline">\(a = 2 + 4j\)</span>, <span class="math inline">\(b = 0.5 - 0.3j\)</span> гэвэл <code>1/a</code> нь <code>(0.1-0.2j)</code>, <code>a * b</code> нь <code>(2.2+1.4j)</code>, <code>a ** 2</code> нь <code>(-12+16j)</code> өгнө (комплекс үр дүн хаалтанд харагдана).</p>
 </section>
 <section id="матриц-ба-массивын-үйлдлүүд" class="level3" data-number="2.3.2">
 <h3 data-number="2.3.2" class="anchored" data-anchor-id="матриц-ба-массивын-үйлдлүүд"><span class="header-section-number">2.3.2</span> Матриц ба массивын үйлдлүүд</h3>
+<p>Матриц объекттой мөн тооцоолол хийж болно.</p>
 <ul>
-<li><strong><code>np.matrix</code> объект:</strong> <code>*</code> оператор нь шугаман алгебрын <strong>матрицын үржвэр</strong> гүйцэтгэнэ. Мөр болон баганан векторын хувьд <code>a * b</code> нь дотоод үржвэр (скаляр), <code>b * a</code> нь гадаад үржвэр (квадрат матриц) болно. Хэмжээс нь тохирохгүй бол <code>ValueError</code> алдаа заана.
+<li><strong><code>np.matrix</code> объект:</strong> <code>*</code> оператор нь шугаман алгебрын <strong>матрицын үржвэр</strong> гүйцэтгэнэ. Мөр, баганан векторын хувьд <code>a * b</code> нь дотоод үржвэр, өөрөөр хэлбэл <span class="math inline">\((1\times 5)(5\times 1)\Rightarrow(1\times 1)\)</span> скаляр, <code>b * a</code> нь гадаад үржвэр <span class="math inline">\((5\times 1)(1\times 5)\Rightarrow(5\times 5)\)</span> квадрат матриц болно. Матрицын хэмжээс нь тохирохгүй бол, жишээлбэл <span class="math inline">\((3\times 3)(1\times 3)\)</span> үед <code>ValueError</code> алдаа гарна. Алдааны мэдээллийн хамгийн утга учиртай хэсэг нь дотоод хэмжээсүүд тохирохгүй байгааг заадаг.
 <ul>
-<li>Матрицыг квадрат дэвшүүлэх: <code>A ** 2</code> (нь <code>A * A</code>-тэй ижил)</li>
-<li>Хөрвүүлэх (транспоз): <code>A.transpose()</code></li>
-<li>Элемент бүрээр үржүүлэх: <code>np.multiply(A, A)</code></li>
+<li>Матрицыг квадрат зэрэгт дэвшүүлэх: <code>A ** 2</code> (<code>A * A</code>-тэй ижил)</li>
+<li>Хөрвүүлэх (транспонирлох): <code>A.transpose()</code></li>
+<li>Элемент бүрээр нь үржүүлэх (матрицын үржвэр биш): NumPy-ийн <code>np.multiply(A, A)</code></li>
 </ul></li>
 </ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -867,13 +873,13 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 3x3 матриц дээрх үйлдлүүд</span></span>
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1 2 3 ; 4 5 6 ; 7 8 9'</span>)</span>
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> A                 <span class="co"># Матрицын үржвэр (A ** 2-той ижил)</span></span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>A.transpose()         <span class="co"># Хөрвүүлсэн матриц</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>A.transpose()         <span class="co"># Хөрвүүлсэн матриц (мөр, багана солигдоно)</span></span>
 <span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>np.multiply(A, A)     <span class="co"># Элемент бүрээр үржүүлэх</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
-<li><strong><code>np.array</code> объект:</strong> <code>*</code> оператор нь <strong>элемент бүрээр үржүүлэх</strong> үйлдэл хийнэ.
+<li><strong><code>np.array</code> объект:</strong> Дээрх тооцоог <code>array</code> объектоор ч хийж болно. Гэхдээ <code>*</code> оператор нь <strong>элемент бүрээр үржүүлэх</strong> үйлдэл хийнэ.
 <ul>
-<li>Скаляр (дотоод) үржвэр: <code>a.dot(b)</code></li>
-<li>Вектор үржвэр: <code>np.cross(a, b)</code> — математик тодорхойлолт нь:</li>
+<li>Скаляр (дотоод) үржвэр: <code>a.dot(b)</code> аргаар олно.</li>
+<li>Вектор үржвэр: <code>np.cross(a, b)</code> функцээр олно. Векторын үржвэрийн тодорхойлолтыг санавал:</li>
 </ul></li>
 </ul>
 <p><span class="math display">\[
@@ -898,8 +904,8 @@ c_d = \frac{mg}{v_t^2}
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>Дээш сум (<code>↑</code>) дарж өмнөх командуудыг дуудан засварлаж болно.</li>
-<li><code>help(функцийн_нэр)</code> командаар (жишээ нь <code>help(int)</code>) аливаа функцийн тайлбарыг шууд харна.</li>
+<li>Дээш сум (<code>↑</code>) дарж өмнөх командыг дуудаж болно. Алдаатай команд оруулсан үед энэ нь ялангуяа тохиромжтой: командыг засаад Enter дарна. <code>↑</code>-г хэд хэдэн удаа дарж хэд хэдэн команд ухарч болно.</li>
+<li>Python функц эсвэл аргын нэрийг мэдэж байвал <code>help(•)</code> командаар түүний тухай мэдээлэл авч болно. Жишээлбэл, <code>help(int)</code>. Spyder-ийн Help цэс нь илүү ерөнхий тусламж өгдөг. Мөн Python-ийн талаар тодорхой асуулт байвал Google, Bing зэрэг хайлтын системд бичихэд хариулт ихэвчлэн олддог.</li>
 </ul>
 </div>
 </div>
@@ -908,13 +914,13 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="sec-2-4" class="level2" data-number="2.4">
 <h2 data-number="2.4" class="anchored" data-anchor-id="sec-2-4"><span class="header-section-number">2.4</span> Суурилуулсан функцүүдийг ашиглах</h2>
-<p>Python-ийн үндсэн хэлэнд тоон тооцоололд түгээмэл хэрэглэгддэг цөөн хэдэн функц байдаг:</p>
+<p>Python болон түүний олон модуль баялаг суурилуулсан функцтэй. Функцийн нэрийг мэдэж байвал дээр үзүүлсэнчлэн <code>help(•)</code>-аар мэдээлэл авч болно, жишээлбэл <code>import math</code> хийснийн дараа <code>help(math.log)</code>. Python хэлний үндсэнд тоон тооцооллын функц олон биш. Бидний байнга хэрэглэдэг нь:</p>
 <ul>
-<li><code>abs(x)</code> — бодит тооны модул, комплекс тооны хувьд <span class="math inline">\(\sqrt{a^2 + b^2}\)</span> уртыг олно.</li>
-<li><code>round(x)</code> — хамгийн ойрын бүхэл тоо руу тоймлоно (яг дунд нь байвал тэгш тоо руу, жишээ нь <code>round(4.5)</code> нь <code>4</code> болно).</li>
-<li><code>min()</code>, <code>max()</code> — хамгийн бага ба их утгыг олно.</li>
+<li><code>abs(x)</code> — бодит тооны абсолют утга, комплекс тооны хувьд модуль буюу <span class="math inline">\(\sqrt{a^2 + b^2}\)</span>-г олно. Жишээ нь <code>abs(-2.45)</code> нь <code>2.45</code>, <code>abs(-6+4j)</code> нь <code>7.2111</code>.</li>
+<li><code>round(x)</code> — бодит тоог хамгийн ойрын бүхэл тоо болгон тоймлоно. Хоёр бүхэл тооны яг дунд байвал тэгш тоо руу тоймлоно: <code>round(-7.6)</code> нь <code>-8</code>, <code>round(4.5)</code> нь <code>4</code>.</li>
+<li><code>max(•)</code>, <code>min(•)</code> — хэд хэдэн аргумент эсвэл массиваас хамгийн их, хамгийн бага утгыг олно. Жишээ нь <code>max(14, 22)</code> нь <code>22</code>, <code>a = np.array([2, 7, 3, -4, 3.5])</code> үед <code>min(a)</code> нь <code>-4.0</code>, <code>max(a)</code> нь <code>7.0</code>.</li>
 </ul>
-<p>Шинжлэх ухааны тооцооллын ихэнх функц <strong><code>math</code></strong> (бодит тоонд) болон <strong><code>cmath</code></strong> (комплекс тоонд) модулиудад байрладаг (<a href="#tbl-2-4" class="quarto-xref">Хүснэгт&nbsp;<span>2.4</span></a>):</p>
+<p>Шинжлэх ухааны тоон тооцоололд хэрэгтэй функцүүдийн ихэнхийг <strong><code>math</code></strong> болон <strong><code>cmath</code></strong> (комплекс аргументтай функц) гэсэн хоёр модуль олгодог. <code>import math</code> команд өгсний дараа дараах функцүүд ашиглагдах боломжтой болох ба тус бүрийн өмнө <code>math.</code> угтвар бичнэ, жишээлбэл <code>math.exp(x)</code> (<a href="#tbl-2-4" class="quarto-xref"><span>2.4</span></a>-р хүснэгт):</p>
 <div id="tbl-2-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -947,15 +953,15 @@ c_d = \frac{mg}{v_t^2}
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>asin(x)</code>, <code>acos(x)</code>, <code>atan(x)</code>, <code>atan2(y, x)</code></td>
-<td style="text-align: left;">Урвуу тригонометр функцүүд (<code>atan2</code> нь бүх 4 мөчийг ялгана)</td>
+<td style="text-align: left;">Урвуу тригонометр функцүүд. <code>atan(x)</code> нь I ба IV мөчид, өөрөөр хэлбэл <span class="math inline">\(-\pi/2\)</span>-оос <span class="math inline">\(+\pi/2\)</span> хүртэл утга буцаана. <code>atan2(y, x)</code> нь <span class="math inline">\(\tan^{-1}(y/x)\)</span>-ийн дөрвөн мөчийн үр дүнг (<span class="math inline">\(-\pi\)</span>-ээс <span class="math inline">\(+\pi\)</span>) буцаана</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><code>sinh(x)</code>, <code>cosh(x)</code>, <code>tanh(x)</code></td>
+<td style="text-align: left;"><code>sinh(x)</code>, <code>cosh(x)</code>, <code>tanh(x)</code>, <code>asinh(x)</code>, <code>acosh(x)</code></td>
 <td style="text-align: left;">Гипербол функцүүд</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>degrees(x)</code>, <code>radians(x)</code></td>
-<td style="text-align: left;">Радиан <span class="math inline">\(\leftrightarrow\)</span> градус хөрвүүлэлт</td>
+<td style="text-align: left;">Радиан <span class="math inline">\(\to\)</span> градус (<span class="math inline">\(x\cdot 180/\pi\)</span>), градус <span class="math inline">\(\to\)</span> радиан хөрвүүлэлт</td>
 </tr>
 </tbody>
 </table>
@@ -973,7 +979,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>math.atan2(<span class="dv">3</span>, <span class="op">-</span><span class="dv">2</span>)               <span class="co"># 2.158798930342464  (II мөч)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <section id="хэрэглэгчийн-функц-ба-векторчлал-vectorization" class="level3" data-number="2.4.1">
 <h3 data-number="2.4.1" class="anchored" data-anchor-id="хэрэглэгчийн-функц-ба-векторчлал-vectorization"><span class="header-section-number">2.4.1</span> Хэрэглэгчийн функц ба векторчлал (Vectorization)</h3>
-<p>Инженерийн томьёог (жишээ нь банжи үсрэгчийн хурд <span class="math inline">\(v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}t\right)\)</span>) олон удаа ашиглах бол Spyder Editor цонхонд <code>def</code> түлхүүр үгээр хэрэглэгчийн функц болгон бичээд <code>F5</code> товчоор ажиллуулах нь тохиромжтой:</p>
+<p>Тоон тооцоололд инженерийн эсвэл шинжлэх ухааны томьёог программд оруулах хэрэг түгээмэл гардаг. Жишээ нь 1-р бүлгийн (1.9) томьёогоор банжи үсрэгчийн хурдыг олж болно: <span class="math inline">\(v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)\)</span>. Үүнд <span class="math inline">\(v\)</span> — хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(t\)</span> — хугацаа (с). Параметрүүдийн утгыг оноосон бол үр дүнг ганц удаа тооцоолоход нэг Python команд хангалттай. Харин томьёог, жишээлбэл <span class="math inline">\(t\)</span>-ийн өөр өөр утгад давтан ашиглах бол <em>хэрэглэгчийн функц</em> болгон багцлах нь ашигтай. Хэрэглэгчийн функцийг дараагийн бүлгүүдэд дэлгэрэнгүй үзэх боловч одоо нэг жишээг харцгаая. Үүний тулд Spyder-ийн Editor цонхыг ашиглана. Анхдагчаар байгаа текстийг устгаад <code>def</code> түлхүүр үгээр функц бичнэ. Кодыг Run (▸) товч эсвэл <code>F5</code>-аар ажиллуулна. Console-д <code>runfile</code> гарч ирэх бөгөөд дараа нь <code>bungee(•)</code> функцийг Console-оос дуудаж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bungee(t):</span>
@@ -982,7 +988,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
 <span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>bungee(<span class="dv">10</span>)  <span class="co"># 49.42136691869133</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Харин хугацааны олон утга дээр нэгэн зэрэг тооцоолол хийхийн тулд <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг ашиглан томьёог <strong>векторчилж</strong> (vectorization) болно. Энэ нь 1 хэмжээст массив болон мөр/баганан матриц (<code>np.matrix</code>, <code>.transpose()</code>) дээр бүгдэд нь шууд ажиллана:</p>
+<p>Одоо NumPy-ийн тусламжтайгаар Python-д векторчлалыг (vectorization) үзүүлье. 0-ээс 20 хүртэл 2-ын алхамтай утгуудтай массив үүсгэж (<code>np.arange(0, 22, 2)</code>-ээр ч болно) параметрүүдийн утгыг оноож, хэрэглэгчийн функцэд ашигласан <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг хэрэглэнэ. Ингэснээр томьёо векторчлагдаж, <code>tm</code> массив <code>v</code> массив болж хувирна. Векторчлал нь <code>np.matrix</code> объектод ч ажилладаг. Хугацааны массиваас мөр матриц үүсгэж, <code>.transpose()</code>-оор баганан вектор болгоод тооцоолбол үр дүн нь баганан матриц болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1000,7 +1006,7 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="sec-2-5" class="level2" data-number="2.5">
 <h2 data-number="2.5" class="anchored" data-anchor-id="sec-2-5"><span class="header-section-number">2.5</span> График байгуулах</h2>
-<p>Python нь Matplotlib сангийн <code>pylab</code> интерфэйсээр дамжуулан хурдан бөгөөд хялбар график байгуулах боломжийг олгодог. Энгийн шугаман график байгуулах, гарчиг, тэнхлэгийн нэр болон тор (grid) нэмэхдээ дараах командуудыг ашиглана (<a href="#fig-2-2" class="quarto-xref">Зураг&nbsp;<span>2.2</span></a>):</p>
+<p>Python нь Matplotlib модулийн <code>pylab</code> интерфэйсээр график хурдан, хялбар байгуулах боломжтой. Matplotlib-ийн илүү олон боломжийг дараагийн бүлгүүдэд танилцуулна. Хамгийн энгийн тохиолдолд өмнөх хэсгийн <code>tmmt</code> ба <code>v</code>-ээр <code>import pylab</code> хийгээд <code>pylab.plot(tmmt, v)</code> гэж бичихэд график Explorer цонхны Plots табд гарна. График дээр өөрчлөлт хийхийн тулд Editor дотор дараах командуудыг бичнэ. Гарчиг, тэнхлэгийн нэр, тор (grid) нэмсэн жишээ (<a href="#fig-2-2" class="quarto-xref">Зураг&nbsp;<span>2.2</span></a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
@@ -1026,11 +1032,12 @@ c_d = \frac{mg}{v_t^2}
 </div>
 <section id="цэгэн-график-ба-тэмдэглэгээ-markers" class="level3" data-number="2.5.1">
 <h3 data-number="2.5.1" class="anchored" data-anchor-id="цэгэн-график-ба-тэмдэглэгээ-markers"><span class="header-section-number">2.5.1</span> Цэгэн график ба тэмдэглэгээ (Markers)</h3>
+<p><code>plot</code> нь анхдагчаар цэнхэр шугамаар зурдаг. Цэг бүрийг тэмдэглэгээгээр харуулах бол <code>scatter</code> функцийг хэрэглэж болно. Харин тэмдэглэгээг ихэвчлэн аналитик томьёоны үр дүнд биш туршилтын өгөгдөл харуулахад хэрэглэдэг.</p>
 <ul>
-<li><strong><code>pylab.scatter(tm, v)</code></strong>: Цэг бүрийг дан тэмдэглэгээгээр дүрсэлнэ (ихэвчлэн туршилтын өгөгдөл харуулахад ашиглана).</li>
-<li><strong><code>pylab.plot(tm, v, marker='o')</code></strong>: Шугаман график дээр цэгийн тэмдэглэгээг давхар харуулна.</li>
+<li><strong><code>pylab.scatter(tm, v)</code></strong>: Цэг бүрийг дан тэмдэглэгээгээр дүрсэлнэ.</li>
+<li><strong><code>pylab.plot(tm, v, marker='o')</code></strong>: Шугаман график дээр тэмдэглэгээг мөн харуулна.</li>
 </ul>
-<p>Графикийн тэмдэглэгээ (<code>marker</code>), өнгө (<code>color</code> эсвэл <code>c</code>) болон шугамын хэв маягийг (<code>linestyle</code> эсвэл <code>ls</code>) <a href="#tbl-2-5" class="quarto-xref">Хүснэгт&nbsp;<span>2.5</span></a> дахь кодуудаар тохируулна:</p>
+<p>Тэмдэглэгээний код (<code>marker</code>), өнгө (<code>color</code> буюу <code>c</code> аргумент) ба шугамын хэв маяг (<code>linestyle</code> буюу <code>ls</code>)-ийн сонголтыг <a href="#tbl-2-5" class="quarto-xref"><span>2.5</span></a>-р хүснэгтэд үзүүлэв. Бид <code>ls</code>, <code>c</code> гэсэн хүлээн зөвшөөрөгдсөн товчлолыг ашигласан. Matplotlib модуль график хэлбэржүүлэлтийг үүнээс илүү нарийн удирдах боломжтойг дараа үзнэ:</p>
 <div id="tbl-2-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1099,7 +1106,7 @@ c_d = \frac{mg}{v_t^2}
 </tr>
 <tr class="even">
 <td style="text-align: center;"><code>v</code> / <code>^</code></td>
-<td style="text-align: left;">Доош / дээш гурвалжин</td>
+<td style="text-align: left;">Доош / дээш чиглэсэн гурвалжин</td>
 <td style="text-align: center;"><code>m</code></td>
 <td style="text-align: left;">Ягаан</td>
 <td style="text-align: center;"></td>
@@ -1121,7 +1128,7 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="олон-муруй-давхарлах-ба-тайлбар-legend" class="level3" data-number="2.5.2">
 <h3 data-number="2.5.2" class="anchored" data-anchor-id="олон-муруй-давхарлах-ба-тайлбар-legend"><span class="header-section-number">2.5.2</span> Олон муруй давхарлах ба тайлбар (Legend)</h3>
-<p>Нэг график дээр хоёр ба түүнээс дээш муруйг харьцуулан зурахдаа <code>plot()</code> командыг дараалан дуудаж, тус бүрд нь <code>label</code> өгөөд <code>pylab.legend()</code>-ээр тайлбар харуулна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Жишээ нь <span class="math inline">\(c_d = 0.25\)</span> ба <span class="math inline">\(c_d = 0.30\)</span> тохиолдлыг харьцуулахад эсэргүүцэл 20% өсөхөд хязгаарын хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурдаг:</p>
+<p>Нэг график дээр хоёр муруй зурж, тайлбар (legend) өгч болно. Жишээлбэл, эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span> 20%-иар өсөж <span class="math inline">\(0.30\)</span> болвол юу болохыг судалъя. <code>plot()</code> бүрд <code>label</code> өгөөд <code>pylab.legend()</code> дуудна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Хязгаарын хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурч байгааг графикаас харна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>cd1 <span class="op">=</span> <span class="fl">0.25</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>v1 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd1) <span class="op">*</span> np.tanh(math.sqrt(cd1 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1148,7 +1155,7 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="гистограмм-histogram" class="level3" data-number="2.5.3">
 <h3 data-number="2.5.3" class="anchored" data-anchor-id="гистограмм-histogram"><span class="header-section-number">2.5.3</span> Гистограмм (Histogram)</h3>
-<p>Их хэмжээний туршилтын болон санамсаргүй өгөгдлийн тархалтыг харахад <code>pylab.hist()</code> ашиглана (<a href="#fig-2-4" class="quarto-xref">Зураг&nbsp;<span>2.4</span></a>). Доорх жишээнд <code>random</code> модуль, <code>for</code> давталт, <code>append()</code> арга болон <code>#</code> тайлбарыг ашиглан хэвийн тархалттай 1000 тоо үүсгэж гистограмм байгуулжээ:</p>
+<p>Шугаман графикаас гадна <code>pylab</code> интерфэйсээр өөр олон төрлийн график байгуулж болно. Инженер, эрдэмтэд өргөн хэрэглэдэг нэг жишээ нь гистограмм юм. Гистограммыг ихэвчлэн нэлээд олон тооны туршилтын өгөгдөлд байгуулна. Python-д ийм өгөгдлийг дотроос нь үүсгэх, эсвэл гаднаас унших боломжтой. Бид эхнийхийг үзүүлье. Editor-т шинэ файл нээж (<code>File → New file...</code>, <code>Ctrl-N</code>) <code>random</code> модулиар өгөгдөл үүсгэнэ (<a href="#fig-2-4" class="quarto-xref">Зураг&nbsp;<span>2.4</span></a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1168,18 +1175,19 @@ c_d = \frac{mg}{v_t^2}
 </figcaption>
 </figure>
 </div>
-<p><em>Тэмдэглэл:</em> Spyder-т үүссэн графикийг <code>Ctrl-C</code> эсвэл баруун товч даран <em>Copy Image</em> сонголтоор хуулж авч болно. Мөн олон мөр код бичих үед Editor цонхонд <code>Ctrl-S</code> дарж тогтмол хадгалж хэвших нь зүйтэй.</p>
+<p>Дээрх кодод <code>#</code> тэмдгээр эхэлсэн гурван тайлбар бий. Кодод тайлбар бичих нь сайн дадал бөгөөд кодыг ойлгоход тусалдаг. Мөн <code>range</code> төрлөөр тоолуур бүхий (count-controlled) <code>for</code> давталт ашигласан. Энд <code>range(1000)</code> нь 0-ээс 999 хүртэл 1000 бүхэл тоо өгнө. Давталтын бусад бүтцийг дараагийн бүлгүүдэд дэлгэрэнгүй үзнэ. Мөн хоосон жагсаалтаас эхлэн <code>append</code> аргаар төгсгөлд нь элемент нэмж жагсаалт байгуулах аргыг харуулсан. Эцэст нь <code>pylab.hist</code> функц нь гистограмм буюу баганан диаграмм зурна.</p>
+<p><em>Тэмдэглэл:</em> График дээр баруун товч дараад <em>Copy Image</em> сонгох эсвэл <code>Ctrl-C</code>-ээр хуулж авч, баримт бичиг, илтгэлийн файлд буулгаж болно. Кодоо Editor цонхонд хадгалах нь сайн дадал: хэрэгслийн самбар дээрх хадгалах товч, <code>File → Save</code> цэс эсвэл <code>Ctrl-S</code>. Олон мөр код бичих үед Console-ын оронд Editor-ыг ашиглах нь илүү тохиромжтой. Цаашид бид комплекс хавтгайд контур зурах, log-log ба semilog график, гурван хэмжээст график, контур график зэрэг <code>pylab</code> ба түүний эх модуль Matplotlib-ийн олон боломжийг үзнэ.</p>
 <hr>
 </section>
 </section>
 <section id="sec-2-6" class="level2" data-number="2.6">
 <h2 data-number="2.6" class="anchored" data-anchor-id="sec-2-6"><span class="header-section-number">2.6</span> Бусад эх сурвалж ба тусламж</h2>
-<p>Python болон түүний модулиудын талаар нэмэлт мэдээлэл авах үндсэн аргууд:</p>
+<p>Энэ бүлгийн өмнөх хэсгүүд нь номын үлдсэн хэсэгт хэрэглэх Python-ийн боломжуудад төвлөрсөн. Иймд энэ бүлэг Python болон түүний өргөн боломжийн дэлгэрэнгүй танилцуулга биш. Python-ийг, ялангуяа программ хангамж хөгжүүлэлтийн талаас нь гүнзгий сурахыг хүсвэл зөвхөн Python-д зориулсан сайн номыг уншаарай (жишээ нь Hill, 2015; Nagar, 2018; Ramalho, 2015; VanderPlas, 2017; эхлэгчдэд Tale, 2016, 2017). Python болон түүний модулийн тусламжийн хэд хэдэн түвшин бий:</p>
 <ul>
 <li><strong><code>help()</code> функц:</strong> IPython Console дээр функцийн нэрийг оруулж шууд тайлбар харах.</li>
-<li><strong><code>Ctrl-I</code> товчны хослол:</strong> Spyder Editor дээр курсороо функц эсвэл аргын нэр дээр (жишээ нь <code>append</code>) байрлуулаад <code>Ctrl-I</code> дарахад баруун дээд цонхонд тодорхойлолт нь гарч ирнэ.</li>
-<li><strong>Онлайн баримт бичиг:</strong> Spyder-ийн <em>Help</em> цэснээс Python 3, NumPy, SciPy, Matplotlib-ийн албан ёсны гарын авлагыг нээх.</li>
-<li><strong>Интернэт хайлт:</strong> Тодорхой бодлого эсвэл графикийн төрөл (жишээ нь <em>log-log plot</em>) хэрхэн хийх талаар хайлтын системээс жишээ код хайж ашиглах.</li>
+<li><strong><code>Ctrl-I</code> товчны хослол:</strong> Spyder дотор курсороо түлхүүр үг дээр эсвэл тэр үгийн өмнө байрлуулаад <code>Ctrl-I</code> дарна. Жишээлбэл, дээрх программын <code>append</code> аргын дээр дарахад баруун дээд цонхонд тайлбар нь гарна.</li>
+<li><strong>Онлайн баримт бичиг:</strong> Spyder-ийн <em>Help</em> цэсийн <em>Online Documentation</em> сонголтоор Python 3 зэрэг албан ёсны гарын авлагыг нээнэ.</li>
+<li><strong>Интернэт хайлт:</strong> Python-ийн талаарх асуултаа хөтөч дээрх хайлтын системд бичихэд хариулт ихэвчлэн олддог. Ихэнх тохиолдолд өөрийн хийх гэж буй тооцоололтой төстэй Python код хайх нь сайн арга. Мөн туршлага хуримтлагдах тусам өөрийн мэдлэг шинэ бодлого шийдэхэд хүрэлцэх болно.</li>
 </ul>
 <hr>
 </section>
@@ -1195,8 +1203,8 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Үндэслэл.</strong> Инженер, эрдэмтэд эцсийн загвар гаргахаасаа өмнө цуглуулсан өгөгдлөө тооцоолж, графикаар дүрслэн нуугдмал зүй тогтлыг нь судалдаг (<em>Exploratory Data Analysis</em>). Энэ жишээнд <a href="#eq-2-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>2.1</span></a> томьёо болон <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> өгөгдөл дээр үндэслэн чөлөөтэй унаж буй үсрэгчдийн эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span>-г тооцоолж шинжилнэ.</p>
-<p><strong>Бодолт.</strong> Өгөгдлийг <code>np.matrix</code> хэлбэрээр оруулж <span class="math inline">\(c_d\)</span> болон үндсэн статистик үзүүлэлтүүдийг (дундаж, минимум, максимум) бодох код:</p>
+<p><strong>Үндэслэл.</strong> Сурах бичгүүд нэрт инженер, эрдэмтдийн урьд өмнө боловсруулсан томьёогоор дүүрэн. Эдгээр нь маш хэрэгтэй ч бид өгөгдөл цуглуулж, шинжилж томьёог нөхөх шаардлага олонтоо гардаг. Заримдаа энэ нь шинэ томьёонд хүргэдэг. Гэвч эцсийн таамаглалын тэгшитгэлд хүрэхээсээ өмнө бид ихэвчлэн өгөгдлөө тооцоолж, график байгуулан “наадаж”, судалдаг. Ихэнх тохиолдолд зорилго нь өгөгдөлд нуугдсан зүй тогтол, механизмыг ойлгох явдал юм (<em>Exploratory Data Analysis</em>). Энэ жишээ судалгаанд Python ийм эрэл хайгуулын шинжилгээг хэрхэн хөнгөвчилдгийг үзүүлнэ. Үүний тулд (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтийн өгөгдлөөр чөлөөтэй унаж буй хүний эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span>-г үнэлнэ. Гэхдээ зөвхөн <span class="math inline">\(c_d\)</span>-г тооцоолоод зогсохгүй <code>pylab</code>-ийн график боломжоор өгөгдлийн зүй тогтлыг илрүүлнэ.</p>
+<p><strong>Бодолт.</strong> <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтийн өгөгдлийг, мөн чөлөөт уналтын хурдатгалыг Editor цонхонд оруулна. Кодын эхэнд <code>"""</code> тэмдгээр хүрээлсэн толгой тайлбар бичсэн нь баримтжуулалтын сайн дадал юм. Дараах кодоор <span class="math inline">\(c_d\)</span> болон түүний үндсэн статистик үзүүлэлтүүдийг (дундаж, минимум, максимум) бодно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="co">Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</span></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
@@ -1209,7 +1217,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын элемент бүрийг квадрат дэвшүүлэхэд ** бус np.power ашиглана</span></span>
 <span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> g <span class="op">*</span> m <span class="op">/</span> np.power(vt, <span class="dv">2</span>)</span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cd)</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cd)  <span class="co"># [[0.2876 0.2511 0.2730 0.2881 0.3125 0.2815 0.3039]]</span></span>
 <span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Статистик үзүүлэлтүүд</span></span>
 <span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>cdavg <span class="op">=</span> np.average(cd)</span>
@@ -1225,10 +1233,10 @@ c_d = \frac{mg}{v_t^2}
 </div>
 <section id="таамаглал-ба-зүй-тогтлын-шинжилгээ" class="level3" data-number="2.7.1">
 <h3 data-number="2.7.1" class="anchored" data-anchor-id="таамаглал-ба-зүй-тогтлын-шинжилгээ"><span class="header-section-number">2.7.1</span> Таамаглал ба зүй тогтлын шинжилгээ</h3>
-<p>Өмнөх тооцооллоор эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\text{ кг/м}\)</span> (хамгийн бага нь <span class="math inline">\(0.251\)</span>, хамгийн их нь <span class="math inline">\(0.313\text{ кг/м}\)</span>) гарна. Энэхүү дундаж утгыг ашиглан хязгаарын хурдыг урьдчилан тооцоолж (<code>vpred</code>), бодит хэмжилтийн утгатай (<code>vt</code>) <span class="math inline">\(45^\circ\)</span>-ийн (1:1) тасархай шулууны хамт харьцуулан зурж үзье (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
+<p>Ингэснээр эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\)</span> бөгөөд <span class="math inline">\(0.251\)</span>-ээс <span class="math inline">\(0.313\text{ кг/м}\)</span> хүртэл утгатай болохыг харна. Одоо (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон дээрх дундаж <span class="math inline">\(c_d\)</span>-ээр хязгаарын хурдыг урьдчилан тооцоолж (<code>vpred</code>), хэмжсэн хязгаарын хурдтай харьцуулж үзье. Тооцоолсон болон хэмжсэн утга бүрэн тохирвол цэгүүд <span class="math inline">\(45^\circ\)</span>-ийн (1:1) шулуун дээр оршино. Үүнийг үнэлэхэд туслахаар тасархай шулууныг давхар зурна. Энд хэвлэлтийн өөр нэг форматыг харуулав (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>vpred <span class="op">=</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cdavg)</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>)</span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)  <span class="co"># [[53.607 45.49 49.783 55.96 56.51 47.377 52.734]]</span></span>
 <span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(vt, vpred, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
 <span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>pylab.plot([<span class="dv">48</span>, <span class="dv">56</span>], [<span class="dv">48</span>, <span class="dv">56</span>], ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, lw<span class="op">=</span><span class="fl">1.0</span>)</span>
@@ -1236,7 +1244,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн хязгаарын хурдны харьцуулалт'</span>)</span>
 <span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хэмжсэн утга (м/с)'</span>)</span>
 <span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Таамагласан утга (м/с)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><em>(Тайлбар: <code>mfc</code> нь тэмдэглэгээний дотор өнгө, <code>mec</code> нь хүрээний өнгө, <code>lw</code> нь шугамын өргөнийг заана.)</em></p>
+<p>Эхний <code>plot</code> командад <code>mfc</code> (тэмдэглэгээний дүүргэлтийн өнгө), <code>mec</code> (тэмдэглэгээний хүрээний өнгө) тодорхойлолтыг, хоёр дахь <code>plot</code> командад <code>lw</code> (шугамын өргөн) аргументыг нэмсэн.</p>
 <div id="fig-2-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1247,7 +1255,7 @@ c_d = \frac{mg}{v_t^2}
 </figcaption>
 </figure>
 </div>
-<p>Графикаас харахад бага хурдтай үед таамаглал доогуур, их хурдтай үед дээгүүр гарч байгаа тул <span class="math inline">\(c_d\)</span> нь тогтмол бус, харин массаас хамаарах хандлагатай байж болзошгүй. Үүнийг шалгахын тулд <span class="math inline">\(c_d\)</span>-г масс <span class="math inline">\(m\)</span>-ээс хамааруулан зурна (<a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>):</p>
+<p>График нь таамагласан ба хэмжсэн хурдны хооронд тодорхой хэмжээний тохироо, мөн нэлээд хэлбэлзэл байгааг харуулж байна. Мөн бага хурдтай үед таамаглал доогуур, их хурдтай үед дээгүүр байна. Энэ нь эсэргүүцлийн коэффициент зүй тогтолтой, өөрөөр хэлбэл тогтмол биш байж болзошгүй гэсэн сэжиг төрүүлнэ. Үүнийг шалгахын тулд <span class="math inline">\(c_d\)</span>-г массаас хамааруулан зурна (<a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>pylab.plot(m, cd, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Масс (кг)'</span>)</span>
@@ -1264,17 +1272,17 @@ c_d = \frac{mg}{v_t^2}
 </figcaption>
 </figure>
 </div>
-<p>Үсрэгчийн масс өсөх тусам <span class="math inline">\(c_d\)</span> нэмэгдэж буй хандлага ажиглагдана. Шингэний механикийн онолоор нэгтгэсэн эсэргүүцлийн коэффициент нь:</p>
+<p>Графикаас <span class="math inline">\(c_d\)</span> тогтмол биш, үсрэгчийн массаар өсөх хандлагатай байгаа нь харагдана. Үүнээс загварыг сайжруулах шаардлагатай гэж дүгнэнэ. Наад зах нь илүү олон үсрэгчтэй нэмэлт туршилт хийж анхны дүгнэлтээ батлах хэрэгтэй. Мөн энэ үр дүн таныг шингэний механикийн ном зохиолд хандаж, эсэргүүцлийн шинжлэх ухааныг илүү сайн судлахад хүргэж болно. 1.4-р хэсэгт тайлбарласанчлан <span class="math inline">\(c_d\)</span> нь үнэндээ жинхэнэ эсэргүүцлээс гадна үсрэгчийн нүүрэн талбай, агаарын нягт зэрэг бусад хүчин зүйлийг агуулсан нэгтгэсэн эсэргүүцлийн коэффициент юм:</p>
 <p><span id="eq-2-2"><span class="math display">\[
 c_d = \frac{C_D \rho A}{2}
 \tag{2.2}\]</span></span></p>
-<p>үүнд <span class="math inline">\(C_D\)</span> — хэмжээсгүй эсэргүүцлийн коэффициент, <span class="math inline">\(\rho\)</span> — агаарын нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(A\)</span> — хөдөлгөөний чиглэлд перпендикуляр нүүрэн талбай (<span class="math inline">\(\text{м}^2\)</span>). Агаарын нягт тогтмол гэж үзвэл илүү хүнд жинтэй үсрэгчдийн нүүрэн талбай <span class="math inline">\(A\)</span> том байгаагаас <span class="math inline">\(c_d\)</span> өсөж байж болох бөгөөд үүнийг цаашдын хэмжилтээр баталгаажуулах шаардлагатай.</p>
+<p>үүнд <span class="math inline">\(C_D\)</span> — хэмжээсгүй эсэргүүцлийн коэффициент, <span class="math inline">\(\rho\)</span> — агаарын нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(A\)</span> — хурдны чиглэлд перпендикуляр хавтгайд проекцлогдсон нүүрэн талбай (<span class="math inline">\(\text{м}^2\)</span>). Өгөгдөл цуглуулах үед нягт харьцангуй тогтмол байсан гэж үзвэл (үсрэгчид нэг өдөр, ижил өндрөөс үсэрсэн бол үндэслэлтэй таамаглал) (<a href="#eq-2-2" class="quarto-xref"><span>2.2</span></a>) томьёоноос илүү масстай үсрэгчид нүүрэн талбай нь том байж болохыг сэжиглэж болно. Энэ таамаглалыг өөр өөр масстай хүмүүсийн нүүрэн талбайг хэмжиж шалгаж, баталж болно.</p>
 <hr>
 </section>
 </section>
 <section id="sec-ch2-problems" class="level2" data-number="2.8">
 <h2 data-number="2.8" class="anchored" data-anchor-id="sec-ch2-problems"><span class="header-section-number">2.8</span> Бодлогууд</h2>
-<p><strong>2.1</strong> Дараах Python командуудыг ажиллуулахад ямар үр дүн гарахыг урьдчилан таамаглаад, шалгаж тайлбарла:</p>
+<p><strong>2.1</strong> Дараах Python командуудыг ажиллуулахад юу харагдахыг урьдчилан таамагла. Дараа нь ажиллуулж шалга. Эдгээр команд хэрхэн ажилладгийг тайлбарла. Шаардлагатай бол тусламжийн (help) эх сурвалжийг ашигла:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1,2,3 ; 2,4,6 ; 3,2,1'</span>)</span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(A)</span>
@@ -1309,11 +1317,11 @@ f(x) = \frac{1}{(x - 0.3)^2 + 0.01} + \frac{1}{(x - 0.9)^2 + 0.04} - 6
 <li><strong>(c)</strong> <span class="math inline">\(x, y, z\)</span>-ийг 3 баганатай <span class="math inline">\(W\)</span> матриц болгон нэгтгэж <code>precision=3</code> нарийвчлалтай хэвлэ.</li>
 <li><strong>(d)</strong> <span class="math inline">\(y(x)\)</span> (цэнхэр үргэлжилсэн шугам) болон <span class="math inline">\(z(x)\)</span> (ягаан тасархай шугам) графикийг гарчиг, тэнхлэгийн нэр, тайлбар, тортойгоор зур.</li>
 </ul>
-<p><strong>2.11</strong> <a href="#fig-p2-11" class="quarto-xref">Зураг&nbsp;<span>2.7</span></a> -д үзүүлсэн RLC хэлхээний унтраалгыг залгахад конденсатор дээрх хүчдэл:</p>
+<p><strong>2.11</strong> <a href="#fig-p2-11" class="quarto-xref"><span>2.7</span></a>-р зурагт үзүүлсэн резистор, конденсатор, ороомог бүхий хялбар цахилгаан хэлхээнд унтраалгыг залгахад конденсатор дээрх хүчдэл хугацаанаас дараах байдлаар хамаарна:</p>
 <p><span class="math display">\[
 V(t) = V_0 e^{-(R/2L)t}\cos\left(\sqrt{\frac{1}{LC} - \left(\frac{R}{2L}\right)^2}\,t\right)
 \]</span></p>
-<p><span class="math inline">\(V_0 = 10\text{ В}\)</span>, <span class="math inline">\(R = 60\ \Omega\)</span>, <span class="math inline">\(L = 9\text{ Гн}\)</span>, <span class="math inline">\(C = 50\ \mu\text{Ф}\)</span> үед <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.8\text{ с}\)</span> хүртэлх <span class="math inline">\(V(t)\)</span> графикийг Python-оор байгуул.</p>
+<p>үүнд <span class="math inline">\(t\)</span> — хугацаа (с), <span class="math inline">\(V_0\)</span> — анхны хүчдэл (В), <span class="math inline">\(R\)</span> — эсэргүүцэл (<span class="math inline">\(\Omega\)</span>), <span class="math inline">\(L\)</span> — индукцлэл (Гн), <span class="math inline">\(C\)</span> — багтаамж (Ф). <span class="math inline">\(V_0 = 10\text{ В}\)</span>, <span class="math inline">\(R = 60\ \Omega\)</span>, <span class="math inline">\(L = 9\text{ Гн}\)</span>, <span class="math inline">\(C = 50\ \mu\text{Ф}\)</span> гэж өгөгдсөн бол Python ашиглан энэ функцийн <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.8\text{ с}\)</span> хүртэлх графикийг байгуул.</p>
 <div id="fig-p2-11" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p2-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1324,8 +1332,8 @@ V(t) = V_0 e^{-(R/2L)t}\cos\left(\sqrt{\frac{1}{LC} - \left(\frac{R}{2L}\right)^
 </figcaption>
 </figure>
 </div>
-<p><strong>2.12</strong> Стандарт хэвийн тархалтын нягтын функц <span class="math inline">\(f(z) = \dfrac{1}{\sqrt{2\pi}}e^{-z^2/2}\)</span>-ийг <span class="math inline">\(z \in [-4, 4]\)</span> мужид гөлгөр муруй болгон зур. Босоо тэнхлэгийг давтамж, хэвтээ тэнхлэгийг <span class="math inline">\(z\)</span> гэж нэрлэ. <span class="math inline">\(f(z)\)</span>-ийн максимум утга болон түүний байрлалыг ол.</p>
-<p><strong>2.13</strong> Гукийн хуулиар (<span class="math inline">\(F = kx\)</span>) пүршний хатуулаг <span class="math inline">\(k\)</span> болон потенциал энерги <span class="math inline">\(U = \frac{1}{2}kx^2\)</span>-ийг дараах 5 пүршний өгөгдлөөс Python-оор тооцоолж, <code>np.max</code>-аар хамгийн их потенциал энергийг ол:</p>
+<p><strong>2.12</strong> Стандарт хэвийн тархалтын нягтын функц нь хонх хэлбэрийн муруй бөгөөд <span class="math inline">\(f(z) = \dfrac{1}{\sqrt{2\pi}}e^{-z^2/2}\)</span> гэж тодорхойлогдоно. Энэ функцийн <span class="math inline">\(z = -4\)</span>-өөс <span class="math inline">\(4\)</span> хүртэлх графикийг байгуулах Python командуудыг бич. Муруй гөлгөр гарахуйц хангалттай олон цэг ав. Босоо тэнхлэгийг <em>frequency</em>, хэвтээ тэнхлэгийг <span class="math inline">\(z\)</span> гэж нэрлэ. <span class="math inline">\(f(z)\)</span>-ийн хамгийн их утгыг тооцоолж, хэвлэ. Энэ нь хаана оршиж байна вэ?</p>
+<p><strong>2.13</strong> Пүршийг шахахад үйлчлэх хүч <span class="math inline">\(F\)</span> (Н) болон пүршний шилжилт <span class="math inline">\(x\)</span> (м) нь ихэвчлэн Гукийн хуулиар <span class="math inline">\(F = kx\)</span> гэж загварчлагддаг. Үүнд <span class="math inline">\(k\)</span> — пүршний хатуулаг (Н/м). Пүршинд хуримтлагдах потенциал энерги <span class="math inline">\(U\)</span> (Ж) нь <span class="math inline">\(U = \frac{1}{2}kx^2\)</span> байна. Таван пүршийг шалгаж, дараах өгөгдлийг цуглуулжээ. Python ашиглан <span class="math inline">\(F\)</span>, <span class="math inline">\(x\)</span>-ийн утгыг вектор хэлбэрээр хадгал. Дараа нь хатуулгийн <span class="math inline">\(k\)</span>, потенциал энергийн <span class="math inline">\(U\)</span> векторыг тооцоол. <code>np.max</code> функцээр хамгийн их потенциал энергийг тодорхойл:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1357,7 +1365,7 @@ V(t) = V_0 e^{-(R/2L)t}\cos\left(\sqrt{\frac{1}{LC} - \left(\frac{R}{2L}\right)^
 <p><span class="math display">\[
 U = \frac{\sqrt{S}}{n}\left(\frac{BH}{B + 2H}\right)^{2/3}
 \]</span></p>
-<p>Дараах 5 сувгийн параметрүүдийг <span class="math inline">\(P\)</span> матрицад (мөр бүр нь нэг суваг) хадгалж, хурдны баганан вектор <span class="math inline">\(U\)</span>-г тооцоолон хэвлэ:</p>
+<p>үүнд <span class="math inline">\(U\)</span> — усны хурд (м/с), <span class="math inline">\(S\)</span> — сувгийн налуу, <span class="math inline">\(n\)</span> — барзгаржилтын коэффициент, <span class="math inline">\(B\)</span> — сувгийн өргөн (м), <span class="math inline">\(H\)</span> — усны гүн (м). Таван сувгийн дараах өгөгдөл байна. Эдгээр утгыг <span class="math inline">\(P\)</span> матрицад хадгалах Python команд бич. Мөр бүр нэг сувгийг, багана бүр нэг параметрийг төлөөлнө. Параметрийн матрицын утгаар хурдыг баганан вектор <span class="math inline">\(U\)</span>-д тооцоолох нэг ба түүнээс олон команд нэм. Үр дүн болох векторыг хэвлэ:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1400,17 +1408,73 @@ U = \frac{\sqrt{S}}{n}\left(\frac{BH}{B + 2H}\right)^{2/3}
 </tr>
 </tbody>
 </table>
-<p><strong>2.16</strong> Бромын уусмалын фото задралын туршилтын өгөгдөл (<span class="math inline">\(t = [10, 20, 30, 40, 50, 60]\text{ мин}\)</span>, <span class="math inline">\(c = [3.4, 2.6, 1.6, 1.3, 1.0, 0.5]\text{ ppm}\)</span>) болон загвар функц <span class="math inline">\(c = 4.84 e^{-0.034t}\)</span>-ийг <span class="math inline">\(0 \le t \le 70\)</span> мужид нэг график дээр зур (өгөгдлийг хар хүрээтэй ногоон ромбоор, функцийг ногоон тасархай шугамаар, тортой).</p>
+<p><strong>2.16</strong> Инженерчлэл, шинжлэх ухаанд аналитик тэгшитгэлийг шулуун хэрчмээр, туршилтын өгөгдлийг тэмдэглэгээгээр харуулах нь нийтлэг дадал юм. Заримдаа өгөгдлийн хэв шинжийг ялгахын тулд цэгүүдийг шугамаар холбодог. Дараах нь усан уусмал дахь бромын фото задралын концентрац <span class="math inline">\(c\)</span>-ийг хугацаа <span class="math inline">\(t\)</span>-ээс хамааруулсан цөөн өгөгдөл юм:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(t\)</span>, мин</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">20</th>
+<th style="text-align: center;">30</th>
+<th style="text-align: center;">40</th>
+<th style="text-align: center;">50</th>
+<th style="text-align: center;">60</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(c\)</span>, ppm</td>
+<td style="text-align: center;">3.4</td>
+<td style="text-align: center;">2.6</td>
+<td style="text-align: center;">1.6</td>
+<td style="text-align: center;">1.3</td>
+<td style="text-align: center;">1.0</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр өгөгдлийг <span class="math inline">\(c = 4.84 e^{-0.034t}\)</span> функцээр загварчилж болно. Python ашиглан өгөгдлийг (хар хүрээтэй, ногоон дүүргэлттэй ромбо тэмдэглэгээгээр), функцийг (ногоон тасархай шугамаар) нэг графикт зур. Функцийг <span class="math inline">\(0 \le t \le 70\)</span> мин мужид зур. Тор нэм.</p>
 <p><strong>2.17</strong> Бодлого 2.16-ийн кодыг <code>pylab.semilogy</code> ашиглан хагас логарифм график болгон өөрчилж, онцлогийг нь тайлбарла.</p>
-<p><strong>2.18</strong> Аэродинамик хоолойн өгөгдөл (<span class="math inline">\(v = [10, 20, 30, 40, 50, 60, 70, 80]\text{ м/с}\)</span>, <span class="math inline">\(F = [25, 75, 380, 550, 610, 1220, 830, 1450]\text{ Н}\)</span>) болон загвар <span class="math inline">\(F = 0.274 v^{1.984}\)</span>-ийг <span class="math inline">\(0 \le v \le 100\)</span> мужид зур (өгөгдлийг ягаан тойргоор, функцийг нарийн хар цэгэн шугамаар).</p>
+<p><strong>2.18</strong> Дараах нь салхины хоолойд хэмжсэн хүч <span class="math inline">\(F\)</span>-ийг хурд <span class="math inline">\(v\)</span>-ээс хамааруулсан өгөгдөл:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(v\)</span>, м/с</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">20</th>
+<th style="text-align: center;">30</th>
+<th style="text-align: center;">40</th>
+<th style="text-align: center;">50</th>
+<th style="text-align: center;">60</th>
+<th style="text-align: center;">70</th>
+<th style="text-align: center;">80</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(F\)</span>, Н</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">380</td>
+<td style="text-align: center;">550</td>
+<td style="text-align: center;">610</td>
+<td style="text-align: center;">1220</td>
+<td style="text-align: center;">830</td>
+<td style="text-align: center;">1450</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр өгөгдлийг <span class="math inline">\(F = 0.274 v^{1.984}\)</span> функцээр дүрсэлж болно. Python ашиглан өгөгдлийг (ягаан тойрог тэмдэглэгээгээр), функцийг (нарийн хар цэгэн шугамаар) нэг графикт зур. Функцийг <span class="math inline">\(0 \le v \le 100\text{ м/с}\)</span> мужид зур. Тэнхлэгийн нэр, тор нэм.</p>
 <p><strong>2.19</strong> Бодлого 2.18-ийн өгөгдөл ба функцийг <code>pylab.loglog</code> ашиглан давхар логарифм график дээр зурж дүгнэлт хий.</p>
 <p><strong>2.20</strong> Косинусын Маклорены цуваа <span class="math inline">\(\cos(x) = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \frac{x^8}{8!} - \cdots\)</span>-ийг <span class="math inline">\(x^8/8!\)</span> гишүүн хүртэл (<code>math.factorial</code> ашиглан, хар тасархай шугамаар) болон <code>np.cos(x)</code>-ийг (хар үргэлжилсэн шугамаар) <span class="math inline">\(0 \le x \le 3\pi/2\)</span> мужид тайлбартайгаар зур.</p>
-<p><strong>2.21</strong> <a href="#tbl-2-1" class="quarto-xref">Хүснэгт&nbsp;<span>2.1</span></a> -ийн үсрэгчдийн нүүрэн талбай <span class="math inline">\(A = [0.455, 0.402, 0.452, 0.486, 0.531, 0.475, 0.487]\text{ м}^2\)</span> ба агаарын нягт <span class="math inline">\(\rho = 1.223\text{ кг/м}^3\)</span> үед: <strong>(a)</strong> <span class="math inline">\(C_D\)</span>-г тооцоол; <strong>(b)</strong> дундаж, минимум, максимумыг ол; <strong>(c)</strong> <span class="math inline">\(A(m)\)</span> болон <span class="math inline">\(C_D(m)\)</span> хоёр график байгуул.</p>
-<p><strong>2.22</strong> Вейбуллын тархалтын нягтын функц (<span class="math inline">\(\beta = 1\)</span> үед <span class="math inline">\(f(x) = \alpha x^{\alpha - 1}e^{-x^\alpha}, \ x \ge 0\)</span>): <strong>(a)</strong> <span class="math inline">\(0 \le x \le 3\)</span> мужид <span class="math inline">\(\alpha = 5\)</span> ба <span class="math inline">\(\alpha = 2\)</span> муруйнуудыг зур; <strong>(b)</strong> <code>np.random.weibull(alpha, 1000)</code>-аар хоёр тохиолдолд 1000 санамсаргүй тоо үүсгэж гистограмм байгуулан ялгааг нь тайлбарла.</p>
-<p><strong>2.23</strong> Дараах командуудын үр дүнг урьдчилан таамаглаж, Console дээр шалга: <strong>(a)</strong> <code>np.arange(6)</code>, <strong>(b)</strong> <code>np.arange(6,1,-1)</code>, <strong>(c)</strong> <code>np.linspace(1,6,6)</code>, <strong>(d)</strong> <code>np.linspace(6,1,6)</code>, <strong>(e)</strong> <code>np.logspace(-2,2,5)</code>.</p>
-<p><strong>2.24</strong> Шидэгдсэн биеийн траектор <span class="math inline">\(y = \tan(\theta_0)x - \dfrac{g}{2v_0^2\cos^2(\theta_0)}x^2 + y_0\)</span> томьёогоор <span class="math inline">\(y_0 = 0\text{ м}\)</span>, <span class="math inline">\(v_0 = 28\text{ м/с}\)</span> үед <span class="math inline">\(\theta_0 \in [15^\circ, 75^\circ]\)</span> (<span class="math inline">\(15^\circ\)</span> алхамтай), <span class="math inline">\(x \in [0, 80]\text{ м}\)</span> (<span class="math inline">\(5\text{ м}\)</span> алхамтай) утгуудаар матриц үүсгэж, өнцөг тус бүрийн <span class="math inline">\(y(x)\)</span> муруйг (<span class="math inline">\(y \ge 0\)</span>) ялгаатай хэв маягаар зур.</p>
-<p><strong>2.25</strong> Аррениусын тэгшитгэл <span class="math inline">\(k = k_0 e^{-E/(RT)}\)</span>-д <span class="math inline">\(k_0 = 7\times 10^{16}\text{ с}^{-1}\)</span>, <span class="math inline">\(E = 1\times 10^5\text{ Ж/моль}\)</span>, <span class="math inline">\(R = 8.314\text{ Ж/(моль}\cdot\text{К)}\)</span> үед <span class="math inline">\(253 \le T \le 325\text{ К}\)</span> мужид <span class="math inline">\(k(T)\)</span> болон <code>pylab.semilogy</code>-оор <span class="math inline">\(\log_{10}k\)</span>-ийг <span class="math inline">\(1/T\)</span>-ээс хамааруулан зурж дүгнэлт хий.</p>
-<p><strong>2.26</strong> <a href="#fig-p2-26" class="quarto-xref">Зураг&nbsp;<span>2.8</span></a> -д үзүүлсэн шугаман өсөх ачаалалтай дамнурууны хотойлт <span class="math inline">\(y = \dfrac{w_0}{120EIL}(-x^5 + 2L^2x^3 - L^4x)\)</span> өгөгджээ. <span class="math inline">\(L = 600\text{ см}\)</span>, <span class="math inline">\(E = 50{,}000\text{ кН/см}^2\)</span>, <span class="math inline">\(I = 30{,}000\text{ см}^4\)</span>, <span class="math inline">\(w_0 = 2.5\text{ кН/см}\)</span>, <span class="math inline">\(\Delta x = 10\text{ см}\)</span> үед нэгжүүдийг СИ системд шилжүүлэн <strong>(a)</strong> хотойлт <span class="math inline">\(y\)</span>, <strong>(b)</strong> налалт <span class="math inline">\(\theta(x) = dy/dx\)</span>, <strong>(c)</strong> момент <span class="math inline">\(M(x) = EI\,d^2y/dx^2\)</span>, <strong>(d)</strong> хөндлөн хүч <span class="math inline">\(V(x) = EI\,d^3y/dx^3\)</span>, <strong>(e)</strong> ачаалал <span class="math inline">\(w(x) = -EI\,d^4y/dx^4\)</span>-ийн графикуудыг байгуул.</p>
+<p><strong>2.21</strong> Та <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтийн өгөгдөл цуглуулсан үсрэгчидтэй холбогдож, нүүрэн талбайг нь хэмжив. Үр дүн нь хүснэгтийн дарааллаар дараах байдалтай: <span class="math inline">\(A = [0.455, 0.402, 0.452, 0.486, 0.531, 0.475, 0.487]\text{ м}^2\)</span>.</p>
+<p><strong>(a)</strong> Агаарын нягт <span class="math inline">\(\rho = 1.223\text{ кг/м}^3\)</span> бол Python ашиглан хэмжээсгүй эсэргүүцлийн коэффициент <span class="math inline">\(C_D\)</span>-ийн утгуудыг тооцоол. <strong>(b)</strong> <span class="math inline">\(C_D\)</span>-ийн дундаж, хамгийн бага, хамгийн их утгыг ол. <strong>(c)</strong> Хоёр график байгуул: нэгдүгээрт <span class="math inline">\(A\)</span>-г <span class="math inline">\(m\)</span>-ээс, хоёрдугаарт <span class="math inline">\(C_D\)</span>-г <span class="math inline">\(m\)</span>-ээс хамааруулан зур. Графикт тайлбар бүхий тэнхлэгийн нэр, гарчиг, тор нэм.</p>
+<p><strong>2.22</strong> Вейбуллын тархалтын нягтын функц (<span class="math inline">\(\beta = 1\)</span> үед <span class="math inline">\(f(x) = \alpha x^{\alpha - 1}e^{-x^\alpha}, \ x \ge 0\)</span>): <strong>(a)</strong> <span class="math inline">\(0 \le x \le 3\)</span> мужид <span class="math inline">\(\alpha = 5\)</span> ба <span class="math inline">\(\alpha = 2\)</span> муруйнуудыг зур. Муруй бүрийг өөр өөр өнгөөр зурж, тайлбар (legend) өгч, тор нэм; <strong>(b)</strong> <code>np.random.weibull(alpha, 1000)</code>-аар хоёр тохиолдолд 1000 санамсаргүй тоо үүсгэж гистограмм байгуулан ялгааг нь тайлбарла.</p>
+<p><strong>2.23</strong> Console-д дараах командуудыг оруулбал юу харагдахыг урьдчилан таамагла: <strong>(a)</strong> <code>np.arange(6)</code>, <strong>(b)</strong> <code>np.arange(6,1,-1)</code>, <strong>(c)</strong> <code>np.linspace(1,6,6)</code>, <strong>(d)</strong> <code>np.linspace(6,1,6)</code>, <strong>(e)</strong> <code>np.logspace(-2,2,5)</code>.</p>
+<p>Таамаглалаа хийсний дараа командуудыг ажиллуулж шалга. Таамаглалаасаа зөрсөн зүйл байвал тэмдэглээд, юу сурснаа тайлбарла.</p>
+<p><strong>2.24</strong> Шидэгдсэн биеийн траектор <span class="math inline">\(y = \tan(\theta_0)x - \dfrac{g}{2v_0^2\cos^2(\theta_0)}x^2 + y_0\)</span> томьёогоор (<span class="math inline">\(y\)</span> — өндөр (м), <span class="math inline">\(\theta_0\)</span> — хөөргөх өнцөг (рад), <span class="math inline">\(x\)</span> — хэвтээ зай (м), <span class="math inline">\(g = 9.81\text{ м/с}^2\)</span>, <span class="math inline">\(v_0\)</span> — анхны хурд (м/с), <span class="math inline">\(y_0\)</span> — анхны өндөр (м)) <span class="math inline">\(y_0 = 0\text{ м}\)</span>, <span class="math inline">\(v_0 = 28\text{ м/с}\)</span> үед <span class="math inline">\(\theta_0 \in [15^\circ, 75^\circ]\)</span> (<span class="math inline">\(15^\circ\)</span> алхамтай), <span class="math inline">\(x \in [0, 80]\text{ м}\)</span> (<span class="math inline">\(5\text{ м}\)</span> алхамтай) утгуудаар Python-д программчил. Үр дүнг матрицад цуглуул: эхний хэмжээс буюу мөр нь зайд, хоёр дахь хэмжээс буюу багана нь хөөргөх өнцөгт харгалзана. Энэ матрицаар хөөргөх өнцөг тус бүрийн <span class="math inline">\(y\)</span>-г <span class="math inline">\(x\)</span>-ээс хамааруулсан муруйн бүлгийг зур. Муруй бүрийг өөр хэв маягаар зурж, хөөргөх өнцгүүдийг тайлбарласан тайлбар (legend) оруул. Шаардлагатай бол <span class="math inline">\(y\)</span> тэнхлэгийн доод хязгаарыг тэг метр болго. Тор нэм.</p>
+<p><strong>2.25</strong> Нэгдүгээр эрэмбийн химийн урвалын хурдны температураас хамаарлыг Аррениусын тэгшитгэл <span class="math inline">\(k = k_0 e^{-E/(RT)}\)</span> дүрсэлнэ. Үүнд <span class="math inline">\(k\)</span> — урвалын хурд (<span class="math inline">\(\text{с}^{-1}\)</span>), <span class="math inline">\(k_0\)</span> — давтамжийн үржигдэхүүн, <span class="math inline">\(E\)</span> — идэвхжлийн энерги (Ж/моль), <span class="math inline">\(R\)</span> — хийн универсал тогтмол, <span class="math inline">\(T\)</span> — абсолют температур (К). Дараах параметртэй урвалд <span class="math inline">\(k_0 = 7\times 10^{16}\text{ с}^{-1}\)</span>, <span class="math inline">\(E = 1\times 10^5\text{ Ж/моль}\)</span>, <span class="math inline">\(R = 8.314\text{ Ж/(моль}\cdot\text{К)}\)</span> үед <span class="math inline">\(253 \le T \le 325\text{ К}\)</span> мужид урвалын хурдыг тооцоолох Python код бич. Эхлээд <span class="math inline">\(k\)</span>-г <span class="math inline">\(T\)</span>-ээс хамааруулан зур. Дараа нь <code>pylab.semilogy</code> функцээр <span class="math inline">\(\log_{10}k\)</span>-г <span class="math inline">\(1/T\)</span>-ээс хамааруулсан хоёр дахь график байгуул. Үр дүнгийн талаар тайлбар бич.</p>
+<p><strong>2.26</strong> <a href="#fig-p2-26" class="quarto-xref"><span>2.8</span></a>-р зурагт үзүүлсэн шугаман өсөх ачаалалтай жигд дамнурууны хотойлт <span class="math inline">\(y = \dfrac{w_0}{120EIL}(-x^5 + 2L^2x^3 - L^4x)\)</span> өгөгджээ. <span class="math inline">\(L = 600\text{ см}\)</span>, <span class="math inline">\(E = 50{,}000\text{ кН/см}^2\)</span>, <span class="math inline">\(I = 30{,}000\text{ см}^4\)</span>, <span class="math inline">\(w_0 = 2.5\text{ кН/см}\)</span>, <span class="math inline">\(\Delta x = 10\text{ см}\)</span> үед хэмжих нэгжийг болгоомжтой хэрэглэж, СИ-ийн стандарт руу хөрвүүл. Хөрвүүлэлтийг өөрийн кодод оруул. Тэгшитгэл болон дифференциалчлалыг ашиглан дамнуруу дагуух зай <span class="math inline">\(x\)</span>-ээс хамаарсан дараах хэмжигдэхүүнүүдийн Python <code>pylab</code> графикийг байгуул: <strong>(a)</strong> хотойлт <span class="math inline">\(y\)</span>, <strong>(b)</strong> налалт <span class="math inline">\(\theta(x) = dy/dx\)</span>, <strong>(c)</strong> момент <span class="math inline">\(M(x) = EI\,d^2y/dx^2\)</span>, <strong>(d)</strong> хөндлөн хүч <span class="math inline">\(V(x) = EI\,d^3y/dx^3\)</span>, <strong>(e)</strong> ачаалал <span class="math inline">\(w(x) = -EI\,d^4y/dx^4\)</span>-ийн графикуудыг байгуул.</p>
 <div id="fig-p2-26" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p2-26-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
