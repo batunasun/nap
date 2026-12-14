@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -657,18 +657,50 @@ c_d = \frac{mg}{v_t^2}
 <p>Эдгээрийн дотор энэ номд хамгийн чухал нь <strong>NumPy</strong> модулийн <code>array</code> юм. Энэ нь бүхэл тоон индексээр хаягласан, нэг төрлийн өгөгдлийн цуглуулга бөгөөд тоон арга ба статистикийн тооцоонд зориулагдсан. <code>array</code> (ndarray)-г жагсаалт эсвэл tuple-аас <code>np.array</code> функцээр үүсгэнэ. Мөн шугаман алгебрын үйлдлийг хөнгөвчлөхөд зориулсан <code>np.matrix</code> объект бий. Түүнийг MATLAB-ийн хэв маягаар, тэмдэгт мөрөөр үүсгэж болох ба <code>np.array</code>-аас ялгаатай нь мөр, баганан векторыг ялгадаг.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1 ба 2 хэмжээст массив үүсгэх</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># 1 хэмжээст массив үүсгэж, Console-д нэрийг нь бичиж харах</span></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.array([<span class="fl">12.2</span>, <span class="fl">10.9</span>, <span class="fl">13.6</span>, <span class="fl">8.4</span>, <span class="fl">11.1</span>])</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.array([[<span class="dv">2</span>, <span class="dv">4</span>], [<span class="dv">1</span>, <span class="dv">3</span>]])</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>x   <span class="co"># array([12.2, 10.9, 13.6,  8.4, 11.1])</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Матриц үүсгэх (MATLAB маягийн бичиглэл)</span></span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>M <span class="op">=</span> np.matrix(<span class="st">'2 4; 1 3'</span>)</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>col_vec <span class="op">=</span> np.matrix(<span class="st">'12.2; 10.9; 13.6; 8.4; 11.1'</span>)</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Тусгай массивууд: тэг, нэг болон нэгж матриц</span></span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>Z <span class="op">=</span> np.zeros((<span class="dv">5</span>, <span class="dv">3</span>))</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>O <span class="op">=</span> np.ones((<span class="dv">2</span>, <span class="dv">3</span>))</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>I <span class="op">=</span> np.eye(<span class="dv">3</span>, <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 2 хэмжээст массив жагсаалтын жагсаалтаас үүснэ</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.array([[<span class="dv">2</span>, <span class="dv">4</span>], [<span class="dv">1</span>, <span class="dv">3</span>]])</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>A   <span class="co"># array([[2, 4],</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    <span class="co">#        [1, 3]])</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><code>np.matrix</code> функцийг массивтай төстэйгээр, мөн MATLAB-ийн хэв маягаар үүсгэж болно. Функцийн аргумент нь хашилтад бичсэн <strong>тэмдэгт мөр</strong> гэдгийг анхаарна уу. <code>np.array</code>-аар үүсгэхэд мөр, баганан векторын ялгаа байхгүй. Харин <code>np.matrix</code>-аар ялгана:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'2 4 ; 1 3'</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>A   <span class="co"># matrix([[2, 4],</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="co">#         [1, 3]])</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> np.matrix(<span class="st">'12.2 10.9 13.6 8.4 11.1'</span>)      <span class="co"># мөр вектор</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>x   <span class="co"># matrix([[12.2, 10.9, 13.6,  8.4, 11.1]])</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>w <span class="op">=</span> np.matrix(<span class="st">'12.2 ; 10.9 ; 13.6 ; 8.4 ; 11.1'</span>)  <span class="co"># баганан вектор</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>w   <span class="co"># matrix([[12.2],</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="co">#         [10.9],</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    <span class="co">#         [13.6],</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    <span class="co">#         [ 8.4],</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>    <span class="co">#         [11.1]])</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Python эдгээрийг жагсаалтын доторх жагсаалт хэлбэрээр хадгалдаг. <code>array</code>, <code>matrix</code> объект нь бидний тооцоог хөнгөвчилнө.</p>
+<p>Спайдерын Variable Explorer табд үүсгэсэн хувьсагчид харагдана. Массивын хэмжээг (мөр, багана) хэлбэрээр өгдөг. Жишээлбэл, <code>w</code> нь 5 мөр, 1 баганатай. Мөн хадгалагдсан өгөгдлийн төрлийг харуулдаг. <code>w</code>-ийн агуулгыг бүрэн харуулдаггүй ч тухайн мөрийг давхар товшвол бүрэн харагдана. Мөрүүд 0-ээс 4 хүртэл, ганц багана 0 индекстэй байгааг анхаарна уу.</p>
+<p>Индекслэлийн жишээ (индексийг дөрвөлжин хаалтад бичнэ):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>w[<span class="dv">2</span>, <span class="dv">0</span>]   <span class="co"># (3-р мөр, 1-р багана)  13.6</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>A[<span class="dv">0</span>, <span class="dv">1</span>]   <span class="co"># (1-р мөр, 2-р багана)  4</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>NumPy модуль тусгай массив үүсгэх функцтэй бөгөөд тэдгээрийг <code>matrix</code> функцэд оруулж ижил төстэй матриц үүсгэж болно. Жишээлбэл, массивыг тэгээр дүүргээд матриц болгож хөрвүүлж болно. Үүнтэй төстэй функц нь <code>ones</code> ба <code>eye</code> (нэгж массив эсвэл матриц):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>Z <span class="op">=</span> np.zeros((<span class="dv">5</span>, <span class="dv">3</span>))</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>Z    <span class="co"># array([[0., 0., 0.],</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 0., 0.],</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 0., 0.],</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 0., 0.],</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 0., 0.]])</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>Zm <span class="op">=</span> np.matrix(Z)   <span class="co"># matrix хэлбэрт хөрвүүлэх</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>O <span class="op">=</span> np.ones((<span class="dv">2</span>, <span class="dv">3</span>))</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>O    <span class="co"># array([[1., 1., 1.],</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [1., 1., 1.]])</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>I <span class="op">=</span> np.eye(<span class="dv">3</span>, <span class="dv">3</span>)</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>I    <span class="co"># array([[1., 0., 0.],</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 1., 0.],</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>     <span class="co">#        [0., 0., 1.]])</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -702,10 +734,10 @@ c_d = \frac{mg}{v_t^2}
 <li><strong><code>np.linspace(x1, x2, n)</code></strong>: <code>x1</code>-ээс <code>x2</code> хүртэл ижил зайтай <code>n</code> цэг үүсгэнэ (хоёр хязгаар хоёулаа орно). <code>n</code>-ийг орхивол анхдагч утга нь 50.</li>
 <li><strong><code>np.logspace(logx1, logx2, n)</code></strong>: Логарифмаараа ижил зайтай <code>n</code> цэг үүсгэнэ. Анхдагч суурь нь 10 бөгөөд <code>base=2.0</code> гэх мэтээр өөрчилж болно. <code>n</code>-ийг орхивол анхдагч утга нь 50.</li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>np.arange(<span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">0.1</span>)           <span class="co"># 0.0-ээс 0.9 хүртэл</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>np.linspace(<span class="dv">1</span>, <span class="dv">100</span>, <span class="dv">8</span>)         <span class="co"># 1-ээс 100 хүртэл ижил зайтай 8 цэг</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>)          <span class="co"># 10^-1-ээс 10^2 хүртэл 4 цэг: [0.1, 1., 10., 100.]</span></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="dv">1</span>, <span class="dv">6</span>, <span class="dv">6</span>, base<span class="op">=</span><span class="fl">2.0</span>) <span class="co"># [2., 4., 8., 16., 32., 64.]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>np.arange(<span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">0.1</span>)           <span class="co"># 0.0-ээс 0.9 хүртэл</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>np.linspace(<span class="dv">1</span>, <span class="dv">100</span>, <span class="dv">8</span>)         <span class="co"># 1-ээс 100 хүртэл ижил зайтай 8 цэг</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">4</span>)          <span class="co"># 10^-1-ээс 10^2 хүртэл 4 цэг: [0.1, 1., 10., 100.]</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>np.logspace(<span class="dv">1</span>, <span class="dv">6</span>, <span class="dv">6</span>, base<span class="op">=</span><span class="fl">2.0</span>) <span class="co"># [2., 4., 8., 16., 32., 64.]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="sec-2-2-5" class="level3" data-number="2.2.5">
 <h3 data-number="2.2.5" class="anchored" data-anchor-id="sec-2-2-5"><span class="header-section-number">2.2.5</span> Тэмдэгт мөрүүд (Character Strings)</h3>
@@ -782,13 +814,13 @@ c_d = \frac{mg}{v_t^2}
 </figure>
 </div>
 <p>Тэмдэгт мөрийг хашилтгүйгээр хэвлэхдээ <code>print()</code> командыг ашиглана. Нэрсийг тусдаа мөрөнд гаргахын тулд <code>\n</code> (шинэ мөр) тусгай тэмдэгтийг оруулна.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">len</span>(<span class="st">'How long is this string?'</span>)  <span class="co"># 24</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">float</span>(<span class="st">'3.14159'</span>)                 <span class="co"># 3.14159</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co">'abcde'</span>.upper()                  <span class="co"># 'ABCDE'</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Шинэ мөрөнд шилжүүлэн хэвлэх</span></span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>pres <span class="op">=</span> <span class="st">'Washington</span><span class="ch">\n</span><span class="st">Adams</span><span class="ch">\n</span><span class="st">Jefferson</span><span class="ch">\n</span><span class="st">Madison'</span></span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(pres)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="bu">len</span>(<span class="st">'How long is this string?'</span>)  <span class="co"># 24</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="bu">float</span>(<span class="st">'3.14159'</span>)                 <span class="co"># 3.14159</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="co">'abcde'</span>.upper()                  <span class="co"># 'ABCDE'</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Шинэ мөрөнд шилжүүлэн хэвлэх</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>pres <span class="op">=</span> <span class="st">'Washington</span><span class="ch">\n</span><span class="st">Adams</span><span class="ch">\n</span><span class="st">Jefferson</span><span class="ch">\n</span><span class="st">Madison'</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(pres)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
 </section>
@@ -842,12 +874,12 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </figure>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">3</span><span class="op">;</span> y <span class="op">=</span> <span class="dv">2</span><span class="op">;</span> z <span class="op">=</span> <span class="fl">1.5</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="op">-</span>x <span class="op">**</span> y        <span class="co"># -9  (эхлээд 3**2, дараа нь сөрөг тэмдэг)</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>(<span class="op">-</span>x) <span class="op">**</span> y      <span class="co"># 9   (хаалтаар дарааллыг өөрчлөв)</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">**</span> y <span class="op">**</span> z    <span class="co"># 22.3616 (баруунаас зүүн тийш: x ** (y ** z))</span></span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>(x <span class="op">**</span> y) <span class="op">**</span> z  <span class="co"># 27.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> <span class="dv">3</span><span class="op">;</span> y <span class="op">=</span> <span class="dv">2</span><span class="op">;</span> z <span class="op">=</span> <span class="fl">1.5</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="op">-</span>x <span class="op">**</span> y        <span class="co"># -9  (эхлээд 3**2, дараа нь сөрөг тэмдэг)</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>(<span class="op">-</span>x) <span class="op">**</span> y      <span class="co"># 9   (хаалтаар дарааллыг өөрчлөв)</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>x <span class="op">**</span> y <span class="op">**</span> z    <span class="co"># 22.3616 (баруунаас зүүн тийш: x ** (y ** z))</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>(x <span class="op">**</span> y) <span class="op">**</span> z  <span class="co"># 27.0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Эдгээр оператор нь IPython Console-д тооны машин шиг ажиллана. Жишээлбэл, <code>np.pi * 0.5**2 / 4</code> нь <code>0.19634954084936207</code> өгнө. Үйлдлийн эрэмбээр эхлээд <code>0.5**2</code>, дараа нь <code>np.pi</code>-г үр дүнд үржүүлж, эцэст нь 4-д хуваана. Түлхүүр хэмжигдэхүүнийг хувьсагчид хадгалах нь гар тооны машины санах ойн регистр ашиглахтай адил тохиромжтой.</p>
 <p>Комплекс тоонд ч мөн ингэж тооцоолно. <span class="math inline">\(a = 2 + 4j\)</span>, <span class="math inline">\(b = 0.5 - 0.3j\)</span> гэвэл <code>1/a</code> нь <code>(0.1-0.2j)</code>, <code>a * b</code> нь <code>(2.2+1.4j)</code>, <code>a ** 2</code> нь <code>(-12+16j)</code> өгнө (комплекс үр дүн хаалтанд харагдана).</p>
 </section>
@@ -862,19 +894,30 @@ c_d = \frac{mg}{v_t^2}
 <li>Элемент бүрээр нь үржүүлэх (матрицын үржвэр биш): NumPy-ийн <code>np.multiply(A, A)</code></li>
 </ul></li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын дотоод ба гадаад үржвэр</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>a_row <span class="op">=</span> np.matrix(<span class="st">'1 2 3 4 5'</span>)</span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>b_col <span class="op">=</span> np.matrix(<span class="st">'2 ; 4 ; 6 ; 8 ; 10'</span>)</span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(a_row <span class="op">*</span> b_col)  <span class="co"># [[110]] — дотоод үржвэр (1x1)</span></span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(b_col <span class="op">*</span> a_row)  <span class="co"># 5x5 гадаад үржвэрийн матриц</span></span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 3x3 матриц дээрх үйлдлүүд</span></span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1 2 3 ; 4 5 6 ; 7 8 9'</span>)</span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> A                 <span class="co"># Матрицын үржвэр (A ** 2-той ижил)</span></span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>A.transpose()         <span class="co"># Хөрвүүлсэн матриц (мөр, багана солигдоно)</span></span>
-<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>np.multiply(A, A)     <span class="co"># Элемент бүрээр үржүүлэх</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын дотоод ба гадаад үржвэр</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>a_row <span class="op">=</span> np.matrix(<span class="st">'1 2 3 4 5'</span>)</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>b_col <span class="op">=</span> np.matrix(<span class="st">'2 ; 4 ; 6 ; 8 ; 10'</span>)</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(a_row <span class="op">*</span> b_col)  <span class="co"># [[110]] — дотоод үржвэр (1x1)</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(b_col <span class="op">*</span> a_row)  <span class="co"># 5x5 гадаад үржвэрийн матриц</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 3x3 матриц дээрх үйлдлүүд</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1 2 3 ; 4 5 6 ; 7 8 9'</span>)</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> A                 <span class="co"># Матрицын үржвэр (A ** 2-той ижил)</span></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>A.transpose()         <span class="co"># Хөрвүүлсэн матриц (мөр, багана солигдоно)</span></span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>np.multiply(A, A)     <span class="co"># Элемент бүрээр үржүүлэх</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Мөр вектор <span class="math inline">\(a\)</span> = <code>1 2 3</code>, баганан вектор <span class="math inline">\(b\)</span> = <code>4 ; 5 ; 6</code>, <span class="math inline">\(A\)</span> матрицтай үржвэрийн жишээ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> np.matrix(<span class="st">'1 2 3'</span>)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.matrix(<span class="st">'4 ; 5 ; 6'</span>)</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>a <span class="op">*</span> A     <span class="co"># matrix([[30, 36, 42]])</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> b     <span class="co"># matrix([[ 32],</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>          <span class="co">#         [ 77],</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>          <span class="co">#         [122]])</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>A <span class="op">*</span> a     <span class="co"># ValueError: shapes (3,3) and (1,3) not aligned: 3 (dim 1) != 1 (dim 0)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Сүүлийн мөр нь алдааны мэдээллийн зөвхөн нэг хэсэг боловч хамгийн утга учиртай нь юм. <span class="math inline">\((3\times 3)(1\times 3)\)</span>-ийн дотоод хэмжээс (1 ба 3) тохирохгүй байна. <code>A * A</code>-ийн үр дүн <code>[[30, 36, 42], [66, 81, 96], [102, 126, 150]]</code>, <code>A.transpose()</code>-ийн үр дүн <code>[[1, 4, 7], [2, 5, 8], [3, 6, 9]]</code> (мөр, багана солигдоно), <code>np.multiply(A, A)</code>-ийн үр дүн <code>[[1, 4, 9], [16, 25, 36], [49, 64, 81]]</code> болно. <code>A ** 2</code> нь <code>A * A</code>-тэй ижил үр дүн өгнө.</p>
+<p>Заримдаа матрицын үржвэрийн оронд массивын үйлдэл, өөрөөр хэлбэл <span class="math inline">\(A\)</span>-ийн элемент бүрийг харгалзах элементтэй нь үржүүлэх хэрэгтэй болдог. Үүнийг Python-д шууд хийхэд арай төвөгтэй тул NumPy-ийн <code>multiply</code> функцийг ашиглана. Эдгээр тооцоог матрицын оронд <code>array</code> объектоор хийж болох уу гэсэн асуулт гарна:</p>
 <ul>
 <li><strong><code>np.array</code> объект:</strong> Дээрх тооцоог <code>array</code> объектоор ч хийж болно. Гэхдээ <code>*</code> оператор нь <strong>элемент бүрээр үржүүлэх</strong> үйлдэл хийнэ.
 <ul>
@@ -885,14 +928,14 @@ c_d = \frac{mg}{v_t^2}
 <p><span class="math display">\[
 \mathbf{a} \times \mathbf{b} = \begin{vmatrix} \mathbf{i} &amp; \mathbf{j} &amp; \mathbf{k} \\ a_1 &amp; a_2 &amp; a_3 \\ b_1 &amp; b_2 &amp; b_3 \end{vmatrix} = (a_2 b_3 - a_3 b_2)\mathbf{i} + (a_3 b_1 - a_1 b_3)\mathbf{j} + (a_1 b_2 - b_1 a_2)\mathbf{k}
 \]</span></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>])</span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.array([<span class="dv">4</span>, <span class="dv">5</span>, <span class="dv">6</span>])</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>a <span class="op">*</span> b            <span class="co"># array([4, 10, 18]) — элемент бүрээр</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>a.dot(b)         <span class="co"># 32 — скаляр үржвэр</span></span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>np.cross(a, b)   <span class="co"># array([-3, 6, -3]) — вектор үржвэр</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>a <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>])</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>b <span class="op">=</span> np.array([<span class="dv">4</span>, <span class="dv">5</span>, <span class="dv">6</span>])</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>a <span class="op">*</span> b            <span class="co"># array([4, 10, 18]) — элемент бүрээр</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>a.dot(b)         <span class="co"># 32 — скаляр үржвэр</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>np.cross(a, b)   <span class="co"># array([-3, 6, -3]) — вектор үржвэр</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -914,7 +957,16 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="sec-2-4" class="level2" data-number="2.4">
 <h2 data-number="2.4" class="anchored" data-anchor-id="sec-2-4"><span class="header-section-number">2.4</span> Суурилуулсан функцүүдийг ашиглах</h2>
-<p>Python болон түүний олон модуль баялаг суурилуулсан функцтэй. Функцийн нэрийг мэдэж байвал дээр үзүүлсэнчлэн <code>help(•)</code>-аар мэдээлэл авч болно, жишээлбэл <code>import math</code> хийснийн дараа <code>help(math.log)</code>. Python хэлний үндсэнд тоон тооцооллын функц олон биш. Бидний байнга хэрэглэдэг нь:</p>
+<p>Python болон түүний олон модуль баялаг суурилуулсан функцтэй. Функцийн нэрийг мэдэж байвал дээр үзүүлсэнчлэн <code>help(•)</code>-аар мэдээлэл авч болно, жишээлбэл <code>import math</code> хийснийн дараа <code>help(math.log)</code>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="bu">help</span>(math.log)</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Help on built-in function log in module math:</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"># log(...)</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co">#     log(x[, base])</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="co">#     Return the logarithm of x to the given base.</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="co">#     If the base not specified, returns the natural logarithm (base e) of x.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Python хэлний үндсэнд тоон тооцооллын функц олон биш. Бидний байнга хэрэглэдэг нь:</p>
 <ul>
 <li><code>abs(x)</code> — бодит тооны абсолют утга, комплекс тооны хувьд модуль буюу <span class="math inline">\(\sqrt{a^2 + b^2}\)</span>-г олно. Жишээ нь <code>abs(-2.45)</code> нь <code>2.45</code>, <code>abs(-6+4j)</code> нь <code>7.2111</code>.</li>
 <li><code>round(x)</code> — бодит тоог хамгийн ойрын бүхэл тоо болгон тоймлоно. Хоёр бүхэл тооны яг дунд байвал тэгш тоо руу тоймлоно: <code>round(-7.6)</code> нь <code>-8</code>, <code>round(4.5)</code> нь <code>4</code>.</li>
@@ -968,58 +1020,63 @@ c_d = \frac{mg}{v_t^2}
 </div>
 </figure>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>math.log10(<span class="dv">100</span>)                 <span class="co"># 2.0</span></span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>)                   <span class="co"># 4.605170185988092 (натурал логарифм)</span></span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>, <span class="dv">10</span>)               <span class="co"># 2.0</span></span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>math.exp(math.log(<span class="dv">1</span>))           <span class="co"># 1.0</span></span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>math.sin(math.radians(<span class="dv">45</span>))      <span class="co"># 0.7071067811865476</span></span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>math.atan(<span class="dv">3</span> <span class="op">/</span> (<span class="op">-</span><span class="dv">2</span>))             <span class="co"># -0.982793723247329 (IV мөч)</span></span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>math.atan2(<span class="dv">3</span>, <span class="op">-</span><span class="dv">2</span>)               <span class="co"># 2.158798930342464  (II мөч)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>math.log10(<span class="dv">100</span>)                 <span class="co"># 2.0</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>)                   <span class="co"># 4.605170185988092 (натурал логарифм)</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>math.log(<span class="dv">100</span>, <span class="dv">10</span>)               <span class="co"># 2.0</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>math.exp(math.log(<span class="dv">1</span>))           <span class="co"># 1.0</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>math.sin(math.radians(<span class="dv">45</span>))      <span class="co"># 0.7071067811865476</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>math.atan(<span class="dv">3</span> <span class="op">/</span> (<span class="op">-</span><span class="dv">2</span>))             <span class="co"># -0.982793723247329 (IV мөч)</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>math.atan2(<span class="dv">3</span>, <span class="op">-</span><span class="dv">2</span>)               <span class="co"># 2.158798930342464  (II мөч)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <section id="хэрэглэгчийн-функц-ба-векторчлал-vectorization" class="level3" data-number="2.4.1">
 <h3 data-number="2.4.1" class="anchored" data-anchor-id="хэрэглэгчийн-функц-ба-векторчлал-vectorization"><span class="header-section-number">2.4.1</span> Хэрэглэгчийн функц ба векторчлал (Vectorization)</h3>
-<p>Тоон тооцоололд инженерийн эсвэл шинжлэх ухааны томьёог программд оруулах хэрэг түгээмэл гардаг. Жишээ нь 1-р бүлгийн (1.9) томьёогоор банжи үсрэгчийн хурдыг олж болно: <span class="math inline">\(v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)\)</span>. Үүнд <span class="math inline">\(v\)</span> — хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(t\)</span> — хугацаа (с). Параметрүүдийн утгыг оноосон бол үр дүнг ганц удаа тооцоолоход нэг Python команд хангалттай. Харин томьёог, жишээлбэл <span class="math inline">\(t\)</span>-ийн өөр өөр утгад давтан ашиглах бол <em>хэрэглэгчийн функц</em> болгон багцлах нь ашигтай. Хэрэглэгчийн функцийг дараагийн бүлгүүдэд дэлгэрэнгүй үзэх боловч одоо нэг жишээг харцгаая. Үүний тулд Spyder-ийн Editor цонхыг ашиглана. Анхдагчаар байгаа текстийг устгаад <code>def</code> түлхүүр үгээр функц бичнэ. Кодыг Run (▸) товч эсвэл <code>F5</code>-аар ажиллуулна. Console-д <code>runfile</code> гарч ирэх бөгөөд дараа нь <code>bungee(•)</code> функцийг Console-оос дуудаж болно:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bungee(t):</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> math.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>bungee(<span class="dv">10</span>)  <span class="co"># 49.42136691869133</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Тоон тооцоололд инженерийн эсвэл шинжлэх ухааны томьёог программд оруулах хэрэг түгээмэл гардаг. Жишээ нь 1-р бүлгийн (1.9) томьёогоор банжи үсрэгчийн хурдыг олж болно: <span class="math inline">\(v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)\)</span>. Үүнд <span class="math inline">\(v\)</span> — хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (<span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(t\)</span> — хугацаа (с). Параметрүүдийн утгыг оноосон бол үр дүнг ганц удаа тооцоолоход нэг Python команд хангалттай. Жишээлбэл:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">10</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m<span class="op">*</span>g<span class="op">/</span>cd) <span class="op">*</span> math.tanh(math.sqrt(cd<span class="op">*</span>g<span class="op">/</span>m) <span class="op">*</span> t)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:5.2f}</span><span class="st">'</span>.<span class="bu">format</span>(v))   <span class="co"># 49.42</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Харин томьёог, жишээлбэл <span class="math inline">\(t\)</span>-ийн өөр өөр утгад давтан ашиглах бол <em>хэрэглэгчийн функц</em> болгон багцлах нь ашигтай. Хэрэглэгчийн функцийг дараагийн бүлгүүдэд дэлгэрэнгүй үзэх боловч одоо нэг жишээг харцгаая. Үүний тулд Spyder-ийн Editor цонхыг ашиглана. Анхдагчаар байгаа текстийг устгаад <code>def</code> түлхүүр үгээр функц бичнэ. Кодыг Run (▸) товч эсвэл <code>F5</code>-аар ажиллуулна. Console-д <code>runfile</code> гарч ирэх бөгөөд дараа нь <code>bungee(•)</code> функцийг Console-оос дуудаж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bungee(t):</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>    v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> math.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> t)</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> v</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>bungee(<span class="dv">10</span>)  <span class="co"># 49.42136691869133</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Одоо NumPy-ийн тусламжтайгаар Python-д векторчлалыг (vectorization) үзүүлье. 0-ээс 20 хүртэл 2-ын алхамтай утгуудтай массив үүсгэж (<code>np.arange(0, 22, 2)</code>-ээр ч болно) параметрүүдийн утгыг оноож, хэрэглэгчийн функцэд ашигласан <code>math.tanh</code>-ийн оронд NumPy-ийн <strong><code>np.tanh</code></strong> функцийг хэрэглэнэ. Ингэснээр томьёо векторчлагдаж, <code>tm</code> массив <code>v</code> массив болж хувирна. Векторчлал нь <code>np.matrix</code> объектод ч ажилладаг. Хугацааны массиваас мөр матриц үүсгэж, <code>.transpose()</code>-оор баганан вектор болгоод тооцоолбол үр дүн нь баганан матриц болно:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)  <span class="co"># 0-ээс 20 хүртэл 2 алхамтай 11 цэг</span></span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Векторчилсон тооцоолол</span></span>
-<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Баганан вектор хэлбэрээр бодох</span></span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>tmmt <span class="op">=</span> np.matrix(tm).transpose()</span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>v_col <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tmmt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)  <span class="co"># 0-ээс 20 хүртэл 2 алхамтай 11 цэг</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Векторчилсон тооцоолол</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Баганан вектор хэлбэрээр бодох</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>tmmt <span class="op">=</span> np.matrix(tm).transpose()</span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>v_col <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tmmt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
 </section>
 <section id="sec-2-5" class="level2" data-number="2.5">
 <h2 data-number="2.5" class="anchored" data-anchor-id="sec-2-5"><span class="header-section-number">2.5</span> График байгуулах</h2>
 <p>Python нь Matplotlib модулийн <code>pylab</code> интерфэйсээр график хурдан, хялбар байгуулах боломжтой. Matplotlib-ийн илүү олон боломжийг дараагийн бүлгүүдэд танилцуулна. Хамгийн энгийн тохиолдолд өмнөх хэсгийн <code>tmmt</code> ба <code>v</code>-ээр <code>import pylab</code> хийгээд <code>pylab.plot(tmmt, v)</code> гэж бичихэд график Explorer цонхны Plots табд гарна. График дээр өөрчлөлт хийхийн тулд Editor дотор дараах командуудыг бичнэ. Гарчиг, тэнхлэгийн нэр, тор (grid) нэмсэн жишээ (<a href="#fig-2-2" class="quarto-xref">Зураг&nbsp;<span>2.2</span></a>):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>)</span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span> m <span class="op">=</span> <span class="fl">68.1</span><span class="op">;</span> cd <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>tm <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">20</span>, <span class="dv">11</span>)</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd) <span class="op">*</span> np.tanh(math.sqrt(cd <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>)</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="fig-2-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1129,19 +1186,19 @@ c_d = \frac{mg}{v_t^2}
 <section id="олон-муруй-давхарлах-ба-тайлбар-legend" class="level3" data-number="2.5.2">
 <h3 data-number="2.5.2" class="anchored" data-anchor-id="олон-муруй-давхарлах-ба-тайлбар-legend"><span class="header-section-number">2.5.2</span> Олон муруй давхарлах ба тайлбар (Legend)</h3>
 <p>Нэг график дээр хоёр муруй зурж, тайлбар (legend) өгч болно. Жишээлбэл, эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span> 20%-иар өсөж <span class="math inline">\(0.30\)</span> болвол юу болохыг судалъя. <code>plot()</code> бүрд <code>label</code> өгөөд <code>pylab.legend()</code> дуудна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Хязгаарын хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурч байгааг графикаас харна:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>cd1 <span class="op">=</span> <span class="fl">0.25</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>v1 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd1) <span class="op">*</span> np.tanh(math.sqrt(cd1 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>cd2 <span class="op">=</span> <span class="fl">0.30</span></span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>v2 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd2) <span class="op">*</span> np.tanh(math.sqrt(cd2 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v1, ls<span class="op">=</span><span class="st">'-'</span>,  c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>, label<span class="op">=</span><span class="st">'cd=0.25'</span>)</span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v2, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, label<span class="op">=</span><span class="st">'cd=0.30'</span>)</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>pylab.legend(loc<span class="op">=</span><span class="st">'lower right'</span>)</span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>cd1 <span class="op">=</span> <span class="fl">0.25</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>v1 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd1) <span class="op">*</span> np.tanh(math.sqrt(cd1 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>cd2 <span class="op">=</span> <span class="fl">0.30</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>v2 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd2) <span class="op">*</span> np.tanh(math.sqrt(cd2 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v1, ls<span class="op">=</span><span class="st">'-'</span>,  c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>, label<span class="op">=</span><span class="st">'cd=0.25'</span>)</span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v2, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, label<span class="op">=</span><span class="st">'cd=0.30'</span>)</span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Банжи үсрэгчийн хурд ба хугацааны хамаарал'</span>)</span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хугацаа, с'</span>)</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Хурд, м/с'</span>)</span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>pylab.legend(loc<span class="op">=</span><span class="st">'lower right'</span>)</span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="fig-2-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1156,15 +1213,15 @@ c_d = \frac{mg}{v_t^2}
 <section id="гистограмм-histogram" class="level3" data-number="2.5.3">
 <h3 data-number="2.5.3" class="anchored" data-anchor-id="гистограмм-histogram"><span class="header-section-number">2.5.3</span> Гистограмм (Histogram)</h3>
 <p>Шугаман графикаас гадна <code>pylab</code> интерфэйсээр өөр олон төрлийн график байгуулж болно. Инженер, эрдэмтэд өргөн хэрэглэдэг нэг жишээ нь гистограмм юм. Гистограммыг ихэвчлэн нэлээд олон тооны туршилтын өгөгдөлд байгуулна. Python-д ийм өгөгдлийг дотроос нь үүсгэх, эсвэл гаднаас унших боломжтой. Бид эхнийхийг үзүүлье. Editor-т шинэ файл нээж (<code>File → New file...</code>, <code>Ctrl-N</code>) <code>random</code> модулиар өгөгдөл үүсгэнэ (<a href="#fig-2-4" class="quarto-xref">Зураг&nbsp;<span>2.4</span></a>):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>testdata <span class="op">=</span> []  <span class="co"># Хоосон жагсаалт үүсгэх</span></span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1000</span>):  <span class="co"># 0-ээс 999 хүртэл 1000 удаа давтана</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Дундаж=100, стандарт хазайлт=15 хэвийн тархалттай тоо нэмэх</span></span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    testdata.append(random.normalvariate(<span class="dv">100</span>, <span class="dv">15</span>))</span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>pylab.hist(testdata, bins<span class="op">=</span><span class="dv">20</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>testdata <span class="op">=</span> []  <span class="co"># Хоосон жагсаалт үүсгэх</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1000</span>):  <span class="co"># 0-ээс 999 хүртэл 1000 удаа давтана</span></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Дундаж=100, стандарт хазайлт=15 хэвийн тархалттай тоо нэмэх</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>    testdata.append(random.normalvariate(<span class="dv">100</span>, <span class="dv">15</span>))</span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>pylab.hist(testdata, bins<span class="op">=</span><span class="dv">20</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="fig-2-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1205,45 +1262,45 @@ c_d = \frac{mg}{v_t^2}
 <div class="callout-body-container callout-body">
 <p><strong>Үндэслэл.</strong> Сурах бичгүүд нэрт инженер, эрдэмтдийн урьд өмнө боловсруулсан томьёогоор дүүрэн. Эдгээр нь маш хэрэгтэй ч бид өгөгдөл цуглуулж, шинжилж томьёог нөхөх шаардлага олонтоо гардаг. Заримдаа энэ нь шинэ томьёонд хүргэдэг. Гэвч эцсийн таамаглалын тэгшитгэлд хүрэхээсээ өмнө бид ихэвчлэн өгөгдлөө тооцоолж, график байгуулан “наадаж”, судалдаг. Ихэнх тохиолдолд зорилго нь өгөгдөлд нуугдсан зүй тогтол, механизмыг ойлгох явдал юм (<em>Exploratory Data Analysis</em>). Энэ жишээ судалгаанд Python ийм эрэл хайгуулын шинжилгээг хэрхэн хөнгөвчилдгийг үзүүлнэ. Үүний тулд (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтийн өгөгдлөөр чөлөөтэй унаж буй хүний эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span>-г үнэлнэ. Гэхдээ зөвхөн <span class="math inline">\(c_d\)</span>-г тооцоолоод зогсохгүй <code>pylab</code>-ийн график боломжоор өгөгдлийн зүй тогтлыг илрүүлнэ.</p>
 <p><strong>Бодолт.</strong> <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтийн өгөгдлийг, мөн чөлөөт уналтын хурдатгалыг Editor цонхонд оруулна. Кодын эхэнд <code>"""</code> тэмдгээр хүрээлсэн толгой тайлбар бичсэн нь баримтжуулалтын сайн дадал юм. Дараах кодоор <span class="math inline">\(c_d\)</span> болон түүний үндсэн статистик үзүүлэлтүүдийг (дундаж, минимум, максимум) бодно:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="co">Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> np.matrix(<span class="st">'83.6, 60.2, 72.1, 91.1, 92.9, 65.3, 80.9'</span>)</span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>vt <span class="op">=</span> np.matrix(<span class="st">'53.4, 48.5, 50.9, 55.7, 54.0, 47.7, 51.1'</span>)</span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span></span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын элемент бүрийг квадрат дэвшүүлэхэд ** бус np.power ашиглана</span></span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> g <span class="op">*</span> m <span class="op">/</span> np.power(vt, <span class="dv">2</span>)</span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cd)  <span class="co"># [[0.2876 0.2511 0.2730 0.2881 0.3125 0.2815 0.3039]]</span></span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Статистик үзүүлэлтүүд</span></span>
-<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>cdavg <span class="op">=</span> np.average(cd)</span>
-<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>cdmin <span class="op">=</span> np.<span class="bu">min</span>(cd)</span>
-<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>cdmax <span class="op">=</span> np.<span class="bu">max</span>(cd)</span>
-<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cd statistics'</span>)</span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'average ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdavg))</span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'minimum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmin))</span>
-<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'maximum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmax))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="co">Жишээ судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</span></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="co">"""</span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> np.matrix(<span class="st">'83.6, 60.2, 72.1, 91.1, 92.9, 65.3, 80.9'</span>)</span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>vt <span class="op">=</span> np.matrix(<span class="st">'53.4, 48.5, 50.9, 55.7, 54.0, 47.7, 51.1'</span>)</span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span></span>
+<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Матрицын элемент бүрийг квадрат дэвшүүлэхэд ** бус np.power ашиглана</span></span>
+<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> g <span class="op">*</span> m <span class="op">/</span> np.power(vt, <span class="dv">2</span>)</span>
+<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(cd)  <span class="co"># [[0.2876 0.2511 0.2730 0.2881 0.3125 0.2815 0.3039]]</span></span>
+<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-15"><a href="#cb21-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Статистик үзүүлэлтүүд</span></span>
+<span id="cb21-16"><a href="#cb21-16" aria-hidden="true" tabindex="-1"></a>cdavg <span class="op">=</span> np.average(cd)</span>
+<span id="cb21-17"><a href="#cb21-17" aria-hidden="true" tabindex="-1"></a>cdmin <span class="op">=</span> np.<span class="bu">min</span>(cd)</span>
+<span id="cb21-18"><a href="#cb21-18" aria-hidden="true" tabindex="-1"></a>cdmax <span class="op">=</span> np.<span class="bu">max</span>(cd)</span>
+<span id="cb21-19"><a href="#cb21-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-20"><a href="#cb21-20" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'cd statistics'</span>)</span>
+<span id="cb21-21"><a href="#cb21-21" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'average ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdavg))</span>
+<span id="cb21-22"><a href="#cb21-22" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'minimum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmin))</span>
+<span id="cb21-23"><a href="#cb21-23" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'maximum ='</span>, <span class="st">'</span><span class="sc">{0:5.3f}</span><span class="st">'</span>.<span class="bu">format</span>(cdmax))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><em>Анхаарах зүйл:</em> <code>np.matrix</code> объект дээр <code>**</code> оператор нь матрицын үржвэр гүйцэтгэдэг тул элемент бүрээр нь квадрат зэрэгт дэвшүүлэхийн тулд <code>np.power(vt, 2)</code> функцийг ашигласан байна. Харин <code>/</code> оператор нь элемент бүрээр хуваах үйлдлийг шууд гүйцэтгэнэ.</p>
 </div>
 </div>
 <section id="таамаглал-ба-зүй-тогтлын-шинжилгээ" class="level3" data-number="2.7.1">
 <h3 data-number="2.7.1" class="anchored" data-anchor-id="таамаглал-ба-зүй-тогтлын-шинжилгээ"><span class="header-section-number">2.7.1</span> Таамаглал ба зүй тогтлын шинжилгээ</h3>
 <p>Ингэснээр эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\)</span> бөгөөд <span class="math inline">\(0.251\)</span>-ээс <span class="math inline">\(0.313\text{ кг/м}\)</span> хүртэл утгатай болохыг харна. Одоо (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон дээрх дундаж <span class="math inline">\(c_d\)</span>-ээр хязгаарын хурдыг урьдчилан тооцоолж (<code>vpred</code>), хэмжсэн хязгаарын хурдтай харьцуулж үзье. Тооцоолсон болон хэмжсэн утга бүрэн тохирвол цэгүүд <span class="math inline">\(45^\circ\)</span>-ийн (1:1) шулуун дээр оршино. Үүнийг үнэлэхэд туслахаар тасархай шулууныг давхар зурна. Энд хэвлэлтийн өөр нэг форматыг харуулав (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>vpred <span class="op">=</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cdavg)</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>)</span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)  <span class="co"># [[53.607 45.49 49.783 55.96 56.51 47.377 52.734]]</span></span>
-<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(vt, vpred, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
-<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>pylab.plot([<span class="dv">48</span>, <span class="dv">56</span>], [<span class="dv">48</span>, <span class="dv">56</span>], ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, lw<span class="op">=</span><span class="fl">1.0</span>)</span>
-<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
-<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн хязгаарын хурдны харьцуулалт'</span>)</span>
-<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хэмжсэн утга (м/с)'</span>)</span>
-<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Таамагласан утга (м/с)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>vpred <span class="op">=</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cdavg)</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)  <span class="co"># [[53.607 45.49 49.783 55.96 56.51 47.377 52.734]]</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(vt, vpred, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>pylab.plot([<span class="dv">48</span>, <span class="dv">56</span>], [<span class="dv">48</span>, <span class="dv">56</span>], ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, lw<span class="op">=</span><span class="fl">1.0</span>)</span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн хязгаарын хурдны харьцуулалт'</span>)</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хэмжсэн утга (м/с)'</span>)</span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Таамагласан утга (м/с)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Эхний <code>plot</code> командад <code>mfc</code> (тэмдэглэгээний дүүргэлтийн өнгө), <code>mec</code> (тэмдэглэгээний хүрээний өнгө) тодорхойлолтыг, хоёр дахь <code>plot</code> командад <code>lw</code> (шугамын өргөн) аргументыг нэмсэн.</p>
 <div id="fig-2-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1256,12 +1313,12 @@ c_d = \frac{mg}{v_t^2}
 </figure>
 </div>
 <p>График нь таамагласан ба хэмжсэн хурдны хооронд тодорхой хэмжээний тохироо, мөн нэлээд хэлбэлзэл байгааг харуулж байна. Мөн бага хурдтай үед таамаглал доогуур, их хурдтай үед дээгүүр байна. Энэ нь эсэргүүцлийн коэффициент зүй тогтолтой, өөрөөр хэлбэл тогтмол биш байж болзошгүй гэсэн сэжиг төрүүлнэ. Үүнийг шалгахын тулд <span class="math inline">\(c_d\)</span>-г массаас хамааруулан зурна (<a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>pylab.plot(m, cd, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Масс (кг)'</span>)</span>
-<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Тооцоолсон эсэргүүцлийн коэффициент (кг/м)'</span>)</span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Эсэргүүцлийн коэффициент ба массын хамаарал'</span>)</span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>pylab.plot(m, cd, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Масс (кг)'</span>)</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Тооцоолсон эсэргүүцлийн коэффициент (кг/м)'</span>)</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Эсэргүүцлийн коэффициент ба массын хамаарал'</span>)</span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="fig-2-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1283,13 +1340,13 @@ c_d = \frac{C_D \rho A}{2}
 <section id="sec-ch2-problems" class="level2" data-number="2.8">
 <h2 data-number="2.8" class="anchored" data-anchor-id="sec-ch2-problems"><span class="header-section-number">2.8</span> Бодлогууд</h2>
 <p><strong>2.1</strong> Дараах Python командуудыг ажиллуулахад юу харагдахыг урьдчилан таамагла. Дараа нь ажиллуулж шалга. Эдгээр команд хэрхэн ажилладгийг тайлбарла. Шаардлагатай бол тусламжийн (help) эх сурвалжийг ашигла:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1,2,3 ; 2,4,6 ; 3,2,1'</span>)</span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(A)</span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>At <span class="op">=</span> A.transpose()<span class="op">;</span> <span class="bu">print</span>(At)</span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>A1 <span class="op">=</span> A[:, <span class="dv">2</span>]<span class="op">;</span> <span class="bu">print</span>(A1)</span>
-<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>nm <span class="op">=</span> np.<span class="bu">sum</span>(np.diag(A))<span class="op">;</span> <span class="bu">print</span>(nm)</span>
-<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>Ad <span class="op">=</span> np.delete(A, <span class="dv">1</span>, <span class="dv">0</span>)<span class="op">;</span> <span class="bu">print</span>(Ad)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> np.matrix(<span class="st">'1,2,3 ; 2,4,6 ; 3,2,1'</span>)</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(A)</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>At <span class="op">=</span> A.transpose()<span class="op">;</span> <span class="bu">print</span>(At)</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>A1 <span class="op">=</span> A[:, <span class="dv">2</span>]<span class="op">;</span> <span class="bu">print</span>(A1)</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>nm <span class="op">=</span> np.<span class="bu">sum</span>(np.diag(A))<span class="op">;</span> <span class="bu">print</span>(nm)</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>Ad <span class="op">=</span> np.delete(A, <span class="dv">1</span>, <span class="dv">0</span>)<span class="op">;</span> <span class="bu">print</span>(Ad)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>2.2</strong> Өгөгдсөн мужид <span class="math inline">\(t\)</span>-ийн 10 утга үүсгэн дараах томьёонуудаар <span class="math inline">\(y\)</span> векторыг бодож, тус бүрийн <span class="math inline">\(y(t)\)</span> графикийг байгуул:</p>
 <ul>
 <li><strong>(a)</strong> <span class="math inline">\(y = \dfrac{6t^3 - 3t - 4}{8\sin(5t)}, \quad 0.1 \le t \le 0.25\)</span></li>
