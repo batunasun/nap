@@ -990,33 +990,33 @@ y_{i+1} = y_i(1 - ah)
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> eulode(dydt,tspan,y0,h,<span class="op">*</span>args):</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    solve initial-value single ODEs with the Euler method</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">        dydt = function name that evaluates the derivative</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">        tspan = array of [ti,tf] where</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">                ti and tf are the initial and final values</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">                of the independent variable</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">        y0 = initial value of the dependent variable</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">        h = step size</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">        *args = additional argument to be passed to dydt</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">    output:</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">        t = an array of independent variable values</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">        y = an array of dependent variable values</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    анхны утгын нэг ердийн дифференциал тэгшитгэлийг Эйлерийн аргаар бодно</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    оролт:</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">        dydt = уламжлалыг тооцоолох функцийн нэр</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">        tspan = [ti,tf] массив; энд ti ба tf нь</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">                үл хамаарах хувьсагчийн</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">                анхны ба эцсийн утга</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">        y0 = хамаарах хувьсагчийн анхны утга</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">        h = алхмын хэмжээ</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">        *args = dydt-д дамжуулах нэмэлт аргумент</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">    гаралт:</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">        t = үл хамаарах хувьсагчийн утгуудын массив</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">        y = хамаарах хувьсагчийн утгуудын массив</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    ti <span class="op">=</span> tspan[<span class="dv">0</span>] <span class="op">;</span> tf <span class="op">=</span> tspan[<span class="dv">1</span>]</span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span>(tf<span class="op">&gt;</span>ti<span class="op">+</span>h): <span class="cf">return</span> <span class="st">'upper limit must be greater than lower limit'</span></span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> []</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    t.append(ti) <span class="co"># start the t array with ti</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    t.append(ti) <span class="co"># t массивыг ti-ээр эхлүүлэх</span></span>
 <span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    nsteps <span class="op">=</span> <span class="bu">int</span>((tf<span class="op">-</span>ti)<span class="op">/</span>h)</span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(nsteps): <span class="co"># add the rest of the t values</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(nsteps): <span class="co"># t-ийн үлдсэн утгуудыг нэмэх</span></span>
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>        t.append(ti<span class="op">+</span>(i<span class="op">+</span><span class="dv">1</span>)<span class="op">*</span>h)</span>
 <span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(t)</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> t[n<span class="op">-</span><span class="dv">1</span>] <span class="op">&lt;</span> tf: <span class="co"># check if t array is short of tf</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> t[n<span class="op">-</span><span class="dv">1</span>] <span class="op">&lt;</span> tf: <span class="co"># t массив tf-д хүрээгүй эсэхийг шалгах</span></span>
 <span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>        t.append(tf)</span>
 <span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>        n <span class="op">=</span> n<span class="op">+</span><span class="dv">1</span></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> np.zeros((n)) <span class="op">;</span> y[<span class="dv">0</span>] <span class="op">=</span> y0 <span class="co"># initialize y array</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> np.zeros((n)) <span class="op">;</span> y[<span class="dv">0</span>] <span class="op">=</span> y0 <span class="co"># y массивт анхны утга оноох</span></span>
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>        y[i<span class="op">+</span><span class="dv">1</span>] <span class="op">=</span> y[i] <span class="op">+</span> dydt(t[i],y[i],<span class="op">*</span>args)<span class="op">*</span>(t[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>t[i]) <span class="co"># Euler step</span></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>        y[i<span class="op">+</span><span class="dv">1</span>] <span class="op">=</span> y[i] <span class="op">+</span> dydt(t[i],y[i],<span class="op">*</span>args)<span class="op">*</span>(t[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>t[i]) <span class="co"># Эйлерийн алхам</span></span>
 <span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> t,y</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-22-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1864,39 +1864,39 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> rk4sys(dydt,tspan,y0,h<span class="op">=-</span><span class="fl">1.</span>,<span class="op">*</span>args):</span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co">    fourth-order Runge-Kutta method</span></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co">    for solving a system of ODEs</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">        dydt = function name that evaluates the derivatives</span></span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="co">        tspan = array of independent variable</span></span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co">        y0 = initial value of the dependent variable</span></span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a><span class="co">        h = step size (optional)</span></span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a><span class="co">        *args = additional argument to be passed to dydt</span></span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a><span class="co">    output:</span></span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a><span class="co">        t = array of independent variable values</span></span>
-<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a><span class="co">        y = array of dependent variable values</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co">    ердийн дифференциал тэгшитгэлийн системийг бодох</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co">    дөрөвдүгээр эрэмбийн Рунге-Куттын арга</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="co">    оролт:</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">        dydt = уламжлалуудыг тооцоолох функцийн нэр</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="co">        tspan = үл хамаарах хувьсагчийн массив</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co">        y0 = хамаарах хувьсагчийн анхны утга</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a><span class="co">        h = алхмын хэмжээ (заавал биш)</span></span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a><span class="co">        *args = dydt-д дамжуулах нэмэлт аргумент</span></span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a><span class="co">    гаралт:</span></span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a><span class="co">        t = үл хамаарах хувьсагчийн утгуудын массив</span></span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a><span class="co">        y = хамаарах хувьсагчийн утгуудын массив</span></span>
 <span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> np.<span class="bu">any</span>(np.diff(tspan) <span class="op">&lt;</span> <span class="dv">0</span>): <span class="cf">return</span> <span class="st">'tspan times must be ascending'</span></span>
-<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># check if only ti and tf spec'd and no value for h</span></span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># зөвхөн ti ба tf өгөгдсөн эсэх, h-ийн утгыг шалгах</span></span>
 <span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(tspan) <span class="op">==</span> <span class="dv">2</span> <span class="kw">and</span> h <span class="op">!=</span> <span class="op">-</span><span class="fl">1.</span>:</span>
 <span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>        ti <span class="op">=</span> tspan[<span class="dv">0</span>] <span class="op">;</span> tf <span class="op">=</span> tspan[<span class="dv">1</span>]</span>
 <span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>        nsteps <span class="op">=</span> <span class="bu">int</span>((tf<span class="op">-</span>ti)<span class="op">/</span>h)</span>
 <span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> []</span>
 <span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>        t.append(ti)</span>
-<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(nsteps):  <span class="co"># add the rest of the t values</span></span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(nsteps):  <span class="co"># t-ийн үлдсэн утгуудыг нэмэх</span></span>
 <span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>            t.append(ti<span class="op">+</span>(i<span class="op">+</span><span class="dv">1</span>)<span class="op">*</span>h)</span>
 <span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>        n <span class="op">=</span> <span class="bu">len</span>(t)</span>
-<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t[n<span class="op">-</span><span class="dv">1</span>] <span class="op">&lt;</span> tf:  <span class="co"># check if t array is short of tf</span></span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t[n<span class="op">-</span><span class="dv">1</span>] <span class="op">&lt;</span> tf:  <span class="co"># t массив tf-д хүрээгүй эсэхийг шалгах</span></span>
 <span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>            t.append(tf)</span>
 <span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>            n <span class="op">=</span> n<span class="op">+</span><span class="dv">1</span></span>
 <span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
-<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>        n <span class="op">=</span> <span class="bu">len</span>(tspan)  <span class="co"># here if tspan contains step times</span></span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>        n <span class="op">=</span> <span class="bu">len</span>(tspan)  <span class="co"># tspan алхмын хугацаануудыг агуулсан бол энд</span></span>
 <span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a>        t <span class="op">=</span> tspan</span>
 <span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>    neq <span class="op">=</span> <span class="bu">len</span>(y0)</span>
-<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> np.zeros((n,neq))  <span class="co"># set up 2-D array for dependent variables</span></span>
+<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>    y <span class="op">=</span> np.zeros((n,neq))  <span class="co"># хамаарах хувьсагчдын 2 хэмжээст массив байгуулах</span></span>
 <span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(neq):</span>
-<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>        y[<span class="dv">0</span>,j] <span class="op">=</span> y0[j]  <span class="co"># set first elements to initial conditions</span></span>
-<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):  <span class="co"># 4th order RK</span></span>
+<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>        y[<span class="dv">0</span>,j] <span class="op">=</span> y0[j]  <span class="co"># эхний элементүүдэд анхны нөхцөлийг оноох</span></span>
+<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):  <span class="co"># 4-р эрэмбийн РК</span></span>
 <span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>        hh <span class="op">=</span> t[i<span class="op">+</span><span class="dv">1</span>] <span class="op">-</span> t[i]</span>
 <span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a>        k1 <span class="op">=</span> dydt(t[i],y[i,:],<span class="op">*</span>args)</span>
 <span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>        ymid <span class="op">=</span> y[i,:] <span class="op">+</span> k1<span class="op">*</span>hh<span class="op">/</span><span class="fl">2.</span></span>

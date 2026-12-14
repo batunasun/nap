@@ -1222,18 +1222,18 @@ x_2 = \frac{0.25(1) - 0(0.7780)}{0.25 - 0 - 0.7780 + 1} = 0.53056
 <p>Үл хөдлөх цэгийн давталтын аргын Python функцийг доор харуулав.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> fixpt(g,x0,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">    This function solves x=g(x) using fixed-point iteration.</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">    The method is repeated until either the relative error falls below Ea (default 1.e-7)</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    or maxit (default 30) is reached.</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = name of the function for g(x)</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = initial guess for x</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = relative error threshold</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = maximum number of iterations</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = solution estimate</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = relative error</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = number of iterations</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц x=g(x) тэгшитгэлийг үл хөдлөх цэгийн давталтаар бодно.</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = g(x) функцийн нэр</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн анхны таамаг</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = шийдийн үнэлгээ</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>        x1 <span class="op">=</span> g(x0)</span>
@@ -1258,19 +1258,19 @@ Number of iterations = 23</code></pre>
 <p>Вегштейний аргын хувьд <code>fixpt</code> кодыг хоёр анхны таамаг болон Вегштейний томьёог оруулахаар өөрчилнө. Функц нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> wegstein(g,x0,x1,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">    This function solves x=g(x) using the Wegstein method.</span></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">    The method is repeated until either the relative error falls below Ea (default 1.e-7)</span></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">    or maxit (default 30) is reached.</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = name of the function for g(x)</span></span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = first initial guess for x</span></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = second initial guess for x</span></span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = relative error threshold</span></span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = maximum number of iterations</span></span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x2 = solution estimate</span></span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = relative error</span></span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = number of iterations</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц x=g(x) тэгшитгэлийг Вегштейний аргаар бодно.</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = g(x) функцийн нэр</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн эхний анхны таамаг</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = x-ийн хоёр дахь анхны таамаг</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x2 = шийдийн үнэлгээ</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>        x2 <span class="op">=</span> (x1<span class="op">*</span>g(x0)<span class="op">-</span>x0<span class="op">*</span>g(x1))<span class="op">/</span>(x1<span class="op">-</span>x0<span class="op">-</span>g(x1)<span class="op">+</span>g(x0))</span>
@@ -1587,20 +1587,20 @@ Number of iterations =      5</code></pre>
 <div aria-describedby="fig-6-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> newtraph(f,fp,x0,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co">    This function solves f(x)=0 using the Newton-Raphson method.</span></span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co">    The method is repeated until either the relative error falls below Ea (default 1.e-7)</span></span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co">    or maxit (default 30) is reached.</span></span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co">      f = name of the function for f(x)</span></span>
-<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="co">      fp = name of the function for f'(x)</span></span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = initial guess for x</span></span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = relative error threshold</span></span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = maximum number of iterations</span></span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = solution estimate</span></span>
-<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a><span class="co">      f(x1) = equation error at solution estimate</span></span>
-<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = relative error</span></span>
-<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = number of iterations</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц f(x)=0 тэгшитгэлийг Ньютон-Рафсоны аргаар бодно.</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co">      f = f(x) функцийн нэр</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="co">      fp = f'(x) функцийн нэр</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн анхны таамаг</span></span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = шийдийн үнэлгээ</span></span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a><span class="co">      f(x1) = шийдийн үнэлгээ дээрх тэгшитгэлийн алдаа</span></span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
 <span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>        x1 <span class="op">=</span> x0 <span class="op">-</span> f(x0)<span class="op">/</span>fp(x0)</span>
@@ -1646,13 +1646,13 @@ f(m) = \sqrt{\frac{mg}{c_d}} \tanh\left(\sqrt{\frac{g c_d}{m}} t\right) - v
 <span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    fp2 <span class="op">=</span> g<span class="op">/</span><span class="dv">2</span><span class="op">/</span>m<span class="op">*</span>t<span class="op">*</span>sech(np.sqrt(g<span class="op">*</span>cd<span class="op">/</span>m)<span class="op">*</span>t)<span class="op">**</span><span class="dv">2</span></span>
 <span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> fp1<span class="op">-</span>fp2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>NumPy модульд <code>sech</code> функц байхгүй тул бид дараах функцийг нэмнэ:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sech(x): <span class="co"># numpy doesn't have sech(x)</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sech(x): <span class="co"># numpy-д sech(x) байдаггүй</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">1</span><span class="op">/</span>np.cosh(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>мөн <code>newtraph</code> функцийг дуудаж үр дүнг харуулах код нь:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.25</span> <span class="co"># kg/m</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dv">36</span> <span class="co"># m/s</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># s</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="dv">140</span> <span class="co"># kg</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.25</span> <span class="co"># кг/м</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dv">36</span> <span class="co"># м/с</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># с</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="dv">140</span> <span class="co"># кг</span></span>
 <span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>(xsoln,fxsoln,ea,n) <span class="op">=</span> newtraph(<span class="kw">lambda</span> m: f(m,cd,t,v),<span class="kw">lambda</span> m: fp(m,cd,t,v),x0,Ea<span class="op">=</span><span class="fl">1.e-5</span>)</span>
 <span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = </span><span class="sc">{0:8.5g}</span><span class="st">'</span>.<span class="bu">format</span>(xsoln))</span>
 <span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Function value at solution = </span><span class="sc">{0:8.5e}</span><span class="st">'</span>.<span class="bu">format</span>(fxsoln))</span>
@@ -1925,23 +1925,23 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> a <span class="op">;</span> fc <span class="op">=</span> fa <span class="op">;</span> d <span class="op">=</span> b <span class="op">-</span> c <span class="op">;</span> e <span class="op">=</span> d</span>
 <span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
 <span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> fb <span class="op">==</span> <span class="dv">0</span>: <span class="cf">break</span></span>
-<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> np.sign(fa) <span class="op">==</span> np.sign(fb): <span class="co"># rearrange points as req'd</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> np.sign(fa) <span class="op">==</span> np.sign(fb): <span class="co"># шаардлагатай бол цэгүүдийн байрыг солих</span></span>
 <span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>            a <span class="op">=</span> c <span class="op">;</span> fa <span class="op">=</span> fc <span class="op">;</span> d <span class="op">=</span> b <span class="op">-</span> c <span class="op">;</span> e <span class="op">=</span> d</span>
 <span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">abs</span>(fa) <span class="op">&lt;</span> <span class="bu">abs</span>(fb):</span>
 <span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>            c <span class="op">=</span> b <span class="op">;</span> b <span class="op">=</span> a <span class="op">;</span> a <span class="op">=</span> c</span>
 <span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>            fc <span class="op">=</span> fb <span class="op">;</span> fb <span class="op">=</span> fa <span class="op">;</span> fa <span class="op">=</span> fc</span>
-<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>        m <span class="op">=</span> (a<span class="op">-</span>b)<span class="op">/</span><span class="dv">2</span> <span class="co"># termination test and possible exit</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>        m <span class="op">=</span> (a<span class="op">-</span>b)<span class="op">/</span><span class="dv">2</span> <span class="co"># зогсох нөхцөлийг шалгаж, биелбэл гарах</span></span>
 <span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>        tol <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> eps <span class="op">*</span> <span class="bu">max</span>(<span class="bu">abs</span>(b), <span class="fl">1.0</span>)</span>
 <span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">abs</span>(m) <span class="op">&lt;=</span> tol <span class="kw">or</span> fb <span class="op">==</span> <span class="dv">0</span>: <span class="cf">break</span></span>
-<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>        <span class="co"># choose open methods or bisection</span></span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>        <span class="co"># нээлттэй арга эсвэл таллан хуваахыг сонгох</span></span>
 <span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">abs</span>(e) <span class="op">&gt;=</span> tol <span class="kw">and</span> <span class="bu">abs</span>(fc) <span class="op">&gt;</span> <span class="bu">abs</span>(fb):</span>
 <span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>            s <span class="op">=</span> fb<span class="op">/</span>fc</span>
 <span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> a <span class="op">==</span> c:</span>
-<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>                <span class="co"># secant method here</span></span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>                <span class="co"># энд огтлогчийн арга</span></span>
 <span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>                p <span class="op">=</span> <span class="dv">2</span><span class="op">*</span>m<span class="op">*</span>s</span>
 <span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a>                q <span class="op">=</span> <span class="dv">1</span> <span class="op">-</span> s</span>
 <span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a>            <span class="cf">else</span>:</span>
-<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>                <span class="co"># inverse quadratic interpolation here</span></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>                <span class="co"># энд урвуу квадрат интерполяци</span></span>
 <span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a>                q <span class="op">=</span> fc<span class="op">/</span>fa <span class="op">;</span> r <span class="op">=</span> fb<span class="op">/</span>fa</span>
 <span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>                p <span class="op">=</span> s <span class="op">*</span> (<span class="dv">2</span><span class="op">*</span>m<span class="op">*</span>q<span class="op">*</span>(q<span class="op">-</span>r)<span class="op">-</span>(b<span class="op">-</span>c)<span class="op">*</span>(r<span class="op">-</span><span class="dv">1</span>))</span>
 <span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a>                q <span class="op">=</span> (q<span class="op">-</span><span class="dv">1</span>)<span class="op">*</span>(r<span class="op">-</span><span class="dv">1</span>)<span class="op">*</span>(s<span class="op">-</span><span class="dv">1</span>)</span>
@@ -1954,7 +1954,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a>            <span class="cf">else</span>:</span>
 <span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a>                d <span class="op">=</span> m <span class="op">;</span> e <span class="op">=</span> m</span>
 <span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>            <span class="co"># bisection here</span></span>
+<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>            <span class="co"># энд таллан хуваах арга</span></span>
 <span id="cb17-39"><a href="#cb17-39" aria-hidden="true" tabindex="-1"></a>            d <span class="op">=</span> m <span class="op">;</span> e <span class="op">=</span> m</span>
 <span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a>        c <span class="op">=</span> b <span class="op">;</span> fc <span class="op">=</span> fb</span>
 <span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">abs</span>(d) <span class="op">&gt;</span> tol:</span>
@@ -2202,12 +2202,12 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}} = \frac{1}{\left\{-1.8\log_{10}\left[\le
 <p>Тоон аргаар язгуурыг тодорхойлохоос өмнө <span class="math inline">\(f\)</span>-ийн өөр өөр утгууд дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> -ийн шинж чанарыг ажиглах нь тустай. Энэ Python скрипт үүнийг бидний өмнөөс гүйцэтгэнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
-<span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># kg/m3</span></span>
-<span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> <span class="fl">1.79e-5</span> <span class="co"># Pa*s</span></span>
-<span id="cb44-5"><a href="#cb44-5" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.005</span> <span class="co"># m</span></span>
-<span id="cb44-6"><a href="#cb44-6" aria-hidden="true" tabindex="-1"></a>V <span class="op">=</span> <span class="dv">40</span> <span class="co"># m/s</span></span>
-<span id="cb44-7"><a href="#cb44-7" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1.5e-6</span> <span class="co"># m</span></span>
-<span id="cb44-8"><a href="#cb44-8" aria-hidden="true" tabindex="-1"></a>Re <span class="op">=</span> rho<span class="op">*</span>V<span class="op">*</span>D<span class="op">/</span>mu <span class="co"># Reynolds number</span></span>
+<span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># кг/м3</span></span>
+<span id="cb44-4"><a href="#cb44-4" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> <span class="fl">1.79e-5</span> <span class="co"># Па*с</span></span>
+<span id="cb44-5"><a href="#cb44-5" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.005</span> <span class="co"># м</span></span>
+<span id="cb44-6"><a href="#cb44-6" aria-hidden="true" tabindex="-1"></a>V <span class="op">=</span> <span class="dv">40</span> <span class="co"># м/с</span></span>
+<span id="cb44-7"><a href="#cb44-7" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1.5e-6</span> <span class="co"># м</span></span>
+<span id="cb44-8"><a href="#cb44-8" aria-hidden="true" tabindex="-1"></a>Re <span class="op">=</span> rho<span class="op">*</span>V<span class="op">*</span>D<span class="op">/</span>mu <span class="co"># Рейнольдсын тоо</span></span>
 <span id="cb44-9"><a href="#cb44-9" aria-hidden="true" tabindex="-1"></a>f <span class="op">=</span> np.logspace(<span class="op">-</span><span class="dv">3</span>,<span class="op">-</span><span class="dv">1</span>,<span class="dv">100</span>)</span>
 <span id="cb44-10"><a href="#cb44-10" aria-hidden="true" tabindex="-1"></a>fs <span class="op">=</span> <span class="dv">1</span><span class="op">/</span>np.sqrt(f)</span>
 <span id="cb44-11"><a href="#cb44-11" aria-hidden="true" tabindex="-1"></a>fr <span class="op">=</span> <span class="op">-</span><span class="dv">4</span><span class="op">*</span>np.log10(eps<span class="op">/</span><span class="fl">3.7</span><span class="op">/</span>D<span class="op">+</span><span class="fl">1.26</span><span class="op">/</span>Re<span class="op">/</span>np.sqrt(f))</span>
@@ -2220,12 +2220,12 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}} = \frac{1}{\left\{-1.8\log_{10}\left[\le
 <p>Үргэлжилсэн шугам нь тасархай <span class="math inline">\(45^\circ\)</span>-ийн шулууныг огтолж буй цэг дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> -ийн хоёр тал тэнцүү байна. Энэ нь ойролцоогоор <span class="math inline">\(12\)</span> гэсэн утга дээр тохиолдож байна. Энэ нь үрэлтийн коэффициент <span class="math inline">\(\cong 0.007\)</span> болохыг илтгэнэ. Мөн үргэлжилсэн шугамын налалтын абсолют утга <span class="math inline">\(|\text{налалт}|\)</span> нь нэгээс хамаагүй бага байгааг бид анзаарч байна. Энэ нь үл хөдлөх цэгийн давталт эсвэл Вегштейний арга зэрэг тойрог арга нийлнэ гэдгийг бидэнд хэлж өгч байна. Түүнчлэн налалт маш бага тул эдгээр арга хурдан нийлнэ гэдгийг илтгэнэ.</p>
 <p>Доор бид <span class="math inline">\(f\)</span>-ийн нарийн утгыг олохын тулд өөрсдийн <code>fixpt</code> функцийг ашиглая.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># kg/m3</span></span>
-<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> <span class="fl">1.79e-5</span> <span class="co"># Pa*s</span></span>
-<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.005</span> <span class="co"># m</span></span>
-<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>V <span class="op">=</span> <span class="dv">40</span> <span class="co"># m/s</span></span>
-<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1.5e-6</span> <span class="co"># m</span></span>
-<span id="cb45-7"><a href="#cb45-7" aria-hidden="true" tabindex="-1"></a>Re <span class="op">=</span> rho<span class="op">*</span>V<span class="op">*</span>D<span class="op">/</span>mu <span class="co"># Reynolds number</span></span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># кг/м3</span></span>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> <span class="fl">1.79e-5</span> <span class="co"># Па*с</span></span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.005</span> <span class="co"># м</span></span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>V <span class="op">=</span> <span class="dv">40</span> <span class="co"># м/с</span></span>
+<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">1.5e-6</span> <span class="co"># м</span></span>
+<span id="cb45-7"><a href="#cb45-7" aria-hidden="true" tabindex="-1"></a>Re <span class="op">=</span> rho<span class="op">*</span>V<span class="op">*</span>D<span class="op">/</span>mu <span class="co"># Рейнольдсын тоо</span></span>
 <span id="cb45-8"><a href="#cb45-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb45-9"><a href="#cb45-9" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> g(f):</span>
 <span id="cb45-10"><a href="#cb45-10" aria-hidden="true" tabindex="-1"></a>    fr <span class="op">=</span> <span class="op">-</span><span class="dv">4</span><span class="op">*</span>np.log10(eps<span class="op">/</span><span class="fl">3.7</span><span class="op">/</span>D<span class="op">+</span><span class="fl">1.26</span><span class="op">/</span>Re<span class="op">/</span>np.sqrt(f))</span>
@@ -2279,8 +2279,8 @@ Number of iterations =  7</code></pre>
 <p>Энэхүү тохиолдлын судалгааг дуусгахын тулд одоо бид үрэлтийн коэффициентийг олох Коулбрукийн тэгшитгэлийг бодох хэд хэдэн аргатай болсон тул Рейнольдсын тооны өргөн мужид үүнийг Хааландын ил тэгшитгэлтэй график аргаар харьцуулж болно. Сүүлийнх нь хялбаршуулсан хувилбар тул хэрэв түүний үр дүн ижил байвал бид язгуур олох арга хэрэглэх шаардлагагүй болно.</p>
 <p>Ердийн 2 инчийн ган хоолойн хувьд <span class="math inline">\(D = 0.0605\text{ м}\)</span> ба <span class="math inline">\(\varepsilon = 45\ \mu\text{м}\)</span>. Энэхүү Python код нь харьцуулалтыг гүйцэтгэнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.0605</span> <span class="co"># m</span></span>
-<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">45e-6</span> <span class="co"># m</span></span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>D <span class="op">=</span> <span class="fl">0.0605</span> <span class="co"># м</span></span>
+<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>eps <span class="op">=</span> <span class="fl">45e-6</span> <span class="co"># м</span></span>
 <span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> g(f,Re):</span>
 <span id="cb51-6"><a href="#cb51-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">1</span><span class="op">/</span>np.sqrt(f)<span class="op">+</span><span class="dv">4</span><span class="op">*</span>np.log10(eps<span class="op">/</span><span class="fl">3.7</span><span class="op">/</span>D<span class="op">+</span><span class="fl">1.26</span><span class="op">/</span>Re<span class="op">/</span>np.sqrt(f))</span>

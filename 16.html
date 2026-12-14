@@ -1278,14 +1278,14 @@ f_{\min} = \frac{1}{t_n} = \frac{1}{0.16 \text{ с}} = 6.25 \text{ Гц}
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># compute the time series</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># хугацааны цувааг тооцоолох</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">8</span> <span class="op">;</span> dt <span class="op">=</span> <span class="fl">0.02</span> <span class="op">;</span> fs <span class="op">=</span> <span class="dv">1</span><span class="op">/</span>dt <span class="op">;</span> T <span class="op">=</span> <span class="fl">0.16</span></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>tspan <span class="op">=</span> np.arange(<span class="dv">0</span>,n)<span class="op">/</span>fs</span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> np.cos(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">12.5</span><span class="op">*</span>tspan) <span class="op">+</span> np.sin(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">18.75</span><span class="op">*</span>tspan)</span>
 <span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co"># create a frame for 2 subplots</span></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># and plot the time samples</span></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co"># as the first subplot</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co"># 2 дэд график бүхий зураг үүсгэж,</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># хугацааны түүврийг эхний</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co"># дэд график болгон зурах</span></span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>fig<span class="op">=</span>plt.figure()</span>
 <span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>ax1 <span class="op">=</span> fig.add_subplot(<span class="dv">211</span>)</span>
 <span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>fig.subplots_adjust(hspace<span class="op">=</span><span class="fl">0.5</span>)</span>
@@ -1294,7 +1294,7 @@ f_{\min} = \frac{1}{t_n} = \frac{1}{0.16 \text{ с}} = 6.25 \text{ Гц}
 <span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>ax1.set_xlabel(<span class="st">'a) f(t) vs. time (s)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><a href="#sec-16-5" class="quarto-xref"><span>Хэсэг 16.5</span></a> -ын эхэнд дурдсанчлан <code>tspan</code> сүүлийн цэгийг орхиж байгааг анзаарна уу.</p>
 <p><code>fft</code> функцээр DFT-г тооцоолж, үр дүнг харуулж болно.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># compute and print the DFT</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># DFT-г тооцоолж хэвлэх</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>,suppress<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)<span class="op">/</span>n</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(Y)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1371,8 +1371,8 @@ f_{\min} = \frac{1}{t_n} = \frac{1}{0.16 \text{ с}} = 6.25 \text{ Гц}
 </table>
 <p><code>fft</code> нь <span class="math inline">\(12.5\)</span> Гц ба <span class="math inline">\(18.75\)</span> Гц дохиог илрүүлсэн байгааг анзаарна уу. Түүнчлэн хүснэгтэд түүнээс их давтамжууд илүүдэл болохыг заахын тулд бид Найквистийн давтамжийг тодруулав. Өөрөөр хэлбэл, тэдгээр нь Найквистийн давтамжаас бага үр дүнгийн тусгал л юм.</p>
 <p>Matplotlib модулийн <code>stem</code> графикийн хэлбэрээр DFT утгуудын хэмжээг давтамжийн эсрэг байгуулсан график нэмье:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># plot the magnitude of the DFT</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># as the second subplot</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># DFT-ийн хэмжээг хоёр дахь</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># дэд график болгон зурах</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>Ymag <span class="op">=</span> <span class="bu">abs</span>(Y[<span class="dv">1</span>:])</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>freq <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">/</span>T</span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>ax2 <span class="op">=</span> fig.add_subplot(<span class="dv">212</span>)</span>
@@ -1420,13 +1420,13 @@ P_k = |\tilde{c}_k|^2 \qquad \text{эсвэл} \qquad P(\omega) = |F(\omega)|^2
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># compute the DFT</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># DFT-г тооцоолох</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">8</span> <span class="op">;</span> dt <span class="op">=</span> <span class="fl">0.02</span> <span class="op">;</span> fs <span class="op">=</span> <span class="dv">1</span><span class="op">/</span>dt <span class="op">;</span> T <span class="op">=</span> <span class="fl">0.16</span></span>
 <span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>tspan <span class="op">=</span> np.arange(<span class="dv">0</span>,n)<span class="op">/</span>fs</span>
 <span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> np.cos(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">12.5</span><span class="op">*</span>tspan) <span class="op">+</span> np.sin(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">18.75</span><span class="op">*</span>tspan)</span>
 <span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)<span class="op">/</span>n</span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>freq <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">/</span>T</span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="co"># compute and plot the power spectrum</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="co"># чадлын спектрийг тооцоолж зурах</span></span>
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>nyquist <span class="op">=</span> fs<span class="op">/</span><span class="dv">2</span></span>
 <span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>n2 <span class="op">=</span> <span class="bu">int</span>(n<span class="op">/</span><span class="dv">2</span>)</span>
 <span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>fP <span class="op">=</span> freq[<span class="dv">0</span>:n2]</span>
@@ -1501,7 +1501,7 @@ P_k = |\tilde{c}_k|^2 \qquad \text{эсвэл} \qquad P(\omega) = |F(\omega)|^2
 <span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)</span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>fs <span class="op">=</span> <span class="dv">1</span>  <span class="co"># 1/yr</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>fs <span class="op">=</span> <span class="dv">1</span>  <span class="co"># 1/жил</span></span>
 <span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(yr)</span>
 <span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>f <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">*</span>fs<span class="op">/</span>n</span>
 <span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>n2 <span class="op">=</span> <span class="bu">int</span>(n<span class="op">/</span><span class="dv">2</span>)</span>

@@ -1528,9 +1528,9 @@ Sample mean = 0.2509
 Sample std dev = 0.0144</code></pre>
 <p>Туршилтаар олсон дундаж ба стандарт хазайлтын үнэлгээ нь онолын утгуудад маш ойр байгааг анзаараарай. Хэрэв түүврийн хэмжээ хамаагүй бага байсан бол гистограммын хазайлт илүү их, үнэлгээнүүд ийм ойр байхгүй байх байсан.</p>
 <p>1,000 <span class="math inline">\(c_d\)</span> утгыг аналитик шийдэд ашиглан <span class="math inline">\(t = 4\ \text{с}\)</span> дахь хурдны үр дүнгийн тархалтыг тооцоолж болно.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># m/s2</span></span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="fl">68.1</span> <span class="co"># kg</span></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># s</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># м/с2</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="fl">68.1</span> <span class="co"># кг</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># с</span></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>vrand <span class="op">=</span> np.sqrt(m<span class="op">*</span>g<span class="op">/</span>cdrand)<span class="op">*</span>np.tanh(np.sqrt(g<span class="op">*</span>cdrand<span class="op">/</span>m)<span class="op">*</span>t)</span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
 <span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>pylab.hist(vrand,bins<span class="op">=</span><span class="dv">10</span>,<span class="bu">range</span><span class="op">=</span>[<span class="fl">33.11</span>,<span class="fl">33.62</span>],color<span class="op">=</span><span class="st">'w'</span>,edgecolor<span class="op">=</span><span class="st">'k'</span>,linewidth<span class="op">=</span><span class="fl">2.</span>)</span>
@@ -1595,9 +1595,9 @@ Sample std dev = 0.0144</code></pre>
 <span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>           edgecolor<span class="op">=</span><span class="st">'k'</span>,linewidth<span class="op">=</span><span class="fl">2.</span>)</span>
 <span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Drag Coefficient - kg/m'</span>)</span>
 <span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'a) Distribution of Drag Coefficient'</span>)</span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># m/s2</span></span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="fl">68.1</span> <span class="co"># kg</span></span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># s</span></span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># м/с2</span></span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="fl">68.1</span> <span class="co"># кг</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># с</span></span>
 <span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a>vnorm <span class="op">=</span> np.sqrt(m<span class="op">*</span>g<span class="op">/</span>cdnorm)<span class="op">*</span>np.tanh(np.sqrt(g<span class="op">*</span>cdnorm<span class="op">/</span>m)<span class="op">*</span>t)</span>
 <span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a>vmin <span class="op">=</span> np.<span class="bu">min</span>(vnorm)</span>
 <span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a>vmax <span class="op">=</span> np.<span class="bu">max</span>(vnorm)</span>

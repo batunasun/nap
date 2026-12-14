@@ -995,15 +995,15 @@ s_2(x) = 1.0 + \frac{2.5 - 1.0}{7.0 - 4.5}(5 - 4.5) = 1.3
 <p>Дараа нь хайлтын функцийг программчилна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> TableLookup2(Row,Col,RowNames,ColNames,TableData):</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Function for lookup in a two-dimensional table.</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">        Row = name in row array</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">        Col = name in column array</span></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">        RowNames = row array</span></span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">        ColNames = column array</span></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">        TableData = two-dimensional array of data in table</span></span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co">        TableValue = value extracted from table</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Хоёр хэмжээст хүснэгтээс утга хайх функц.</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">        Row = мөрийн массив дахь нэр</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">        Col = баганын массив дахь нэр</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">        RowNames = мөрийн нэрсийн массив</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">        ColNames = баганын нэрсийн массив</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">        TableData = хүснэгтийн өгөгдлийн хоёр хэмжээст массив</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co">        TableValue = хүснэгтээс авсан утга</span></span>
 <span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(RowNames) <span class="op">;</span> m <span class="op">=</span> <span class="bu">len</span>(ColNames)</span>
 <span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>    nt <span class="op">=</span> np.size(TableData,<span class="dv">0</span>)</span>
@@ -1058,9 +1058,9 @@ s_2(x) = 1.0 + \frac{2.5 - 1.0}{7.0 - 4.5}(5 - 4.5) = 1.3
 <span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> xx <span class="op">&lt;</span> x[<span class="dv">0</span>] <span class="kw">or</span> xx <span class="op">&gt;</span> x[n<span class="op">-</span><span class="dv">1</span>]:</span>
 <span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'input value out of range of table'</span></span>
 <span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> xx <span class="op">==</span> x[i]: <span class="co"># check for an exact match</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> xx <span class="op">==</span> x[i]: <span class="co"># яг тэнцүү эсэхийг шалгах</span></span>
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> y[i]</span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[i] <span class="op">&gt;</span> xx: <span class="co"># check for upper interval</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[i] <span class="op">&gt;</span> xx: <span class="co"># завсрын дээд хязгаарыг шалгах</span></span>
 <span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>            i2 <span class="op">=</span> i</span>
 <span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
 <span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>    xint <span class="op">=</span> (xx<span class="op">-</span>x[i2<span class="op">-</span><span class="dv">1</span>])<span class="op">/</span>(x[i2]<span class="op">-</span>x[i2<span class="op">-</span><span class="dv">1</span>])<span class="op">*</span>(y[i2]<span class="op">-</span>y[i2<span class="op">-</span><span class="dv">1</span>])<span class="op">+</span>y[i2<span class="op">-</span><span class="dv">1</span>]</span>
@@ -1090,11 +1090,11 @@ s_2(x) = 1.0 + \frac{2.5 - 1.0}{7.0 - 4.5}(5 - 4.5) = 1.3
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">'input value out of range of table'</span></span>
 <span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    iL <span class="op">=</span> <span class="dv">0</span> <span class="op">;</span> iU <span class="op">=</span> n<span class="op">-</span><span class="dv">1</span></span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> iU <span class="op">-</span> iL <span class="op">&lt;=</span> <span class="dv">1</span>: <span class="cf">break</span> <span class="co"># exit when the subscript index is 1</span></span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>        iM <span class="op">=</span> <span class="bu">int</span>((iL<span class="op">+</span>iU)<span class="op">/</span><span class="dv">2</span>) <span class="co"># compute the midpoint index</span></span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> x[iM] <span class="op">==</span> xx: <span class="co"># check for an exact match</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> iU <span class="op">-</span> iL <span class="op">&lt;=</span> <span class="dv">1</span>: <span class="cf">break</span> <span class="co"># индексийн зөрүү 1 болоход гарах</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>        iM <span class="op">=</span> <span class="bu">int</span>((iL<span class="op">+</span>iU)<span class="op">/</span><span class="dv">2</span>) <span class="co"># дундаж цэгийн индексийг тооцоолох</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> x[iM] <span class="op">==</span> xx: <span class="co"># яг тэнцүү эсэхийг шалгах</span></span>
 <span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> y[iM]</span>
-<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[iM] <span class="op">&lt;</span> xx: <span class="co"># adjust upper or lower index</span></span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[iM] <span class="op">&lt;</span> xx: <span class="co"># дээд эсвэл доод индексийг өөрчлөх</span></span>
 <span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>            iL <span class="op">=</span> iM</span>
 <span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
 <span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>            iU <span class="op">=</span> iM</span>
@@ -1499,24 +1499,24 @@ s_2(5) &amp;= 1.0 - 0.160456274(5 - 4.5) + 0.839543726(5 - 4.5)^2 - 0.214144487(
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> cspline(x,y,xx):</span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Cubic Spline Interpolation with Natural End Conditions</span></span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
-<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co">        x = array of independent variable values</span></span>
-<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a><span class="co">        y = array of dependent variable values</span></span>
-<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co">        xx = input value for interpolation</span></span>
-<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co">    output:</span></span>
-<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a><span class="co">        yy = interpolated value of y</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Натурал захын нөхцөлтэй куб сплайн интерполяци</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="co">    оролт:</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co">        x = үл хамаарах хувьсагчийн утгуудын массив</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a><span class="co">        y = хамаарах хувьсагчийн утгуудын массив</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co">        xx = интерполяци хийх оролтын утга</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co">    гаралт:</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a><span class="co">        yy = y-ийн интерполяцилсан утга</span></span>
 <span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(x)</span>
 <span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(y) <span class="op">!=</span> n: <span class="cf">return</span> <span class="st">'input arrays must be the same length'</span></span>
 <span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> xx <span class="op">&lt;</span> x[<span class="dv">0</span>] <span class="kw">or</span> xx <span class="op">&gt;</span> x[n<span class="op">-</span><span class="dv">1</span>]: <span class="cf">return</span> <span class="st">'input value out of range of table'</span></span>
-<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># x interval widths</span></span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># x завсруудын өргөн</span></span>
 <span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>        h[i] <span class="op">=</span> x[i<span class="op">+</span><span class="dv">1</span>] <span class="op">-</span> x[i]</span>
-<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># y over h finite differences</span></span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>    df <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># y/h төгсгөлөг ялгаврууд</span></span>
 <span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>        df[i] <span class="op">=</span> (y[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>y[i])<span class="op">/</span>h[i]</span>
-<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>    e <span class="op">=</span> np.zeros((n)) <span class="co"># diagonals of coefficient matrix</span></span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>    e <span class="op">=</span> np.zeros((n)) <span class="co"># коэффициентийн матрицын диагоналиуд</span></span>
 <span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> np.zeros((n))</span>
 <span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a>    f[<span class="dv">0</span>] <span class="op">=</span> <span class="dv">1</span> <span class="op">;</span> f[n<span class="op">-</span><span class="dv">1</span>] <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> np.zeros((n))</span>
@@ -1524,20 +1524,20 @@ s_2(5) &amp;= 1.0 - 0.160456274(5 - 4.5) + 0.839543726(5 - 4.5)^2 - 0.214144487(
 <span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>        e[i] <span class="op">=</span> h[i<span class="op">-</span><span class="dv">1</span>]</span>
 <span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a>        f[i] <span class="op">=</span> <span class="dv">2</span><span class="op">*</span>(h[i<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> h[i])</span>
 <span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a>        g[i] <span class="op">=</span> h[i]</span>
-<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a>    const <span class="op">=</span> np.zeros((n)) <span class="co"># constant vector</span></span>
+<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a>    const <span class="op">=</span> np.zeros((n)) <span class="co"># тогтмол вектор</span></span>
 <span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a>        const[i] <span class="op">=</span> <span class="dv">3</span><span class="op">*</span>(df[i]<span class="op">-</span>df[i<span class="op">-</span><span class="dv">1</span>])</span>
-<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> tridiag(e,f,g,const) <span class="co"># solve tridiagonal system</span></span>
-<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># calculate b coefficients</span></span>
+<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> tridiag(e,f,g,const) <span class="co"># гурван диагональ системийг бодох</span></span>
+<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># b коэффициентүүдийг тооцоолох</span></span>
 <span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a>        b[i] <span class="op">=</span> (y[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>y[i])<span class="op">/</span>h[i]<span class="op">-</span>h[i]<span class="op">/</span><span class="dv">3</span><span class="op">*</span>(<span class="dv">2</span><span class="op">*</span>c[i]<span class="op">+</span>c[i<span class="op">+</span><span class="dv">1</span>])</span>
-<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># calculate d coefficients</span></span>
+<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>)) <span class="co"># d коэффициентүүдийг тооцоолох</span></span>
 <span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb17-39"><a href="#cb17-39" aria-hidden="true" tabindex="-1"></a>        d[i] <span class="op">=</span> (c[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>c[i])<span class="op">/</span><span class="dv">3</span><span class="op">/</span>h[i]</span>
-<span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n): <span class="co"># calculate interpolation</span></span>
-<span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> xx <span class="op">==</span> x[i]: <span class="co"># check for an exact match</span></span>
+<span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n): <span class="co"># интерполяцийг тооцоолох</span></span>
+<span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> xx <span class="op">==</span> x[i]: <span class="co"># яг тэнцүү эсэхийг шалгах</span></span>
 <span id="cb17-42"><a href="#cb17-42" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> y[i]</span>
-<span id="cb17-43"><a href="#cb17-43" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[i] <span class="op">&gt;</span> xx: <span class="co"># check for upper interval</span></span>
+<span id="cb17-43"><a href="#cb17-43" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> x[i] <span class="op">&gt;</span> xx: <span class="co"># завсрын дээд хязгаарыг шалгах</span></span>
 <span id="cb17-44"><a href="#cb17-44" aria-hidden="true" tabindex="-1"></a>            i2 <span class="op">=</span> i<span class="op">-</span><span class="dv">1</span></span>
 <span id="cb17-45"><a href="#cb17-45" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
 <span id="cb17-46"><a href="#cb17-46" aria-hidden="true" tabindex="-1"></a>    yy <span class="op">=</span> y[i2] <span class="op">+</span> b[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2]) <span class="op">+</span> c[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2])<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> d[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2])<span class="op">**</span><span class="dv">3</span></span>
@@ -1628,13 +1628,13 @@ f(x) = \frac{1}{1 + 25x^2}
 </figure>
 </div>
 <p>Одоо зангилаагүй ба хавчсан захын нөхцөлд үндэслэсэн интерполяцийг нэмж, гурван төрлийн интерполяцийн нэг график үүсгэнэ.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># not-a-knot</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># зангилаагүй захын нөхцөл</span></span>
 <span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>csk <span class="op">=</span> CubicSpline(x,y,bc_type<span class="op">=</span><span class="st">'not-a-knot'</span>)</span>
 <span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>yyk <span class="op">=</span> csk(xx)</span>
-<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="co"># clamped with derivatives spec'd</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="co"># уламжлалыг нь өгсөн хавчсан захын нөхцөл</span></span>
 <span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>csc <span class="op">=</span> CubicSpline(x,y,bc_type<span class="op">=</span>((<span class="dv">1</span>,<span class="fl">1.</span>),(<span class="dv">1</span>,<span class="op">-</span><span class="fl">4.</span>)))</span>
 <span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>yyc <span class="op">=</span> csc(xx)</span>
-<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a><span class="co"># plot natural, not-a-knot, and clamped</span></span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a><span class="co"># натурал, зангилаагүй, хавчсан сплайнуудыг зурах</span></span>
 <span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
 <span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>pylab.plot(xx,yy,c<span class="op">=</span><span class="st">'k'</span>,label<span class="op">=</span><span class="st">'natural'</span>)</span>
 <span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>pylab.plot(xx,yyk,c<span class="op">=</span><span class="st">'k'</span>,ls<span class="op">=</span><span class="st">'--'</span>,label<span class="op">=</span><span class="st">'not-a-knot'</span>)</span>
@@ -1921,10 +1921,10 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> <span class="bu">len</span>(x)</span>
 <span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(y) <span class="op">!=</span> m: <span class="cf">return</span> <span class="st">'x and y arrays must be the same length'</span></span>
 <span id="cb37-7"><a href="#cb37-7" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> m <span class="op">-</span> <span class="dv">1</span></span>
-<span id="cb37-8"><a href="#cb37-8" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> np.zeros((n)) <span class="co"># compute x intervals</span></span>
+<span id="cb37-8"><a href="#cb37-8" aria-hidden="true" tabindex="-1"></a>    h <span class="op">=</span> np.zeros((n)) <span class="co"># x завсруудыг тооцоолох</span></span>
 <span id="cb37-9"><a href="#cb37-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
 <span id="cb37-10"><a href="#cb37-10" aria-hidden="true" tabindex="-1"></a>        h[i] <span class="op">=</span> x[i<span class="op">+</span><span class="dv">1</span>] <span class="op">-</span> x[i]</span>
-<span id="cb37-11"><a href="#cb37-11" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute elements for R and Q' matrices</span></span>
+<span id="cb37-11"><a href="#cb37-11" aria-hidden="true" tabindex="-1"></a>    <span class="co"># R ба Q' матрицын элементүүдийг тооцоолох</span></span>
 <span id="cb37-12"><a href="#cb37-12" aria-hidden="true" tabindex="-1"></a>    p <span class="op">=</span> np.zeros((n))</span>
 <span id="cb37-13"><a href="#cb37-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,n):</span>
 <span id="cb37-14"><a href="#cb37-14" aria-hidden="true" tabindex="-1"></a>        p[i] <span class="op">=</span> <span class="dv">2</span><span class="op">*</span>(h[i]<span class="op">+</span>h[i<span class="op">-</span><span class="dv">1</span>])</span>
@@ -1934,7 +1934,7 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <span id="cb37-18"><a href="#cb37-18" aria-hidden="true" tabindex="-1"></a>    f <span class="op">=</span> np.zeros((n))</span>
 <span id="cb37-19"><a href="#cb37-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,n):</span>
 <span id="cb37-20"><a href="#cb37-20" aria-hidden="true" tabindex="-1"></a>        f[i] <span class="op">=</span> <span class="op">-</span><span class="dv">3</span><span class="op">*</span>(<span class="dv">1</span><span class="op">/</span>h[i<span class="op">-</span><span class="dv">1</span>]<span class="op">+</span><span class="dv">1</span><span class="op">/</span>h[i])</span>
-<span id="cb37-21"><a href="#cb37-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compose R matrix</span></span>
+<span id="cb37-21"><a href="#cb37-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># R матрицыг байгуулах</span></span>
 <span id="cb37-22"><a href="#cb37-22" aria-hidden="true" tabindex="-1"></a>    R <span class="op">=</span> np.zeros((n<span class="op">-</span><span class="dv">1</span>,n<span class="op">-</span><span class="dv">1</span>))</span>
 <span id="cb37-23"><a href="#cb37-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">2</span>):</span>
 <span id="cb37-24"><a href="#cb37-24" aria-hidden="true" tabindex="-1"></a>        R[i,i] <span class="op">=</span> p[i<span class="op">+</span><span class="dv">1</span>]</span>
@@ -1949,25 +1949,25 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <span id="cb37-33"><a href="#cb37-33" aria-hidden="true" tabindex="-1"></a>    Qp[n<span class="op">-</span><span class="dv">2</span>,n<span class="op">-</span><span class="dv">1</span>] <span class="op">=</span> f[n<span class="op">-</span><span class="dv">1</span>]</span>
 <span id="cb37-34"><a href="#cb37-34" aria-hidden="true" tabindex="-1"></a>    Qp[n<span class="op">-</span><span class="dv">2</span>,n<span class="op">-</span><span class="dv">2</span>] <span class="op">=</span> r[n<span class="op">-</span><span class="dv">2</span>]</span>
 <span id="cb37-35"><a href="#cb37-35" aria-hidden="true" tabindex="-1"></a>    Qp[n<span class="op">-</span><span class="dv">2</span>,n] <span class="op">=</span> r[n<span class="op">-</span><span class="dv">1</span>]</span>
-<span id="cb37-36"><a href="#cb37-36" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Q from Q'</span></span>
+<span id="cb37-36"><a href="#cb37-36" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Q'-ээс Q-г гаргах</span></span>
 <span id="cb37-37"><a href="#cb37-37" aria-hidden="true" tabindex="-1"></a>    Q <span class="op">=</span> np.transpose(Qp)</span>
-<span id="cb37-38"><a href="#cb37-38" aria-hidden="true" tabindex="-1"></a>    <span class="co"># diagonal matrix of sigma estimates</span></span>
+<span id="cb37-38"><a href="#cb37-38" aria-hidden="true" tabindex="-1"></a>    <span class="co"># сигмагийн үнэлгээний диагональ матриц</span></span>
 <span id="cb37-39"><a href="#cb37-39" aria-hidden="true" tabindex="-1"></a>    SigMat <span class="op">=</span> np.zeros((n<span class="op">+</span><span class="dv">1</span>,n<span class="op">+</span><span class="dv">1</span>))</span>
 <span id="cb37-40"><a href="#cb37-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">+</span><span class="dv">1</span>):</span>
 <span id="cb37-41"><a href="#cb37-41" aria-hidden="true" tabindex="-1"></a>        SigMat[i,i] <span class="op">=</span> sdest</span>
-<span id="cb37-42"><a href="#cb37-42" aria-hidden="true" tabindex="-1"></a>    <span class="co"># set up linear equations to solve for c</span></span>
+<span id="cb37-42"><a href="#cb37-42" aria-hidden="true" tabindex="-1"></a>    <span class="co"># c-г олох шугаман тэгшитгэлүүдийг байгуулах</span></span>
 <span id="cb37-43"><a href="#cb37-43" aria-hidden="true" tabindex="-1"></a>    Qt <span class="op">=</span> np.dot(Qp,SigMat)</span>
 <span id="cb37-44"><a href="#cb37-44" aria-hidden="true" tabindex="-1"></a>    Qcoef <span class="op">=</span> np.dot(Qt,Q)</span>
 <span id="cb37-45"><a href="#cb37-45" aria-hidden="true" tabindex="-1"></a>    Qcoef <span class="op">=</span> Qcoef<span class="op">*</span>mu <span class="op">+</span> R</span>
 <span id="cb37-46"><a href="#cb37-46" aria-hidden="true" tabindex="-1"></a>    const <span class="op">=</span> np.dot(Qp,y)</span>
-<span id="cb37-47"><a href="#cb37-47" aria-hidden="true" tabindex="-1"></a>    <span class="co"># solve for c</span></span>
+<span id="cb37-47"><a href="#cb37-47" aria-hidden="true" tabindex="-1"></a>    <span class="co"># c-г бодож олох</span></span>
 <span id="cb37-48"><a href="#cb37-48" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> np.linalg.solve(Qcoef,const)</span>
-<span id="cb37-49"><a href="#cb37-49" aria-hidden="true" tabindex="-1"></a>    <span class="co"># solve for a</span></span>
+<span id="cb37-49"><a href="#cb37-49" aria-hidden="true" tabindex="-1"></a>    <span class="co"># a-г бодож олох</span></span>
 <span id="cb37-50"><a href="#cb37-50" aria-hidden="true" tabindex="-1"></a>    SigQ <span class="op">=</span> np.dot(SigMat,Q)</span>
 <span id="cb37-51"><a href="#cb37-51" aria-hidden="true" tabindex="-1"></a>    yc <span class="op">=</span> np.dot(SigQ,c)</span>
 <span id="cb37-52"><a href="#cb37-52" aria-hidden="true" tabindex="-1"></a>    yc <span class="op">=</span> yc<span class="op">*</span>mu</span>
 <span id="cb37-53"><a href="#cb37-53" aria-hidden="true" tabindex="-1"></a>    a <span class="op">=</span> y <span class="op">-</span> yc</span>
-<span id="cb37-54"><a href="#cb37-54" aria-hidden="true" tabindex="-1"></a>    <span class="co"># solve for d and b</span></span>
+<span id="cb37-54"><a href="#cb37-54" aria-hidden="true" tabindex="-1"></a>    <span class="co"># d ба b-г бодож олох</span></span>
 <span id="cb37-55"><a href="#cb37-55" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> np.zeros((n))</span>
 <span id="cb37-56"><a href="#cb37-56" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> np.zeros((n))</span>
 <span id="cb37-57"><a href="#cb37-57" aria-hidden="true" tabindex="-1"></a>    cx <span class="op">=</span> np.zeros((n<span class="op">+</span><span class="dv">1</span>))</span>
@@ -1976,14 +1976,14 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <span id="cb37-60"><a href="#cb37-60" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
 <span id="cb37-61"><a href="#cb37-61" aria-hidden="true" tabindex="-1"></a>        d[i] <span class="op">=</span> (cx[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>cx[i])<span class="op">/</span><span class="dv">3</span><span class="op">/</span>h[i]</span>
 <span id="cb37-62"><a href="#cb37-62" aria-hidden="true" tabindex="-1"></a>        b[i] <span class="op">=</span> (a[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>a[i])<span class="op">/</span>h[i] <span class="op">-</span> (cx[i<span class="op">+</span><span class="dv">1</span>]<span class="op">+</span><span class="dv">2</span><span class="op">*</span>cx[i])<span class="op">*</span>h[i]<span class="op">/</span><span class="dv">3</span></span>
-<span id="cb37-63"><a href="#cb37-63" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute interpolation</span></span>
+<span id="cb37-63"><a href="#cb37-63" aria-hidden="true" tabindex="-1"></a>    <span class="co"># интерполяцийг тооцоолох</span></span>
 <span id="cb37-64"><a href="#cb37-64" aria-hidden="true" tabindex="-1"></a>    i2 <span class="op">=</span> n<span class="op">-</span><span class="dv">1</span></span>
-<span id="cb37-65"><a href="#cb37-65" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,m): <span class="co"># find the interval containing xx</span></span>
+<span id="cb37-65"><a href="#cb37-65" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,m): <span class="co"># xx-ийг агуулсан завсрыг олох</span></span>
 <span id="cb37-66"><a href="#cb37-66" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> x[i] <span class="op">&gt;</span> xx:</span>
 <span id="cb37-67"><a href="#cb37-67" aria-hidden="true" tabindex="-1"></a>            i2 <span class="op">=</span> i<span class="op">-</span><span class="dv">1</span></span>
 <span id="cb37-68"><a href="#cb37-68" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
 <span id="cb37-69"><a href="#cb37-69" aria-hidden="true" tabindex="-1"></a>    yy <span class="op">=</span> a[i2] <span class="op">+</span> b[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2]) <span class="op">+</span> cx[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2])<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> d[i2]<span class="op">*</span>(xx<span class="op">-</span>x[i2])<span class="op">**</span><span class="dv">3</span></span>
-<span id="cb37-70"><a href="#cb37-70" aria-hidden="true" tabindex="-1"></a>    <span class="co"># return interpolated value and spline coefficient arrays</span></span>
+<span id="cb37-70"><a href="#cb37-70" aria-hidden="true" tabindex="-1"></a>    <span class="co"># интерполяцилсан утга ба сплайны коэффициентийн массивуудыг буцаах</span></span>
 <span id="cb37-71"><a href="#cb37-71" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> yy,a,b,cx,d</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-18-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2080,39 +2080,39 @@ L = \mathbf{e}'\mathbf{W}\mathbf{e} \quad \text{энд} \quad \mathbf{e} = \math
 <span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> loess(x0,x,y,alpha):</span>
 <span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a><span class="co">    loess smoothing applied to the series {x,y}</span></span>
-<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Input:</span></span>
-<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a><span class="co">        x0 = independent variable value for interpolation</span></span>
-<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a><span class="co">        x = independent variable series</span></span>
-<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a><span class="co">        y = dependent variable series</span></span>
-<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a><span class="co">        alpha = smoothing parameter between 0 and 1</span></span>
-<span id="cb39-11"><a href="#cb39-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Output:</span></span>
-<span id="cb39-12"><a href="#cb39-12" aria-hidden="true" tabindex="-1"></a><span class="co">        ys = smoothed values of y</span></span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a><span class="co">    {x,y} цуваанд loess гөлгөршүүлэлт хийнэ</span></span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a><span class="co">        x0 = интерполяци хийх үл хамаарах хувьсагчийн утга</span></span>
+<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a><span class="co">        x = үл хамаарах хувьсагчийн цуваа</span></span>
+<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a><span class="co">        y = хамаарах хувьсагчийн цуваа</span></span>
+<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a><span class="co">        alpha = 0-ээс 1-ийн хоорондох гөлгөршүүлэх параметр</span></span>
+<span id="cb39-11"><a href="#cb39-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
+<span id="cb39-12"><a href="#cb39-12" aria-hidden="true" tabindex="-1"></a><span class="co">        ys = y-ийн гөлгөршүүлсэн утгууд</span></span>
 <span id="cb39-13"><a href="#cb39-13" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb39-14"><a href="#cb39-14" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(x)</span>
 <span id="cb39-15"><a href="#cb39-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> n <span class="op">!=</span> <span class="bu">len</span>(y): <span class="cf">return</span> <span class="st">'x and y series must be of same length'</span></span>
-<span id="cb39-16"><a href="#cb39-16" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> <span class="bu">int</span>(alpha<span class="op">*</span>n) <span class="co"># how many data for loess?</span></span>
-<span id="cb39-17"><a href="#cb39-17" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute distance array</span></span>
+<span id="cb39-16"><a href="#cb39-16" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> <span class="bu">int</span>(alpha<span class="op">*</span>n) <span class="co"># loess-д хэдэн өгөгдөл ашиглах вэ?</span></span>
+<span id="cb39-17"><a href="#cb39-17" aria-hidden="true" tabindex="-1"></a>    <span class="co"># зайн массивыг тооцоолох</span></span>
 <span id="cb39-18"><a href="#cb39-18" aria-hidden="true" tabindex="-1"></a>    dist <span class="op">=</span> np.zeros((n))</span>
 <span id="cb39-19"><a href="#cb39-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
 <span id="cb39-20"><a href="#cb39-20" aria-hidden="true" tabindex="-1"></a>        dist[i] <span class="op">=</span> <span class="bu">abs</span>(x0<span class="op">-</span>x[i])</span>
-<span id="cb39-21"><a href="#cb39-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># sort the distance array</span></span>
-<span id="cb39-22"><a href="#cb39-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># with an accompanying index array</span></span>
+<span id="cb39-21"><a href="#cb39-21" aria-hidden="true" tabindex="-1"></a>    <span class="co"># зайн массивыг дагалдах индексийн</span></span>
+<span id="cb39-22"><a href="#cb39-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># массивын хамт эрэмбэлэх</span></span>
 <span id="cb39-23"><a href="#cb39-23" aria-hidden="true" tabindex="-1"></a>    sdist,ind <span class="op">=</span> sortdist(dist,n)</span>
-<span id="cb39-24"><a href="#cb39-24" aria-hidden="true" tabindex="-1"></a>    <span class="co"># extract nearest x and y data to x0</span></span>
+<span id="cb39-24"><a href="#cb39-24" aria-hidden="true" tabindex="-1"></a>    <span class="co"># x0-д хамгийн ойр x ба y өгөгдлийг ялгаж авах</span></span>
 <span id="cb39-25"><a href="#cb39-25" aria-hidden="true" tabindex="-1"></a>    Nx <span class="op">=</span> np.zeros((k))</span>
 <span id="cb39-26"><a href="#cb39-26" aria-hidden="true" tabindex="-1"></a>    Ny <span class="op">=</span> np.zeros((k))</span>
 <span id="cb39-27"><a href="#cb39-27" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k):</span>
 <span id="cb39-28"><a href="#cb39-28" aria-hidden="true" tabindex="-1"></a>        Nx[i] <span class="op">=</span> x[ind[i]]</span>
 <span id="cb39-29"><a href="#cb39-29" aria-hidden="true" tabindex="-1"></a>        Ny[i] <span class="op">=</span> y[ind[i]]</span>
-<span id="cb39-30"><a href="#cb39-30" aria-hidden="true" tabindex="-1"></a>    <span class="co"># set value for weight calculation</span></span>
-<span id="cb39-31"><a href="#cb39-31" aria-hidden="true" tabindex="-1"></a>    <span class="co"># based on farthest distance</span></span>
+<span id="cb39-30"><a href="#cb39-30" aria-hidden="true" tabindex="-1"></a>    <span class="co"># жин тооцоолох утгыг хамгийн</span></span>
+<span id="cb39-31"><a href="#cb39-31" aria-hidden="true" tabindex="-1"></a>    <span class="co"># хол зайд үндэслэн оноох</span></span>
 <span id="cb39-32"><a href="#cb39-32" aria-hidden="true" tabindex="-1"></a>    delx0 <span class="op">=</span> sdist[k]</span>
-<span id="cb39-33"><a href="#cb39-33" aria-hidden="true" tabindex="-1"></a>    <span class="co"># zero out the rest of the sdist array</span></span>
+<span id="cb39-33"><a href="#cb39-33" aria-hidden="true" tabindex="-1"></a>    <span class="co"># sdist массивын үлдсэн хэсгийг тэглэх</span></span>
 <span id="cb39-34"><a href="#cb39-34" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k,n):</span>
 <span id="cb39-35"><a href="#cb39-35" aria-hidden="true" tabindex="-1"></a>        sdist[i] <span class="op">=</span> <span class="dv">0</span></span>
-<span id="cb39-36"><a href="#cb39-36" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute the weights and the diagonal</span></span>
-<span id="cb39-37"><a href="#cb39-37" aria-hidden="true" tabindex="-1"></a>    <span class="co"># weight matrix</span></span>
+<span id="cb39-36"><a href="#cb39-36" aria-hidden="true" tabindex="-1"></a>    <span class="co"># жингүүд ба жингийн диагональ</span></span>
+<span id="cb39-37"><a href="#cb39-37" aria-hidden="true" tabindex="-1"></a>    <span class="co"># матрицыг тооцоолох</span></span>
 <span id="cb39-38"><a href="#cb39-38" aria-hidden="true" tabindex="-1"></a>    z <span class="op">=</span> np.zeros((k))</span>
 <span id="cb39-39"><a href="#cb39-39" aria-hidden="true" tabindex="-1"></a>    w <span class="op">=</span> np.zeros((k))</span>
 <span id="cb39-40"><a href="#cb39-40" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k):</span>
@@ -2121,30 +2121,30 @@ L = \mathbf{e}'\mathbf{W}\mathbf{e} \quad \text{энд} \quad \mathbf{e} = \math
 <span id="cb39-43"><a href="#cb39-43" aria-hidden="true" tabindex="-1"></a>    W <span class="op">=</span> np.zeros((k,k))</span>
 <span id="cb39-44"><a href="#cb39-44" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>((k)):</span>
 <span id="cb39-45"><a href="#cb39-45" aria-hidden="true" tabindex="-1"></a>        W[i,i] <span class="op">=</span> w[i]</span>
-<span id="cb39-46"><a href="#cb39-46" aria-hidden="true" tabindex="-1"></a>    <span class="co"># build the X matrix</span></span>
+<span id="cb39-46"><a href="#cb39-46" aria-hidden="true" tabindex="-1"></a>    <span class="co"># X матрицыг байгуулах</span></span>
 <span id="cb39-47"><a href="#cb39-47" aria-hidden="true" tabindex="-1"></a>    X <span class="op">=</span> np.zeros((k,<span class="dv">3</span>))</span>
 <span id="cb39-48"><a href="#cb39-48" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k):</span>
 <span id="cb39-49"><a href="#cb39-49" aria-hidden="true" tabindex="-1"></a>        X[i,<span class="dv">0</span>] <span class="op">=</span> Nx[i]<span class="op">**</span><span class="dv">2</span></span>
 <span id="cb39-50"><a href="#cb39-50" aria-hidden="true" tabindex="-1"></a>        X[i,<span class="dv">1</span>] <span class="op">=</span> Nx[i]</span>
 <span id="cb39-51"><a href="#cb39-51" aria-hidden="true" tabindex="-1"></a>        X[i,<span class="dv">2</span>] <span class="op">=</span> <span class="dv">1</span></span>
-<span id="cb39-52"><a href="#cb39-52" aria-hidden="true" tabindex="-1"></a>    <span class="co"># formulate the coefficient matrix</span></span>
-<span id="cb39-53"><a href="#cb39-53" aria-hidden="true" tabindex="-1"></a>    <span class="co"># and constant vector</span></span>
-<span id="cb39-54"><a href="#cb39-54" aria-hidden="true" tabindex="-1"></a>    <span class="co"># for the normal equations</span></span>
+<span id="cb39-52"><a href="#cb39-52" aria-hidden="true" tabindex="-1"></a>    <span class="co"># нормаль тэгшитгэлүүдийн</span></span>
+<span id="cb39-53"><a href="#cb39-53" aria-hidden="true" tabindex="-1"></a>    <span class="co"># коэффициентийн матриц ба</span></span>
+<span id="cb39-54"><a href="#cb39-54" aria-hidden="true" tabindex="-1"></a>    <span class="co"># тогтмол векторыг зохиох</span></span>
 <span id="cb39-55"><a href="#cb39-55" aria-hidden="true" tabindex="-1"></a>    Xt <span class="op">=</span> np.transpose(X)</span>
 <span id="cb39-56"><a href="#cb39-56" aria-hidden="true" tabindex="-1"></a>    XtW <span class="op">=</span> np.dot(Xt,W)</span>
 <span id="cb39-57"><a href="#cb39-57" aria-hidden="true" tabindex="-1"></a>    Xcoef <span class="op">=</span> np.dot(XtW,X)</span>
 <span id="cb39-58"><a href="#cb39-58" aria-hidden="true" tabindex="-1"></a>    const <span class="op">=</span> np.dot(XtW,Ny)</span>
-<span id="cb39-59"><a href="#cb39-59" aria-hidden="true" tabindex="-1"></a>    <span class="co"># solve the normal equations</span></span>
+<span id="cb39-59"><a href="#cb39-59" aria-hidden="true" tabindex="-1"></a>    <span class="co"># нормаль тэгшитгэлүүдийг бодох</span></span>
 <span id="cb39-60"><a href="#cb39-60" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> np.linalg.solve(Xcoef,const)</span>
-<span id="cb39-61"><a href="#cb39-61" aria-hidden="true" tabindex="-1"></a>    <span class="co"># use the coefficients for the interpolation</span></span>
+<span id="cb39-61"><a href="#cb39-61" aria-hidden="true" tabindex="-1"></a>    <span class="co"># коэффициентүүдийг интерполяцид ашиглах</span></span>
 <span id="cb39-62"><a href="#cb39-62" aria-hidden="true" tabindex="-1"></a>    yhat0 <span class="op">=</span> b[<span class="dv">0</span>]<span class="op">*</span>x0<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> b[<span class="dv">1</span>]<span class="op">*</span>x0 <span class="op">+</span> b[<span class="dv">2</span>]</span>
 <span id="cb39-63"><a href="#cb39-63" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> yhat0</span>
 <span id="cb39-64"><a href="#cb39-64" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb39-65"><a href="#cb39-65" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sortdist(dist,n):</span>
 <span id="cb39-66"><a href="#cb39-66" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb39-67"><a href="#cb39-67" aria-hidden="true" tabindex="-1"></a><span class="co">    function to sort the dist array into the sdist array</span></span>
-<span id="cb39-68"><a href="#cb39-68" aria-hidden="true" tabindex="-1"></a><span class="co">    using an insertion sort</span></span>
-<span id="cb39-69"><a href="#cb39-69" aria-hidden="true" tabindex="-1"></a><span class="co">    the original indices of the distances are retained in ind</span></span>
+<span id="cb39-67"><a href="#cb39-67" aria-hidden="true" tabindex="-1"></a><span class="co">    dist массивыг оруулан эрэмбэлэх аргаар (insertion sort)</span></span>
+<span id="cb39-68"><a href="#cb39-68" aria-hidden="true" tabindex="-1"></a><span class="co">    эрэмбэлж sdist массивт хийх функц;</span></span>
+<span id="cb39-69"><a href="#cb39-69" aria-hidden="true" tabindex="-1"></a><span class="co">    зайнуудын анхны индексүүд ind-д хадгалагдана</span></span>
 <span id="cb39-70"><a href="#cb39-70" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb39-71"><a href="#cb39-71" aria-hidden="true" tabindex="-1"></a>    pos <span class="op">=</span> np.zeros((n),dtype<span class="op">=</span><span class="bu">bool</span>)</span>
 <span id="cb39-72"><a href="#cb39-72" aria-hidden="true" tabindex="-1"></a>    ind <span class="op">=</span> np.zeros((n),dtype<span class="op">=</span>np.int16)</span>
@@ -2290,7 +2290,7 @@ f_i''(x) &amp;= 2c_i + 6d_i(x - x_i)
 <span id="cb43-11"><a href="#cb43-11" aria-hidden="true" tabindex="-1"></a>dTplot <span class="op">=</span> np.zeros((n))</span>
 <span id="cb43-12"><a href="#cb43-12" aria-hidden="true" tabindex="-1"></a>d2Tplot <span class="op">=</span> np.zeros((n))</span>
 <span id="cb43-13"><a href="#cb43-13" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
-<span id="cb43-14"><a href="#cb43-14" aria-hidden="true" tabindex="-1"></a>    j2 <span class="op">=</span> m<span class="op">-</span><span class="dv">2</span> <span class="co"># last interval</span></span>
+<span id="cb43-14"><a href="#cb43-14" aria-hidden="true" tabindex="-1"></a>    j2 <span class="op">=</span> m<span class="op">-</span><span class="dv">2</span> <span class="co"># сүүлийн завсар</span></span>
 <span id="cb43-15"><a href="#cb43-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,m):</span>
 <span id="cb43-16"><a href="#cb43-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> z[j] <span class="op">&gt;</span> zplot[i]:</span>
 <span id="cb43-17"><a href="#cb43-17" aria-hidden="true" tabindex="-1"></a>            j2 <span class="op">=</span> j<span class="op">-</span><span class="dv">1</span></span>

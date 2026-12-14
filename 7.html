@@ -1145,18 +1145,18 @@ x_2 &amp;= 2.4721 - 1.5279 = 0.9443
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> goldmin(f,xl,xu,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    use the golden-section search to find the minimum of f(x)</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    input:</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      f = name of the function</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      xl = lower initial guess</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">      xu = upper initial guess</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = absolute relative error criterion (default = 1.e-7)</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = maximum number of iterations (default = 30)</span></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">    output:</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">      xopt = location of the minimum</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      f(xopt) = function value at the minimum</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = absolute relative error achieved</span></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = number of iterations required</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    f(x)-ийн минимумыг алтан огтлолын хайлтаар олно</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    оролт:</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      f = функцийн нэр</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      xl = доод анхны таамаг</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">      xu = дээд анхны таамаг</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = абсолют харьцангуй алдааны шалгуур (анхдагч = 1.e-7)</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо (анхдагч = 30)</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">    гаралт:</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">      xopt = минимумын байрлал</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      f(xopt) = минимум дахь функцийн утга</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = хүрсэн абсолют харьцангуй алдаа</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = шаардагдсан давталтын тоо</span></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    phi <span class="op">=</span> (<span class="dv">1</span><span class="op">+</span>np.sqrt(<span class="dv">5</span>))<span class="op">/</span><span class="dv">2</span></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> (phi <span class="op">-</span> <span class="dv">1</span>)<span class="op">*</span>(xu<span class="op">-</span>xl)</span>
@@ -1189,11 +1189,11 @@ x_2 &amp;= 2.4721 - 1.5279 = 0.9443
 </figure>
 </div>
 <p><code>goldmin</code> функцийг дараах Python кодын хамт ашиглан Жишээ 7.1-ийн бодлогыг бодож болно:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># m/s2</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>v0 <span class="op">=</span> <span class="dv">55</span> <span class="co"># m/s</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">80</span> <span class="co"># kg</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> <span class="dv">15</span> <span class="co"># kg/s</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>z0 <span class="op">=</span> <span class="dv">100</span> <span class="co"># m</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># м/с2</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>v0 <span class="op">=</span> <span class="dv">55</span> <span class="co"># м/с</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">80</span> <span class="co"># кг</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> <span class="dv">15</span> <span class="co"># кг/с</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>z0 <span class="op">=</span> <span class="dv">100</span> <span class="co"># м</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f(t):</span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="op">-</span>(z0<span class="op">+</span>m<span class="op">/</span>c<span class="op">*</span>(v0<span class="op">+</span>m<span class="op">*</span>g<span class="op">/</span>c)<span class="op">*</span>(<span class="dv">1</span><span class="op">-</span>np.exp(<span class="op">-</span>t<span class="op">/</span>(m<span class="op">/</span>c)))<span class="op">-</span>m<span class="op">*</span>g<span class="op">/</span>c<span class="op">*</span>t)</span>
@@ -1427,11 +1427,11 @@ x_3 &amp;= 4 &amp; f(x_3) &amp;\cong 3.1136
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize_scalar</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># m/s2</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>v0 <span class="op">=</span> <span class="dv">55</span> <span class="co"># m/s</span></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">80</span> <span class="co"># kg</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> <span class="dv">15</span> <span class="co"># kg/s</span></span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>z0 <span class="op">=</span> <span class="dv">100</span> <span class="co"># m</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># м/с2</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>v0 <span class="op">=</span> <span class="dv">55</span> <span class="co"># м/с</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">80</span> <span class="co"># кг</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>c <span class="op">=</span> <span class="dv">15</span> <span class="co"># кг/с</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>z0 <span class="op">=</span> <span class="dv">100</span> <span class="co"># м</span></span>
 <span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f(t):</span>
 <span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="op">-</span>(z0<span class="op">+</span>m<span class="op">/</span>c<span class="op">*</span>(v0<span class="op">+</span>m<span class="op">*</span>g<span class="op">/</span>c)<span class="op">*</span>(<span class="dv">1</span><span class="op">-</span>np.exp(<span class="op">-</span>t<span class="op">/</span>(m<span class="op">/</span>c)))<span class="op">-</span>m<span class="op">*</span>g<span class="op">/</span>c<span class="op">*</span>t)</span>
@@ -1604,10 +1604,10 @@ PE(x_1, x_2) = 0.5k_a\left(\sqrt{x_1^2 + (L_a - x_2)^2} - L_a\right)^2 + 0.5k_b\
 <span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> PEa<span class="op">+</span>PEb<span class="op">-</span>W</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Шийдийг <code>minimize</code> функцээр гарган авч болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize</span>
-<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>ka <span class="op">=</span> <span class="dv">9</span> <span class="op">;</span> kb <span class="op">=</span> <span class="dv">2</span> <span class="co"># N/cm</span></span>
-<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>La <span class="op">=</span> <span class="dv">10</span> <span class="op">;</span> Lb <span class="op">=</span> <span class="dv">10</span> <span class="co"># cm</span></span>
-<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>F1 <span class="op">=</span> <span class="dv">2</span> <span class="op">;</span> F2 <span class="op">=</span> <span class="dv">4</span> <span class="co"># N</span></span>
-<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> [<span class="op">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>] <span class="co"># cm</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>ka <span class="op">=</span> <span class="dv">9</span> <span class="op">;</span> kb <span class="op">=</span> <span class="dv">2</span> <span class="co"># Н/см</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>La <span class="op">=</span> <span class="dv">10</span> <span class="op">;</span> Lb <span class="op">=</span> <span class="dv">10</span> <span class="co"># см</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>F1 <span class="op">=</span> <span class="dv">2</span> <span class="op">;</span> F2 <span class="op">=</span> <span class="dv">4</span> <span class="co"># Н</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> [<span class="op">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>] <span class="co"># см</span></span>
 <span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>res <span class="op">=</span> minimize(<span class="kw">lambda</span> x: PE(x,ka,kb,La,Lb,F1,F2),x0,method<span class="op">=</span><span class="st">'Nelder-Mead'</span>)</span>
 <span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>xmin <span class="op">=</span> res.x</span>
 <span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Displacements are x1 =</span><span class="sc">{0:5.2f}</span><span class="st"> and x2 =</span><span class="sc">{1:5.2f}</span><span class="st"> cm'</span>.<span class="bu">format</span>(xmin[<span class="dv">0</span>],xmin[<span class="dv">1</span>]))</span>

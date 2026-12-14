@@ -1106,12 +1106,12 @@ res(z_a) = f(z_a) - 400
 <p>Савааны үзүүрийн температур <code>result.y[0,n-1]</code>-ийг гаргахын тулд хоёр дифференциал тэгшитгэлийг бодоход <code>solve_ivp</code> функцийг хэрхэн хэрэглэснийг анзаар. Дараа нь бид язгуурыг SciPy-ийн <code>optimize</code> дэд модулийн <code>brentq</code> функцээр олж болно.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> brentq</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>L <span class="op">=</span> <span class="dv">10</span> <span class="co"># m</span></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>hp <span class="op">=</span> <span class="fl">0.05</span> <span class="co"># 1/m2</span></span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>sigp <span class="op">=</span> <span class="fl">2.7e-9</span> <span class="co"># 1/(K3*m2)</span></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>Tinf <span class="op">=</span> <span class="fl">200.</span> <span class="co"># K</span></span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>TL <span class="op">=</span> <span class="fl">400.</span> <span class="co"># K</span></span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>T0 <span class="op">=</span> <span class="fl">300.</span> <span class="co"># K</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>L <span class="op">=</span> <span class="dv">10</span> <span class="co"># м</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>hp <span class="op">=</span> <span class="fl">0.05</span> <span class="co"># 1/м2</span></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>sigp <span class="op">=</span> <span class="fl">2.7e-9</span> <span class="co"># 1/(К3*м2)</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>Tinf <span class="op">=</span> <span class="fl">200.</span> <span class="co"># К</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>TL <span class="op">=</span> <span class="fl">400.</span> <span class="co"># К</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>T0 <span class="op">=</span> <span class="fl">300.</span> <span class="co"># К</span></span>
 <span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>za_soln <span class="op">=</span> brentq(res,<span class="op">-</span><span class="fl">10.</span>,<span class="op">-</span><span class="fl">100.</span>,args<span class="op">=</span>(hp,sigp,L,Tinf,T0,TL))</span>
 <span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'za = </span><span class="sc">{0:7.2f}</span><span class="st"> K/m'</span>.<span class="bu">format</span>(za_soln))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
