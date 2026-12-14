@@ -43,6 +43,8 @@ jobs:
 
       # 5. Python орчныг шалгах
       - name: Check Python environment
+        env:
+          QUARTO_PYTHON: ${{ env.pythonLocation }}/bin/python
         run: |
           python --version
           python -m jupyter --version
@@ -50,4 +52,36 @@ jobs:
 
       # 6. Ирээдүйд R код ашиглах бол идэвхжүүлнэ
       # - name: Set up R
-      #   uses: r
+      #   uses: r-lib/actions/setup-r@v2
+      #   with:
+      #     use-public-rspm: true
+
+      # 7. Quarto номыг HTML болгох
+      - name: Render Quarto Book
+        env:
+          QUARTO_PYTHON: ${{ env.pythonLocation }}/bin/python
+        run: quarto render
+
+      # 8. HTML файлуудыг шалгах
+      - name: Verify rendered chapters
+        shell: bash
+        run: |
+          for file in index.html {1..10}.html; do
+            if [ ! -f "_book/$file" ]; then
+              echo "Missing: _book/$file"
+              exit 1
+            fi
+          done
+
+          echo "All 11 HTML files exist."
+          ls -lh _book/*.html
+
+      # 9. GitHub Pages-д нийтлэх
+      - name: Publish Quarto Book
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+          render: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          QUARTO_PYTHON: ${{ env.pythonLocation }}/bin/python
