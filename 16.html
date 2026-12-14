@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>16&nbsp; Фурьегийн шинжилгээ – Хэрэглээний Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./17.html" rel="next">
+<link href="./15.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-4.html">ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт</a></li><li class="breadcrumb-item"><a href="./16.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Хэрэглээний Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр программчлах</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Тоймлолтын ба таслалтын алдаанууд</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Хувийн утгууд</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Шулуун шугамын шугаман регресс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Ерөнхий шугаман ба шугаман бус регресс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяци</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяци</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Тоон интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Функцийн тоон интегралчлал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны утгын бодлого</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Дасан зохицох аргууд ба хатуу систем</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгын бодлого</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#танд-нэгэн-асуудал-тулгарлаа" id="toc-танд-нэгэн-асуудал-тулгарлаа" class="nav-link active" data-scroll-target="#танд-нэгэн-асуудал-тулгарлаа">Танд нэгэн асуудал тулгарлаа</a></li>
+  <li><a href="#sec-16-1" id="toc-sec-16-1" class="nav-link" data-scroll-target="#sec-16-1"><span class="header-section-number">16.1</span> Синусоид функцээр муруй тааруулах</a>
+  <ul class="collapse">
+  <li><a href="#sec-16-1-1" id="toc-sec-16-1-1" class="nav-link" data-scroll-target="#sec-16-1-1"><span class="header-section-number">16.1.1</span> Синусоидыг хамгийн бага квадратын аргаар тааруулах</a></li>
+  </ul></li>
+  <li><a href="#sec-16-2" id="toc-sec-16-2" class="nav-link" data-scroll-target="#sec-16-2"><span class="header-section-number">16.2</span> Фурьегийн тасралтгүй цуваа</a></li>
+  <li><a href="#sec-16-3" id="toc-sec-16-3" class="nav-link" data-scroll-target="#sec-16-3"><span class="header-section-number">16.3</span> Давтамж ба хугацааны мужууд</a></li>
+  <li><a href="#sec-16-4" id="toc-sec-16-4" class="nav-link" data-scroll-target="#sec-16-4"><span class="header-section-number">16.4</span> Фурьегийн интеграл ба хувиргалт</a></li>
+  <li><a href="#sec-16-5" id="toc-sec-16-5" class="nav-link" data-scroll-target="#sec-16-5"><span class="header-section-number">16.5</span> Фурьегийн дискрет хувиргалт (DFT)</a>
+  <ul class="collapse">
+  <li><a href="#sec-16-5-1" id="toc-sec-16-5-1" class="nav-link" data-scroll-target="#sec-16-5-1"><span class="header-section-number">16.5.1</span> Фурьегийн хурдан хувиргалт (FFT)</a></li>
+  <li><a href="#sec-16-5-2" id="toc-sec-16-5-2" class="nav-link" data-scroll-target="#sec-16-5-2"><span class="header-section-number">16.5.2</span> Python SciPy функц: <code>fft</code></a></li>
+  </ul></li>
+  <li><a href="#sec-16-6" id="toc-sec-16-6" class="nav-link" data-scroll-target="#sec-16-6"><span class="header-section-number">16.6</span> Чадлын спектр</a></li>
+  <li><a href="#sec-16-7" id="toc-sec-16-7" class="nav-link" data-scroll-target="#sec-16-7"><span class="header-section-number">16.7</span> Тохиолдлын судалгаа: Нарны толбо</a>
+  <ul class="collapse">
+  <li><a href="#суурь-мэдээлэл" id="toc-суурь-мэдээлэл" class="nav-link" data-scroll-target="#суурь-мэдээлэл">Суурь мэдээлэл</a></li>
+  <li><a href="#бодолт" id="toc-бодолт" class="nav-link" data-scroll-target="#бодолт">Бодолт</a></li>
+  </ul></li>
+  <li><a href="#sec-16-problems" id="toc-sec-16-problems" class="nav-link" data-scroll-target="#sec-16-problems"><span class="header-section-number">16.8</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-4.html">ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт</a></li><li class="breadcrumb-item"><a href="./16.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-16" class="quarto-section-identifier"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Бүлгийн зорилго
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэ бүлгийн үндсэн зорилго нь таныг Фурьегийн шинжилгээтэй танилцуулах явдал юм. Жозеф Фурьегийн (Joseph Fourier) нэрээр нэрлэгдсэн энэ сэдэв нь өгөгдлийн хугацааны цуваан дахь мөчлөг буюу зүй тогтлыг таньж тодорхойлохтой холбоотой. Тусгайлан дараах зорилго, сэдвүүдийг хамруулна:</p>
+<ul>
+<li>Синусоид гэж юу болох, түүнийг муруй тааруулахад хэрхэн ашиглаж болохыг ойлгох.</li>
+<li>Хамгийн бага квадратын регрессээр өгөгдөлд синусоид тааруулахыг мэдэх.</li>
+<li>Эйлерийн томьёонд үндэслэн синусоид ба комплекс экспонентуудын хамаарлыг ойлгох.</li>
+<li>Математик функц буюу дохиог давтамжийн мужид, өөрөөр хэлбэл хугацааны бус давтамжийн функцээр шинжлэхийн ашиг тусыг ойлгох.</li>
+<li>Фурьегийн интеграл ба хувиргалт нь Фурьегийн шинжилгээг үет бус функц, дохионд хэрхэн өргөтгөдгийг ойлгох.</li>
+<li>Фурьегийн дискрет хувиргалт (DFT) нь Фурьегийн шинжилгээг түүвэрлэсэн дохионд хэрхэн өргөтгөдгийг ойлгох.</li>
+<li>Дискрет түүвэрлэлт нь DFT-ийн давтамж ялгах чадварыг хэрхэн хязгаарладгийг ойлгох. Тухайлбал, Найквистийн давтамжийг тооцоолж, тайлбарлахыг мэдэх.</li>
+<li>Өгөгдлийн бичлэгийн урт <span class="math inline">\(2\)</span>-ын зэрэг байх тохиолдолд Фурьегийн хурдан хувиргалт (FFT) нь DFT-г тооцоолох маш үр ашигтай арга болохыг ойлгох.</li>
+<li>Python-оор DFT ба FFT-г тооцоолох, үр дүнг тайлбарлахыг мэдэх.</li>
+<li>Чадлын спектрийг тооцоолж, тайлбарлахыг мэдэх.</li>
+</ul>
+</div>
+</div>
+<section id="танд-нэгэн-асуудал-тулгарлаа" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="танд-нэгэн-асуудал-тулгарлаа">Танд нэгэн асуудал тулгарлаа</h2>
+<p>8-р бүлгийн эхэнд бид татлагаар холбосон гурван банжи үсрэгчийн тэнцвэрийн байрлалыг таамаглахдаа Ньютоны хоёрдугаар хууль ба хүчний тэнцвэрийг ашигласан. Дараа нь 13-р бүлэгт тэр системийн хувийн утга, хувийн векторуудыг тодорхойлж, резонансын давтамж, хэлбэлзлийн үндсэн горимуудыг нь таньсан. Энэ шинжилгээ хэрэгтэй үр дүн өгсөн нь гарцаагүй боловч суурь загвар, параметрүүд (өөрөөр хэлбэл үсрэгчдийн масс, татлагын хөшүүнгийн коэффициент)-ийн мэдлэгийг багтаасан системийн дэлгэрэнгүй мэдээлэл шаардсан.</p>
+<p>Иймд үсрэгчдийн байрлал буюу хурдны дискрет, ижил зайтай агшин дахь хэмжилтүүд танд байна гэж үзье (<a href="13.html#fig-13-1" class="quarto-xref">Зураг&nbsp;<span>13.1</span></a> -ийг сана). Ийм мэдээллийг <em>хугацааны цуваа</em> (time series) гэдэг. Гэхдээ та суурь загвар болон хувийн утгыг тооцоолоход шаардлагатай параметрүүдийг мэдэхгүй гэж бас үзье. Ийм тохиолдолд системийн динамикийн талаар ямар нэг суурь зүйлийг хугацааны цуваанаас мэдэх арга байна уу?</p>
+<p>Энэ бүлэгт бид үүнийг гүйцэтгэх боломж олгодог <em>Фурьегийн шинжилгээ</em> (Fourier analysis) гэдэг хандлагыг тайлбарлана. Энэ хандлага нь илүү төвөгтэй функцуудыг (жишээлбэл, хугацааны цуваа) энгийн тригонометрийн функцуудын нийлбэрээр илэрхийлж болно гэсэн үндэслэлтэй. Үүнийг хэрхэн хийхийг тоймлохын өмнө өгөгдлийг синусоид функцээр хэрхэн тааруулж болохыг судлах нь ашигтай.</p>
+</section>
+<section id="sec-16-1" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="sec-16-1"><span class="header-section-number">16.1</span> Синусоид функцээр муруй тааруулах</h2>
+<p>Үет функц <span class="math inline">\(f(t)\)</span> гэдэг нь</p>
+<p><span id="eq-16-1"><span class="math display">\[
+f(t) = f(t + T)
+\tag{16.1}\]</span></span></p>
+<p>нөхцөлийг хангах функц юм. Энд <span class="math inline">\(T\)</span> нь <em>үе</em> (period) гэж нэрлэгдэх тогтмол бөгөөд <a href="#eq-16-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.1</span></a> биелэх хугацааны хамгийн бага утга. Түгээмэл жишээнд зохиомол ба байгалийн дохио аль аль нь орно (<a href="#fig-16-1" class="quarto-xref">Зураг&nbsp;<span>16.1</span></a> а).</p>
+<div id="fig-16-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.1: Синус, косинус зэрэг тригонометрийн функцуудаас гадна үет функцэд (а)-д дүрсэлсэн тэгш өнцөгт долгион зэрэг идеалчилсан долгионы хэлбэр орно. Ийм зохиомол хэлбэрээс гадна байгаль дахь үет дохио (б)-д үзүүлсэн агаарын температур шиг шуугиантай холилдсон байж болно.
+</figcaption>
+</figure>
+</div>
+<p>Хамгийн суурь нь синусоид функцууд юм. Энэ хэлэлцүүлэгт бид <em>синусоид</em> (sinusoid) гэдэг нэр томьёогоор синус эсвэл косинусаар тайлбарлаж болох аливаа долгионы хэлбэрийг илэрхийлнэ. Аль функцийг сонгох тодорхой тохиролцоо байхгүй бөгөөд хоёр функц зөвхөн хугацааны хувьд <span class="math inline">\(\pi/2\)</span> радианаар шилжсэн тул аль ч тохиолдолд үр дүн ижил гарна. Энэ бүлэгт бид косинусыг ашиглах бөгөөд ерөнхий хэлбэр нь:</p>
+<p><span id="eq-16-2"><span class="math display">\[
+f(t) = A_0 + C_1 \cos(\omega_0 t + \theta)
+\tag{16.2}\]</span></span></p>
+<p><a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> -ыг ажиглавал дөрвөн параметр синусоидыг нэг утгатай тодорхойлдог нь харагдана (<a href="#fig-16-2" class="quarto-xref">Зураг&nbsp;<span>16.2</span></a> а):</p>
+<ul>
+<li><em>Дундаж утга</em> <span class="math inline">\(A_0\)</span> нь абсцисс тэнхлэгээс дээшхи дундаж өндрийг тогтооно.</li>
+<li><em>Далайц</em> <span class="math inline">\(C_1\)</span> нь хэлбэлзлийн өндрийг заана.</li>
+<li><em>Өнцөг давтамж</em> <span class="math inline">\(\omega_0\)</span> нь мөчлөг хэр олон тохиолддогийг тодорхойлно.</li>
+<li><em>Фазын өнцөг</em> (буюу <em>фазын шилжилт</em>) <span class="math inline">\(\theta\)</span> нь синусоид хэвтээ чиглэлд хэр шилжсэнийг илэрхийлнэ.</li>
+</ul>
+<div id="fig-16-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.2: (а) <span class="math inline">\(y(t) = A_0 + C_1\cos(\omega_0 t + \theta)\)</span> синусоид функцийн график. Энд <span class="math inline">\(A_0 = 1.7\)</span>, <span class="math inline">\(C_1 = 1\)</span>, <span class="math inline">\(\omega_0 = 2\pi/T = 2\pi/(1.5\ \text{с})\)</span>, <span class="math inline">\(\theta = \pi/3\)</span> радиан <span class="math inline">\(= 1.0472\)</span> <span class="math inline">\((= 0.25\)</span> с). Муруйг тодорхойлоход ашиглах бусад параметр: давтамж <span class="math inline">\(f = \omega_0/(2\pi) = 1\)</span> мөчлөг<span class="math inline">\(/(1.5\)</span> с<span class="math inline">\() = 0.6667\)</span> Гц, үе <span class="math inline">\(T = 1.5\)</span> с. (б) Мөн муруйг <span class="math inline">\(y(t) = A_0 + A_1\cos(\omega_0 t) + B_1\sin(\omega_0 t)\)</span> гэж өөрөөр илэрхийлж болно. Энэ функцийн гурван бүрэлдэхүүнийг (б)-д дүрслэв, энд <span class="math inline">\(A_1 = 0.5\)</span>, <span class="math inline">\(B_1 = -0.866\)</span>. (б)-ийн гурван муруйг нэмбэл (а)-гийн ганц муруй гарна.
+</figcaption>
+</figure>
+</div>
+<p><em>Өнцөг давтамж</em> (радиан/хугацаа) нь <em>энгийн давтамж</em> <span class="math inline">\(f\)</span> (мөчлөг/хугацаа)-тай</p>
+<p><span id="eq-16-3"><span class="math display">\[
+\omega_0 = 2\pi f
+\tag{16.3}\]</span></span></p>
+<p>хамаарлаар холбогдох бөгөөд энгийн давтамж нь эргээд үе <span class="math inline">\(T\)</span>-тэй</p>
+<p><span id="eq-16-4"><span class="math display">\[
+f = \frac{1}{T}
+\tag{16.4}\]</span></span></p>
+<p>хамааралтай.</p>
+<p>Түүнчлэн <em>фазын өнцөг</em> нь <span class="math inline">\(t = 0\)</span>-ээс косинус функц шинэ мөчлөг эхлэх цэг хүртэлх радианаар хэмжсэн зайг илэрхийлнэ. <a href="#fig-16-3" class="quarto-xref">Зураг&nbsp;<span>16.3</span></a> а-д дүрсэлсэнчлэн сөрөг утгыг <em>хоцрох фазын өнцөг</em> (lagging phase angle) гэдэг, учир нь <span class="math inline">\(\cos(\omega_0 t - \theta)\)</span> муруй <span class="math inline">\(\cos(\omega_0 t)\)</span>-ээс <span class="math inline">\(\theta\)</span> радианы дараа шинэ мөчлөг эхэлдэг. Иймд <span class="math inline">\(\cos(\omega_0 t - \theta)\)</span>-г <span class="math inline">\(\cos(\omega_0 t)\)</span>-ээс хоцорч байна гэнэ. Харин <a href="#fig-16-3" class="quarto-xref">Зураг&nbsp;<span>16.3</span></a> б шиг эерэг утгыг <em>түрүүлэх фазын өнцөг</em> (leading phase angle) гэдэг.</p>
+<div id="fig-16-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.3: (а) Хоцрох ба (б) түрүүлэх фазын өнцгийн график дүрслэл. (а) дахь хоцорч буй муруйг <span class="math inline">\(\cos(\omega_0 t + 3\pi/2)\)</span> гэж мөн тайлбарлаж болохыг анхаарна уу. Өөрөөр хэлбэл, муруй <span class="math inline">\(\alpha\)</span> өнцгөөр хоцорч байвал түүнийг <span class="math inline">\(2\pi - \alpha\)</span>-аар түрүүлж байна гэж ч илэрхийлж болно.
+</figcaption>
+</figure>
+</div>
+<p><a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> нь синусоидын математик тодорхойлолт болоход хангалттай боловч фазын шилжилт косинус функцийн аргумент дотор орсон тул муруй тааруулах үүднээс ажиллахад эвгүй. Энэ дутагдлыг тригонометрийн адилтгал ашиглан давж болно:</p>
+<p><span id="eq-16-5"><span class="math display">\[
+C_1 \cos(\omega_0 t + \theta) = C_1 [\cos(\omega_0 t)\cos(\theta) - \sin(\omega_0 t)\sin(\theta)]
+\tag{16.5}\]</span></span></p>
+<p><a href="#eq-16-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.5</span></a> -ыг <a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> -т орлуулж, гишүүдийг эмхэтгэвэл (<a href="#fig-16-2" class="quarto-xref">Зураг&nbsp;<span>16.2</span></a> б):</p>
+<p><span id="eq-16-6"><span class="math display">\[
+f(t) = A_0 + A_1 \cos(\omega_0 t) + B_1 \sin(\omega_0 t)
+\tag{16.6}\]</span></span></p>
+<p>энд</p>
+<p><span id="eq-16-7"><span class="math display">\[
+A_1 = C_1 \cos(\theta) \qquad B_1 = -C_1 \sin(\theta)
+\tag{16.7}\]</span></span></p>
+<p><a href="#eq-16-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.7</span></a> -ийн хоёр хэсгийг хооронд нь хуваавал:</p>
+<p><span id="eq-16-8"><span class="math display">\[
+\theta = \arctan\left(-\frac{B_1}{A_1}\right)
+\tag{16.8}\]</span></span></p>
+<p>энд <span class="math inline">\(A_1 &lt; 0\)</span> бол <span class="math inline">\(\theta\)</span> дээр <span class="math inline">\(\pi\)</span> нэмнэ. <a href="#eq-16-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.7</span></a> -г квадрат зэрэгт дэвшүүлж нэмбэл:</p>
+<p><span id="eq-16-9"><span class="math display">\[
+C_1 = \sqrt{A_1^2 + B_1^2}
+\tag{16.9}\]</span></span></p>
+<p>Ийнхүү <a href="#eq-16-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.6</span></a> нь <a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> -ын өөр нэг томьёолол бөгөөд мөн л дөрвөн параметр шаарддаг ч ерөнхий шугаман загварын хэлбэрт орсон <a href="15.html#eq-15-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>15.9</span></a>. Дараагийн хэсэгт хэлэлцэхчлэн үүнийг хамгийн бага квадратын тааруулалтын үндэс болгон шууд хэрэглэж болно.</p>
+<p>Дараагийн хэсэгт орохын өмнө <a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> -ын суурь загварт косинусын оронд синус ашиглаж болох байсныг онцолъё. Жишээлбэл,</p>
+<p><span class="math display">\[
+f(t) = A_0 + C_1 \sin(\omega_0 t + \delta)
+\]</span></p>
+<p>хэлбэрийг хэрэглэж болох байлаа. Хоёр хэлбэрийн хооронд дараах энгийн хамаарлаар хувиргана:</p>
+<p><span class="math display">\[
+\sin(\omega_0 t + \delta) = \cos\left(\omega_0 t + \delta - \frac{\pi}{2}\right)
+\]</span></p>
+<p>ба</p>
+<p><span id="eq-16-10"><span class="math display">\[
+\cos(\omega_0 t + \delta) = \sin\left(\omega_0 t + \delta + \frac{\pi}{2}\right)
+\tag{16.10}\]</span></span></p>
+<p>Өөрөөр хэлбэл, <span class="math inline">\(\theta = \delta - \pi/2\)</span>. Цорын ганц чухал зүйл бол нэг эсвэл нөгөө хэлбэрийг тууштай хэрэглэх явдал. Иймд бид хэлэлцүүлгийн туршид косинус хувилбарыг ашиглана.</p>
+<section id="sec-16-1-1" class="level3" data-number="16.1.1">
+<h3 data-number="16.1.1" class="anchored" data-anchor-id="sec-16-1-1"><span class="header-section-number">16.1.1</span> Синусоидыг хамгийн бага квадратын аргаар тааруулах</h3>
+<p><a href="#eq-16-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.6</span></a> -г шугаман хамгийн бага квадратын загвар гэж үзэж болно:</p>
+<p><span id="eq-16-11"><span class="math display">\[
+y = A_0 + A_1 \cos(\omega_0 t) + B_1 \sin(\omega_0 t) + e
+\tag{16.11}\]</span></span></p>
+<p>Энэ нь ерөнхий загварын <a href="15.html#eq-15-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>15.9</span></a> өөр нэг жишээ л юм:</p>
+<p><span class="math display">\[
+y = \beta_0 f_0(x_1, \ldots, x_p) + \beta_1 f_1(x_1, \ldots, x_p) + \cdots + \beta_m f_m(x_1, \ldots, x_p) + \varepsilon
+\]</span></p>
+<p>энд <span class="math inline">\(f_0 = 1\)</span>, <span class="math inline">\(f_1 = \cos(\omega_0 t)\)</span>, <span class="math inline">\(f_2 = \sin(\omega_0 t)\)</span>, бусад бүх <span class="math inline">\(f = 0\)</span>. Иймд бидний зорилго дараах хэмжигдэхүүнийг хамгийн бага болгох коэффициентийн утгыг тодорхойлох явдал:</p>
+<p><span class="math display">\[
+S_r = \sum_{i=1}^{N} \left\{ y_i - [A_0 + A_1 \cos(\omega_0 t) + B_1 \sin(\omega_0 t)] \right\}^2
+\]</span></p>
+<p>Энэ минимумчлалыг гүйцэтгэх нормаль тэгшитгэлийг матрицын хэлбэрт илэрхийлж болно <a href="15.html#eq-15-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>15.12</span></a>:</p>
+<p><span id="eq-16-12"><span class="math display">\[
+\begin{bmatrix}
+N &amp; \sum \cos(\omega_0 t) &amp; \sum \sin(\omega_0 t) \\
+\sum \cos(\omega_0 t) &amp; \sum \cos^2(\omega_0 t) &amp; \sum \cos(\omega_0 t)\sin(\omega_0 t) \\
+\sum \sin(\omega_0 t) &amp; \sum \cos(\omega_0 t)\sin(\omega_0 t) &amp; \sum \sin^2(\omega_0 t)
+\end{bmatrix}
+\begin{Bmatrix} A_0 \\ A_1 \\ B_1 \end{Bmatrix} =
+\begin{Bmatrix} \sum y \\ \sum y\cos(\omega_0 t) \\ \sum y\sin(\omega_0 t) \end{Bmatrix}
+\tag{16.12}\]</span></span></p>
+<p>Эдгээр тэгшитгэлээс үл мэдэгдэх коэффициентүүдийг бодож олж болно. Гэхдээ ингэхийн оронд <span class="math inline">\(\Delta t\)</span> алхамтай ижил зайтай <span class="math inline">\(N\)</span> ажиглалттай, бичлэгийн нийт урт нь <span class="math inline">\(T = N\Delta t\)</span> байх тусгай тохиолдлыг авч үзье. Энэ нөхцөлд дараах дундаж утгуудыг тодорхойлж болно:</p>
+<p><span id="eq-16-13"><span class="math display">\[
+\frac{\sum \sin(\omega_0 t)}{N} = 0 \qquad \frac{\sum \cos(\omega_0 t)}{N} = 0
+\tag{16.13}\]</span></span></p>
+<p><span class="math display">\[
+\frac{\sum \sin^2(\omega_0 t)}{N} = \frac{1}{2} \qquad \frac{\sum \cos^2(\omega_0 t)}{N} = \frac{1}{2} \qquad \frac{\sum \cos(\omega_0 t)\sin(\omega_0 t)}{N} = 0
+\]</span></p>
+<p>Ийнхүү ижил зайтай цэгүүдийн хувьд нормаль тэгшитгэл дараах хэлбэртэй болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix} N &amp; 0 &amp; 0 \\ 0 &amp; N/2 &amp; 0 \\ 0 &amp; 0 &amp; N/2 \end{bmatrix}
+\begin{Bmatrix} A_0 \\ A_1 \\ B_1 \end{Bmatrix} =
+\begin{Bmatrix} \sum y \\ \sum y\cos(\omega_0 t) \\ \sum y\sin(\omega_0 t) \end{Bmatrix}
+\]</span></p>
+<p>Диагональ матрицын урвуу нь элементүүд нь анхныхынхаа урвуу тоо болох өөр нэг диагональ матриц. Иймд коэффициентүүдийг дараах байдлаар тодорхойлно:</p>
+<p><span class="math display">\[
+\begin{Bmatrix} A_0 \\ A_1 \\ B_1 \end{Bmatrix} =
+\begin{bmatrix} 1/N &amp; 0 &amp; 0 \\ 0 &amp; 2/N &amp; 0 \\ 0 &amp; 0 &amp; 2/N \end{bmatrix}
+\begin{Bmatrix} \sum y \\ \sum y\cos(\omega_0 t) \\ \sum y\sin(\omega_0 t) \end{Bmatrix}
+\]</span></p>
+<p>эсвэл</p>
+<p><span id="eq-16-14"><span class="math display">\[
+A_0 = \frac{\sum y}{N}
+\tag{16.14}\]</span></span></p>
+<p><span id="eq-16-15"><span class="math display">\[
+A_1 = \frac{2}{N} \sum y \cos(\omega_0 t)
+\tag{16.15}\]</span></span></p>
+<p><span id="eq-16-16"><span class="math display">\[
+B_1 = \frac{2}{N} \sum y \sin(\omega_0 t)
+\tag{16.16}\]</span></span></p>
+<p>Эхний коэффициент функцийн дундаж утгыг илэрхийлж байгааг анзаарна уу.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Англи эхэд бичлэгийн уртыг <span class="math inline">\(T = (N-1)\Delta t\)</span> гэж, диагональ урвуу матрицын элементийг <span class="math inline">\(N/2\)</span> гэж бичсэн. Дээрх дундаж утгууд <span class="math inline">\(T = N\Delta t\)</span> үед биелэх бөгөөд урвуу элемент нь <span class="math inline">\(2/N\)</span> тул зассан. Мөн эхэд <a href="#eq-16-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.13</span></a> -ын баталгааг «Prob. 16.5» руу заасан боловч тэр бодлого өөр сэдэвтэй.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 16.1: Синусоидыг хамгийн бага квадратын аргаар тааруулах
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p><a href="#fig-16-2" class="quarto-xref">Зураг&nbsp;<span>16.2</span></a> а дахь муруй <span class="math inline">\(y = 1.7 + \cos(4.189t + 1.0472)\)</span> тэгшитгэлээр тодорхойлогдоно. <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(1.35\)</span> хүртэлх мужид <span class="math inline">\(\Delta t = 0.15\)</span> алхмаар энэ муруйн <span class="math inline">\(10\)</span> дискрет утгыг үүсгэнэ үү. Энэ мэдээллээр <a href="#eq-16-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.11</span></a> -ийн коэффициентүүдийг хамгийн бага квадратын тааруулалтаар үнэлнэ үү.</p>
+<p><strong>Бодолт</strong></p>
+<p><span class="math inline">\(\omega_0 = 4.189\)</span> үед коэффициентийг үнэлэхэд шаардлагатай өгөгдөл:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\cos(\omega_0 t)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\sin(\omega_0 t)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2.200</td>
+<td style="text-align: center;">2.200</td>
+<td style="text-align: center;">0.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.15</td>
+<td style="text-align: center;">1.595</td>
+<td style="text-align: center;">1.291</td>
+<td style="text-align: center;">0.938</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.30</td>
+<td style="text-align: center;">1.031</td>
+<td style="text-align: center;">0.319</td>
+<td style="text-align: center;">0.980</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.45</td>
+<td style="text-align: center;">0.722</td>
+<td style="text-align: center;">−0.223</td>
+<td style="text-align: center;">0.687</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.60</td>
+<td style="text-align: center;">0.786</td>
+<td style="text-align: center;">−0.636</td>
+<td style="text-align: center;">0.462</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.75</td>
+<td style="text-align: center;">1.200</td>
+<td style="text-align: center;">−1.200</td>
+<td style="text-align: center;">0.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.90</td>
+<td style="text-align: center;">1.805</td>
+<td style="text-align: center;">−1.460</td>
+<td style="text-align: center;">−1.061</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1.05</td>
+<td style="text-align: center;">2.369</td>
+<td style="text-align: center;">−0.732</td>
+<td style="text-align: center;">−2.253</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">1.20</td>
+<td style="text-align: center;">2.678</td>
+<td style="text-align: center;">0.829</td>
+<td style="text-align: center;">−2.547</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1.35</td>
+<td style="text-align: center;">2.614</td>
+<td style="text-align: center;">2.114</td>
+<td style="text-align: center;">−1.536</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\sum =\)</span></td>
+<td style="text-align: center;">17.000</td>
+<td style="text-align: center;">2.502</td>
+<td style="text-align: center;">−4.330</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр үр дүнгээр <a href="#eq-16-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.14</span></a> тодорхойлно:</p>
+<p><span class="math display">\[
+A_0 = \frac{17.000}{10} = 1.7 \qquad A_1 = \frac{2}{10}\, 2.502 = 0.500 \qquad B_1 = \frac{2}{10}(-4.330) = -0.866
+\]</span></p>
+<p>Иймд хамгийн бага квадратын тааруулалт:</p>
+<p><span class="math display">\[
+y = 1.7 + 0.500\cos(\omega_0 t) - 0.866\sin(\omega_0 t)
+\]</span></p>
+<p>Загварыг <a href="#eq-16-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.2</span></a> -ын хэлбэрээр мөн илэрхийлж болно. Үүний тулд <a href="#eq-16-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.8</span></a></p>
+<p><span class="math display">\[
+\theta = \arctan\left(\frac{-(-0.866)}{0.500}\right) = 1.0472
+\]</span></p>
+<p>ба <a href="#eq-16-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.9</span></a></p>
+<p><span class="math display">\[
+C_1 = \sqrt{0.5^2 + (-0.866)^2} = 1.00
+\]</span></p>
+<p>тооцвол:</p>
+<p><span class="math display">\[
+y = 1.7 + \cos(\omega_0 t + 1.0472)
+\]</span></p>
+<p>эсвэл <a href="#eq-16-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.10</span></a> ашиглан синусаар:</p>
+<p><span class="math display">\[
+y = 1.7 + \sin(\omega_0 t + 2.618)
+\]</span></p>
+</div>
+</div>
+<p>Дээрх шинжилгээг дараах ерөнхий загварт өргөтгөж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(t) = A_0 &amp;+ A_1 \cos(\omega_0 t) + B_1 \sin(\omega_0 t) + A_2 \cos(2\omega_0 t) + B_2 \sin(2\omega_0 t) + \cdots \\
+&amp;+ A_m \cos(m\omega_0 t) + B_m \sin(m\omega_0 t)
+\end{aligned}
+\]</span></p>
+<p>энд ижил зайтай өгөгдлийн хувьд коэффициентүүдийг дараах байдлаар үнэлнэ:</p>
+<p><span class="math display">\[
+\left.
+\begin{aligned}
+A_j &amp;= \frac{2}{N} \sum y \cos(j\omega_0 t) \\
+B_j &amp;= \frac{2}{N} \sum y \sin(j\omega_0 t)
+\end{aligned}
+\right\} \quad j = 1, 2, \ldots, m \qquad A_0 = \frac{\sum y}{N}
+\]</span></p>
+<p>Эдгээр хамаарлыг регрессийн утгаар (өөрөөр хэлбэл <span class="math inline">\(N &gt; 2m + 1\)</span>) өгөгдөл тааруулахад ашиглаж болох боловч өөр нэг хэрэглээ бол интерполяци буюу коллокаци, өөрөөр хэлбэл үл мэдэгдэгчдийн тоо <span class="math inline">\(2m + 1\)</span> өгөгдлийн цэгийн тоо <span class="math inline">\(N\)</span>-тэй тэнцэх тохиолдолд хэрэглэх явдал. Дараа тайлбарлах Фурьегийн тасралтгүй цуваанд энэ хандлагыг ашиглана.</p>
+</section>
+</section>
+<section id="sec-16-2" class="level2" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="sec-16-2"><span class="header-section-number">16.2</span> Фурьегийн тасралтгүй цуваа</h2>
+<p>Дулааны урсгалын бодлогыг судлах явцдаа Фурье дурын үет функцийг гармоник хамааралтай давтамжтай синусоидуудын төгсгөлгүй цуваагаар илэрхийлж болохыг харуулсан. <span class="math inline">\(T\)</span> үетэй функцийн хувьд Фурьегийн тасралтгүй цувааг дараах байдлаар бичнэ:</p>
+<p><span class="math display">\[
+f(t) = a_0 + a_1 \cos(\omega_0 t) + b_1 \sin(\omega_0 t) + a_2 \cos(2\omega_0 t) + b_2 \sin(2\omega_0 t) + \cdots
+\]</span></p>
+<p>эсвэл товчоор:</p>
+<p><span id="eq-16-17"><span class="math display">\[
+f(t) = a_0 + \sum_{k=1}^{\infty} [a_k \cos(k\omega_0 t) + b_k \sin(k\omega_0 t)]
+\tag{16.17}\]</span></span></p>
+<p>энд эхний горимын өнцөг давтамж <span class="math inline">\((\omega_0 = 2\pi/T)\)</span>-ийг <em>суурь давтамж</em> (fundamental frequency), түүний бүхэл тоон үржвэрүүд <span class="math inline">\(2\omega_0\)</span>, <span class="math inline">\(3\omega_0\)</span> гэх мэтийг <em>гармоникууд</em> (harmonics) гэнэ. Ийнхүү <a href="#eq-16-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.17</span></a> нь <span class="math inline">\(f(t)\)</span>-г <span class="math inline">\(1\)</span>, <span class="math inline">\(\cos(\omega_0 t)\)</span>, <span class="math inline">\(\sin(\omega_0 t)\)</span>, <span class="math inline">\(\cos(2\omega_0 t)\)</span>, <span class="math inline">\(\sin(2\omega_0 t)\)</span>, … суурь функцуудын шугаман хослолоор илэрхийлнэ.</p>
+<p><a href="#eq-16-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.17</span></a> -ийн коэффициентүүдийг дараах байдлаар тооцоолно:</p>
+<p><span id="eq-16-18"><span class="math display">\[
+a_k = \frac{2}{T} \int_0^T f(t) \cos(k\omega_0 t)\, dt
+\tag{16.18}\]</span></span></p>
+<p>ба</p>
+<p><span id="eq-16-19"><span class="math display">\[
+b_k = \frac{2}{T} \int_0^T f(t) \sin(k\omega_0 t)\, dt
+\tag{16.19}\]</span></span></p>
+<p><span class="math inline">\(k = 1, 2, \ldots\)</span>, мөн</p>
+<p><span id="eq-16-20"><span class="math display">\[
+a_0 = \frac{1}{T} \int_0^T f(t)\, dt
+\tag{16.20}\]</span></span></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 16.2: Фурьегийн тасралтгүй цуваагаар ойролцоолох
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p><span class="math inline">\(2\)</span> өндөртэй, <span class="math inline">\(T = 2\pi/\omega_0\)</span> үетэй квадрат буюу тэгш өнцөгт долгионы функцийг (<a href="#fig-16-1" class="quarto-xref">Зураг&nbsp;<span>16.1</span></a> а) Фурьегийн тасралтгүй цуваагаар ойролцоолно уу:</p>
+<p><span class="math display">\[
+f(t) = \begin{cases} -1 &amp; -T/2 &lt; t &lt; -T/4 \\ \phantom{-}1 &amp; -T/4 &lt; t &lt; T/4 \\ -1 &amp; \phantom{-}T/4 &lt; t &lt; T/2 \end{cases}
+\]</span></p>
+<p><strong>Бодолт</strong></p>
+<p>Долгионы дундаж өндөр тэг тул <span class="math inline">\(a_0 = 0\)</span> гэдгийг шууд гаргаж болно. Үлдсэн коэффициентүүдийг <a href="#eq-16-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.18</span></a> дараах байдлаар үнэлнэ:</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_k &amp;= \frac{2}{T} \int_{-T/2}^{T/2} f(t) \cos(k\omega_0 t)\, dt \\
+&amp;= \frac{2}{T} \left[ -\int_{-T/2}^{-T/4} \cos(k\omega_0 t)\, dt + \int_{-T/4}^{T/4} \cos(k\omega_0 t)\, dt - \int_{T/4}^{T/2} \cos(k\omega_0 t)\, dt \right]
+\end{aligned}
+\]</span></p>
+<p>Интегралуудыг бодвол:</p>
+<p><span class="math display">\[
+a_k = \begin{cases} 4/(k\pi) &amp; k = 1, 5, 9, \ldots \\ -4/(k\pi) &amp; k = 3, 7, 11, \ldots \\ 0 &amp; k = \text{тэгш бүхэл тоо} \end{cases}
+\]</span></p>
+<p>Үүнтэй адилаар бүх <span class="math inline">\(b = 0\)</span> болохыг тодорхойлж болно. Иймд Фурьегийн цуваан ойролцоолол:</p>
+<p><span class="math display">\[
+f(t) = \frac{4}{\pi}\cos(\omega_0 t) - \frac{4}{3\pi}\cos(3\omega_0 t) + \frac{4}{5\pi}\cos(5\omega_0 t) - \frac{4}{7\pi}\cos(7\omega_0 t) + \ldots
+\]</span></p>
+<p>Эхний гурван гишүүн хүртэлх үр дүнг <a href="#fig-16-4" class="quarto-xref">Зураг&nbsp;<span>16.4</span></a> -т үзүүлэв.</p>
+<div id="fig-16-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-4.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.4: Квадрат долгионы Фурьегийн цуваан ойролцоолол. Графикуудын цуваа нь (а) эхний, (б) хоёр дахь, (в) гурав дахь гишүүнийг оролцуулан нийлбэрлэснийг харуулна. Шат бүрд нэмсэн буюу хассан тусдаа гишүүдийг мөн үзүүлэв.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Үргэлжлүүлэхийн өмнө дурдахад, Фурьегийн цувааг комплекс тэмдэглэгээгээр илүү нягт хэлбэрт мөн илэрхийлж болно. Энэ нь <em>Эйлерийн томьёонд</em> үндэслэнэ (<a href="#fig-16-5" class="quarto-xref">Зураг&nbsp;<span>16.5</span></a>):</p>
+<p><span id="eq-16-21"><span class="math display">\[
+e^{\pm ix} = \cos x \pm i \sin x
+\tag{16.21}\]</span></span></p>
+<div id="fig-16-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-5.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.5: Эйлерийн томьёоны график дүрслэл. Эргэх векторыг фазор (phasor) гэнэ.
+</figcaption>
+</figure>
+</div>
+<p>энд <span class="math inline">\(i = \sqrt{-1}\)</span>, <span class="math inline">\(x\)</span> нь радианаар. <a href="#eq-16-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.21</span></a> -ийг ашиглан Фурьегийн цувааг товчоор дараах байдлаар илэрхийлж болно (Chapra and Canale, 2021):</p>
+<p><span id="eq-16-22"><span class="math display">\[
+f(t) = \sum_{k=-\infty}^{\infty} \tilde{c}_k e^{ik\omega_0 t}
+\tag{16.22}\]</span></span></p>
+<p>энд коэффициентүүд нь:</p>
+<p><span id="eq-16-23"><span class="math display">\[
+\tilde{c}_k = \frac{1}{T} \int_{-T/2}^{T/2} f(t) e^{-ik\omega_0 t}\, dt
+\tag{16.23}\]</span></span></p>
+<p>Долгион тэмдэг <span class="math inline">\(\sim\)</span> нь коэффициентүүд комплекс тоо болохыг онцлохын тулд оруулсныг анхаарна уу. Илүү нягт тул бүлгийн үлдсэн хэсэгт бид комплекс хэлбэрийг голлон ашиглана. Энэ нь синусоид дүрслэлтэй ижил гэдгийг л санаарай.</p>
+</section>
+<section id="sec-16-3" class="level2" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="sec-16-3"><span class="header-section-number">16.3</span> Давтамж ба хугацааны мужууд</h2>
+<p>Одоог хүртэл Фурьегийн шинжилгээний бидний хэлэлцүүлэг <em>хугацааны мужаар</em> (time domain) хязгаарлагдсан. Ихэнх маань функцийн төлөвийг энэ хэмжээсээр төсөөлөхдөө нэлээд тухтай байдаг тул ингэсэн юм. Төдийлөн танил биш боловч <em>давтамжийн муж</em> (frequency domain) нь хэлбэлзэх функцийн төлөвийг тодорхойлох өөр өнцөг өгдөг.</p>
+<p>Далайцыг хугацааны эсрэг зурдагчлан давтамжийн эсрэг ч зурж болно. Хоёр төрлийн илэрхийллийг <a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> а-д дүрсэлсэн бөгөөд энд бид синусоид функцийн гурван хэмжээст графикийг зурав:</p>
+<p><span class="math display">\[
+f(t) = C_1 \cos\left(t + \frac{\pi}{2}\right)
+\]</span></p>
+<div id="fig-16-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.6: (а) Синусоидыг хугацааны ба давтамжийн мужид хэрхэн дүрслэхийг харуулав. Хугацааны проекцийг (б)-д, далайц–давтамжийн проекцийг (в)-д давтан үзүүлэв. Фаз–давтамжийн проекцийг (г)-д харуулав.
+</figcaption>
+</figure>
+</div>
+<p>Энэ графикт <span class="math inline">\(f(t)\)</span> муруйн хэмжээ буюу далайц хамаарах хувьсагч, хугацаа <span class="math inline">\(t\)</span> ба давтамж <span class="math inline">\(f = \omega_0/2\pi\)</span> нь үл хамаарах хувьсагчид. Ийнхүү далайц ба хугацааны тэнхлэгүүд <em>хугацааны хавтгай</em>, далайц ба давтамжийн тэнхлэгүүд <em>давтамжийн хавтгайг</em> үүсгэнэ. Иймд синусоидыг давтамжийн тэнхлэгийн дагуу <span class="math inline">\(1/T\)</span> зайд оршиж, хугацааны тэнхлэгтэй параллель үргэлжилж буй гэж төсөөлж болно. Тиймээс хугацааны муж дахь синусоидын төлөв гэхэд бид муруйн хугацааны хавтгай дээрх проекцийг хэлнэ (<a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> б). Үүнтэй адилаар давтамжийн муж дахь төлөв нь давтамжийн хавтгай дээрх проекц л юм.</p>
+<p><a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> в шиг энэ проекц нь синусоидын хамгийн их эерэг далайц <span class="math inline">\(C_1\)</span>-ийн хэмжүүр. Тэгш хэмийн улмаас оргилоос оргил хүртэлх бүтэн хэлбэлзэл шаардлагагүй. Давтамжийн тэнхлэг дээрх <span class="math inline">\(1/T\)</span> байрлалын хамт <a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> в одоо синусоидын далайц ба давтамжийг тодорхойлно. Энэ нь хугацааны муж дахь муруйн хэлбэр, хэмжээг сэргээхэд хангалттай мэдээлэл. Гэхдээ муруйг <span class="math inline">\(t = 0\)</span>-ийн хувьд байрлуулахад дахиад нэг параметр буюу фазын өнцөг шаардлагатай. Иймд <a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> г-д үзүүлсэн фазын диаграммыг мөн оруулах ёстой. Фазын өнцгийг тэгээс эерэг оргил тохиолдох цэг хүртэлх (радианаар) зайгаар тодорхойлно. Хэрэв оргил тэгийн дараа тохиолдвол хоцорсон гэж (<a href="#sec-16-1" class="quarto-xref"><span>Хэсэг 16.1</span></a> дахь хоцролт, түрүүлэлтийн хэлэлцүүлгийг сана), фазын өнцөгт тохиролцоогоор сөрөг тэмдэг өгнө. Харин тэгийн өмнөх оргилыг түрүүлсэн гэх бөгөөд фазын өнцөг эерэг. Иймд <a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> -ийн хувьд оргил тэгээс түрүүлж байгаа тул фазын өнцгийг <span class="math inline">\(+\pi/2\)</span> гэж зурна. Бусад боломжуудыг <a href="#fig-16-7" class="quarto-xref">Зураг&nbsp;<span>16.7</span></a> -д дүрслэв.</p>
+<div id="fig-16-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-7.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.7: Синусоидын янз бүрийн фаз болон харгалзах фазын шугаман спектрүүд.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> в ба г нь <a href="#fig-16-6" class="quarto-xref">Зураг&nbsp;<span>16.6</span></a> а дахь синусоидын холбогдох шинжүүдийг үзүүлэх буюу нэгтгэх өөр арга болохыг одоо харж болно. Тэдгээрийг <em>шугаман спектр</em> (line spectra) гэнэ. Үнэнийг хэлэхэд ганц синусоидын хувьд тийм ч сонирхолтой биш. Харин илүү төвөгтэй нөхцөлд, жишээлбэл Фурьегийн цуваанд хэрэглэхэд тэдгээрийн жинхэнэ хүч, үнэ цэнэ илэрнэ. Жишээлбэл, <a href="#fig-16-8" class="quarto-xref">Зураг&nbsp;<span>16.8</span></a> нь Жишээ 16.2-ын квадрат долгионы функцийн далайц ба фазын шугаман спектрийг харуулна.</p>
+<div id="fig-16-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-8.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.8: <a href="#fig-16-4" class="quarto-xref">Зураг&nbsp;<span>16.4</span></a> -ийн квадрат долгионы (а) далайцын ба (б) фазын шугаман спектр.
+</figcaption>
+</figure>
+</div>
+<p>Ийм спектр хугацааны мужаас илт харагдахгүй мэдээллийг өгдөг. Үүнийг <a href="#fig-16-4" class="quarto-xref">Зураг&nbsp;<span>16.4</span></a>, <a href="#fig-16-8" class="quarto-xref">Зураг&nbsp;<span>16.8</span></a> -ыг харьцуулж харж болно. <a href="#fig-16-4" class="quarto-xref">Зураг&nbsp;<span>16.4</span></a> нь хугацааны мужийн хоёр өөр өнцгийг үзүүлнэ. Эхнийх нь анхны квадрат долгион бөгөөд түүнийг бүрдүүлж буй синусоидуудын талаар юу ч хэлэхгүй. Нөгөө хувилбар бол эдгээр синусоидуудыг, өөрөөр хэлбэл <span class="math inline">\((4/\pi)\cos(\omega_0 t)\)</span>, <span class="math inline">\(-(4/3\pi)\cos(3\omega_0 t)\)</span>, <span class="math inline">\((4/5\pi)\cos(5\omega_0 t)\)</span> гэх мэтийг харуулах явдал. Энэ хувилбар эдгээр гармоникийн бүтцийг хангалттай дүрсэлж чадахгүй. Харин <a href="#fig-16-8" class="quarto-xref">Зураг&nbsp;<span>16.8</span></a> а ба б энэ бүтцийн график дүрслэлийг өгнө. Ийнхүү шугаман спектрүүд төвөгтэй долгионы хэлбэрийг тодорхойлж, ойлгоход туслах «хурууны хээ» юм. Идеал бус тохиолдолд тэдгээр онцгой үнэ цэнэтэй бөгөөд өөрөөр бол бүрхэг дохион дахь бүтцийг заримдаа ялган танихад тусална. Дараагийн хэсэгт ийм шинжилгээг үет бус долгионы хэлбэрт өргөтгөх Фурьегийн хувиргалтыг тайлбарлана.</p>
+</section>
+<section id="sec-16-4" class="level2" data-number="16.4">
+<h2 data-number="16.4" class="anchored" data-anchor-id="sec-16-4"><span class="header-section-number">16.4</span> Фурьегийн интеграл ба хувиргалт</h2>
+<p>Фурьегийн цуваа үет функцийг судлахад ашигтай хэрэгсэл боловч тогтмол давтагддаггүй долгионы хэлбэр олон бий. Жишээлбэл, аянга ганц удаа буудаг (эсвэл дахин буух хүртэл удна), гэхдээ өргөн давтамжийн мужид ажиллах хүлээн авагчдад, жишээлбэл телевиз, радио, богино долгионы хүлээн авагчид саад учруулна. Аянгын үүсгэдэг шиг давтагдахгүй дохио тасралтгүй давтамжийн спектртэй болохыг ийм баримт харуулна. Ийм үзэгдэл инженерүүдийн сонирхлыг ихээр татдаг тул эдгээр үет бус долгионы хэлбэрийг шинжлэхэд Фурьегийн цуваагаас өөр хувилбар үнэ цэнэтэй.</p>
+<p><em>Фурьегийн интеграл</em> (Fourier integral) бол энэ зорилгод хэрэглэх үндсэн хэрэгсэл. Үүнийг Фурьегийн цувааны экспоненциал хэлбэрээс <a href="#eq-16-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.22</span></a> гарган авч болно. Үет функцээс үет бус функц рүү шилжихэд үеийг төгсгөлгүй рүү тэмүүлүүлнэ. Өөрөөр хэлбэл, <span class="math inline">\(T\)</span> төгсгөлгүй болоход функц хэзээ ч давтагдахгүй тул үет бус болно. Үүнийг зөвшөөрвөл Фурьегийн цуваа дараах хэлбэрт шилждэгийг харуулж болно (жишээлбэл, Van Valkenburg, 1974; Hayt and Kemmerly, 1986):</p>
+<p><span id="eq-16-24"><span class="math display">\[
+f(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega) e^{i\omega t}\, d\omega
+\tag{16.24}\]</span></span></p>
+<p>бөгөөд коэффициентүүд давтамжийн хувьсагч <span class="math inline">\(\omega\)</span>-ийн тасралтгүй функц болно:</p>
+<p><span id="eq-16-25"><span class="math display">\[
+F(\omega) = \int_{-\infty}^{\infty} f(t) e^{-i\omega t}\, dt
+\tag{16.25}\]</span></span></p>
+<p><a href="#eq-16-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.25</span></a> -аар тодорхойлсон <span class="math inline">\(F(\omega)\)</span> функцийг <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн интеграл</em> гэнэ. Мөн <a href="#eq-16-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.24</span></a> ба <a href="#eq-16-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.25</span></a> -ыг хамтад нь <em>Фурьегийн хувиргалтын хос</em> (Fourier transform pair) гэнэ. Иймд <span class="math inline">\(F(\omega)\)</span>-г Фурьегийн интеграл гэхээс гадна <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн хувиргалт</em> гэж нэрлэдэг. Мөн адил <a href="#eq-16-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.24</span></a> -өөр тодорхойлсон <span class="math inline">\(f(t)\)</span>-г <span class="math inline">\(F(\omega)\)</span>-ийн <em>Фурьегийн урвуу хувиргалт</em> гэнэ. Ийнхүү энэ хос нь үет бус дохионы хувьд хугацааны ба давтамжийн мужийн хооронд нааш цааш хувиргах боломж олгоно.</p>
+<p>Фурьегийн цуваа ба хувиргалтын ялгаа одоо нэлээд тодорхой болсон байх ёстой. Гол ялгаа нь тус бүр өөр ангийн функцэд хэрэглэгддэгт оршино: цуваа нь үет, хувиргалт нь үет бус долгионы хэлбэрт. Энэ гол ялгаанаас гадна хоёр хандлага хугацаа ба давтамжийн мужийн хооронд шилжих байдлаараа ялгаатай. Фурьегийн цуваа нь тасралтгүй, үет, хугацааны мужийн функцийг дискрет давтамжууд дээрх давтамжийн мужийн хэмжээнүүд болгон хувиргана. Харин Фурьегийн хувиргалт тасралтгүй хугацааны мужийн функцийг тасралтгүй давтамжийн мужийн функц болгоно. Ийнхүү Фурьегийн цуваагаар үүсэх дискрет давтамжийн спектр нь Фурьегийн хувиргалтаар үүсэх тасралтгүй давтамжийн спектртэй төсөөтэй.</p>
+<p>Үет бус дохиог шинжлэх аргыг танилцуулсны дараа бид боловсруулалтынхаа сүүлийн алхмыг хийнэ. Дараагийн хэсэгт дохио <a href="#eq-16-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.25</span></a> -ыг хэрэгжүүлэхэд шаардлагатай тасралтгүй функцээр тодорхойлогдох нь ховор гэдгийг хүлээн зөвшөөрнө. Үүний оронд өгөгдөл заавал дискрет хэлбэртэй байдаг. Иймд одоо ийм дискрет хэмжилтийн Фурьегийн хувиргалтыг хэрхэн тооцоолохыг харуулна.</p>
+</section>
+<section id="sec-16-5" class="level2" data-number="16.5">
+<h2 data-number="16.5" class="anchored" data-anchor-id="sec-16-5"><span class="header-section-number">16.5</span> Фурьегийн дискрет хувиргалт (DFT)</h2>
+<p>Инженерчлэлд функцийг ихэвчлэн төгсгөлөг тооны дискрет утгаар илэрхийлдэг. Түүнчлэн өгөгдлийг ийм дискрет хэлбэрээр цуглуулдаг эсвэл тийм хэлбэрт хувиргадаг. <a href="#fig-16-9" class="quarto-xref">Зураг&nbsp;<span>16.9</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(T\)</span> хүртэлх завсрыг <span class="math inline">\(\Delta t = T/n\)</span> өргөнтэй <span class="math inline">\(n\)</span> ижил дэд завсарт хувааж болно. <span class="math inline">\(j\)</span> индексийг түүвэр авах дискрет агшныг заахад хэрэглэнэ. Иймд <span class="math inline">\(f_j\)</span> нь тасралтгүй функц <span class="math inline">\(f(t)\)</span>-ийн <span class="math inline">\(t_j\)</span> дээр авсан утга. Өгөгдлийн цэгүүдийг <span class="math inline">\(j = 0, 1, 2, \ldots, n-1\)</span> дээр авдгийг анхаарна уу. <span class="math inline">\(j = n\)</span> дээрх утгыг оруулахгүй. (<span class="math inline">\(f_n\)</span>-ийг хасах үндэслэлийг Ramirez, 1985-аас үзнэ үү.)</p>
+<div id="fig-16-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-9.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.9: Фурьегийн дискрет цувааны түүврийн цэгүүд.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-16-9" class="quarto-xref">Зураг&nbsp;<span>16.9</span></a> дахь системийн хувьд Фурьегийн дискрет хувиргалтыг дараах байдлаар бичнэ:</p>
+<p><span id="eq-16-26"><span class="math display">\[
+F_k = \sum_{j=0}^{n-1} f_j e^{-ik\omega_0 j} \qquad k = 0 \text{-ээс } n-1
+\tag{16.26}\]</span></span></p>
+<p>харин Фурьегийн урвуу хувиргалт:</p>
+<p><span id="eq-16-27"><span class="math display">\[
+f_j = \frac{1}{n} \sum_{k=0}^{n-1} F_k e^{ik\omega_0 j} \qquad j = 0 \text{-ээс } n-1
+\tag{16.27}\]</span></span></p>
+<p>энд <span class="math inline">\(\omega_0 = 2\pi/n\)</span>.</p>
+<p><a href="#eq-16-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.26</span></a> ба <a href="#eq-16-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.27</span></a> нь харгалзан <a href="#eq-16-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.25</span></a> ба <a href="#eq-16-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.24</span></a> -ийн дискрет аналоги юм. Иймд дискрет өгөгдлийн Фурьегийн шууд ба урвуу хувиргалтыг тооцоолоход хэрэглэж болно. <a href="#eq-16-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.27</span></a> дахь <span class="math inline">\(1/n\)</span> үржигдэхүүн нь зүгээр л масштабын коэффициент бөгөөд <a href="#eq-16-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.26</span></a> эсвэл <a href="#eq-16-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.27</span></a> -ийн аль нэгэнд (хоёуланд нь биш) оруулж болно. Жишээлбэл, <a href="#eq-16-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.26</span></a> руу шилжүүлбэл эхний коэффициент <span class="math inline">\(F_0\)</span> (тогтмол <span class="math inline">\(a_0\)</span>-ийн аналоги) түүврүүдийн арифметик дундажтай тэнцэнэ.</p>
+<p>Үргэлжлүүлэхийн өмнө DFT-ийн өөр хэдэн тал дурдах нь зүйтэй. Дохионд хэмжиж болох хамгийн өндөр давтамж буюу <em>Найквистийн давтамж</em> (Nyquist frequency) нь түүвэрлэлтийн давтамжийн хагастай тэнцэнэ. Түүвэрлэсэн хамгийн богино хугацааны завсраас хурдан явагдах үет өөрчлөлтийг илрүүлэх боломжгүй. Илрүүлж болох хамгийн бага давтамж нь түүврийн нийт уртын урвуу.</p>
+<p>Жишээ болгон та <span class="math inline">\(f_s = 1000\)</span> Гц (өөрөөр хэлбэл секундэд <span class="math inline">\(1000\)</span> түүвэр) түүвэрлэлтийн давтамжаар <span class="math inline">\(n = 100\)</span> түүвэр авсан гэж үзье. Энэ нь түүврийн алхам</p>
+<p><span class="math display">\[
+\Delta t = \frac{1}{f_s} = \frac{1}{1000 \text{ түүвэр/с}} = 0.001 \text{ с/түүвэр}
+\]</span></p>
+<p>гэсэн үг. Түүврийн нийт урт</p>
+<p><span class="math display">\[
+t_n = \frac{n}{f_s} = \frac{100 \text{ түүвэр}}{1000 \text{ түүвэр/с}} = 0.1 \text{ с}
+\]</span></p>
+<p>давтамжийн алхам</p>
+<p><span class="math display">\[
+\Delta f = \frac{f_s}{n} = \frac{1000 \text{ түүвэр/с}}{100 \text{ түүвэр}} = 10 \text{ Гц}
+\]</span></p>
+<p>Найквистийн давтамж</p>
+<p><span class="math display">\[
+f_{\max} = 0.5 f_s = 0.5(1000 \text{ Гц}) = 500 \text{ Гц}
+\]</span></p>
+<p>илрүүлж болох хамгийн бага давтамж</p>
+<p><span class="math display">\[
+f_{\min} = \frac{1}{0.1 \text{ с}} = 10 \text{ Гц}
+\]</span></p>
+<p>Иймд энэ жишээнд DFT нь <span class="math inline">\(1/500 = 0.002\)</span> с-ээс <span class="math inline">\(1/10 = 0.1\)</span> с хүртэл үетэй дохиог илрүүлж чадна.</p>
+<section id="sec-16-5-1" class="level3" data-number="16.5.1">
+<h3 data-number="16.5.1" class="anchored" data-anchor-id="sec-16-5-1"><span class="header-section-number">16.5.1</span> Фурьегийн хурдан хувиргалт (FFT)</h3>
+<p><a href="#eq-16-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.26</span></a> -д үндэслэн DFT тооцоолох алгоритм боловсруулж болох боловч <span class="math inline">\(n^2\)</span> үйлдэл шаардагддаг тул тооцооллын хувьд хүнд. Иймд дунд зэргийн хэмжээтэй өгөгдлийн түүврийн хувьд ч DFT-г шууд тодорхойлоход маш их хугацаа орж болно.</p>
+<p><em>Фурьегийн хурдан хувиргалт</em> буюу <em>FFT</em> (fast Fourier transform) бол DFT-г маш хэмнэлттэйгээр тооцоолох алгоритм. Хурд нь өмнөх тооцооны үр дүнг ашиглан үйлдлийн тоог цөөрүүлдэгт оршино. Тухайлбал, тригонометрийн функцуудын үет ба тэгш хэмт чанарыг ашиглан хувиргалтыг ойролцоогоор <span class="math inline">\(n \log_2 n\)</span> үйлдлээр тооцоолно (<a href="#fig-16-10" class="quarto-xref">Зураг&nbsp;<span>16.10</span></a>). Иймд <span class="math inline">\(n = 50\)</span> түүвэрт FFT стандарт DFT-ээс ойролцоогоор <span class="math inline">\(10\)</span> дахин хурдан. <span class="math inline">\(n = 1000\)</span> үед ойролцоогоор <span class="math inline">\(100\)</span> дахин хурдан.</p>
+<div id="fig-16-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-10.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.10: Стандарт DFT ба FFT-ийн үйлдлийн тоог түүврийн хэмжээнээс хамааруулсан график.
+</figcaption>
+</figure>
+</div>
+<p>Анхны FFT алгоритмыг 19-р зууны эхээр Гаусс боловсруулсан (Heideman et al., 1984). 20-р зууны эхээр Рунге, Даниелсон, Ланцош болон бусад чухал хувь нэмэр оруулсан. Гэвч дискрет хувиргалтыг гараар тооцоолоход ихэвчлэн хэдэн өдрөөс хэдэн долоо хоног зарцуулдаг байсан тул орчин үеийн тоон компьютер бий болохоос өмнө тэдгээр өргөн сонирхол татаагүй.</p>
+<p>1965 онд Ж. В. Кули (J. W. Cooley), Ж. В. Туки (J. W. Tukey) нар FFT тооцоолох алгоритмыг тоймлосон гол өгүүллээ хэвлүүлсэн. Гаусс болон бусад өмнөх судлаачдынхтай төстэй энэ схемийг Кули–Тукигийн алгоритм гэдэг. Өнөөдөр энэ аргаас салбарласан олон өөр хандлага бий. Дараа тайлбарлахчлан Python-ы SciPy модуль DFT-г тооцоолоход ийм үр ашигтай алгоритм ашигладаг <code>fft</code> функцийг санал болгоно.</p>
+</section>
+<section id="sec-16-5-2" class="level3" data-number="16.5.2">
+<h3 data-number="16.5.2" class="anchored" data-anchor-id="sec-16-5-2"><span class="header-section-number">16.5.2</span> Python SciPy функц: <code>fft</code></h3>
+<p>Python-ы SciPy модуль DFT тооцоолох үр ашигтай арга өгдөг. Фурьегийн хувиргалтын олон функц агуулсан <code>fft</code> дэд модуль бий. Энд бид нэг хэмжээст дискрет Фурьегийн хувиргалтын <code>fft</code> функцэд анхаарна. Синтакс нь:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>F <span class="op">=</span> fft(f)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>энд <code>F</code> = DFT-г агуулсан массив, <code>f</code> = оролтын түүврүүдийг агуулсан массив. Нэмэлт аргументууд бий бөгөөд нэг нь <code>n</code> = гаралт <code>F</code>-ийн урт. Хэрэв <code>n</code> заагаагүй бол оролтын уртыг гаралтад ашиглана. Хэрэв <code>n</code> нь <code>f</code>-ийн уртаас бага бол оролтыг харгалзан тайрна. Хэрэв <code>n</code> нь <code>f</code>-ийн уртаас их бол оролтыг тэгээр гүйцээнэ.</p>
+<p><code>F</code>-ийн элементүүд <em>урвуу ороомог дараалал</em> (reverse-wraparound order) гэдэг дарааллаар байрладгийг анхаарна уу. Утгуудын эхний хагас нь эерэг давтамжууд (тогтмолоос эхэлнэ), хоёр дахь хагас нь сөрөг давтамжууд. Иймд <code>n = 8</code> бол дараалал <span class="math inline">\([0, 1, 2, 3, -4, -3, -2, -1]\)</span>. Энгийн синусоидын DFT-г тооцоолоход функцийг хэрхэн ашиглахыг дараах жишээ харуулна.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 16.3: Энгийн синусоидын DFT-г Python-оор тооцоолох
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Python-ы <code>fft</code> функцийг хэрэглэж энгийн синусоидын дискрет Фурьегийн хувиргалтыг тодорхойлно уу:</p>
+<p><span class="math display">\[
+f(t) = 5 + \cos(2\pi\, 12.5t) + \sin(2\pi\, 18.75t)
+\]</span></p>
+<p><span class="math inline">\(\Delta t = 0.02\)</span> с алхамтай ижил зайтай найман цэг үүсгэнэ. Үр дүнг давтамжийн эсрэг байгуулна уу.</p>
+<p><strong>Бодолт</strong></p>
+<p>DFT үүсгэхийн өмнө холбогдох хэд хэдэн хэмжигдэхүүнийг тооцоолж болно. Түүвэрлэлтийн давтамж:</p>
+<p><span class="math display">\[
+f_s = \frac{1}{\Delta t} = \frac{1}{0.02 \text{ с}} = 50 \text{ Гц}
+\]</span></p>
+<p>Түүврийн нийт урт:</p>
+<p><span class="math display">\[
+t_n = \frac{n}{f_s} = \frac{8}{50} = 0.16 \text{ с}
+\]</span></p>
+<p>Найквистийн давтамж:</p>
+<p><span class="math display">\[
+f_{\max} = \frac{f_s}{2} = 25 \text{ Гц}
+\]</span></p>
+<p>Илрүүлж болох хамгийн бага давтамж:</p>
+<p><span class="math display">\[
+f_{\min} = \frac{1}{t_n} = \frac{1}{0.16 \text{ с}} = 6.25 \text{ Гц}
+\]</span></p>
+<p>Иймд шинжилгээ <span class="math inline">\(1/25 = 0.04\)</span> с-ээс <span class="math inline">\(1/6.25 = 0.16\)</span> с хүртэл үетэй дохиог илрүүлж чадна. Тиймээс бид <span class="math inline">\(12.5\)</span> ба <span class="math inline">\(18.75\)</span> Гц-ийн хоёр дохиог хоёуланг нь ялгаж чадах ёстой.</p>
+<p>Хугацааны мужийн түүврийг үүсгэж байгуулахад дараах Python скриптийг ашиглана (<a href="#fig-16-11" class="quarto-xref">Зураг&nbsp;<span>16.11</span></a> а). Тэмдэглэл: нэг хүрээнд олон дэд график гаргахын тулд бид энд Pylab-ын оронд Matplotlib модулийг ашиглахаар сонгов.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># compute the time series</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">8</span> <span class="op">;</span> dt <span class="op">=</span> <span class="fl">0.02</span> <span class="op">;</span> fs <span class="op">=</span> <span class="dv">1</span><span class="op">/</span>dt <span class="op">;</span> T <span class="op">=</span> <span class="fl">0.16</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>tspan <span class="op">=</span> np.arange(<span class="dv">0</span>,n)<span class="op">/</span>fs</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> np.cos(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">12.5</span><span class="op">*</span>tspan) <span class="op">+</span> np.sin(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">18.75</span><span class="op">*</span>tspan)</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co"># create a frame for 2 subplots</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># and plot the time samples</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co"># as the first subplot</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>fig<span class="op">=</span>plt.figure()</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>ax1 <span class="op">=</span> fig.add_subplot(<span class="dv">211</span>)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>fig.subplots_adjust(hspace<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>ax1.plot(tspan,y,c<span class="op">=</span><span class="st">'k'</span>,marker<span class="op">=</span><span class="st">'o'</span>)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>ax1.grid()</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>ax1.set_xlabel(<span class="st">'a) f(t) vs. time (s)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><a href="#sec-16-5" class="quarto-xref"><span>Хэсэг 16.5</span></a> -ын эхэнд дурдсанчлан <code>tspan</code> сүүлийн цэгийг орхиж байгааг анзаарна уу.</p>
+<p><code>fft</code> функцээр DFT-г тооцоолж, үр дүнг харуулж болно.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># compute and print the DFT</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>,suppress<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)<span class="op">/</span>n</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(Y)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>[ 5.-0.j   0.+0.j   0.5-0.j  -0.-0.5j  0.-0.j  -0.+0.5j  0.5+0.j   0.-0.j ]</code></pre>
+<p>Үр дүнг дараах хүснэгтэд нэгтгэж болно:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Индекс</th>
+<th style="text-align: center;">Давтамж</th>
+<th style="text-align: center;">Үе</th>
+<th style="text-align: center;">Бодит хэсэг</th>
+<th style="text-align: center;">Хуурмаг хэсэг</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">тогтмол</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">6.25</td>
+<td style="text-align: center;">0.16</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">12.5</td>
+<td style="text-align: center;">0.08</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">18.75</td>
+<td style="text-align: center;">0.0533</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−0.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"><strong>25</strong></td>
+<td style="text-align: center;"><strong>0.04</strong></td>
+<td style="text-align: center;"><strong>0</strong></td>
+<td style="text-align: center;"><strong>0</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">31.25</td>
+<td style="text-align: center;">0.032</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">37.5</td>
+<td style="text-align: center;">0.0267</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">43.75</td>
+<td style="text-align: center;">0.0229</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+<p><code>fft</code> нь <span class="math inline">\(12.5\)</span> Гц ба <span class="math inline">\(18.75\)</span> Гц дохиог илрүүлсэн байгааг анзаарна уу. Түүнчлэн хүснэгтэд түүнээс их давтамжууд илүүдэл болохыг заахын тулд бид Найквистийн давтамжийг тодруулав. Өөрөөр хэлбэл, тэдгээр нь Найквистийн давтамжаас бага үр дүнгийн тусгал л юм.</p>
+<p>Matplotlib модулийн <code>stem</code> графикийн хэлбэрээр DFT утгуудын хэмжээг давтамжийн эсрэг байгуулсан график нэмье:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># plot the magnitude of the DFT</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># as the second subplot</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>Ymag <span class="op">=</span> <span class="bu">abs</span>(Y[<span class="dv">1</span>:])</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>freq <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">/</span>T</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>ax2 <span class="op">=</span> fig.add_subplot(<span class="dv">212</span>)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>ax2.stem(freq,Ymag,basefmt<span class="op">=</span><span class="st">'k-'</span>,linefmt<span class="op">=</span><span class="st">'k-'</span>,markerfmt<span class="op">=</span><span class="st">'ko'</span>)</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>ax2.set_xlabel(<span class="st">'b) DFT magnitude vs. frequency (Hz)'</span>)</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>ax2.grid()</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-16-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-11.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.11: Python SciPy-ийн <code>fft</code> функцээр DFT тооцоолсон үр дүн: (а) хугацааны мужийн түүвэр, (б) DFT-ийн хэмжээ давтамжаас хамаарах нь.
+</figcaption>
+</figure>
+</div>
+<p>Найквистийн давтамжийг тойрсон тусгал графикт илт харагдана (<a href="#fig-16-11" class="quarto-xref">Зураг&nbsp;<span>16.11</span></a> б). Иймээс бид ихэвчлэн DFT-ийн зөвхөн эхний хагасыг байгуулдаг.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-16-6" class="level2" data-number="16.6">
+<h2 data-number="16.6" class="anchored" data-anchor-id="sec-16-6"><span class="header-section-number">16.6</span> Чадлын спектр</h2>
+<p>Комплекс DFT, хэмжээ (далайц) ба фазын спектрээс гадна суурь давтамжийн агуулгыг дүрслэх өөр нэг түгээмэл арга бол чадлын спектр (power spectrum). Нэрнээс нь харагдахчлан энэ нь чадал ерөнхийдөө хүчдэл эсвэл гүйдлийн квадратад пропорциональ байдаг цахилгаан системийн гаралтын чадлын шинжилгээнээс гаралтай. DFT-ийн хувьд чадлын спектр нь чадлыг давтамжийн эсрэг зурсан графикаас бүрдэнэ. Үет бус дохионы хувьд энэ нь тасралтгүй муруй; харин Жишээ 16.3 шиг үет дохионы хувьд дискрет. Чадлыг Фурьегийн коэффициентүүдийн квадратуудын нийлбэр (эсвэл интеграл) хэлбэрээр тооцоолж болно:</p>
+<p><span class="math display">\[
+P_k = |\tilde{c}_k|^2 \qquad \text{эсвэл} \qquad P(\omega) = |F(\omega)|^2
+\]</span></p>
+<p>энд <span class="math inline">\(P_k\)</span> = дискрет давтамж <span class="math inline">\(k\omega_0\)</span>-д харгалзах чадал, <span class="math inline">\(P(\omega)\)</span> = Фурьегийн интеграл хувиргалтын тохиолдолд тасралтгүй давтамж <span class="math inline">\(\omega\)</span>-д харгалзах чадал.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Жишээ 16.4: Чадлын спектрийг Python-оор тооцоолох
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Бодлогын өгөгдөл</strong></p>
+<p>Жишээ 16.3-д DFT-г нь тооцоолсон синусоид функцийн спектрийг тооцоолно уу.</p>
+<p><strong>Бодолт</strong></p>
+<p>Дараах Python скрипт чадлын спектрийг тооцоолж харуулна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># compute the DFT</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">8</span> <span class="op">;</span> dt <span class="op">=</span> <span class="fl">0.02</span> <span class="op">;</span> fs <span class="op">=</span> <span class="dv">1</span><span class="op">/</span>dt <span class="op">;</span> T <span class="op">=</span> <span class="fl">0.16</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>tspan <span class="op">=</span> np.arange(<span class="dv">0</span>,n)<span class="op">/</span>fs</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> <span class="dv">5</span> <span class="op">+</span> np.cos(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">12.5</span><span class="op">*</span>tspan) <span class="op">+</span> np.sin(<span class="dv">2</span><span class="op">*</span>np.pi<span class="op">*</span><span class="fl">18.75</span><span class="op">*</span>tspan)</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)<span class="op">/</span>n</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>freq <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">/</span>T</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="co"># compute and plot the power spectrum</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>nyquist <span class="op">=</span> fs<span class="op">/</span><span class="dv">2</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>n2 <span class="op">=</span> <span class="bu">int</span>(n<span class="op">/</span><span class="dv">2</span>)</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>fP <span class="op">=</span> freq[<span class="dv">0</span>:n2]</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>Pyy <span class="op">=</span> <span class="bu">abs</span>(Y[<span class="dv">1</span>:n2<span class="op">+</span><span class="dv">1</span>])<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>fig<span class="op">=</span>plt.figure()</span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>plt.stem(fP,Pyy,basefmt<span class="op">=</span><span class="st">'k-'</span>,linefmt<span class="op">=</span><span class="st">'k-'</span>,markerfmt<span class="op">=</span><span class="st">'ko'</span>)</span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>plt.grid()</span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">'Frequency (Hz)'</span>)</span>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">'Power Spectrum'</span>)</span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Эхний хэсэг Жишээ 16.3-ын холбогдох мөрүүдээр DFT тооцооллыг давтана. Дараа нь хоёр дахь хэсэг чадлын спектрийг тооцоолж байгуулна. Хоёр дахь хагас нь тусгал тул чадлын спектрийг DFT-ийн зөвхөн эхний хагаст тооцоолно. <a href="#fig-16-12" class="quarto-xref">Зураг&nbsp;<span>16.12</span></a> -т үзүүлсэнчлэн үүссэн график нь хүлээсэнчлэн <span class="math inline">\(12.5\)</span> Гц ба <span class="math inline">\(18.75\)</span> Гц дээр хоёуланд нь оргил гарч, өөр давтамжид гарахгүйг харуулна.</p>
+<div id="fig-16-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-12.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.12: <span class="math inline">\(12.5\)</span> Гц ба <span class="math inline">\(18.75\)</span> Гц давтамжтай синусоид функцийн чадлын спектр.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Англи эхийн <code>stem</code> дуудалт <code>use_line_collection</code> аргумент агуулсан байсан. Matplotlib-ийн шинэ хувилбаруудад (3.8-аас) энэ аргумент устсан тул хасав. Мөн эхэд урвуу хувиргалтын илтгэгчийн тэмдэг, <span class="math inline">\(\Delta f\)</span>-ийн жишээний түүврийн тоо (<span class="math inline">\(1000\)</span>) алдаатай байсныг зассан.</p>
+</div>
+</div>
+</section>
+<section id="sec-16-7" class="level2" data-number="16.7">
+<h2 data-number="16.7" class="anchored" data-anchor-id="sec-16-7"><span class="header-section-number">16.7</span> Тохиолдлын судалгаа: Нарны толбо</h2>
+<section id="суурь-мэдээлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="суурь-мэдээлэл">Суурь мэдээлэл</h3>
+<p>1848 онд Иоганн Рудольф Вольф (Johann Rudolph Wolf) нарны гадаргуу дээрх тусдаа харанхуй толбо буюу толбоны бүлгийг тоолох замаар нарны идэвхжлийг тоон хэмжээгээр илэрхийлэх арга зохиосон. Тэрээр одоо Вольфын нарны толбоны тоо гэж нэрлэгддэг хэмжигдэхүүнийг бүлгийн тоог арав дахин үржүүлсэн дээр нэг жилийн тусдаа толбоны нийт тоог нэмж тооцсон. <a href="#fig-16-13" class="quarto-xref">Зураг&nbsp;<span>16.13</span></a> -т харуулсанчлан жилийн тооллогын өгөгдөл 1700 он хүртэл үргэлжилнэ. Эрт үеийн бүртгэлд үндэслэн Вольф мөчлөгийн уртыг <span class="math inline">\(11.1\)</span> жил гэж тодорхойлсон. Өгөгдөлд FFT хэрэглэн Фурьегийн шинжилгээгээр энэ үр дүнг батална уу.</p>
+<div id="fig-16-13" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-13.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.13: 1700–2019 оны Вольфын нарны толбоны тоо жилээс хамаарах нь. Тасархай шугам нь өгөгдлийн шулуун шугамын тааруулалт бөгөөд өсөх хандлагыг илчилнэ.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="бодолт" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="бодолт">Бодолт</h3>
+<p>Өгөгдлийг <a href="http://www.sidc.be/silso/datafiles" class="uri">http://www.sidc.be/silso/datafiles</a> хаягаас <code>SN_y_tot_V2.0.csv</code> нэртэй файлаар csv хэлбэрээр татаж авах боломжтой. Эхлээд өгөгдлийг файлаас ачаалж, цувааг ялган авч, <a href="#fig-16-13" class="quarto-xref">Зураг&nbsp;<span>16.13</span></a> -т үзүүлсэн графикийг үүсгэх Python скрипт бичиж болно. Энд өгөгдлөөр татсан шулуун шугамын тааруулалтыг мөн оруулсан бөгөөд энэ нь өгөгдөл дэх бага зэргийн өсөх хандлагыг илчилнэ. Энэ нь өгөгдөл <em>стационар</em> (тогтмол дундажтай) биш гэдгийн шинж. Иймд шулуун шугамын утгыг хасаж өгөгдлийг хувиргана.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>yr,numspots,sd,n1,n1 <span class="op">=</span> np.loadtxt(fname<span class="op">=</span><span class="st">'SN_y_tot_V2.0.csv'</span>,delimiter<span class="op">=</span><span class="st">';'</span>,unpack<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(yr,numspots,c<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>coef <span class="op">=</span> np.polyfit(yr,numspots,<span class="dv">1</span>)</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>pylab.plot(yr,np.polyval(coef,yr),c<span class="op">=</span><span class="st">'k'</span>,ls<span class="op">=</span><span class="st">'--'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Дараа нь стационар өгөгдлийн цуваанд <code>fft</code> функцийг хэрэглэж, <a href="#fig-16-14" class="quarto-xref">Зураг&nbsp;<span>16.14</span></a> -т үзүүлсэнчлэн чадлын спектрийг тооцоолж байгуулна.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> numspots <span class="op">-</span> np.polyval(coef,yr)</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>pylab.plot(yr,y,c<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Year'</span>)</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Sunspot Number'</span>)</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.fft <span class="im">import</span> fft</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>Y <span class="op">=</span> fft(y)</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>fs <span class="op">=</span> <span class="dv">1</span>  <span class="co"># 1/yr</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(yr)</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>f <span class="op">=</span> np.arange(<span class="dv">1</span>,n)<span class="op">*</span>fs<span class="op">/</span>n</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>n2 <span class="op">=</span> <span class="bu">int</span>(n<span class="op">/</span><span class="dv">2</span>)</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>f2 <span class="op">=</span> f[<span class="dv">0</span>:n2]</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>Y2 <span class="op">=</span> Y[<span class="dv">1</span>:n2<span class="op">+</span><span class="dv">1</span>]</span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>Pyy <span class="op">=</span> <span class="bu">abs</span>(Y2)<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>pylab.plot(f2,Pyy,c<span class="op">=</span><span class="st">'k'</span>)</span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Frequency - cycles/yr'</span>)</span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Power'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-16-14" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-16-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-16-14.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-16-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.14: 1700–2019 оны Вольфын нарны толбоны тооны чадлын спектр.
+</figcaption>
+</figure>
+</div>
+<p>Давтамжийн агуулга <span class="math inline">\(0.1\)</span> мөчлөг/жилээс арай доогуур максимумтай байна. Үүнийг дараах скрипт, гаралтаар илүү нарийн олж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>pmax <span class="op">=</span> np.<span class="bu">max</span>(Pyy)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n2):</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> Pyy[i] <span class="op">&gt;=</span> pmax:</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>        imax <span class="op">=</span> i</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>        fmax <span class="op">=</span> f2[i]</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">break</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Frequency at max power = '</span>,fmax,<span class="st">' 1/yr'</span>)</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Period at max power = '</span>,<span class="dv">1</span><span class="op">/</span>fmax,<span class="st">' years'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<pre class="text"><code>Frequency at max power = 0.090625 1/yr
+Period at max power = 11.03448275862069 years</code></pre>
+<p>Бидний <span class="math inline">\(11.03\)</span> жилийн үе нь Вольфын 170 гаруй жилийн өмнө ажигласан <span class="math inline">\(11.1\)</span> жилийн утгад ойр байгааг харж байна. Энэ нь өгөгдлийн цуваан дахь суурь синусоид давтамжийг илрүүлж, үнэлэхэд Фурьегийн хувиргалтыг ашиглах маш сайн жишээ юм.</p>
+</section>
+</section>
+<section id="sec-16-problems" class="level2" data-number="16.8">
+<h2 data-number="16.8" class="anchored" data-anchor-id="sec-16-problems"><span class="header-section-number">16.8</span> Бодлогууд</h2>
+<p><strong>16.1</strong> Халуун орны нуурын температур (°C) хугацаанаас (хоног) хамааран хэрхэн өөрчлөгдөхийг дараах тэгшитгэл тайлбарлана:</p>
+<p><span class="math display">\[
+T(t) = 12.8 + 4\cos\left(\frac{2\pi}{365} t\right) + 3\sin\left(\frac{2\pi}{365} t\right)
+\]</span></p>
+<p>(а) Дундаж температур, (б) далайц, (в) үе хэд вэ?</p>
+<p><strong>16.2</strong> Цөөрмийн температур жилийн туршид синусоидаар өөрчлөгддөг. Шугаман регрессээр дараах өгөгдөлд <a href="#eq-16-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.11</span></a> -ийг тааруулна уу. Тааруулсан тэгшитгэлээрээ дундаж, далайц, хамгийн их температурын өдөр ба утгыг тодорхойлно уу. Энэ нь жилийн мөчлөг тул үе нь <span class="math inline">\(365\)</span> хоног. Тааруулалтаа нүдээр шалгахын тулд загварын шугам ба өгөгдлийн график үүсгэнэ үү.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(t\)</span>, хоног</th>
+<th style="text-align: center;">15</th>
+<th style="text-align: center;">45</th>
+<th style="text-align: center;">75</th>
+<th style="text-align: center;">105</th>
+<th style="text-align: center;">135</th>
+<th style="text-align: center;">165</th>
+<th style="text-align: center;">225</th>
+<th style="text-align: center;">255</th>
+<th style="text-align: center;">285</th>
+<th style="text-align: center;">315</th>
+<th style="text-align: center;">345</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(T\)</span>, °C</td>
+<td style="text-align: center;">3.4</td>
+<td style="text-align: center;">4.7</td>
+<td style="text-align: center;">8.5</td>
+<td style="text-align: center;">11.7</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">18.7</td>
+<td style="text-align: center;">19.7</td>
+<td style="text-align: center;">17.1</td>
+<td style="text-align: center;">12.7</td>
+<td style="text-align: center;">7.7</td>
+<td style="text-align: center;">5.1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>16.3</strong> Бохир усны урсгалын pH хоногийн туршид синусоидаар өөрчлөгддөг. Хүснэгтийн өгөгдлийг регрессжүүлж <a href="#eq-16-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.11</span></a> -ийг тааруулна уу. Загвараараа дундаж, далайц, хамгийн их pH-ийн цаг ба утгыг тодорхойлно уу. Үе нь <span class="math inline">\(24\)</span> цаг болохыг анхаарна уу.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Цаг</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">9</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">pH</td>
+<td style="text-align: center;">7.6</td>
+<td style="text-align: center;">7.2</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">6.5</td>
+<td style="text-align: center;">7.5</td>
+<td style="text-align: center;">7.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Цаг</strong></td>
+<td style="text-align: center;"><strong>12</strong></td>
+<td style="text-align: center;"><strong>15</strong></td>
+<td style="text-align: center;"><strong>20</strong></td>
+<td style="text-align: center;"><strong>22</strong></td>
+<td style="text-align: center;"><strong>24</strong></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">pH</td>
+<td style="text-align: center;">8.9</td>
+<td style="text-align: center;">9.1</td>
+<td style="text-align: center;">8.9</td>
+<td style="text-align: center;">7.9</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>16.4</strong> Аризонагийн Тусон хотын нарны цацрагийг дараах байдлаар хүснэгтэлжээ:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Сар</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Цацраг, Вт/м²</td>
+<td style="text-align: center;">144</td>
+<td style="text-align: center;">188</td>
+<td style="text-align: center;">245</td>
+<td style="text-align: center;">311</td>
+<td style="text-align: center;">351</td>
+<td style="text-align: center;">359</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Сар</strong></td>
+<td style="text-align: center;"><strong>7</strong></td>
+<td style="text-align: center;"><strong>8</strong></td>
+<td style="text-align: center;"><strong>9</strong></td>
+<td style="text-align: center;"><strong>10</strong></td>
+<td style="text-align: center;"><strong>11</strong></td>
+<td style="text-align: center;"><strong>12</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Цацраг, Вт/м²</td>
+<td style="text-align: center;">308</td>
+<td style="text-align: center;">287</td>
+<td style="text-align: center;">260</td>
+<td style="text-align: center;">211</td>
+<td style="text-align: center;">159</td>
+<td style="text-align: center;">131</td>
+</tr>
+</tbody>
+</table>
+<p>Сар бүр <span class="math inline">\(30\)</span> хоногтой гэж үзэн эдгээр өгөгдөлд синусоид тааруулна уу. Өгөгдлийн цэг бүрийг сарын дунд үеийг төлөөлнө гэж үзнэ. Үүссэн загвараар 8-р сарын сүүлчийн цацрагийг таамаглана уу. Загварын тохиромжтой байдлын талаар тайлбар бичнэ үү.</p>
+<p><strong>16.5</strong> Дараах хугацааны цувааны өгөгдлийг хэд хэдэн синусоидыг нэмж, нийлбэрт бага зэрэг шуугиан нэмэн үүсгэсэн. Эдгээр синусоидын давтамжийг (Гц) тодорхойлж, синус эсвэл косинус байсныг тогтооно уу.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(t)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(t)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(t)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(t)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.00</td>
+<td style="text-align: center;">21.497</td>
+<td style="text-align: center;">0.08</td>
+<td style="text-align: center;">10.002</td>
+<td style="text-align: center;">0.16</td>
+<td style="text-align: center;">2.499</td>
+<td style="text-align: center;">0.24</td>
+<td style="text-align: center;">13.999</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.01</td>
+<td style="text-align: center;">11.887</td>
+<td style="text-align: center;">0.09</td>
+<td style="text-align: center;">10.223</td>
+<td style="text-align: center;">0.17</td>
+<td style="text-align: center;">12.120</td>
+<td style="text-align: center;">0.25</td>
+<td style="text-align: center;">13.774</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.02</td>
+<td style="text-align: center;">16.405</td>
+<td style="text-align: center;">0.10</td>
+<td style="text-align: center;">22.630</td>
+<td style="text-align: center;">0.18</td>
+<td style="text-align: center;">7.601</td>
+<td style="text-align: center;">0.26</td>
+<td style="text-align: center;">1.374</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.03</td>
+<td style="text-align: center;">10.826</td>
+<td style="text-align: center;">0.11</td>
+<td style="text-align: center;">10.655</td>
+<td style="text-align: center;">0.19</td>
+<td style="text-align: center;">13.178</td>
+<td style="text-align: center;">0.27</td>
+<td style="text-align: center;">13.337</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.04</td>
+<td style="text-align: center;">3.865</td>
+<td style="text-align: center;">0.12</td>
+<td style="text-align: center;">17.299</td>
+<td style="text-align: center;">0.20</td>
+<td style="text-align: center;">20.132</td>
+<td style="text-align: center;">0.28</td>
+<td style="text-align: center;">6.692</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">15.567</td>
+<td style="text-align: center;">0.13</td>
+<td style="text-align: center;">9.853</td>
+<td style="text-align: center;">0.21</td>
+<td style="text-align: center;">8.439</td>
+<td style="text-align: center;">0.29</td>
+<td style="text-align: center;">14.148</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.06</td>
+<td style="text-align: center;">5.075</td>
+<td style="text-align: center;">0.14</td>
+<td style="text-align: center;">9.128</td>
+<td style="text-align: center;">0.22</td>
+<td style="text-align: center;">18.929</td>
+<td style="text-align: center;">0.30</td>
+<td style="text-align: center;">14.865</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.07</td>
+<td style="text-align: center;">12.998</td>
+<td style="text-align: center;">0.15</td>
+<td style="text-align: center;">16.045</td>
+<td style="text-align: center;">0.23</td>
+<td style="text-align: center;">11.000</td>
+<td style="text-align: center;">0.31</td>
+<td style="text-align: center;">7.961</td>
+</tr>
+</tbody>
+</table>
+<p><strong>16.6</strong> Цахилгаан хэлхээнд гүйдлийн төлөв <a href="#fig-p16-6" class="quarto-xref">Зураг&nbsp;<span>16.15</span></a> -д үзүүлсэн шиг тэгш өнцөгт долгионы хэлбэртэй байх нь түгээмэл. Энэ долгион Жишээ 16.2-т тайлбарласнаас ялгаатайг анхаарна уу. Функцийн тодорхойлолт</p>
+<p><span class="math display">\[
+f(t) = \begin{cases} A_0 &amp; 0 \le t \le T/2 \\ -A_0 &amp; T/2 \le t \le T \end{cases}
+\]</span></p>
+<p>-оос Фурьегийн цувааг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+f(t) = \sum_{n=1}^{\infty} \left(\frac{4A_0}{(2n-1)\pi}\right) \sin\left(\frac{2\pi(2n-1)t}{T}\right)
+\]</span></p>
+<p>Цувааны эхний зургаан гишүүнийг үүсгэж байгуулах Python скрипт боловсруулна уу. Мөн эдгээр гишүүний нийлбэрийг байгуулна уу. Үүнийг <span class="math inline">\(0 \le t \le 4T\)</span> мужид хийнэ. Тусдаа гишүүдэд цэгэн хар шугам, нийлбэрт үргэлжилсэн хар шугам ашиглана уу. Зурагт үзүүлсэнчлэн <span class="math inline">\(A_0 = 1\)</span>, <span class="math inline">\(T = 0.25\)</span>.</p>
+<div id="fig-p16-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p16-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p16-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p16-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.15: Тэгш өнцөгт долгион.
+</figcaption>
+</figure>
+</div>
+<p><strong>16.7</strong> Фурьегийн тасралтгүй цуваагаар <a href="#fig-p16-7" class="quarto-xref">Зураг&nbsp;<span>16.16</span></a> дахь хөрөөн шүдэн долгионыг ойролцоолно уу. Цувааны эхний дөрвөн гишүүнийг тус тусад нь нийлбэрийн хамт байгуулна уу. Графикийг <span class="math inline">\(-T\)</span>-ээс <span class="math inline">\(T\)</span> хүртэл үүсгэж, <span class="math inline">\(T = 1\)</span> гэж авна. Гармоникийн далайцыг гишүүний дугаарын эсрэг зурсан өөр график үүсгэнэ үү.</p>
+<div id="fig-p16-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p16-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p16-7.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p16-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.16: Хөрөөн шүдэн долгион.
+</figcaption>
+</figure>
+</div>
+<p><strong>16.8</strong> Фурьегийн тасралтгүй цуваагаар <a href="#fig-p16-8" class="quarto-xref">Зураг&nbsp;<span>16.17</span></a> дахь гурвалжин долгионыг ойролцоолно уу. Цувааны эхний дөрвөн гишүүнийг тус тусад нь нийлбэрийн хамт байгуулна уу. Графикийг <span class="math inline">\(-T\)</span>-ээс <span class="math inline">\(T\)</span> хүртэл үүсгэж, <span class="math inline">\(T = 2\)</span> гэж авна. Гармоникийн далайцыг гишүүний дугаарын эсрэг зурсан өөр график үүсгэнэ үү.</p>
+<div id="fig-p16-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p16-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="image/fig-p16-8.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p16-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;16.17: Гурвалжин долгион.
+</figcaption>
+</figure>
+</div>
+<p><strong>16.9</strong> <span class="math inline">\(e^x\)</span>, <span class="math inline">\(\cos(x)\)</span>, <span class="math inline">\(\sin(x)\)</span>-ийн Маклорены цувааг ашиглан Эйлерийн томьёог <a href="#eq-16-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>16.21</span></a> батална уу.</p>
+<p><strong>16.10</strong> Хагас долгионы шулуутгагчийг дараах байдлаар тодорхойлж болно:</p>
+<p><span class="math display">\[
+C_1 = \frac{1}{\pi} + \frac{1}{2}\sin(t) - \frac{2}{3\pi}\cos(2t) - \frac{2}{15\pi}\cos(4t) - \frac{2}{35\pi}\cos(6t) - \ldots
+\]</span></p>
+<p>энд <span class="math inline">\(C_1\)</span> долгионыг тайлбарлана. Хугацаа агуулсан эхний дөрвөн гишүүнийг нийлбэрийн хамт байгуулна уу. Долгионы хэлбэр сайн харагдахаар графикийн боломжийн хугацааны муж сонгоно уу.</p>
+<p><strong>16.11</strong> Жишээ 16.3-ыг <span class="math inline">\(\Delta t = 0.01\)</span> с алхмаар түүвэрлэсэн <span class="math inline">\(64\)</span> цэг, дараах функцэд үндэслэн дахин гүйцэтгэнэ үү:</p>
+<p><span class="math display">\[
+f(t) = \cos(2\pi\, 12.5t) + \cos(2\pi\, 25t)
+\]</span></p>
+<p>Python SciPy-ийн <code>fft</code> функцээр эдгээр утгын DFT үүсгэж, үр дүнг чадлын спектр хэлбэрээр байгуулна уу.</p>
+<p><strong>16.12</strong> <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(2\pi\)</span> хүртэл дараах функцийн <span class="math inline">\(64\)</span> цэг үүсгэх Python скрипт бичнэ үү:</p>
+<p><span class="math display">\[
+f(t) = \cos(10t) + \sin(3t)
+\]</span></p>
+<p>NumPy-ийн <code>random.normal</code> функцээр дундаж нь тэг, стандарт хазайлт нь <span class="math inline">\(0.25\)</span> байх санамсаргүй бүрэлдэхүүнийг дохионд нэмнэ үү. SciPy-ийн <code>fft</code> функцээр дохионы утгуудын DFT гаргаж, үр дүнг чадлын спектр хэлбэрээр байгуулна уу. DFT хоёр суурь давтамжийг илрүүлж чадаж байна уу?</p>
+<p><strong>16.13</strong> <a href="#fig-16-2" class="quarto-xref">Зураг&nbsp;<span>16.2</span></a> -т дүрсэлсэн синусоидын <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(6\)</span> с хүртэлх <span class="math inline">\(32\)</span> цэгийг үүсгэх Python скрипт бичнэ үү. DFT-г тооцоолж, (а) анхны дохио, (б) DFT-ийн бодит хэсэг, (в) хуурмаг хэсэг давтамжаас хамаарах гурван дэд график үүсгэнэ үү.</p>
+<p><strong>16.14</strong> <code>fft</code> функцээр 16.7-р бодлогын хөрөөн шүдэн долгионы DFT-г тооцоолно уу. Долгионыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(4T\)</span> хүртэл <span class="math inline">\(128\)</span> түүврийн цэгээр түүвэрлэнэ. Чадлын спектрийн график үүсгэнэ үү.</p>
+<p><strong>16.15</strong> <code>fft</code> функцийг ашиглан, аргумент болгон функцийн нэр, үе, түүврийн цэгийн тоо өгөхөд чадлын спектрийн график үүсгэх Python функц боловсруулна уу. Функцийн тодорхойлолтын эхний мөр:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> powerspec(f,T,n):</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>байх ёстой. Функцээ 16.11-р бодлогын бодолтод ашиглана уу.</p>
+<p><strong>16.16</strong> Python SciPy модулийн <code>fft</code> функцээр дараах функцийн DFT-г тооцоолно уу:</p>
+<p><span class="math display">\[
+f(t) = 1.5 + 1.8\cos(2\pi\, 12t) + 0.8\sin(2\pi\, 20t) - 1.25\cos(2\pi\, 28t)
+\]</span></p>
+<p><span class="math inline">\(128\)</span> түүвэр/с давтамжаар <span class="math inline">\(64\)</span> түүвэр авна. Скрипт тань <span class="math inline">\(\Delta t\)</span>, <span class="math inline">\(t_n\)</span>, <span class="math inline">\(\Delta f\)</span>, <span class="math inline">\(f_{\min}\)</span>, <span class="math inline">\(f_{\max}\)</span>-ын утгыг тооцоолж харуулахаар хийнэ үү. Жишээ 16.3, 16.4-т дүрсэлсэнчлэн <a href="#fig-16-11" class="quarto-xref">Зураг&nbsp;<span>16.11</span></a>, <a href="#fig-16-12" class="quarto-xref">Зураг&nbsp;<span>16.12</span></a> шиг графикуудыг скриптээр үүсгэнэ үү.</p>
+<p><strong>16.17</strong> Хэрэв та нийт түүврийн урт <span class="math inline">\(t_n = 0.4\)</span> с байхаар <span class="math inline">\(128\)</span> өгөгдлийн түүвэр <span class="math inline">\((n = 128)\)</span> авбал дараахыг тооцоолно уу: (а) түүвэрлэлтийн давтамж <span class="math inline">\(f_s\)</span>, түүвэр/с; (б) түүврийн алхам <span class="math inline">\(\Delta t\)</span>, с/түүвэр; (в) Найквистийн давтамж <span class="math inline">\(f_{\max}\)</span>, Гц; (г) хамгийн бага давтамж <span class="math inline">\(f_{\min}\)</span>, Гц.</p>
+<p><strong>16.18</strong> Байгаль дахь үет төлөвийг илрүүлж шинжлэх нь чухал ажил бөгөөд Фурьегийн шинжилгээ өгөгдлийг харах цонх нээнэ. Өгөгдлийг янз бүрийн эх сурвалжаас авах боломжтой. Жишээлбэл, <a href="https://www.nhc.noaa.gov/climo/images/AtlanticStormTotalsTable.pdf" class="uri">https://www.nhc.noaa.gov/climo/images/AtlanticStormTotalsTable.pdf</a> хаягт Атлантын сав газрын нэр өгөгдсөн хар салхины жилийн тоо 1851 оноос хойш бий. Фурьегийн хувиргалтаар ач холбогдол бүхий мөчлөгийн давтамжуудыг илчилнэ үү. <a href="#sec-16-7" class="quarto-xref"><span>Хэсэг 16.7</span></a> -ийн тохиолдлын судалгаанд үзүүлсэнчлэн өгөгдөл дэх урт хугацааны шугаман хандлагыг нөхөн тооцно уу.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./15.html" class="pagination-link" aria-label="Ерөнхий шугаман ба шугаман бус регресс">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Ерөнхий шугаман ба шугаман бус регресс</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./17.html" class="pagination-link" aria-label="Олон гишүүнт интерполяци">
+        <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяци</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
