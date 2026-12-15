@@ -1,5 +1,8 @@
 project:
   type: book
+  render:
+    - "*.qmd"
+    - "!notebooks/"
 
 lang: mn
 
