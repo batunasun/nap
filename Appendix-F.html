@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Хавсралт F — Google Sheets орчинд ажиллах гарын авлага – Хэрэглээний Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./references.html" rel="next">
+<link href="./Appendix-E.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Хэрэглээний Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр программчлах</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Тоймлолтын ба таслалтын алдаанууд</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Хувийн утгууд</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Шулуун шугамын шугаман регресс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Ерөнхий шугаман ба шугаман бус регресс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяци</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяци</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Тоон интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Функцийн тоон интегралчлал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./part-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны утгын бодлого</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Дасан зохицох аргууд ба хатуу систем</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгын бодлого</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Хавсралтууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Matplotlib</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-B.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Куб сплайн гөлгөршүүлэлт</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-D.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Номд үзүүлсэн Python функц ба скриптүүд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-E.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Орчуулагчийн нэмэлт 1: Google Colab орчинд ажиллах гарын авлага</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Appendix-F.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ашигласан материал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./subject-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэр томьёоны заагч</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-sheets-intro" id="toc-sec-sheets-intro" class="nav-link active" data-scroll-target="#sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets ба Python (Spyder / Colab)-ийн харьцуулалт</a>
+  <ul class="collapse">
+  <li><a href="#хэзээ-google-sheets-ийг-сонгох-вэ" id="toc-хэзээ-google-sheets-ийг-сонгох-вэ" class="nav-link" data-scroll-target="#хэзээ-google-sheets-ийг-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ Google Sheets-ийг сонгох вэ?</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-basics" id="toc-sec-sheets-basics" class="nav-link" data-scroll-target="#sec-sheets-basics"><span class="header-section-number">F.2</span> Суурь зарчим: Хаяглалт, нэрлэсэн муж ба бүс нутгийн тохиргоо</a>
+  <ul class="collapse">
+  <li><a href="#харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" id="toc-харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" class="nav-link" data-scroll-target="#харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт"><span class="header-section-number">F.2.1</span> 1. Харьцангуй, үнэмлэхүй ба холимог хаяглалт</a></li>
+  <li><a href="#нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" id="toc-нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" class="nav-link" data-scroll-target="#нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь"><span class="header-section-number">F.2.2</span> 2. Нэрлэсэн муж (<em>Named Ranges</em>) — Томьёог математик хэлбэрт оруулах нь</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-map" id="toc-sec-sheets-map" class="nav-link" data-scroll-target="#sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets-ийн функцүүдийн уялдаа</a></li>
+  <li><a href="#sec-sheets-examples" id="toc-sec-sheets-examples" class="nav-link" data-scroll-target="#sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг Google Sheets дээр хэрэгжүүлэх 5 жишээ</a>
+  <ul class="collapse">
+  <li><a href="#жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" id="toc-жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" class="nav-link" data-scroll-target="#жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22"><span class="header-section-number">F.4.1</span> Жишээ F.1: Эйлерийн арга — Шүхэрчний хурд (Бүлэг 1 ба 22)</a></li>
+  <li><a href="#жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" id="toc-жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" class="nav-link" data-scroll-target="#жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах ба Ньютон–Рафсоны арга (Бүлэг 5 ба 6)</a></li>
+  <li><a href="#жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" id="toc-жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" class="nav-link" data-scroll-target="#жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811"><span class="header-section-number">F.4.3</span> Жишээ F.3: Шугаман алгебрын систем бодох (Бүлэг 8–11)</a></li>
+  <li><a href="#жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" id="toc-жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" class="nav-link" data-scroll-target="#жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15"><span class="header-section-number">F.4.4</span> Жишээ F.4: Шугаман ба олон гишүүнт регресс — <code>LINEST</code> (Бүлэг 14 ба 15)</a></li>
+  <li><a href="#жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21" id="toc-жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21" class="nav-link" data-scroll-target="#жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21"><span class="header-section-number">F.4.5</span> Жишээ F.5: Тоон интегралчлал ба дифференциалчлал (Бүлэг 19 ба 21)</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-iterative" id="toc-sec-sheets-iterative" class="nav-link" data-scroll-target="#sec-sheets-iterative"><span class="header-section-number">F.5</span> Давталттай тооцоо (<em>Iterative Calculation</em>) ба Дулаан дамжууллын ЗУБ</a>
+  <ul class="collapse">
+  <li><a href="#бодлого-савааны-дулаан-дамжуулал-бүлэг-24" id="toc-бодлого-савааны-дулаан-дамжуулал-бүлэг-24" class="nav-link" data-scroll-target="#бодлого-савааны-дулаан-дамжуулал-бүлэг-24"><span class="header-section-number">F.5.1</span> Бодлого: Савааны дулаан дамжуулал (Бүлэг 24)</a></li>
+  <li><a href="#google-sheets-дээр-бодох-алхам" id="toc-google-sheets-дээр-бодох-алхам" class="nav-link" data-scroll-target="#google-sheets-дээр-бодох-алхам"><span class="header-section-number">F.5.2</span> Google Sheets дээр бодох алхам</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-custom" id="toc-sec-sheets-custom" class="nav-link" data-scroll-target="#sec-sheets-custom"><span class="header-section-number">F.6</span> Нэрлэсэн функц (<em>Named Functions</em>) ба <code>Apps Script</code></a>
+  <ul class="collapse">
+  <li><a href="#нэрлэсэн-функц-named-functions-код-бичихгүйгээр" id="toc-нэрлэсэн-функц-named-functions-код-бичихгүйгээр" class="nav-link" data-scroll-target="#нэрлэсэн-функц-named-functions-код-бичихгүйгээр"><span class="header-section-number">F.6.1</span> 1. Нэрлэсэн функц (<em>Named Functions</em>) — Код бичихгүйгээр</a></li>
+  <li><a href="#google-apps-script-нарийн-алгоритм-бичих" id="toc-google-apps-script-нарийн-алгоритм-бичих" class="nav-link" data-scroll-target="#google-apps-script-нарийн-алгоритм-бичих"><span class="header-section-number">F.6.2</span> 2. Google Apps Script — Нарийн алгоритм бичих</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-charts" id="toc-sec-sheets-charts" class="nav-link" data-scroll-target="#sec-sheets-charts"><span class="header-section-number">F.7</span> Инженерийн график байгуулах зөвлөмж</a></li>
+  <li><a href="#sec-sheets-colab" id="toc-sec-sheets-colab" class="nav-link" data-scroll-target="#sec-sheets-colab"><span class="header-section-number">F.8</span> Google Sheets-ийг Google Colab (Python)-тэй холбох</a>
+  <ul class="collapse">
+  <li><a href="#р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" id="toc-р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" class="nav-link" data-scroll-target="#р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй хүснэгтийг URL-аар шууд унших (Хамгийн хялбар)</a></li>
+  <li><a href="#р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" id="toc-р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" class="nav-link" data-scroll-target="#р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets-ээс унших ба үр дүн буцаан бичих (<code>gspread</code>)</a></li>
+  </ul></li>
+  <li><a href="#sec-sheets-troubleshooting" id="toc-sec-sheets-troubleshooting" class="nav-link" data-scroll-target="#sec-sheets-troubleshooting"><span class="header-section-number">F.9</span> Түгээмэл алдаа, нарийвчлалын хязгаар ба шийдэл</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-appendix-sheets" class="quarto-section-identifier">Хавсралт F — Google Sheets орчинд ажиллах гарын авлага</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Инженер, судлаачдын өдөр тутмын практикт туршилтын хэмжилтийн өгөгдөл, тоног төхөөрөмжийн үзүүлэлт болон тооцооны анхны хувилбарууд ихэвчлэн хүснэгтэн файл (Microsoft Excel эсвэл <strong>Google Sheets</strong>) хэлбэрээр ирдэг. Энэхүү сурах бичгийн үндсэн хэрэгсэл нь Python (Spyder болон <span class="quarto-unresolved-ref">?sec-appendix-colab-д</span> авч үзсэн Google Colab) боловч <strong>Google Sheets</strong> нь тоон аргуудын алгоритмыг алхам алхмаар нүдээр харж ойлгох, хурдан «хэрэв–тэгвэл» (<em>what-if</em>) шинжилгээ хийх, мөн Python мэдэхгүй захиалагч, хамтрагчдад тооцооны үр дүнгээ ойлгомжтой хүргэхэд онцгой ач холбогдолтой үүлэн хэрэгсэл юм.</p>
+<p>Энэ хавсралтаар Google Sheets орчинд тоон аргын тооцоо хийх үндсэн арга барил, номын зургаан хэсэгтэй уялдсан практик жишээнүүд, давталттай тооцооллоор захын утгын бодлого бодох арга, мөн Google Sheets-ийг <strong>Google Colab (Python)</strong>-тэй шууд холбон хослуулж ашиглах техникийг дэлгэрэнгүй авч үзнэ.</p>
+<hr>
+<section id="sec-sheets-intro" class="level2" data-number="F.1">
+<h2 data-number="F.1" class="anchored" data-anchor-id="sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets ба Python (Spyder / Colab)-ийн харьцуулалт</h2>
+<p>Тоон шинжилгээнд хүснэгтэн тооцоолуур болон программчлалын хэл нь бие биеэ үгүйсгэх бус, харин <strong>бие биеэ нөхөх</strong> хэрэгслүүд юм. Тэдгээрийн давуу тал ба хязгаарлалтыг <a href="#tbl-sheets-vs-python" class="quarto-xref">Хүснэгт&nbsp;<span>F.1</span></a> хүснэгтэд харьцуулав.</p>
+<div id="tbl-sheets-vs-python" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-vs-python-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;F.1: Тоон тооцоололд Google Sheets болон Python орчны харьцуулалт
+</figcaption>
+<div aria-describedby="tbl-sheets-vs-python-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Үзүүлэлт</th>
+<th style="text-align: left;">Google Sheets (Хүснэгтэн орчин)</th>
+<th style="text-align: left;">Python — Spyder / Google Colab</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Ил тод байдал</strong></td>
+<td style="text-align: left;">Алхам, завсрын утга бүр нүдэнд шууд харагдана</td>
+<td style="text-align: left;">Хувьсагчийг хэвлэх эсвэл <em>Variables</em> цонхоор шалгана</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Сурч эхлэхэд</strong></td>
+<td style="text-align: left;">Программчлалын суурьгүй хүн ч шууд эхэлнэ</td>
+<td style="text-align: left;">Синтакс, давталт, функцийн ойлголт шаардана</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Нарийн төвөгтэй алгоритм</strong></td>
+<td style="text-align: left;"><code>while</code> давталт, дасан зохицох ЭДТ (RK45, BDF), FFT хийхэд хүндрэлтэй</td>
+<td style="text-align: left;"><code>SciPy</code>, <code>NumPy</code> ашиглан дурын хүнд бодлогыг хялбар бодно</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Матриц ба өгөгдлийн хэмжээ</strong></td>
+<td style="text-align: left;">Дунд хэмжээний матриц (хэдэн зуу хүртэл); нийт 10 сая нүдний хязгаартай</td>
+<td style="text-align: left;">Олон сая мөр өгөгдөл, сийрэг том матрицыг хурдан боловсруулна</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Давтагдах чанар (Reproducibility)</strong></td>
+<td style="text-align: left;">Нүдний томьёо санамсаргүй өөрчлөгдөх эрсдэлтэй</td>
+<td style="text-align: left;">Код нь тодорхой, хувилбар хянах (<code>Git</code>) боломжтой</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Хамтран ажиллах ба тайлагнах</strong></td>
+<td style="text-align: left;">Бодит цагт олон хүн зэрэг засварлана; интерактив хүснэгт</td>
+<td style="text-align: left;">Дэвтэр (<code>.ipynb</code>) эсвэл скрипт (<code>.py</code>) хэлбэрээр хуваалцана</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Интеграцчилал</strong></td>
+<td style="text-align: left;">Google Colab-аас шууд уншиж, бичих боломжтой</td>
+<td style="text-align: left;">Google Sheets-тэй <code>gspread</code> болон CSV URL-аар холбогдоно</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<section id="хэзээ-google-sheets-ийг-сонгох-вэ" class="level3" data-number="F.1.1">
+<h3 data-number="F.1.1" class="anchored" data-anchor-id="хэзээ-google-sheets-ийг-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ Google Sheets-ийг сонгох вэ?</h3>
+<ul>
+<li><strong>Алгоритмыг анхлан ойлгохдоо:</strong> Эйлерийн арга, хоёрчлон хуваах арга, Ньютон–Рафсон, Трапец/Симпсоны дүрэм хэрхэн ажиллаж байгааг багана баганаар нь нүдээр харж баталгаажуулах үед.</li>
+<li><strong>Туршилтын өгөгдөл бүртгэхдээ:</strong> Лабораторийн хэмжилтээ шивж цэгцлэх, энгийн регресс хийх, дараа нь Python/Colab руу дамжуулах эх үүсвэр болгон ашиглах үед.</li>
+<li><strong>Шуурхай инженерийн тооцоолуур бүтээхдээ:</strong> Масс, урт, эсэргүүцэл зэрэг оролтын 2–3 нүдийг өөрчлөхөд хариу болон график шууд шинэчлэгддэг загвар гаргах үед.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-basics" class="level2" data-number="F.2">
+<h2 data-number="F.2" class="anchored" data-anchor-id="sec-sheets-basics"><span class="header-section-number">F.2</span> Суурь зарчим: Хаяглалт, нэрлэсэн муж ба бүс нутгийн тохиргоо</h2>
+<p>Тоон аргын давталтын хүснэгт байгуулахдаа нэг мөрөнд томьёогоо зөв бичээд доош нь олон арван мөр чирж хуулах (<em>fill handle</em>) аргыг ашигладаг. Үүнийг алдаагүй хийхэд <strong>нүдний хаяглалт</strong> болон <strong>нэрлэсэн муж</strong> шийдвэрлэх үүрэгтэй.</p>
+<section id="харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" class="level3" data-number="F.2.1">
+<h3 data-number="F.2.1" class="anchored" data-anchor-id="харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт"><span class="header-section-number">F.2.1</span> 1. Харьцангуй, үнэмлэхүй ба холимог хаяглалт</h3>
+<p>Томьёог доош эсвэл хажуу тийш чирж хуулахад <code>$</code> тэмдэг тавьсан хэсэг нь бэхлэгдэж, өөрчлөгдөхгүй үлдэнэ (<code>F4</code> товчоор хаяглалтын төрлийг хурдан сэлгэнэ, <a href="#tbl-sheets-refs" class="quarto-xref">Хүснэгт&nbsp;<span>F.2</span></a>):</p>
+<div id="tbl-sheets-refs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-refs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;F.2: Google Sheets-ийн нүдний хаяглалтын төрлүүд
+</figcaption>
+<div aria-describedby="tbl-sheets-refs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Хаяглалт</th>
+<th style="text-align: left;">Төрөл</th>
+<th style="text-align: left;">Хуулах үеийн үйлдэл</th>
+<th style="text-align: left;">Тоон аргад хэрэглэх жишээ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>B2</code></td>
+<td style="text-align: left;">Харьцангуй</td>
+<td style="text-align: left;">Мөр, багана хоёулаа дагаж өөрчлөгдөнө</td>
+<td style="text-align: left;">Өмнөх алхмын утга <span class="math inline">\(y_i\)</span>, <span class="math inline">\(x_i\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>$B$2</code></td>
+<td style="text-align: left;">Үнэмлэхүй</td>
+<td style="text-align: left;">Мөр, багана аль нь ч өөрчлөгдөхгүй</td>
+<td style="text-align: left;">Тогтмол параметрүүд: <span class="math inline">\(g\)</span>, <span class="math inline">\(m\)</span>, <span class="math inline">\(h\)</span>, <span class="math inline">\(\varepsilon_s\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>$B2</code></td>
+<td style="text-align: left;">Холимог (багана бэхлэгдсэн)</td>
+<td style="text-align: left;">Зөвхөн мөр өөрчлөгдөнө</td>
+<td style="text-align: left;">Олон баганад нийтлэг <span class="math inline">\(x_i\)</span> баганыг дуудах</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>B$2</code></td>
+<td style="text-align: left;">Холимог (мөр бэхлэгдсэн)</td>
+<td style="text-align: left;">Зөвхөн багана өөрчлөгдөнө</td>
+<td style="text-align: left;">Хүснэгтийн толгой дахь параметрийг дуудах</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" class="level3" data-number="F.2.2">
+<h3 data-number="F.2.2" class="anchored" data-anchor-id="нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь"><span class="header-section-number">F.2.2</span> 2. Нэрлэсэн муж (<em>Named Ranges</em>) — Томьёог математик хэлбэрт оруулах нь</h3>
+<p><code>=B12 + ($B$5 - ($B$7/$B$6)*B12^2)*$B$8</code> гэх мэт олон <code>$</code> тэмдэгтэй томьёог унших, алдаа олоход хэцүү байдаг. Үүний оронд параметрийн нүднүүддээ нэр оноож өгнө (баганын нэртэй давхцуулахгүйн тулд доогуур зураастай бичих нь хамгийн найдвартай):</p>
+<ol type="1">
+<li>Параметрийн утга бүхий нүдийг (жишээ нь <code>9.81</code> бичсэн <code>B5</code> нүд) идэвхжүүлнэ.</li>
+<li>Дээд цэснээс <strong>Data → Named ranges</strong> (эсвэл зүүн дээд булангийн нэрний хайрцаг <em>Name box</em>) дарна.</li>
+<li>Нэрээ <code>g_acc</code> гэж бичээд <strong>Done</strong> дарна. Ижил замаар <code>m_kg</code>, <code>c_d</code>, <code>h_dt</code> нэрүүдийг онооно.</li>
+</ol>
+<p>Ингэснээр таны Эйлерийн аргын томьёо дараах байдлаар маш цэвэр, уншигдахуйц болно:</p>
+<pre class="text"><code>=B12 + (g_acc - (c_d/m_kg)*B12^2)*h_dt</code></pre>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Бүс нутгийн тохиргооны (Locale) урхи: Таслал (<code>,</code>) ба Цэгтэй таслал (<code>;</code>)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Google Sheets-д бүс нутгийн тохиргооноос шалтгаалан аравтын орон болон функцийн аргумент тусгаарлагч өөр өөр байдаг:</p>
+<ul>
+<li><strong>United States (<code>en_US</code>) тохиргоотой үед:</strong> Аравтын тэмдэг нь <strong>цэг</strong> (<code>9.81</code>), аргумент тусгаарлагч нь <strong>таслал</strong> (<code>=IF(A2&gt;0, 1, 0)</code>).</li>
+<li><strong>Монгол / Орос / Европын зарим тохиргоотой үед:</strong> Аравтын тэмдэг нь <strong>таслал</strong> (<code>9,81</code>), аргумент тусгаарлагч нь <strong>цэгтэй таслал</strong> (<code>=IF(A2&gt;0; 1; 0)</code>).</li>
+</ul>
+<p>Python, SciPy болон CSV өгөгдөлтэй саадгүй уялдуулахын тулд тоон аргын тооцоо хийх хүснэгтүүддээ <strong>File → Settings → General → Locale: United States</strong> гэж тохируулахыг зөвлөе. Энэ хавсралтын бүх томьёог олон улсын стандарт (<code>United States</code> — цэг ба таслал) форматаар бичсэн болно.</p>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-map" class="level2" data-number="F.3">
+<h2 data-number="F.3" class="anchored" data-anchor-id="sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets-ийн функцүүдийн уялдаа</h2>
+<p>Энэ сурах бичгийн зургаан хэсгийн үндсэн тооцооллыг Google Sheets дээр гүйцэтгэхэд хамгийн их хэрэглэгдэх бэлэн функц, хэрэгслүүдийг <a href="#tbl-sheets-book-map" class="quarto-xref">Хүснэгт&nbsp;<span>F.3</span></a> хүснэгтэд нэгтгэв.</p>
+<div id="tbl-sheets-book-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-book-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;F.3: Номын бүлгүүд ба Google Sheets-ийн шинжлэх ухааны функцүүдийн уялдаа
+</figcaption>
+<div aria-describedby="tbl-sheets-book-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Номын хэсэг ба бүлгүүд</th>
+<th style="text-align: left;">Google Sheets-ийн гол функц ба хэрэгсэл</th>
+<th style="text-align: left;">Хэрэглээний жишээ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>I хэсэг (Бүлэг 1–4):</strong> Загварчлал ба алдаа</td>
+<td style="text-align: left;"><code>EXP</code>, <code>LN</code>, <code>SIN</code>, <code>COS</code>, <code>TANH</code>, <code>SQRT</code>, <code>ABS</code>, <code>FACT</code>, <code>SEQUENCE</code></td>
+<td style="text-align: left;">Эйлерийн хүснэгт, Маклорены цувааны таслалтын алдааны шинжилгээ</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>II хэсэг (Бүлэг 5–7):</strong> Язгуур олох ба оновчлол</td>
+<td style="text-align: left;"><code>IF</code>, <code>ABS</code>, <em>Goal Seek</em> ба <em>Solver</em> нэмэлт (<em>Extensions → Add-ons</em>)</td>
+<td style="text-align: left;">Хоёрчлон хуваах, Ньютон–Рафсоны давталт, далд тэгшитгэлийн язгуур олох</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>III хэсэг (Бүлэг 8–13):</strong> Шугаман систем, матриц</td>
+<td style="text-align: left;"><code>MMULT</code>, <code>MINVERSE</code>, <code>MDETERM</code>, <code>TRANSPOSE</code>, <code>MUNIT</code></td>
+<td style="text-align: left;"><span class="math inline">\(\mathbf{A}\mathbf{x}=\mathbf{b}\)</span> бодох, детерминант шалгах, Гаусс–Зейделийн давталт</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>IV хэсэг (Бүлэг 14–18):</strong> Муруй тааруулалт</td>
+<td style="text-align: left;"><code>LINEST</code>, <code>SLOPE</code>, <code>INTERCEPT</code>, <code>RSQ</code>, <code>TREND</code>, <code>LOGEST</code>, <code>FORECAST.LINEAR</code></td>
+<td style="text-align: left;">Шугаман ба олон гишүүнт регресс, <span class="math inline">\(R^2\)</span> ба үлдэгдлийн шинжилгээ, тренд шугам</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>V хэсэг (Бүлэг 19–21):</strong> Интегралчлал ба уламжлал</td>
+<td style="text-align: left;"><code>SUM</code>, <code>SUMPRODUCT</code>, <code>AVERAGE</code>, <code>INDEX</code></td>
+<td style="text-align: left;">Тэгш ба тэгш бус зайтай Трапец, Симпсон 1/3, төгсгөлөг ялгавар</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>VI хэсэг (Бүлэг 22–24):</strong> Дифференциал тэгшитгэл</td>
+<td style="text-align: left;">Нүдний давталт, <strong>Iterative calculation</strong> (<em>File → Settings → Calculation</em>)</td>
+<td style="text-align: left;">Эйлер, Хойн, RK4 хүснэгт; 1D ба 2D дулаан дамжууллын ЗУБ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<hr>
+</section>
+<section id="sec-sheets-examples" class="level2" data-number="F.4">
+<h2 data-number="F.4" class="anchored" data-anchor-id="sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг Google Sheets дээр хэрэгжүүлэх 5 жишээ</h2>
+<p>Номын бүлгүүдийн бодит бодлогуудыг Google Sheets дээр яг ямар нүдний зохион байгуулалт, ямар томьёогоор хийхийг дараах таван жишээгээр харуулав.</p>
+<section id="жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" class="level3" data-number="F.4.1">
+<h3 data-number="F.4.1" class="anchored" data-anchor-id="жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22"><span class="header-section-number">F.4.1</span> Жишээ F.1: Эйлерийн арга — Шүхэрчний хурд (Бүлэг 1 ба 22)</h3>
+<p>Чөлөөтэй унах шүхэрчний дифференциал тэгшитгэл:</p>
+<p><span class="math display">\[\frac{dv}{dt} = g - \frac{c_d}{m}v^2, \qquad v(0) = 0\]</span></p>
+<p><strong>Алхам 1 (Параметрүүдийг оруулж нэрлэх):</strong></p>
+<ul>
+<li><code>B5</code> нүдэнд <code>9.81</code> (нэр: <code>g_acc</code>), <code>B6</code> нүдэнд <code>68.1</code> (нэр: <code>m_kg</code>), <code>B7</code> нүдэнд <code>0.25</code> (нэр: <code>c_d</code>), <code>B8</code> нүдэнд <code>2.0</code> (нэр: <code>h_dt</code>) гэж бичээд <strong>Data → Named ranges</strong>-ээр тус тус нэрлэнэ.</li>
+</ul>
+<p><strong>Алхам 2 (Тооцооны хүснэгтийн 12-р мөрөөс эхлэх бүтэц):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Мөр</th>
+<th style="text-align: left;"><code>A</code> (<span class="math inline">\(t\)</span>, с)</th>
+<th style="text-align: left;"><code>B</code> (<span class="math inline">\(v_{\text{Эйлер}}\)</span>, м/с)</th>
+<th style="text-align: left;"><code>C</code> (<span class="math inline">\(v_{\text{аналитик}}\)</span>, м/с)</th>
+<th style="text-align: left;"><code>D</code> (<span class="math inline">\(|\varepsilon_t|\)</span>, %)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>12</strong></td>
+<td style="text-align: left;"><code>0</code></td>
+<td style="text-align: left;"><code>0</code></td>
+<td style="text-align: left;"><code>=SQRT(g_acc*m_kg/c_d)*TANH(SQRT(g_acc*c_d/m_kg)*A12)</code></td>
+<td style="text-align: left;"><code>0</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>13</strong></td>
+<td style="text-align: left;"><code>=A12+h_dt</code></td>
+<td style="text-align: left;"><code>=B12+(g_acc-(c_d/m_kg)*B12^2)*h_dt</code></td>
+<td style="text-align: left;"><code>=SQRT(g_acc*m_kg/c_d)*TANH(SQRT(g_acc*c_d/m_kg)*A13)</code></td>
+<td style="text-align: left;"><code>=ABS((C13-B13)/C13)*100</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>A13:D13</code> мужийг идэвхжүүлээд баруун доод булангийн цэнхэр цэгээс доош 22-р мөр (<span class="math inline">\(t = 20\)</span> с) хүртэл чирэхэд хүснэгт бүрэн бодогдоно (<span class="math inline">\(t=2\)</span> с үед <span class="math inline">\(v_{\text{Эйлер}} = 19.6200\)</span>, <span class="math inline">\(v_{\text{аналитик}} = 18.7292\)</span>, <span class="math inline">\(|\varepsilon_t| = 4.76\%\)</span>). Дараа нь <code>B8</code> (<code>h_dt</code>) нүдний утгыг <code>2.0</code>-оос <code>0.5</code> болгон өөрчилбөл бүх тоо ба график тэр дороо шинэчлэгдэнэ.</p>
+<hr>
+</section>
+<section id="жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" class="level3" data-number="F.4.2">
+<h3 data-number="F.4.2" class="anchored" data-anchor-id="жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах ба Ньютон–Рафсоны арга (Бүлэг 5 ба 6)</h3>
+<p>Бодлого: <span class="math inline">\(f(x) = x^3 - 6x^2 + 11x - 6.1 = 0\)</span> тэгшитгэлийн <span class="math inline">\([2.5, 3.5]\)</span> завсар дахь язгуурыг олъё.</p>
+<section id="а.-хоёрчлон-хуваах-аргын-хүснэгт-if-функц-ашиглах" class="level4" data-number="F.4.2.1">
+<h4 data-number="F.4.2.1" class="anchored" data-anchor-id="а.-хоёрчлон-хуваах-аргын-хүснэгт-if-функц-ашиглах"><span class="header-section-number">F.4.2.1</span> А. Хоёрчлон хуваах аргын хүснэгт (<code>IF</code> функц ашиглах)</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Мөр</th>
+<th style="text-align: left;"><code>A</code> (<span class="math inline">\(i\)</span>)</th>
+<th style="text-align: left;"><code>B</code> (<span class="math inline">\(x_l\)</span>)</th>
+<th style="text-align: left;"><code>C</code> (<span class="math inline">\(x_u\)</span>)</th>
+<th style="text-align: left;"><code>D</code> (<span class="math inline">\(x_m\)</span>)</th>
+<th style="text-align: left;"><code>E</code> (<span class="math inline">\(f(x_l)\)</span>)</th>
+<th style="text-align: left;"><code>F</code> (<span class="math inline">\(f(x_m)\)</span>)</th>
+<th style="text-align: left;"><code>G</code> (<span class="math inline">\(|\varepsilon_a|\)</span>, %)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>6</strong></td>
+<td style="text-align: left;"><code>1</code></td>
+<td style="text-align: left;"><code>2.5</code></td>
+<td style="text-align: left;"><code>3.5</code></td>
+<td style="text-align: left;"><code>=(B6+C6)/2</code></td>
+<td style="text-align: left;"><code>=B6^3-6*B6^2+11*B6-6.1</code></td>
+<td style="text-align: left;"><code>=D6^3-6*D6^2+11*D6-6.1</code></td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>7</strong></td>
+<td style="text-align: left;"><code>=A6+1</code></td>
+<td style="text-align: left;"><code>=IF(E6*F6&lt;0, B6, D6)</code></td>
+<td style="text-align: left;"><code>=IF(E6*F6&lt;0, D6, C6)</code></td>
+<td style="text-align: left;"><code>=(B7+C7)/2</code></td>
+<td style="text-align: left;"><code>=B7^3-6*B7^2+11*B7-6.1</code></td>
+<td style="text-align: left;"><code>=D7^3-6*D7^2+11*D7-6.1</code></td>
+<td style="text-align: left;"><code>=ABS((D7-D6)/D7)*100</code></td>
+</tr>
+</tbody>
+</table>
+<p>7-р мөрийг доош 20 мөр чирэхэд <span class="math inline">\(x_m \approx 3.04668\)</span> язгуур руу нийлэх явц нүдээр харагдана.</p>
+</section>
+<section id="б.-ньютонрафсоны-аргын-хүснэгт-fx-3x2---12x-11" class="level4" data-number="F.4.2.2">
+<h4 data-number="F.4.2.2" class="anchored" data-anchor-id="б.-ньютонрафсоны-аргын-хүснэгт-fx-3x2---12x-11"><span class="header-section-number">F.4.2.2</span> Б. Ньютон–Рафсоны аргын хүснэгт (<span class="math inline">\(f'(x) = 3x^2 - 12x + 11\)</span>)</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Мөр</th>
+<th style="text-align: left;"><code>I</code> (<span class="math inline">\(i\)</span>)</th>
+<th style="text-align: left;"><code>J</code> (<span class="math inline">\(x_i\)</span>)</th>
+<th style="text-align: left;"><code>K</code> (<span class="math inline">\(f(x_i)\)</span>)</th>
+<th style="text-align: left;"><code>L</code> (<span class="math inline">\(f'(x_i)\)</span>)</th>
+<th style="text-align: left;"><code>M</code> (<span class="math inline">\(|\varepsilon_a|\)</span>, %)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>6</strong></td>
+<td style="text-align: left;"><code>0</code></td>
+<td style="text-align: left;"><code>3.5</code></td>
+<td style="text-align: left;"><code>=J6^3-6*J6^2+11*J6-6.1</code></td>
+<td style="text-align: left;"><code>=3*J6^2-12*J6+11</code></td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>7</strong></td>
+<td style="text-align: left;"><code>=I6+1</code></td>
+<td style="text-align: left;"><code>=J6-K6/L6</code></td>
+<td style="text-align: left;"><code>=J7^3-6*J7^2+11*J7-6.1</code></td>
+<td style="text-align: left;"><code>=3*J7^2-12*J7+11</code></td>
+<td style="text-align: left;"><code>=ABS((J7-J6)/J7)*100</code></td>
+</tr>
+</tbody>
+</table>
+<p>Ердөө 5–6 мөр доош чирэхэд <span class="math inline">\(x \approx 3.04668053\)</span> болж <span class="math inline">\(|\varepsilon_a| &lt; 10^{-4}\%\)</span> нарийвчлалд хүрнэ.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Excel-ийн <em>Goal Seek</em> ба <em>Solver</em>-ийг Google Sheets дээр ашиглах нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Хэрэв далд тэгшитгэлийн язгуур эсвэл хязгаарлалттай оновчлолыг томьёоны хүснэгтгүйгээр хурдан бодох шаардлагатай бол <strong>Extensions → Add-ons → Get add-ons</strong> цэсээс Google-ийн албан ёсны үнэгүй <strong>Goal Seek</strong> эсвэл <strong>Solver</strong> нэмэлтийг суулгаж болно. <em>Goal Seek</em> нь зорилтот нүдийг (<code>Set cell</code> = <span class="math inline">\(f(x)\)</span>) <code>0</code> утгад хүргэхийн тулд хувьсагчийн нүдийг (<code>By changing cell</code> = <span class="math inline">\(x\)</span>) автоматаар олж өгдөг.</p>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" class="level3" data-number="F.4.3">
+<h3 data-number="F.4.3" class="anchored" data-anchor-id="жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811"><span class="header-section-number">F.4.3</span> Жишээ F.3: Шугаман алгебрын систем бодох (Бүлэг 8–11)</h3>
+<p><span class="math display">\[\begin{bmatrix} 3 &amp; -0.1 &amp; -0.2 \\ 0.1 &amp; 7 &amp; -0.3 \\ 0.3 &amp; -0.2 &amp; 10 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} = \begin{bmatrix} 7.85 \\ -19.3 \\ 71.4 \end{bmatrix}\]</span></p>
+<p>Google Sheets нь матрицын үндсэн үйлдлүүдийг нэмэлт багцгүйгээр дэмждэг бөгөөд үр дүн нь автоматаар зэргэлдээ нүднүүд рүү задарч (<em>spill</em>) бичигддэг.</p>
+<ol type="1">
+<li><p>Коэффициентийн матриц <span class="math inline">\(\mathbf{A}\)</span>-г <code>A5:C7</code> мужид, баруун талын вектор <span class="math inline">\(\mathbf{b}\)</span>-г <code>E5:E7</code> мужид шивнэ.</p></li>
+<li><p><strong>Детерминант шалгах</strong> (<code>B9</code> нүдэнд — тэгээс ялгаатай бол систем цор ганц шийдтэй):</p>
+<pre class="text"><code>=MDETERM(A5:C7)</code></pre></li>
+<li><p><strong>Урвуу матриц олох</strong> (<code>A12</code> нүдэнд бичихэд <code>A12:C14</code> руу автоматаар задарна):</p>
+<pre class="text"><code>=MINVERSE(A5:C7)</code></pre></li>
+<li><p><strong>Шийд <span class="math inline">\(\mathbf{x} = \mathbf{A}^{-1}\mathbf{b}\)</span> олох</strong> (<code>G5</code> нүдэнд бичихэд <code>G5:G7</code> руу <code>[3, -2.5, 7]</code> гэж гарна):</p>
+<pre class="text"><code>=MMULT(MINVERSE(A5:C7), E5:E7)</code></pre></li>
+<li><p><strong>Үлдэгдэл (шалгалт) <span class="math inline">\(\mathbf{r} = \mathbf{A}\mathbf{x} - \mathbf{b}\)</span> тооцох</strong> (<code>I5</code> нүдэнд):</p>
+<pre class="text"><code>=ARRAYFORMULA(MMULT(A5:C7, G5:G7) - E5:E7)</code></pre></li>
+</ol>
+<hr>
+</section>
+<section id="жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" class="level3" data-number="F.4.4">
+<h3 data-number="F.4.4" class="anchored" data-anchor-id="жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15"><span class="header-section-number">F.4.4</span> Жишээ F.4: Шугаман ба олон гишүүнт регресс — <code>LINEST</code> (Бүлэг 14 ба 15)</h3>
+<p>Туршилтын <span class="math inline">\(x\)</span> өгөгдөл <code>A6:A13</code> мужид, туслах багана <span class="math inline">\(x^2\)</span> нь <code>B6:B13</code> мужид (<code>=A6^2</code>), харин <span class="math inline">\(y\)</span> өгөгдөл <code>C6:C13</code> мужид байгаа гэж үзье.</p>
+<ul>
+<li><p><strong>Энгийн шугаман регрессийн гол үзүүлэлтүүд (<span class="math inline">\(y = a_0 + a_1 x\)</span>):</strong></p>
+<ul>
+<li>Налуу <span class="math inline">\(a_1\)</span>: <code>=SLOPE(C6:C13, A6:A13)</code></li>
+<li>Огтлолцол <span class="math inline">\(a_0\)</span>: <code>=INTERCEPT(C6:C13, A6:A13)</code></li>
+<li>Тодорхойлолтын коэффициент <span class="math inline">\(R^2\)</span>: <code>=RSQ(C6:C13, A6:A13)</code></li>
+</ul></li>
+<li><p><strong>Бүрэн регрессийн хүснэгт (<code>LINEST</code>):</strong> <code>I10</code> нүдэнд дараах томьёог бичвэл 5 мөр, 2 багана бүхий статистикийн хүснэгт гаргана (1-р мөр: <span class="math inline">\(a_1, a_0\)</span>; 2-р мөр: стандарт алдаанууд; 3-р мөр: <span class="math inline">\(R^2\)</span>, үнэлгээний стандарт алдаа <span class="math inline">\(s_{y/x}\)</span>; 4-р мөр: <span class="math inline">\(F\)</span>-статистик, чөлөөний зэрэг; 5-р мөр: регрессийн ба үлдэгдлийн квадратуудын нийлбэр):</p>
+<pre class="text"><code>=LINEST(C6:C13, A6:A13, TRUE, TRUE)</code></pre></li>
+<li><p><strong>2-р зэргийн олон гишүүнт регресс (<span class="math inline">\(y = a_2 x^2 + a_1 x + a_0\)</span>):</strong> <code>A6:B13</code> (<span class="math inline">\(x\)</span> ба <span class="math inline">\(x^2\)</span> багана)-ыг хамтад нь дамжуулснаар (гаралтын 1-р мөрийн дараалал: <span class="math inline">\(a_2, a_1, a_0\)</span>):</p>
+<pre class="text"><code>=LINEST(C6:C13, A6:B13, TRUE, TRUE)</code></pre>
+<p><em>(Хэрэв туслах <span class="math inline">\(x^2\)</span> багана үүсгэхгүйгээр шууд бодох бол <code>=ARRAYFORMULA(LINEST(C6:C13, A6:A13^{1,2}, TRUE, TRUE))</code> хэлбэрийг ашиглаж болно.)</em></p></li>
+</ul>
+<hr>
+</section>
+<section id="жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21" class="level3" data-number="F.4.5">
+<h3 data-number="F.4.5" class="anchored" data-anchor-id="жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21"><span class="header-section-number">F.4.5</span> Жишээ F.5: Тоон интегралчлал ба дифференциалчлал (Бүлэг 19 ба 21)</h3>
+<p><span class="math inline">\(x_0, x_1, \dots, x_{10}\)</span> зангилаанууд <code>B6:B16</code> мужид, <span class="math inline">\(f(x_i)\)</span> утгууд <code>C6:C16</code> мужид өгөгдсөн гэж үзье.</p>
+<ol type="1">
+<li><p><strong>Тэгш бус зайтай өгөгдлийн Трапецын дүрэм:</strong> <code>D7</code> нүдэнд нэг трапецын талбайг бичээд <code>D16</code> хүртэл чирч нийлбэр авна:</p>
+<pre class="text"><code>D7  нүдэнд: =0.5*(C6+C7)*(B7-B6)
+Нийт талбай: =SUM(D7:D16)</code></pre></li>
+<li><p><strong>Тэгш зайтай Симпсоны 1/3 дүрэм (<code>SUMPRODUCT</code>):</strong> <code>E6:E16</code> баганад Симпсоны жингүүдийг (<code>1, 4, 2, 4, 2, 4, 2, 4, 2, 4, 1</code>) бичээд ганц томьёогоор бодно:</p>
+<pre class="text"><code>=((B7-B6)/3)*SUMPRODUCT(C6:C16, E6:E16)</code></pre></li>
+<li><p><strong>Төвийн төгсгөлөг ялгавраар уламжлал <span class="math inline">\(f'(x_i)\)</span> олох (<span class="math inline">\(O(h^2)\)</span>):</strong> Дотоод цэгүүд дээр (<code>F7</code>-оос <code>F15</code> хүртэл):</p>
+<pre class="text"><code>F7 нүдэнд: =(C8-C6)/(B8-B6)</code></pre>
+<p>Захын цэгүүд дээр 2-р эрэмбийн урагш/хойш ялгаврыг (Бүлэг 21) ашиглаж болно:</p>
+<pre class="text"><code>F6  нүдэнд (урагш): =(-C8 + 4*C7 - 3*C6)/(2*(B7-B6))
+F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre></li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-iterative" class="level2" data-number="F.5">
+<h2 data-number="F.5" class="anchored" data-anchor-id="sec-sheets-iterative"><span class="header-section-number">F.5</span> Давталттай тооцоо (<em>Iterative Calculation</em>) ба Дулаан дамжууллын ЗУБ</h2>
+<p>Энгийн үед хоёр нүд бие биеэсээ хамаарсан томьёотой байвал Google Sheets <strong><code>#REF! Circular dependency detected</code></strong> (тойрог хамаарлын алдаа) заадаг. Гэтэл тоон аргад далд тэгшитгэл, Гаусс–Зейделийн систем, ялангуяа 24-р бүлгийн <strong>захын утгын бодлогыг (ЗУБ)</strong> төгсгөлөг ялгаврын аргаар бодоход энэхүү тойрог хамаарлыг зориуд идэвхжүүлэх нь маш ухаалаг шийдэл болдог.</p>
+<section id="бодлого-савааны-дулаан-дамжуулал-бүлэг-24" class="level3" data-number="F.5.1">
+<h3 data-number="F.5.1" class="anchored" data-anchor-id="бодлого-савааны-дулаан-дамжуулал-бүлэг-24"><span class="header-section-number">F.5.1</span> Бодлого: Савааны дулаан дамжуулал (Бүлэг 24)</h3>
+<p><span class="math inline">\(L = 10\)</span> м урт савааны температурын тэгшитгэл:</p>
+<p><span class="math display">\[\frac{d^2 T}{dx^2} + h'(T_a - T) = 0, \qquad T(0) = 40^\circ\text{C}, \quad T(10) = 200^\circ\text{C}\]</span></p>
+<p>Энд <span class="math inline">\(h' = 0.01\,\text{м}^{-2}\)</span>, <span class="math inline">\(T_a = 20^\circ\text{C}\)</span>, алхам <span class="math inline">\(\Delta x = 2\)</span> м (<span class="math inline">\(N = 5\)</span> сегмент). Төвийн хоёрдугаар ялгавраар дискретчилээд <span class="math inline">\(T_i\)</span>-г ялгаж бичвэл:</p>
+<p><span class="math display">\[T_i = \frac{T_{i-1} + T_{i+1} + h'\Delta x^2 T_a}{2 + h'\Delta x^2}\]</span></p>
+</section>
+<section id="google-sheets-дээр-бодох-алхам" class="level3" data-number="F.5.2">
+<h3 data-number="F.5.2" class="anchored" data-anchor-id="google-sheets-дээр-бодох-алхам"><span class="header-section-number">F.5.2</span> Google Sheets дээр бодох алхам</h3>
+<ol type="1">
+<li><strong>Давталттай тооцоог асаах:</strong> <strong>File → Settings → Calculation</strong> цэс рүү орж <strong>Iterative calculation</strong>-ийг <strong>On</strong> болгоно (<em>Max number of iterations:</em> <code>200</code>, <em>Threshold:</em> <code>0.0001</code>). <strong>Save settings</strong> дарна.</li>
+<li>Параметрүүдээ нэрлэнэ: <code>h_prime</code> = <code>0.01</code>, <code>T_a</code> = <code>20</code>, <code>d_x</code> = <code>2</code>.</li>
+<li><code>B10:B15</code> мужид температурын зангилаануудаа байрлуулна:
+<ul>
+<li><p><code>B10</code> (захын нөхцөл <span class="math inline">\(x=0\)</span>): <code>40</code></p></li>
+<li><p><code>B15</code> (захын нөхцөл <span class="math inline">\(x=10\)</span>): <code>200</code></p></li>
+<li><p><code>B11</code> (дотоод цэг <span class="math inline">\(x=2\)</span>):</p>
+<pre class="text"><code>=(B10 + B12 + h_prime*d_x^2*T_a)/(2 + h_prime*d_x^2)</code></pre></li>
+<li><p><code>B11</code> нүдийг <code>B14</code> хүртэл доош чирнэ.</p></li>
+</ul></li>
+</ol>
+<p>Google Sheets нь <code>B11:B14</code> нүднүүд дээр Гаусс–Зейделийн давталтыг автоматаар гүйцэтгэж, хормын дотор яг шийд рүү (<span class="math inline">\(65.97, 93.78, 124.54, 159.48^\circ\text{C}\)</span>) нийлүүлнэ.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>2D дулааны зураглал (<em>Heat Map</em>) бүтээх нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Яг энэ зарчмаар дөрвөлжин хавтангийн температурын тархалтыг (Лапласын тэгшитгэл <span class="math inline">\(\nabla^2 T = 0\)</span>) Google Sheets-ийн <span class="math inline">\(8 \times 8\)</span> мужид захын нөхцөлүүдээ хүрээнд нь бичээд, дотоод нүд бүрд 4 хөршийн дундаж томьёог (жишээ нь <code>=(F5+F7+E6+G6)/4</code>) хуулахад бодогдоно. Дараа нь тухайн мужаа идэвхжүүлэн <strong>Format → Conditional formatting → Color scale</strong> (хөх → шар → улаан) сонговол хавтангийн дулааны тархалт өнгөт зураг болж шууд харагдана.</p>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-custom" class="level2" data-number="F.6">
+<h2 data-number="F.6" class="anchored" data-anchor-id="sec-sheets-custom"><span class="header-section-number">F.6</span> Нэрлэсэн функц (<em>Named Functions</em>) ба <code>Apps Script</code></h2>
+<p>Томьёогоо олон дахин хуулахын оронд Python-ы <code>def</code> шиг өөрийн функц бүтээх хоёр арга бий.</p>
+<section id="нэрлэсэн-функц-named-functions-код-бичихгүйгээр" class="level3" data-number="F.6.1">
+<h3 data-number="F.6.1" class="anchored" data-anchor-id="нэрлэсэн-функц-named-functions-код-бичихгүйгээр"><span class="header-section-number">F.6.1</span> 1. Нэрлэсэн функц (<em>Named Functions</em>) — Код бичихгүйгээр</h3>
+<p><strong>Data → Named functions → Add new function</strong> цэсээр орж өөрийн функц үүсгэнэ. Жишээ нь, дурын функцийн үнэлгээнээс харьцангуй алдааг (%) тооцдог <code>REL_ERR</code> функц үүсгэе:</p>
+<ul>
+<li><strong>Function name:</strong> <code>REL_ERR</code></li>
+<li><strong>Argument placeholders:</strong> <code>true_val</code>, <code>approx_val</code></li>
+<li><strong>Formula definition:</strong> <code>=ABS((true_val - approx_val)/true_val)*100</code></li>
+</ul>
+<p>Үүний дараа хүснэгтийн дурын нүдэнд <code>=REL_ERR(C13, B13)</code> гэж ашиглана. Мөн <code>LAMBDA</code>, <code>MAP</code>, <code>REDUCE</code> функцүүдийг ашиглан нэг нүднээс бүхэл хүснэгт үүсгэх дэвшилтэт тооцоо хийж болно.</p>
+</section>
+<section id="google-apps-script-нарийн-алгоритм-бичих" class="level3" data-number="F.6.2">
+<h3 data-number="F.6.2" class="anchored" data-anchor-id="google-apps-script-нарийн-алгоритм-бичих"><span class="header-section-number">F.6.2</span> 2. Google Apps Script — Нарийн алгоритм бичих</h3>
+<p>Хэрэв давталттай нарийн алгоритм (жишээ нь, хоёрчлон хуваах арга эсвэл Рунге–Куттын алхам) хэрэгтэй бол <strong>Extensions → Apps Script</strong> цэсийг нээгээд JavaScript дээр хэрэглэгчийн функц бичиж хадгална:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co">/**</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"> * f(x) = x^3 - 6x^2 + 11x - 6.1 тэгшитгэлийн язгуурыг хоёрчлон хуваах аргаар олох.</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xl Зүүн хязгаар</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xu Баруун хязгаар</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> es Зөвшөөрөгдөх харьцангуй алдаа (ж.нь 1e-6)</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@return</span><span class="co"> Олдсон язгуур</span></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@customfunction</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="co"> */</span></span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">BISECT_POLY</span>(xl<span class="op">,</span> xu<span class="op">,</span> es) {</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> f <span class="op">=</span> <span class="kw">function</span>(x) { <span class="cf">return</span> x<span class="op">*</span>x<span class="op">*</span>x <span class="op">-</span> <span class="dv">6</span><span class="op">*</span>x<span class="op">*</span>x <span class="op">+</span> <span class="dv">11</span><span class="op">*</span>x <span class="op">-</span> <span class="fl">6.1</span><span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xu) <span class="op">&gt;</span> <span class="dv">0</span>) <span class="cf">throw</span> <span class="kw">new</span> <span class="bu">Error</span>(<span class="st">"Тэмдэг өөрчлөгдөхгүй байна."</span>)<span class="op">;</span></span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> xm <span class="op">=</span> xl<span class="op">,</span> xmOld <span class="op">=</span> xl<span class="op">;</span></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> <span class="dv">60</span><span class="op">;</span> i<span class="op">++</span>) {</span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>    xm <span class="op">=</span> (xl <span class="op">+</span> xu) <span class="op">/</span> <span class="fl">2.0</span><span class="op">;</span></span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (i <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">&amp;&amp;</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>((xm <span class="op">-</span> xmOld) <span class="op">/</span> xm) <span class="op">&lt;</span> (es <span class="op">||</span> <span class="fl">1e-6</span>)) <span class="cf">break</span><span class="op">;</span></span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xm) <span class="op">&lt;</span> <span class="dv">0</span>) xu <span class="op">=</span> xm<span class="op">;</span> <span class="cf">else</span> xl <span class="op">=</span> xm<span class="op">;</span></span>
+<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>    xmOld <span class="op">=</span> xm<span class="op">;</span></span>
+<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> xm<span class="op">;</span></span>
+<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Хадгалсны дараа Google Sheets-ийн дурын нүдэнд <code>=BISECT_POLY(2.5, 3.5, 0.000001)</code> гэж дуудахад <code>3.0466805</code> гэсэн хариу шууд гарна.</p>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-charts" class="level2" data-number="F.7">
+<h2 data-number="F.7" class="anchored" data-anchor-id="sec-sheets-charts"><span class="header-section-number">F.7</span> Инженерийн график байгуулах зөвлөмж</h2>
+<p>Тоон аргын үр дүнг дүрслэхдээ <strong>Insert → Chart</strong> ашиглах бөгөөд инженерийн графикад дараах дөрвөн дүрмийг баримтална:</p>
+<ol type="1">
+<li><strong>Заавал <em>Scatter chart</em> (Цэгэн диаграмм) сонгох:</strong> Оюутнуудын хамгийн түгээмэл алдаа бол <strong>Line chart</strong> сонгох явдал юм. <em>Line chart</em> нь <span class="math inline">\(x\)</span> тэнхлэгийн утгуудыг тоо бус, текст шошго гэж үзэн хооронд нь ижил зайтай зурчихдаг тул тэгш бус зайтай өгөгдөл дээр муруйн хэлбэрийг бүрэн гажуудуулна. Харин <strong>Scatter chart</strong> нь <span class="math inline">\((x, y)\)</span> координатыг бодит масштабаар зөв байрлуулна.</li>
+<li><strong>Тренд шугам ба <span class="math inline">\(R^2\)</span> харуулах:</strong> <em>Chart editor → Customize → Series</em> хэсэгт <strong>Trendline</strong> сонголтыг идэвхжүүлж <em>Type</em> (Linear, Polynomial, Exponential, Power series), <em>Label → Use Equation</em>, мөн <strong>Show <span class="math inline">\(R^2\)</span></strong>-ийг чагталснаар регрессийн тэгшитгэл график дээр шууд гарна.</li>
+<li><strong>Логарифм масштаб ашиглах:</strong> Алдааны бууралт (<span class="math inline">\(\varepsilon_a, \varepsilon_t\)</span>) эсвэл нөхцөлийн тооны өсөлтийг харуулахдаа <em>Customize → Vertical axis → Logarithmic scale</em> (шаардлагатай бол <em>Horizontal axis</em>-т мөн адил) сонгоно.</li>
+<li><strong>Тайланд оруулах зураг татах:</strong> Графикийн баруун дээд буланд байрлах гурван цэг (<code>⋮</code>) → <strong>Download</strong> цэснээс <strong>PNG image (.png)</strong> эсвэл чанар алдахгүй <strong>Scalable Vector Graphics (.svg)</strong> / <strong>PDF</strong> форматаар хадгална.</li>
+</ol>
+<hr>
+</section>
+<section id="sec-sheets-colab" class="level2" data-number="F.8">
+<h2 data-number="F.8" class="anchored" data-anchor-id="sec-sheets-colab"><span class="header-section-number">F.8</span> Google Sheets-ийг Google Colab (Python)-тэй холбох</h2>
+<p>Орчин үеийн инженерийн ажлын урсгалд өгөгдлөө <strong>Google Sheets</strong> дээр цуглуулж цэгцлээд, нарийн тооцооллоо <strong>Google Colab</strong> (<a href="Appendix-E.html" class="quarto-xref"><span>Хавсралт E</span></a>) дээр <code>NumPy</code>/<code>SciPy</code>-аар хийж, үр дүнг нь буцаагаад Google Sheets руу бичих нь маш үр дүнтэй байдаг.</p>
+<section id="р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" class="level3" data-number="F.8.1">
+<h3 data-number="F.8.1" class="anchored" data-anchor-id="р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй хүснэгтийг URL-аар шууд унших (Хамгийн хялбар)</h3>
+<ol type="1">
+<li>Google Sheets дээрээ <strong>File → Share → Publish to web</strong> дарна.</li>
+<li>Унших хуудсаа (жишээ нь <code>Sheet1</code>), форматыг нь <strong>Comma-separated values (.csv)</strong> гэж сонгоод <strong>Publish</strong> дарж холбоосоо хуулна.</li>
+<li>Google Colab эсвэл Spyder дээр ганц мөр кодоор уншина:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>csv_url <span class="op">=</span> <span class="st">"https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?output=csv"</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(csv_url)</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>df.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" class="level3" data-number="F.8.2">
+<h3 data-number="F.8.2" class="anchored" data-anchor-id="р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets-ээс унших ба үр дүн буцаан бичих (<code>gspread</code>)</h3>
+<p>Хүснэгтээ олон нийтэд нээхгүйгээр өөрийн Google Drive-аас уншиж, Python дээр бодсон үр дүнгээ шинэ хуудас (<em>worksheet</em>) болгон буцааж бичих бол Colab дээр бэлэн суусан <code>gspread</code> санг ашиглана:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> auth</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> gspread</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.auth <span class="im">import</span> default</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Google бүртгэлээ баталгаажуулах</span></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>auth.authenticate_user()</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>creds, _ <span class="op">=</span> default()</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>gc <span class="op">=</span> gspread.authorize(creds)</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Google Sheets файлыг нэрээр нь нээж өгөгдөл унших</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>sh <span class="op">=</span> gc.<span class="bu">open</span>(<span class="st">"Lab04_ExperimentData"</span>)</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>ws <span class="op">=</span> sh.worksheet(<span class="st">"RawData"</span>)</span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame(ws.get_all_records())</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Python/NumPy дээр тоон шинжилгээ (жишээ нь, 2-р зэргийн регресс) хийх</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> df[<span class="st">'x'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> df[<span class="st">'y'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>coeffs <span class="op">=</span> np.polyfit(x, y, <span class="dv">2</span>)</span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'y_fit'</span>] <span class="op">=</span> np.polyval(coeffs, x)</span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'residual'</span>] <span class="op">=</span> y <span class="op">-</span> df[<span class="st">'y_fit'</span>]</span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Үр дүнг шинэ хуудас руу буцаан бичих</span></span>
+<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.worksheet(<span class="st">"Results"</span>)</span>
+<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    ws_out.clear()</span>
+<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> gspread.WorksheetNotFound:</span>
+<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.add_worksheet(title<span class="op">=</span><span class="st">"Results"</span>, rows<span class="op">=</span><span class="st">"100"</span>, cols<span class="op">=</span><span class="st">"10"</span>)</span>
+<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a>ws_out.update([df.columns.values.tolist()] <span class="op">+</span> df.values.tolist())</span>
+<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Тооцооны үр дүн Google Sheets-ийн 'Results' хуудаст амжилттай бичигдлээ."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+</section>
+</section>
+<section id="sec-sheets-troubleshooting" class="level2" data-number="F.9">
+<h2 data-number="F.9" class="anchored" data-anchor-id="sec-sheets-troubleshooting"><span class="header-section-number">F.9</span> Түгээмэл алдаа, нарийвчлалын хязгаар ба шийдэл</h2>
+<p>Google Sheets нь IEEE-754 давхар нарийвчлалтай (~15–16 утга бүхий орон) тооцоолол хийдэг тул ихэнх инженерийн бодлогод хангалттай боловч 11-р бүлгийн муу нөхцөлдсөн систем эсвэл хэт олон алхамтай бодлогод Python ашиглах нь зүйтэй. Хүснэгт дээр хамгийн их тохиолддог алдаануудыг <a href="#tbl-sheets-errors" class="quarto-xref">Хүснэгт&nbsp;<span>F.4</span></a> хүснэгтэд нэгтгэв.</p>
+<div id="tbl-sheets-errors" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;F.4: Google Sheets дээр тоон аргын тооцоо хийхэд түгээмэл тохиолддог алдаа ба шийдэл
+</figcaption>
+<div aria-describedby="tbl-sheets-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Алдааны мэдэгдэл / Шинж</th>
+<th style="text-align: left;">Түгээмэл шалтгаан</th>
+<th style="text-align: left;">Засах арга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>#ERROR!</code> (<em>Formula parse error</em>)</td>
+<td style="text-align: left;">Бүс нутгийн тохиргоо зөрж <code>,</code> болон <code>;</code> буруу бичигдсэн, эсвэл хаалт дутуу</td>
+<td style="text-align: left;"><strong>File → Settings → Locale</strong>-г <code>United States</code> болгох, хаалтаа шалгах</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>#REF!</code> (<em>Circular dependency</em>)</td>
+<td style="text-align: left;">Нүд өөрийгөө эсвэл хоорондоо тойрч дуудсан</td>
+<td style="text-align: left;">Санамсаргүй алдаа бол хаягаа засах; ЗУБ/Гаусс–Зейдель бол <strong>Iterative calculation</strong>-ийг асаах</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>#REF!</code> (<em>Array result was not expanded</em>)</td>
+<td style="text-align: left;"><code>MINVERSE</code>, <code>MMULT</code>, <code>LINEST</code>-ийн үр дүн задрах нүднүүдэд өөр утга саад болсон</td>
+<td style="text-align: left;">Доор болон баруун талын нүднүүдийг хоослох</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>#VALUE!</code></td>
+<td style="text-align: left;">Тоон үйлдэлд текст утга орсон (ж.нь <code>9,81</code> гэж таслалтай шивсэн), эсвэл матрицын хэмжээс зөрсөн</td>
+<td style="text-align: left;">Тоон форматыг шалгах; <code>MMULT(A, B)</code>-д <code>A</code>-ийн баганын тоо <code>B</code>-ийн мөрийн тоотой тэнцүү эсэхийг нягтлах</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>#DIV/0!</code></td>
+<td style="text-align: left;">Хуваарь тэг болсон (Ньютон–Рафсонд <span class="math inline">\(f'(x)=0\)</span>, эсвэл хоосон нүдэд хуваасан)</td>
+<td style="text-align: left;">Анхны цэг <span class="math inline">\(x_0\)</span>-ийг өөрчлөх, эсвэл <code>=IFERROR(томьёо, "")</code> ашиглах</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>#NAME?</code></td>
+<td style="text-align: left;">Функцийн нэр эсвэл нэрлэсэн мужийн (<em>Named range</em>) нэр буруу бичигдсэн</td>
+<td style="text-align: left;">Нэрээ шалгах; текст утга бол давхар хашилтад (<code>"..."</code>) хийх</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>#NUM!</code></td>
+<td style="text-align: left;">Квадрат матриц биш, онцгой матриц (<code>MDETERM = 0</code>), эсвэл сөрөг тооноос язгуур авсан</td>
+<td style="text-align: left;">Матрицын детерминантыг шалгах, тооцооллын завсраа нягтлах</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Томьёо чирэхэд хариу буруу гарах</td>
+<td style="text-align: left;">Тогтмол параметрийн нүдийг <code>$</code> тэмдгээр бэхлээгүй</td>
+<td style="text-align: left;"><code>$B$5</code> болгон бэхлэх эсвэл <em>Named range</em> ашиглах</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Google Sheets жишиг хүснэгт хуулж ашиглах
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энэ хавсралтад орсон бүх жишээг (Эйлерийн арга, язгуур олох, матриц, <code>LINEST</code> регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗУБ) багтаасан жишиг загвар файлыг (<code>nap_appendix_f_sheets_template.xlsx</code>) Google Drive руугаа байршуулж <strong>Open with Google Sheets</strong> сонголтоор нээн <strong>File → Make a copy</strong> хийж турших боломжтой.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-anscombe1973" class="csl-entry" role="listitem">
+Anscombe, F. J. 1973. <span>«Graphs in Statistical Analysis»</span>. <em>Am. Stat.</em> 27 (1): 17–21.
+</div>
+<div id="ref-bird2007" class="csl-entry" role="listitem">
+Bird, R. B., W. E. Stewart, and E. N. Lightfoot. 2007. <em>Transport Phenomena</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-bogacki1989" class="csl-entry" role="listitem">
+Bogacki, P., and L. F. Shampine. 1989. <span>«A 3(2) Pair of Runge-Kutta Formulas»</span>. <em>Appl. Math. Lett.</em> 2: 1–9.
+</div>
+<div id="ref-box2015" class="csl-entry" role="listitem">
+<span class="nocase">Box, G. E. P. et al.</span> 2015. <em>Time Series Analysis: Forecasting and Control</em>. 5-p ed. Wiley.
+</div>
+<div id="ref-brent1973" class="csl-entry" role="listitem">
+Brent, R. P. 1973. <em>Algorithms for Minimization Without Derivatives</em>. Prentice Hall.
+</div>
+<div id="ref-butcher1964" class="csl-entry" role="listitem">
+Butcher, J. C. 1964. <span>«On Runge-Kutta Processes of Higher Order»</span>. <em>J. Austral. Math. Soc.</em> 4: 179.
+</div>
+<div id="ref-carnahan1969" class="csl-entry" role="listitem">
+Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
+</div>
+<div id="ref-chapra2010" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2010. <em>Numerical Methods for Engineers</em>. 6-p ed. McGraw-Hill.
+</div>
+<div id="ref-chapra2021" class="csl-entry" role="listitem">
+Chapra, S. C., and R. P. Canale. 2021. <em>Numerical Methods for Engineers</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-cooley1965" class="csl-entry" role="listitem">
+Cooley, J. W., and J. W. Tukey. 1965. <span>«An Algorithm for the Machine Calculation of Complex Fourier Series»</span>. <em>Math. Comput.</em> 19: 297–301.
+</div>
+<div id="ref-dekker1969" class="csl-entry" role="listitem">
+Dekker, T. J. 1969. <span>«Finding a Zero by Means of Successive Linear Interpolation»</span>. In <em>Constructive Aspects of the Fundamental Theorem of Algebra</em>, edited by B. Dejon and P. Henrici. Wiley-Interscience.
+</div>
+<div id="ref-devaney1990" class="csl-entry" role="listitem">
+Devaney, R. L. 1990. <em>Chaos, Fractals, and Dynamics: Computer Experiments in Mathematics</em>. Addison-Wesley.
+</div>
+<div id="ref-devert2014" class="csl-entry" role="listitem">
+Devert, A. 2014. <em>matplotlib Plotting Cookbook</em>. Packt Publishing.
+</div>
+<div id="ref-dormand1980" class="csl-entry" role="listitem">
+Dormand, J. R., and P. J. Prince. 1980. <span>«A Family of Embedded Runge-Kutta Formulae»</span>. <em>J. Comp. Appl. Math.</em> 6: 19–26.
+</div>
+<div id="ref-draper1981" class="csl-entry" role="listitem">
+Draper, N. R., and H. Smith. 1981. <em>Applied Regression Analysis</em>. 2-p ed. Wiley.
+</div>
+<div id="ref-fadeev1963" class="csl-entry" role="listitem">
+Fadeev, D. K., and V. N. Fadeeva. 1963. <em>Computational Methods of Linear Algebra</em>. Freeman.
+</div>
+<div id="ref-forsythe1977" class="csl-entry" role="listitem">
+Forsythe, G. E., M. A. Malcolm, and C. B. Moler. 1977. <em>Computer Methods for Mathematical Computation</em>. Prentice Hall.
+</div>
+<div id="ref-gabel1987" class="csl-entry" role="listitem">
+Gabel, R. A., and R. A. Roberts. 1987. <em>Signals and Linear Systems</em>. 3-p ed. Wiley.
+</div>
+<div id="ref-gander2000" class="csl-entry" role="listitem">
+Gander, W., and W. Gautschi. 2000. <span>«Adaptive Quadrature-Revisited»</span>. <em>BIT Num. Math.</em> 40: 84–101.
+</div>
+<div id="ref-gear1969" class="csl-entry" role="listitem">
+Gear, C. W. 1969. <span>«The Automatic Integration of Stiff Ordinary Differential Equations»</span>. In <em>Information Processing 68</em>, edited by A. J. H. Morell. North Holland.
+</div>
+<div id="ref-gerald1998" class="csl-entry" role="listitem">
+Gerald, C. F., and P. O. Wheatley. 1998. <em>Applied Numerical Analysis</em>. 6-p ed. Addison-Wesley.
+</div>
+<div id="ref-hayt1986" class="csl-entry" role="listitem">
+Hayt, W. H., and J. E. Kemmerly. 1986. <em>Engineering Circuit Analysis</em>. McGraw-Hill.
+</div>
+<div id="ref-heideman1984" class="csl-entry" role="listitem">
+Heideman, M. T., D. H. Johnson, and C. S. Burrus. 1984. <span>«Gauss and the History of the Fast Fourier Transform»</span>. <em>IEEE ASSP Mag.</em> 1 (4): 14–21.
+</div>
+<div id="ref-hill2015" class="csl-entry" role="listitem">
+Hill, C. 2015. <em>Learning Scientific Programming with <span>Python</span></em>. Cambridge University Press.
+</div>
+<div id="ref-himmelblau1970" class="csl-entry" role="listitem">
+Himmelblau, D. M. 1970. <em>Process Analysis by Statistical Methods</em>. Wiley.
+</div>
+<div id="ref-hornbeck1975" class="csl-entry" role="listitem">
+Hornbeck, R. W. 1975. <em>Numerical Methods</em>. Quantum.
+</div>
+<div id="ref-james1985" class="csl-entry" role="listitem">
+James, M. L., G. M. Smith, and J. C. Wolford. 1985. <em>Applied Numerical Methods for Digital Computations with <span>FORTRAN</span> and <span>CSMP</span></em>. 3-p ed. Harper &amp; Row.
+</div>
+<div id="ref-moler2004" class="csl-entry" role="listitem">
+Moler, C. B. 2004. <em>Numerical Computing with <span>MATLAB</span></em>. SIAM.
+</div>
+<div id="ref-montgomery2014" class="csl-entry" role="listitem">
+Montgomery, D. C., and G. C. Runger. 2014. <em>Applied Statistics and Probability for Engineers</em>. 6-p ed. Wiley.
+</div>
+<div id="ref-munson2013" class="csl-entry" role="listitem">
+Munson, B. R., D. F. Young, T. H. Okiishi, and W. D. Huebsch. 2013. <em>Fundamentals of Fluid Mechanics</em>. 7-p ed. Wiley.
+</div>
+<div id="ref-nagar2018" class="csl-entry" role="listitem">
+Nagar, S. 2018. <em>Introduction to <span>Python</span> for Engineers and Scientists</em>. Apress-Springer.
+</div>
+<div id="ref-ortega1972" class="csl-entry" role="listitem">
+Ortega, J. M. 1972. <em>Numerical Analysis-A Second Course</em>. Academic Press.
+</div>
+<div id="ref-pollock1993" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1993. <em>Smoothing with Cubic Splines</em>. Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-pollock1994" class="csl-entry" role="listitem">
+Pollock, D. S. G. 1994. <em>Smoothing with Cubic Splines</em>. Paper No. 291. Dept. of Economics, Queen Mary; Westfield College, University of London.
+</div>
+<div id="ref-press1992" class="csl-entry" role="listitem">
+Press, W. H., S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery. 1992. <em>Numerical Recipes in <span>Fortran</span>: The Art of Scientific Computing</em>. Cambridge University Press.
+</div>
+<div id="ref-ralston1962" class="csl-entry" role="listitem">
+Ralston, A. 1962. <span>«Runge-Kutta Methods with Minimum Error Bounds»</span>. <em>Math. Comp.</em> 16: 431.
+</div>
+<div id="ref-ralston1978" class="csl-entry" role="listitem">
+Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</em>. 2-p ed. McGraw-Hill.
+</div>
+<div id="ref-ramalho2015" class="csl-entry" role="listitem">
+Ramalho, L. 2015. <em>Fluent <span>Python</span></em>. O’Reilly.
+</div>
+<div id="ref-ramirez1985" class="csl-entry" role="listitem">
+Ramirez, R. W. 1985. <em>The <span>FFT</span>, Fundamentals and Concepts</em>. Prentice Hall.
+</div>
+<div id="ref-recktenwald2000" class="csl-entry" role="listitem">
+Recktenwald, G. 2000. <em>Numerical Methods with <span>MATLAB</span></em>. Prentice Hall.
+</div>
+<div id="ref-scarborough1966" class="csl-entry" role="listitem">
+Scarborough, J. B. 1966. <em>Numerical Mathematical Analysis</em>. 6-p ed. The Johns Hopkins University Press.
+</div>
+<div id="ref-shampine1994" class="csl-entry" role="listitem">
+Shampine, L. F. 1994. <em>Numerical Solution of Ordinary Differential Equations</em>. Chapman &amp; Hall.
+</div>
+<div id="ref-svirbely1961" class="csl-entry" role="listitem">
+Svirbely, W. J., and J. A. Blauer. 1961. <span>«The Kinetics of Three-step Competitive Consecutive Second-order Reactions. <span>II</span>»</span>. <em>J. Am. Chem. Soc.</em> 83 (20): 4115–18.
+</div>
+<div id="ref-tale2016" class="csl-entry" role="listitem">
+Tale, S. 2016. <em><span>Python</span> - The Ultimate Beginners Guide</em>. Create Space.
+</div>
+<div id="ref-tale2017" class="csl-entry" role="listitem">
+Tale, S. 2017. <em><span>Python</span> 3 - The Ultimate Beginners Guide for <span>Python</span> 3 Programming</em>. Create Space.
+</div>
+<div id="ref-tukey1971" class="csl-entry" role="listitem">
+Tukey, J. W. 1971. <em>Exploratory Data Analysis</em>. Addison-Wesley.
+</div>
+<div id="ref-vanvalkenburg1974" class="csl-entry" role="listitem">
+Van Valkenburg, M. E. 1974. <em>Network Analysis</em>. Prentice Hall.
+</div>
+<div id="ref-vanderplas2017" class="csl-entry" role="listitem">
+VanderPlas, J. 2017. <em><span>Python</span> Data Science Handbook</em>. O’Reilly.
+</div>
+<div id="ref-white2015" class="csl-entry" role="listitem">
+White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
+</div>
+<div id="ref-wood2015" class="csl-entry" role="listitem">
+Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./Appendix-E.html" class="pagination-link" aria-label="Орчуулагчийн нэмэлт 1: Google Colab орчинд ажиллах гарын авлага">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Орчуулагчийн нэмэлт 1: Google Colab орчинд ажиллах гарын авлага</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./references.html" class="pagination-link" aria-label="Ашигласан материал">
+        <span class="nav-page-text">Ашигласан материал</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
