@@ -68,4 +68,6 @@ $$
 ::: {.callout-tip appearance="minimal"}
 **Google Colab дадлага:** Энэ бүлгийн кодуудыг хөтөч дээр шууд турших:
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part03_linear_systems.ipynb){target="_blank"}
+
+Colab орчинтой анх удаа ажиллаж байгаа бол → [Орчуулгын нэмэлт: Google Colab орчинд ажиллах гарын авлага](Appendix-E.qmd)
 :::
