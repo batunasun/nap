@@ -992,6 +992,16 @@ e^x \cong \sum_{i=0}^{n} \frac{x^i}{i!}
 <section id="sec-4-2" class="level2" data-number="4.2">
 <h2 data-number="4.2" class="anchored" data-anchor-id="sec-4-2"><span class="header-section-number">4.2</span> Тоймлолтын алдаанууд</h2>
 <p>Дижитал компьютер нь зарим тоон хэмжигдэхүүнийг яг дүрсэлж чаддаггүйгээс <em>тоймлолтын алдаа</em> (roundoff error) үүсдэг. Эдгээр алдаа нь буруу үр дүнд хүргэж болзошгүй тул инженерчлэл болон шинжлэх ухааны асуудал шийдвэрлэхэд маш чухал ач холбогдолтой. Зарим тохиолдолд тооцооллыг тогтворгүй болгож, илт хуурамч үр дүн гаргахад хүргэдэг бөгөөд ийм тооцооллыг <em>муу нөхцөлт</em> (ill-conditioned) гэж нэрлэдэг. Бүр илүү аюултай нь илрүүлэхэд маш хэцүү нарийн зөрүү үүсгэж болно.</p>
+<div class="callout callout-style-simple callout-tip no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Хүснэгтэн тооцоолуур дахь тоймлолтын алдаа:</strong> Excel нь зөвхөн 15 утга бүхий орон харуулдаг бөгөөд тэгд ойрхон үр дүнг <code>0</code> болгож нуудаг (жишээ нь <code>=(0.5-0.4-0.1)</code> → <code>0</code>, харин <code>=1*(0.5-0.4-0.1)</code> → <code>-2.78E-17</code>). Дэлгэрэнгүй: <a href="Appendix-F.html#sec-sheets-troubleshooting" class="quarto-xref"><span>Хэсэг F.9</span></a>.</p>
+</div>
+</div>
+</div>
 <p>Тоон тооцоололд тоймлолтын алдааны хоёр үндсэн тал бий:</p>
 <ol type="1">
 <li>Дижитал компьютер нь тоог дүрслэхдээ хэмжээс (magnitude) болон нарийвчлалын (precision) хязгаартай байдаг.</li>
