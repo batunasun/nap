@@ -12,6 +12,7 @@ _book/
 # Үйлдлийн системийн түр файлууд
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # RStudio-ийн хувийн тохиргоо
 .Rproj.user/
