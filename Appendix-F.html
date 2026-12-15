@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Хавсралт F — Google Sheets орчинд ажиллах гарын авлага – Хэрэглээний Тоон аргууд</title>
+<title>Хавсралт F — Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага – Хэрэглээний Тоон аргууд</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -90,7 +90,7 @@ div.csl-indent {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./Appendix-G.html" rel="next">
+<link href="./references.html" rel="next">
 <link href="./Appendix-E.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -347,7 +347,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -634,13 +634,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-F.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./Appendix-G.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></span></a>
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -667,20 +661,20 @@ window.Quarto = {
     <h2 id="toc-title">Дэд гарчиг</h2>
    
   <ul>
-  <li><a href="#sec-sheets-intro" id="toc-sec-sheets-intro" class="nav-link active" data-scroll-target="#sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets ба Python (Spyder / Colab)-ийн харьцуулалт</a>
+  <li><a href="#sec-sheets-intro" id="toc-sec-sheets-intro" class="nav-link active" data-scroll-target="#sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets, Microsoft Excel ба Python-ы харьцуулалт</a>
   <ul class="collapse">
-  <li><a href="#хэзээ-google-sheets-ийг-сонгох-вэ" id="toc-хэзээ-google-sheets-ийг-сонгох-вэ" class="nav-link" data-scroll-target="#хэзээ-google-sheets-ийг-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ Google Sheets-ийг сонгох вэ?</a></li>
+  <li><a href="#хэзээ-хүснэгтэн-тооцоолуур-sheets-excel-сонгох-вэ" id="toc-хэзээ-хүснэгтэн-тооцоолуур-sheets-excel-сонгох-вэ" class="nav-link" data-scroll-target="#хэзээ-хүснэгтэн-тооцоолуур-sheets-excel-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ хүснэгтэн тооцоолуур (Sheets / Excel) сонгох вэ?</a></li>
   </ul></li>
   <li><a href="#sec-sheets-basics" id="toc-sec-sheets-basics" class="nav-link" data-scroll-target="#sec-sheets-basics"><span class="header-section-number">F.2</span> Суурь зарчим: Хаяглалт, нэрлэсэн муж ба бүс нутгийн тохиргоо</a>
   <ul class="collapse">
   <li><a href="#харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" id="toc-харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" class="nav-link" data-scroll-target="#харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт"><span class="header-section-number">F.2.1</span> 1. Харьцангуй, үнэмлэхүй ба холимог хаяглалт</a></li>
   <li><a href="#нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" id="toc-нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" class="nav-link" data-scroll-target="#нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь"><span class="header-section-number">F.2.2</span> 2. Нэрлэсэн муж (<em>Named Ranges</em>) — Томьёог математик хэлбэрт оруулах нь</a></li>
   </ul></li>
-  <li><a href="#sec-sheets-map" id="toc-sec-sheets-map" class="nav-link" data-scroll-target="#sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets-ийн функцүүдийн уялдаа</a></li>
-  <li><a href="#sec-sheets-examples" id="toc-sec-sheets-examples" class="nav-link" data-scroll-target="#sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг Google Sheets дээр хэрэгжүүлэх 5 жишээ</a>
+  <li><a href="#sec-sheets-map" id="toc-sec-sheets-map" class="nav-link" data-scroll-target="#sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets / Excel-ийн цэсийн зураглал</a></li>
+  <li><a href="#sec-sheets-examples" id="toc-sec-sheets-examples" class="nav-link" data-scroll-target="#sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг хүснэгтээр хэрэгжүүлэх 5 сонгодог жишээ</a>
   <ul class="collapse">
   <li><a href="#жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" id="toc-жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" class="nav-link" data-scroll-target="#жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22"><span class="header-section-number">F.4.1</span> Жишээ F.1: Эйлерийн арга — Шүхэрчний хурд (Бүлэг 1 ба 22)</a></li>
-  <li><a href="#жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" id="toc-жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" class="nav-link" data-scroll-target="#жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах ба Ньютон–Рафсоны арга (Бүлэг 5 ба 6)</a></li>
+  <li><a href="#жишээ-f.2-хоёрчлон-хуваах-ньютонрафсон-goal-seek-ба-solver-бүлэг-57" id="toc-жишээ-f.2-хоёрчлон-хуваах-ньютонрафсон-goal-seek-ба-solver-бүлэг-57" class="nav-link" data-scroll-target="#жишээ-f.2-хоёрчлон-хуваах-ньютонрафсон-goal-seek-ба-solver-бүлэг-57"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах, Ньютон–Рафсон, Goal Seek ба Solver (Бүлэг 5–7)</a></li>
   <li><a href="#жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" id="toc-жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" class="nav-link" data-scroll-target="#жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811"><span class="header-section-number">F.4.3</span> Жишээ F.3: Шугаман алгебрын систем бодох (Бүлэг 8–11)</a></li>
   <li><a href="#жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" id="toc-жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" class="nav-link" data-scroll-target="#жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15"><span class="header-section-number">F.4.4</span> Жишээ F.4: Шугаман ба олон гишүүнт регресс — <code>LINEST</code> (Бүлэг 14 ба 15)</a></li>
   <li><a href="#жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21" id="toc-жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21" class="nav-link" data-scroll-target="#жишээ-f.5-тоон-интегралчлал-ба-дифференциалчлал-бүлэг-19-ба-21"><span class="header-section-number">F.4.5</span> Жишээ F.5: Тоон интегралчлал ба дифференциалчлал (Бүлэг 19 ба 21)</a></li>
@@ -688,18 +682,20 @@ window.Quarto = {
   <li><a href="#sec-sheets-iterative" id="toc-sec-sheets-iterative" class="nav-link" data-scroll-target="#sec-sheets-iterative"><span class="header-section-number">F.5</span> Давталттай тооцоо (<em>Iterative Calculation</em>) ба Дулаан дамжууллын ЗУБ</a>
   <ul class="collapse">
   <li><a href="#бодлого-савааны-дулаан-дамжуулал-бүлэг-24" id="toc-бодлого-савааны-дулаан-дамжуулал-бүлэг-24" class="nav-link" data-scroll-target="#бодлого-савааны-дулаан-дамжуулал-бүлэг-24"><span class="header-section-number">F.5.1</span> Бодлого: Савааны дулаан дамжуулал (Бүлэг 24)</a></li>
-  <li><a href="#google-sheets-дээр-бодох-алхам" id="toc-google-sheets-дээр-бодох-алхам" class="nav-link" data-scroll-target="#google-sheets-дээр-бодох-алхам"><span class="header-section-number">F.5.2</span> Google Sheets дээр бодох алхам</a></li>
+  <li><a href="#р-алхам-давталттай-тооцоог-идэвхжүүлэх" id="toc-р-алхам-давталттай-тооцоог-идэвхжүүлэх" class="nav-link" data-scroll-target="#р-алхам-давталттай-тооцоог-идэвхжүүлэх"><span class="header-section-number">F.5.2</span> 1-р алхам: Давталттай тооцоог идэвхжүүлэх</a></li>
+  <li><a href="#р-алхам-хүснэгтээ-байгуулж-бодох" id="toc-р-алхам-хүснэгтээ-байгуулж-бодох" class="nav-link" data-scroll-target="#р-алхам-хүснэгтээ-байгуулж-бодох"><span class="header-section-number">F.5.3</span> 2-р алхам: Хүснэгтээ байгуулж бодох</a></li>
   </ul></li>
-  <li><a href="#sec-sheets-custom" id="toc-sec-sheets-custom" class="nav-link" data-scroll-target="#sec-sheets-custom"><span class="header-section-number">F.6</span> Нэрлэсэн функц (<em>Named Functions</em>) ба <code>Apps Script</code></a>
+  <li><a href="#sec-sheets-custom" id="toc-sec-sheets-custom" class="nav-link" data-scroll-target="#sec-sheets-custom"><span class="header-section-number">F.6</span> Хэрэглэгчийн функц бүтээх: <code>LAMBDA</code>, Apps Script ба VBA</a>
   <ul class="collapse">
-  <li><a href="#нэрлэсэн-функц-named-functions-код-бичихгүйгээр" id="toc-нэрлэсэн-функц-named-functions-код-бичихгүйгээр" class="nav-link" data-scroll-target="#нэрлэсэн-функц-named-functions-код-бичихгүйгээр"><span class="header-section-number">F.6.1</span> 1. Нэрлэсэн функц (<em>Named Functions</em>) — Код бичихгүйгээр</a></li>
-  <li><a href="#google-apps-script-нарийн-алгоритм-бичих" id="toc-google-apps-script-нарийн-алгоритм-бичих" class="nav-link" data-scroll-target="#google-apps-script-нарийн-алгоритм-бичих"><span class="header-section-number">F.6.2</span> 2. Google Apps Script — Нарийн алгоритм бичих</a></li>
+  <li><a href="#код-бичихгүйгээр-функц-үүсгэх-жишээ-rel_err" id="toc-код-бичихгүйгээр-функц-үүсгэх-жишээ-rel_err" class="nav-link" data-scroll-target="#код-бичихгүйгээр-функц-үүсгэх-жишээ-rel_err"><span class="header-section-number">F.6.1</span> 1. Код бичихгүйгээр функц үүсгэх (Жишээ: <code>REL_ERR</code>)</a></li>
+  <li><a href="#нарийн-давталтын-алгоритм-бичих-apps-script-ба-vba" id="toc-нарийн-давталтын-алгоритм-бичих-apps-script-ба-vba" class="nav-link" data-scroll-target="#нарийн-давталтын-алгоритм-бичих-apps-script-ба-vba"><span class="header-section-number">F.6.2</span> 2. Нарийн давталтын алгоритм бичих (Apps Script ба VBA)</a></li>
   </ul></li>
   <li><a href="#sec-sheets-charts" id="toc-sec-sheets-charts" class="nav-link" data-scroll-target="#sec-sheets-charts"><span class="header-section-number">F.7</span> Инженерийн график байгуулах зөвлөмж</a></li>
-  <li><a href="#sec-sheets-colab" id="toc-sec-sheets-colab" class="nav-link" data-scroll-target="#sec-sheets-colab"><span class="header-section-number">F.8</span> Google Sheets-ийг Google Colab (Python)-тэй холбох</a>
+  <li><a href="#sec-sheets-colab" id="toc-sec-sheets-colab" class="nav-link" data-scroll-target="#sec-sheets-colab"><span class="header-section-number">F.8</span> Хүснэгтийг Python (Spyder ба Google Colab)-тэй холбох</a>
   <ul class="collapse">
-  <li><a href="#р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" id="toc-р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" class="nav-link" data-scroll-target="#р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй хүснэгтийг URL-аар шууд унших (Хамгийн хялбар)</a></li>
-  <li><a href="#р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" id="toc-р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" class="nav-link" data-scroll-target="#р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets-ээс унших ба үр дүн буцаан бичих (<code>gspread</code>)</a></li>
+  <li><a href="#р-арга-нийтэд-нээлттэй-google-sheets-ийг-url-аар-унших" id="toc-р-арга-нийтэд-нээлттэй-google-sheets-ийг-url-аар-унших" class="nav-link" data-scroll-target="#р-арга-нийтэд-нээлттэй-google-sheets-ийг-url-аар-унших"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй Google Sheets-ийг URL-аар унших</a></li>
+  <li><a href="#р-арга-хувийн-google-sheets-google-colab-хоёр-талт-холболт-gspread" id="toc-р-арга-хувийн-google-sheets-google-colab-хоёр-талт-холболт-gspread" class="nav-link" data-scroll-target="#р-арга-хувийн-google-sheets-google-colab-хоёр-талт-холболт-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets ↔︎ Google Colab хоёр талт холболт (<code>gspread</code>)</a></li>
+  <li><a href="#р-арга-microsoft-excel-.xlsx-python-pandas-ба-openpyxl" id="toc-р-арга-microsoft-excel-.xlsx-python-pandas-ба-openpyxl" class="nav-link" data-scroll-target="#р-арга-microsoft-excel-.xlsx-python-pandas-ба-openpyxl"><span class="header-section-number">F.8.3</span> 3-р арга: Microsoft Excel (<code>.xlsx</code>) ↔︎ Python (<code>pandas</code> ба <code>openpyxl</code>)</a></li>
   </ul></li>
   <li><a href="#sec-sheets-troubleshooting" id="toc-sec-sheets-troubleshooting" class="nav-link" data-scroll-target="#sec-sheets-troubleshooting"><span class="header-section-number">F.9</span> Түгээмэл алдаа, нарийвчлалын хязгаар ба шийдэл</a></li>
   </ul>
@@ -709,9 +705,9 @@ window.Quarto = {
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets орчинд ажиллах гарын авлага</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Appendix-A.html">Хавсралтууд</a></li><li class="breadcrumb-item"><a href="./Appendix-F.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span id="sec-appendix-sheets" class="quarto-section-identifier">Хавсралт F — Google Sheets орчинд ажиллах гарын авлага</span></h1>
+<h1 class="title"><span id="sec-appendix-sheets" class="quarto-section-identifier">Хавсралт F — Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></h1>
 </div>
 
 
@@ -728,78 +724,111 @@ window.Quarto = {
 </header>
 
 
-<p>Инженер, судлаачдын өдөр тутмын практикт туршилтын хэмжилтийн өгөгдөл, тоног төхөөрөмжийн үзүүлэлт болон тооцооны анхны хувилбарууд ихэвчлэн хүснэгтэн файл (Microsoft Excel эсвэл <strong>Google Sheets</strong>) хэлбэрээр ирдэг. Энэхүү сурах бичгийн үндсэн хэрэгсэл нь Python (Spyder болон <a href="Appendix-E.html" class="quarto-xref"><span>Хавсралт E</span></a> -д авч үзсэн Google Colab) боловч <strong>Google Sheets</strong> нь тоон аргуудын алгоритмыг алхам алхмаар нүдээр харж ойлгох, хурдан «хэрэв–тэгвэл» (<em>what-if</em>) шинжилгээ хийх, мөн Python мэдэхгүй захиалагч, хамтрагчдад тооцооны үр дүнгээ ойлгомжтой хүргэхэд онцгой ач холбогдолтой үүлэн хэрэгсэл юм.</p>
-<p>Энэ хавсралтаар Google Sheets орчинд тоон аргын тооцоо хийх үндсэн арга барил, номын зургаан хэсэгтэй уялдсан практик жишээнүүд, давталттай тооцооллоор захын утгын бодлого бодох арга, мөн Google Sheets-ийг <strong>Google Colab (Python)</strong>-тэй шууд холбон хослуулж ашиглах техникийг дэлгэрэнгүй авч үзнэ.</p>
+<p>Инженер, судлаачдын өдөр тутмын практикт туршилтын хэмжилтийн өгөгдөл, тоног төхөөрөмжийн үзүүлэлт болон тооцооны анхны хувилбарууд ихэвчлэн хүснэгтэн файл (<strong>Google Sheets</strong> эсвэл <strong>Microsoft Excel</strong>) хэлбэрээр ирдэг. Энэхүү сурах бичгийн үндсэн хэрэгсэл нь Python (Spyder болон <span class="quarto-unresolved-ref">?sec-appendix-colab-д</span> авч үзсэн Google Colab) боловч хүснэгтэн тооцоолуур нь тоон аргуудын алгоритмыг алхам алхмаар нүдээр харж ойлгох, хурдан «хэрэв–тэгвэл» (<em>what-if</em>) шинжилгээ хийх, мөн Python мэдэхгүй захиалагч, хамтрагчдад тооцооны үр дүнгээ ойлгомжтой хүргэхэд онцгой ач холбогдолтой.</p>
+<p>Энэ хавсралтаар <strong>Google Sheets</strong> болон <strong>Microsoft Excel</strong> орчинд тоон аргын тооцоо хийх үндсэн арга барил, номын зургаан хэсэгтэй уялдсан практик жишээнүүд, <em>Goal Seek</em> ба <em>Solver</em> ашиглан язгуур олох болон оновчлол бодох, давталттай тооцооллоор захын утгын бодлого шийдэх, мөн хүснэгтэн файлуудыг <strong>Python (Spyder / Google Colab)</strong>-тэй шууд холбон ашиглах техникийг дэлгэрэнгүй авч үзнэ.</p>
 <hr>
 <section id="sec-sheets-intro" class="level2" data-number="F.1">
-<h2 data-number="F.1" class="anchored" data-anchor-id="sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets ба Python (Spyder / Colab)-ийн харьцуулалт</h2>
-<p>Тоон шинжилгээнд хүснэгтэн тооцоолуур болон программчлалын хэл нь бие биеэ үгүйсгэх бус, харин <strong>бие биеэ нөхөх</strong> хэрэгслүүд юм. Тэдгээрийн давуу тал ба хязгаарлалтыг <a href="Appendix-G.html#tbl-sheets-vs-python" class="quarto-xref">Хүснэгт&nbsp;<span>G.1</span></a> хүснэгтэд харьцуулав.</p>
+<h2 data-number="F.1" class="anchored" data-anchor-id="sec-sheets-intro"><span class="header-section-number">F.1</span> Google Sheets, Microsoft Excel ба Python-ы харьцуулалт</h2>
+<p>Тоон шинжилгээнд хүснэгтэн тооцоолуур болон программчлалын хэл нь бие биеэ үгүйсгэх бус, харин <strong>бие биеэ нөхөх</strong> хэрэгслүүд юм. Эдгээр гурван орчны давуу тал ба хязгаарлалтыг <a href="#tbl-sheets-vs-python" class="quarto-xref">Хүснэгт&nbsp;<span>F.1</span></a> хүснэгтэд харьцуулав.</p>
 <div id="tbl-sheets-vs-python" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-vs-python-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Хүснэгт&nbsp;F.1: Тоон тооцоололд Google Sheets болон Python орчны харьцуулалт
+Хүснэгт&nbsp;F.1: Тоон тооцоололд Google Sheets, Microsoft Excel болон Python орчны харьцуулалт
 </figcaption>
 <div aria-describedby="tbl-sheets-vs-python-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Үзүүлэлт</th>
-<th style="text-align: left;">Google Sheets (Хүснэгтэн орчин)</th>
+<th style="text-align: left;">Google Sheets (Үүлэн)</th>
+<th style="text-align: left;">Microsoft Excel (Локал / 365)</th>
 <th style="text-align: left;">Python — Spyder / Google Colab</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: left;"><strong>Суулгалт ба өртөг</strong></td>
+<td style="text-align: left;">Үнэгүй, суулгалтгүй, хөтөч дээр ажиллана</td>
+<td style="text-align: left;">Төлбөртэй лиценз (Microsoft 365 / Office)</td>
+<td style="text-align: left;">Үнэгүй, нээлттэй эх (Colab суулгалтгүй)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Интернет холболт</strong></td>
+<td style="text-align: left;">Заавал интернет шаардана</td>
+<td style="text-align: left;">Оффлайн бүрэн ажиллана</td>
+<td style="text-align: left;">Spyder оффлайн, Colab онлайн</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><strong>Ил тод байдал</strong></td>
+<td style="text-align: left;">Алхам, завсрын утга бүр нүдэнд шууд харагдана</td>
 <td style="text-align: left;">Алхам, завсрын утга бүр нүдэнд шууд харагдана</td>
 <td style="text-align: left;">Хувьсагчийг хэвлэх эсвэл <em>Variables</em> цонхоор шалгана</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Сурч эхлэхэд</strong></td>
 <td style="text-align: left;">Программчлалын суурьгүй хүн ч шууд эхэлнэ</td>
+<td style="text-align: left;">Программчлалын суурьгүй хүн ч шууд эхэлнэ</td>
 <td style="text-align: left;">Синтакс, давталт, функцийн ойлголт шаардана</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Нарийн төвөгтэй алгоритм</strong></td>
-<td style="text-align: left;"><code>while</code> давталт, дасан зохицох ЭДТ (RK45, BDF), FFT хийхэд хүндрэлтэй</td>
-<td style="text-align: left;"><code>SciPy</code>, <code>NumPy</code> ашиглан дурын хүнд бодлогыг хялбар бодно</td>
+<td style="text-align: left;"><strong>Өгөгдлийн багтаамж</strong></td>
+<td style="text-align: left;">Нийт 10 сая нүд хүртэл</td>
+<td style="text-align: left;">Нэг хуудсанд 1,048,576 мөр × 16,384 багана</td>
+<td style="text-align: left;">Компьютер/үүлэн RAM-аар хязгаарлагдана</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Матриц ба өгөгдлийн хэмжээ</strong></td>
-<td style="text-align: left;">Дунд хэмжээний матриц (хэдэн зуу хүртэл); нийт 10 сая нүдний хязгаартай</td>
-<td style="text-align: left;">Олон сая мөр өгөгдөл, сийрэг том матрицыг хурдан боловсруулна</td>
+<td style="text-align: left;"><strong>Тоон аргын нэмэлт хэрэгсэл</strong></td>
+<td style="text-align: left;"><em>Goal Seek</em>, <em>Solver</em> үнэгүй Add-on суулгана</td>
+<td style="text-align: left;"><strong>Goal Seek</strong>, <strong>Solver</strong>, <strong>Analysis ToolPak</strong> бэлэн суусан</td>
+<td style="text-align: left;"><code>SciPy</code>, <code>NumPy</code>, <code>SymPy</code> бүрэн сангууд</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><strong>Нарийн алгоритм ба давталт</strong></td>
+<td style="text-align: left;">Дунд түвшин; <em>Iterative calculation</em> дэмжинэ</td>
+<td style="text-align: left;">Дунд–ахисан түвшин; том өгөгдөлд илүү хурдан</td>
+<td style="text-align: left;">Дурын хүнд алгоритм (RK45, BDF, FFT, сийрэг матриц)</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><strong>Давтагдах чанар (Reproducibility)</strong></td>
+<td style="text-align: left;">Нүдний томьёо санамсаргүй өөрчлөгдөх эрсдэлтэй</td>
 <td style="text-align: left;">Нүдний томьёо санамсаргүй өөрчлөгдөх эрсдэлтэй</td>
 <td style="text-align: left;">Код нь тодорхой, хувилбар хянах (<code>Git</code>) боломжтой</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Өөрийн функц ба скрипт</strong></td>
+<td style="text-align: left;"><em>Named Functions</em>, <code>LAMBDA</code>, <strong>Apps Script</strong> (JS)</td>
+<td style="text-align: left;"><code>LAMBDA</code>, <strong>VBA</strong> (макро), <em>Python in Excel</em></td>
+<td style="text-align: left;">Бүрэн программчлалын хэл (<code>.py</code>, <code>.ipynb</code>)</td>
+</tr>
 <tr class="even">
-<td style="text-align: left;"><strong>Хамтран ажиллах ба тайлагнах</strong></td>
-<td style="text-align: left;">Бодит цагт олон хүн зэрэг засварлана; интерактив хүснэгт</td>
-<td style="text-align: left;">Дэвтэр (<code>.ipynb</code>) эсвэл скрипт (<code>.py</code>) хэлбэрээр хуваалцана</td>
+<td style="text-align: left;"><strong>Хамтран ажиллах</strong></td>
+<td style="text-align: left;">Бодит цагт олон хүн зэрэг ажиллахад хамгийн тохиромжтой</td>
+<td style="text-align: left;">OneDrive/SharePoint-оор хамтран ажиллана</td>
+<td style="text-align: left;">Git / GitHub эсвэл Colab холбоосоор хуваалцана</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Интеграцчилал</strong></td>
-<td style="text-align: left;">Google Colab-аас шууд уншиж, бичих боломжтой</td>
-<td style="text-align: left;">Google Sheets-тэй <code>gspread</code> болон CSV URL-аар холбогдоно</td>
+<td style="text-align: left;"><strong>Python-тэй уялдах</strong></td>
+<td style="text-align: left;">CSV URL эсвэл <code>gspread</code> сангаар шууд холбогдоно</td>
+<td style="text-align: left;"><code>pandas.read_excel()</code> / <code>openpyxl</code>-ээр уншиж бичнэ</td>
+<td style="text-align: left;">Үндсэн тооцооллын цөм</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<section id="хэзээ-google-sheets-ийг-сонгох-вэ" class="level3" data-number="F.1.1">
-<h3 data-number="F.1.1" class="anchored" data-anchor-id="хэзээ-google-sheets-ийг-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ Google Sheets-ийг сонгох вэ?</h3>
+<section id="хэзээ-хүснэгтэн-тооцоолуур-sheets-excel-сонгох-вэ" class="level3" data-number="F.1.1">
+<h3 data-number="F.1.1" class="anchored" data-anchor-id="хэзээ-хүснэгтэн-тооцоолуур-sheets-excel-сонгох-вэ"><span class="header-section-number">F.1.1</span> Хэзээ хүснэгтэн тооцоолуур (Sheets / Excel) сонгох вэ?</h3>
 <ul>
 <li><strong>Алгоритмыг анхлан ойлгохдоо:</strong> Эйлерийн арга, хоёрчлон хуваах арга, Ньютон–Рафсон, Трапец/Симпсоны дүрэм хэрхэн ажиллаж байгааг багана баганаар нь нүдээр харж баталгаажуулах үед.</li>
-<li><strong>Туршилтын өгөгдөл бүртгэхдээ:</strong> Лабораторийн хэмжилтээ шивж цэгцлэх, энгийн регресс хийх, дараа нь Python/Colab руу дамжуулах эх үүсвэр болгон ашиглах үед.</li>
-<li><strong>Шуурхай инженерийн тооцоолуур бүтээхдээ:</strong> Масс, урт, эсэргүүцэл зэрэг оролтын 2–3 нүдийг өөрчлөхөд хариу болон график шууд шинэчлэгддэг загвар гаргах үед.</li>
+<li><strong>Туршилтын өгөгдөл бүртгэж цэгцлэхдээ:</strong> Лабораторийн хэмжилтээ шивж, анхны регресс ба графикаа гаргаад, цаашдын нарийн шинжилгээнд зориулж Python руу дамжуулах эх үүсвэр болгон ашиглах үед.</li>
+<li><strong>Шуурхай инженерийн тооцоолуур бүтээхдээ:</strong> Масс, урт, дулаан дамжууллын коэффициент зэрэг 2–3 оролтын нүдийг өөрчлөхөд хариу болон график тэр дороо шинэчлэгддэг загвар гаргах үед.</li>
 </ul>
 <hr>
 </section>
@@ -809,11 +838,11 @@ window.Quarto = {
 <p>Тоон аргын давталтын хүснэгт байгуулахдаа нэг мөрөнд томьёогоо зөв бичээд доош нь олон арван мөр чирж хуулах (<em>fill handle</em>) аргыг ашигладаг. Үүнийг алдаагүй хийхэд <strong>нүдний хаяглалт</strong> болон <strong>нэрлэсэн муж</strong> шийдвэрлэх үүрэгтэй.</p>
 <section id="харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт" class="level3" data-number="F.2.1">
 <h3 data-number="F.2.1" class="anchored" data-anchor-id="харьцангуй-үнэмлэхүй-ба-холимог-хаяглалт"><span class="header-section-number">F.2.1</span> 1. Харьцангуй, үнэмлэхүй ба холимог хаяглалт</h3>
-<p>Томьёог доош эсвэл хажуу тийш чирж хуулахад <code>$</code> тэмдэг тавьсан хэсэг нь бэхлэгдэж, өөрчлөгдөхгүй үлдэнэ (<code>F4</code> товчоор хаяглалтын төрлийг хурдан сэлгэнэ, <a href="Appendix-G.html#tbl-sheets-refs" class="quarto-xref">Хүснэгт&nbsp;<span>G.2</span></a>):</p>
+<p>Томьёог доош эсвэл хажуу тийш чирж хуулахад <code>$</code> тэмдэг тавьсан хэсэг нь бэхлэгдэж, өөрчлөгдөхгүй үлдэнэ. Windows дээр <strong><code>F4</code></strong> (macOS дээр Excel-д <code>Cmd + T</code>, Google Sheets-д <code>Fn + F4</code>) товчоор хаяглалтын төрлийг хурдан сэлгэнэ (<a href="#tbl-sheets-refs" class="quarto-xref">Хүснэгт&nbsp;<span>F.2</span></a>):</p>
 <div id="tbl-sheets-refs" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-refs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Хүснэгт&nbsp;F.2: Google Sheets-ийн нүдний хаяглалтын төрлүүд
+Хүснэгт&nbsp;F.2: Хүснэгтэн тооцоолуурын нүдний хаяглалтын төрлүүд
 </figcaption>
 <div aria-describedby="tbl-sheets-refs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -864,13 +893,12 @@ window.Quarto = {
 </section>
 <section id="нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь" class="level3" data-number="F.2.2">
 <h3 data-number="F.2.2" class="anchored" data-anchor-id="нэрлэсэн-муж-named-ranges-томьёог-математик-хэлбэрт-оруулах-нь"><span class="header-section-number">F.2.2</span> 2. Нэрлэсэн муж (<em>Named Ranges</em>) — Томьёог математик хэлбэрт оруулах нь</h3>
-<p><code>=B12 + ($B$5 - ($B$7/$B$6)*B12^2)*$B$8</code> гэх мэт олон <code>$</code> тэмдэгтэй томьёог унших, алдаа олоход хэцүү байдаг. Үүний оронд параметрийн нүднүүддээ нэр оноож өгнө (баганын нэртэй давхцуулахгүйн тулд доогуур зураастай бичих нь хамгийн найдвартай):</p>
-<ol type="1">
-<li>Параметрийн утга бүхий нүдийг (жишээ нь <code>9.81</code> бичсэн <code>B5</code> нүд) идэвхжүүлнэ.</li>
-<li>Дээд цэснээс <strong>Data → Named ranges</strong> (эсвэл зүүн дээд булангийн нэрний хайрцаг <em>Name box</em>) дарна.</li>
-<li>Нэрээ <code>g_acc</code> гэж бичээд <strong>Done</strong> дарна. Ижил замаар <code>m_kg</code>, <code>c_d</code>, <code>h_dt</code> нэрүүдийг онооно.</li>
-</ol>
-<p>Ингэснээр таны Эйлерийн аргын томьёо дараах байдлаар маш цэвэр, уншигдахуйц болно:</p>
+<p><code>=B12 + ($B$5 - ($B$7/$B$6)*B12^2)*$B$8</code> гэх мэт олон <code>$</code> тэмдэгтэй томьёог унших, алдаа олоход хэцүү байдаг. Үүний оронд параметрийн нүднүүддээ нэр оноож өгнө (баганын хаягтай давхцуулахгүйн тулд <code>g_acc</code>, <code>m_kg</code>, <code>c_d</code>, <code>h_dt</code> гэх мэт доогуур зураастай нэр өгөх нь хамгийн найдвартай):</p>
+<ul>
+<li><strong>Google Sheets:</strong> Параметрийн нүдийг (ж.нь <code>B5</code>) сонгоод <strong>Data → Named ranges → Add a range</strong> (эсвэл зүүн дээд булангийн <em>Name Box</em>)-д нэрээ бичээд <strong>Done</strong> дарна.</li>
+<li><strong>Microsoft Excel:</strong> Нүдийг сонгоод зүүн дээд булангийн <strong>Name Box</strong>-д нэрээ бичиж <code>Enter</code> дарна, эсвэл <strong>Formulas → Define Name</strong> / <strong>Formulas → Name Manager</strong> цэсээр удирдана.</li>
+</ul>
+<p>Ингэснээр таны Эйлерийн аргын томьёо хоёр программ дээр хоёуланд нь яг ижил бөгөөд маш уншигдахуйц болно:</p>
 <pre class="text"><code>=B12 + (g_acc - (c_d/m_kg)*B12^2)*h_dt</code></pre>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -882,24 +910,28 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Google Sheets-д бүс нутгийн тохиргооноос шалтгаалан аравтын орон болон функцийн аргумент тусгаарлагч өөр өөр байдаг:</p>
+<p>Бүс нутгийн тохиргооноос шалтгаалан аравтын орон болон функцийн аргумент тусгаарлагч өөр өөр байдаг:</p>
 <ul>
-<li><strong>United States (<code>en_US</code>) тохиргоотой үед:</strong> Аравтын тэмдэг нь <strong>цэг</strong> (<code>9.81</code>), аргумент тусгаарлагч нь <strong>таслал</strong> (<code>=IF(A2&gt;0, 1, 0)</code>).</li>
-<li><strong>Монгол / Орос / Европын зарим тохиргоотой үед:</strong> Аравтын тэмдэг нь <strong>таслал</strong> (<code>9,81</code>), аргумент тусгаарлагч нь <strong>цэгтэй таслал</strong> (<code>=IF(A2&gt;0; 1; 0)</code>).</li>
+<li><strong>Англи/АНУ (<code>United States</code>) стандарт:</strong> Аравтын тэмдэг нь <strong>цэг</strong> (<code>9.81</code>), аргумент тусгаарлагч нь <strong>таслал</strong> (<code>=IF(A2&gt;0, 1, 0)</code>).</li>
+<li><strong>Монгол / Орос / Европын зарим тохиргоо:</strong> Аравтын тэмдэг нь <strong>таслал</strong> (<code>9,81</code>), аргумент тусгаарлагч нь <strong>цэгтэй таслал</strong> (<code>=IF(A2&gt;0; 1; 0)</code>).</li>
 </ul>
-<p>Python, SciPy болон CSV өгөгдөлтэй саадгүй уялдуулахын тулд тоон аргын тооцоо хийх хүснэгтүүддээ <strong>File → Settings → General → Locale: United States</strong> гэж тохируулахыг зөвлөе. Энэ хавсралтын бүх томьёог олон улсын стандарт (<code>United States</code> — цэг ба таслал) форматаар бичсэн болно.</p>
+<p>Тохируулах зам:</p>
+<ul>
+<li><strong>Google Sheets:</strong> <strong>File → Settings → General → Locale: United States</strong> гэж сонгоно.</li>
+<li><strong>Microsoft Excel:</strong> Excel нь <code>.xlsx</code> файлыг нээхдээ дотоод томьёоны тусгаарлагчийг таны үйлдлийн системийн тохиргоонд автоматаар хөрвүүлдэг. Гэхдээ Python, CSV өгөгдөлтэй зөрүү гаргахгүйн тулд Excel дээр <strong>File → Options → Advanced → Use system separators</strong> хэсгийн <em>Decimal separator</em>-ийг <code>.</code> болгох, эсвэл Windows-ийн <em>Region → Additional settings</em> хэсгээс аравтын тэмдгийг <code>.</code>, жагсаалт тусгаарлагчийг <code>,</code> болгож тохируулахыг зөвлөе. Энэ хавсралтын бүх томьёог олон улсын стандарт (цэг ба таслал) форматаар бичсэн болно.</li>
+</ul>
 </div>
 </div>
 <hr>
 </section>
 </section>
 <section id="sec-sheets-map" class="level2" data-number="F.3">
-<h2 data-number="F.3" class="anchored" data-anchor-id="sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets-ийн функцүүдийн уялдаа</h2>
-<p>Энэ сурах бичгийн зургаан хэсгийн үндсэн тооцооллыг Google Sheets дээр гүйцэтгэхэд хамгийн их хэрэглэгдэх бэлэн функц, хэрэгслүүдийг <a href="Appendix-G.html#tbl-sheets-book-map" class="quarto-xref">Хүснэгт&nbsp;<span>G.3</span></a> хүснэгтэд нэгтгэв.</p>
+<h2 data-number="F.3" class="anchored" data-anchor-id="sec-sheets-map"><span class="header-section-number">F.3</span> Номын 6 хэсэг ба Google Sheets / Excel-ийн цэсийн зураглал</h2>
+<p>Энэ сурах бичгийн зургаан хэсгийн үндсэн тооцоололд хэрэглэгдэх томьёонууд Google Sheets болон Microsoft Excel дээр 95%-аас дээш давхцдаг (<a href="#tbl-sheets-book-map" class="quarto-xref">Хүснэгт&nbsp;<span>F.3</span></a>). Харин үндсэн хэрэгслүүдийн цэсийн байрлалын ялгааг <a href="#tbl-sheets-excel-menus" class="quarto-xref">Хүснэгт&nbsp;<span>F.4</span></a> хүснэгтэд нэгтгэв.</p>
 <div id="tbl-sheets-book-map" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-book-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Хүснэгт&nbsp;F.3: Номын бүлгүүд ба Google Sheets-ийн шинжлэх ухааны функцүүдийн уялдаа
+Хүснэгт&nbsp;F.3: Номын бүлгүүд ба Google Sheets / Microsoft Excel-ийн үндсэн функцүүдийн уялдаа
 </figcaption>
 <div aria-describedby="tbl-sheets-book-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -911,7 +943,7 @@ window.Quarto = {
 <thead>
 <tr class="header">
 <th style="text-align: left;">Номын хэсэг ба бүлгүүд</th>
-<th style="text-align: left;">Google Sheets-ийн гол функц ба хэрэгсэл</th>
+<th style="text-align: left;">Нийтлэг функцүүд (Sheets ба Excel)</th>
 <th style="text-align: left;">Хэрэглээний жишээ</th>
 </tr>
 </thead>
@@ -923,8 +955,8 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>II хэсэг (Бүлэг 5–7):</strong> Язгуур олох ба оновчлол</td>
-<td style="text-align: left;"><code>IF</code>, <code>ABS</code>, <em>Goal Seek</em> ба <em>Solver</em> нэмэлт (<em>Extensions → Add-ons</em>)</td>
-<td style="text-align: left;">Хоёрчлон хуваах, Ньютон–Рафсоны давталт, далд тэгшитгэлийн язгуур олох</td>
+<td style="text-align: left;"><code>IF</code>, <code>ABS</code>, <strong>Goal Seek</strong>, <strong>Solver</strong></td>
+<td style="text-align: left;">Хоёрчлон хуваах, Ньютон–Рафсон, далд тэгшитгэлийн язгуур ба хязгаарлалттай оновчлол</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>III хэсэг (Бүлэг 8–13):</strong> Шугаман систем, матриц</td>
@@ -933,8 +965,8 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>IV хэсэг (Бүлэг 14–18):</strong> Муруй тааруулалт</td>
-<td style="text-align: left;"><code>LINEST</code>, <code>SLOPE</code>, <code>INTERCEPT</code>, <code>RSQ</code>, <code>TREND</code>, <code>LOGEST</code>, <code>FORECAST.LINEAR</code></td>
-<td style="text-align: left;">Шугаман ба олон гишүүнт регресс, <span class="math inline">\(R^2\)</span> ба үлдэгдлийн шинжилгээ, тренд шугам</td>
+<td style="text-align: left;"><code>LINEST</code>, <code>SLOPE</code>, <code>INTERCEPT</code>, <code>RSQ</code>, <code>TREND</code>, <code>LOGEST</code>, <code>FORECAST.LINEAR</code>, <em>Analysis ToolPak</em></td>
+<td style="text-align: left;">Шугаман ба олон гишүүнт регресс, <span class="math inline">\(R^2\)</span> ба үлдэгдлийн шинжилгээ, Excel дээр FFT хийх</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>V хэсэг (Бүлэг 19–21):</strong> Интегралчлал ба уламжлал</td>
@@ -943,8 +975,73 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>VI хэсэг (Бүлэг 22–24):</strong> Дифференциал тэгшитгэл</td>
-<td style="text-align: left;">Нүдний давталт, <strong>Iterative calculation</strong> (<em>File → Settings → Calculation</em>)</td>
-<td style="text-align: left;">Эйлер, Хойн, RK4 хүснэгт; 1D ба 2D дулаан дамжууллын ЗУБ</td>
+<td style="text-align: left;">Нүдний давталт, <strong>Iterative Calculation</strong></td>
+<td style="text-align: left;">Эйлер, Хойн, RK4 хүснэгт; 1D саваа ба 2D хавтангийн дулаан дамжууллын ЗУБ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="tbl-sheets-excel-menus" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-excel-menus-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;F.4: Google Sheets ба Microsoft Excel-ийн тоон аргын гол цэсүүдийн харьцуулалт
+</figcaption>
+<div aria-describedby="tbl-sheets-excel-menus-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Үйлдэл / Хэрэгсэл</th>
+<th style="text-align: left;">Google Sheets-ийн цэс</th>
+<th style="text-align: left;">Microsoft Excel-ийн цэс</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Нэрлэсэн муж</strong></td>
+<td style="text-align: left;"><code>Data → Named ranges</code></td>
+<td style="text-align: left;"><code>Formulas → Name Manager</code> (эсвэл <code>Define Name</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Goal Seek (Язгуур олох)</strong></td>
+<td style="text-align: left;"><code>Extensions → Add-ons</code> (үнэгүй <em>Goal Seek</em> суулгана)</td>
+<td style="text-align: left;"><code>Data → What-If Analysis → Goal Seek...</code> (бэлэн)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Solver (Оновчлол)</strong></td>
+<td style="text-align: left;"><code>Extensions → Add-ons</code> (үнэгүй <em>Solver</em> суулгана)</td>
+<td style="text-align: left;"><code>Data → Solver</code> (<em>Excel Add-ins</em>-ээс асаана)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Регресс ба FFT шинжилгээ</strong></td>
+<td style="text-align: left;"><code>LINEST</code> функц (эсвэл Colab-тай холбох)</td>
+<td style="text-align: left;"><code>Data → Data Analysis</code> (<em>Analysis ToolPak</em> Add-in)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Давталттай тооцоо</strong></td>
+<td style="text-align: left;"><code>File → Settings → Calculation → Iterative calculation</code></td>
+<td style="text-align: left;"><code>File → Options → Formulas → Enable iterative calculation</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Өнгөт дулааны зураглал</strong></td>
+<td style="text-align: left;"><code>Format → Conditional formatting → Color scale</code></td>
+<td style="text-align: left;"><code>Home → Conditional Formatting → Color Scales</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Цэгэн график (XY)</strong></td>
+<td style="text-align: left;"><code>Insert → Chart → Scatter chart</code></td>
+<td style="text-align: left;"><code>Insert → Charts → Insert Scatter (X, Y)</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Хэрэглэгчийн функц</strong></td>
+<td style="text-align: left;"><code>Data → Named functions</code> / <code>Extensions → Apps Script</code></td>
+<td style="text-align: left;"><code>Formulas → Name Manager</code> (<code>LAMBDA</code>) / <code>Alt+F11</code> (<strong>VBA</strong>)</td>
 </tr>
 </tbody>
 </table>
@@ -954,15 +1051,15 @@ window.Quarto = {
 <hr>
 </section>
 <section id="sec-sheets-examples" class="level2" data-number="F.4">
-<h2 data-number="F.4" class="anchored" data-anchor-id="sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг Google Sheets дээр хэрэгжүүлэх 5 жишээ</h2>
-<p>Номын бүлгүүдийн бодит бодлогуудыг Google Sheets дээр яг ямар нүдний зохион байгуулалт, ямар томьёогоор хийхийг дараах таван жишээгээр харуулав.</p>
+<h2 data-number="F.4" class="anchored" data-anchor-id="sec-sheets-examples"><span class="header-section-number">F.4</span> Тоон аргуудыг хүснэгтээр хэрэгжүүлэх 5 сонгодог жишээ</h2>
+<p>Номын бүлгүүдийн бодит бодлогуудыг Google Sheets болон Microsoft Excel дээр ижил бүтэц, ижил нүдний хаяглалтаар хэрхэн гүйцэтгэхийг дараах таван жишээгээр харуулав.</p>
 <section id="жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22" class="level3" data-number="F.4.1">
 <h3 data-number="F.4.1" class="anchored" data-anchor-id="жишээ-f.1-эйлерийн-арга-шүхэрчний-хурд-бүлэг-1-ба-22"><span class="header-section-number">F.4.1</span> Жишээ F.1: Эйлерийн арга — Шүхэрчний хурд (Бүлэг 1 ба 22)</h3>
 <p>Чөлөөтэй унах шүхэрчний дифференциал тэгшитгэл:</p>
 <p><span class="math display">\[\frac{dv}{dt} = g - \frac{c_d}{m}v^2, \qquad v(0) = 0\]</span></p>
 <p><strong>Алхам 1 (Параметрүүдийг оруулж нэрлэх):</strong></p>
 <ul>
-<li><code>B5</code> нүдэнд <code>9.81</code> (нэр: <code>g_acc</code>), <code>B6</code> нүдэнд <code>68.1</code> (нэр: <code>m_kg</code>), <code>B7</code> нүдэнд <code>0.25</code> (нэр: <code>c_d</code>), <code>B8</code> нүдэнд <code>2.0</code> (нэр: <code>h_dt</code>) гэж бичээд <strong>Data → Named ranges</strong>-ээр тус тус нэрлэнэ.</li>
+<li><code>B5</code> нүдэнд <code>9.81</code> (нэр: <code>g_acc</code>), <code>B6</code> нүдэнд <code>68.1</code> (нэр: <code>m_kg</code>), <code>B7</code> нүдэнд <code>0.25</code> (нэр: <code>c_d</code>), <code>B8</code> нүдэнд <code>2.0</code> (нэр: <code>h_dt</code>) гэж бичээд нэрлэсэн муж үүсгэнэ.</li>
 </ul>
 <p><strong>Алхам 2 (Тооцооны хүснэгтийн 12-р мөрөөс эхлэх бүтэц):</strong></p>
 <table class="caption-top table">
@@ -999,11 +1096,11 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p><code>A13:D13</code> мужийг идэвхжүүлээд баруун доод булангийн цэнхэр цэгээс доош 22-р мөр (<span class="math inline">\(t = 20\)</span> с) хүртэл чирэхэд хүснэгт бүрэн бодогдоно (<span class="math inline">\(t=2\)</span> с үед <span class="math inline">\(v_{\text{Эйлер}} = 19.6200\)</span>, <span class="math inline">\(v_{\text{аналитик}} = 18.7292\)</span>, <span class="math inline">\(|\varepsilon_t| = 4.76\%\)</span>). Дараа нь <code>B8</code> (<code>h_dt</code>) нүдний утгыг <code>2.0</code>-оос <code>0.5</code> болгон өөрчилбөл бүх тоо ба график тэр дороо шинэчлэгдэнэ.</p>
+<p><code>A13:D13</code> мужийг идэвхжүүлээд баруун доод булангаас доош 22-р мөр (<span class="math inline">\(t = 20\)</span> с) хүртэл чирэхэд хүснэгт бүрэн бодогдоно (<span class="math inline">\(t=2\)</span> с үед <span class="math inline">\(v_{\text{Эйлер}} = 19.6200\)</span>, <span class="math inline">\(v_{\text{аналитик}} = 18.7292\)</span>, <span class="math inline">\(|\varepsilon_t| = 4.76\%\)</span>). Дараа нь <code>B8</code> (<code>h_dt</code>) нүдний утгыг <code>2.0</code>-оос <code>0.5</code> болгон өөрчилбөл бүх тоо ба график хоёр программ дээр хоёуланд нь шууд шинэчлэгдэнэ.</p>
 <hr>
 </section>
-<section id="жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6" class="level3" data-number="F.4.2">
-<h3 data-number="F.4.2" class="anchored" data-anchor-id="жишээ-f.2-хоёрчлон-хуваах-ба-ньютонрафсоны-арга-бүлэг-5-ба-6"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах ба Ньютон–Рафсоны арга (Бүлэг 5 ба 6)</h3>
+<section id="жишээ-f.2-хоёрчлон-хуваах-ньютонрафсон-goal-seek-ба-solver-бүлэг-57" class="level3" data-number="F.4.2">
+<h3 data-number="F.4.2" class="anchored" data-anchor-id="жишээ-f.2-хоёрчлон-хуваах-ньютонрафсон-goal-seek-ба-solver-бүлэг-57"><span class="header-section-number">F.4.2</span> Жишээ F.2: Хоёрчлон хуваах, Ньютон–Рафсон, Goal Seek ба Solver (Бүлэг 5–7)</h3>
 <p>Бодлого: <span class="math inline">\(f(x) = x^3 - 6x^2 + 11x - 6.1 = 0\)</span> тэгшитгэлийн <span class="math inline">\([2.5, 3.5]\)</span> завсар дахь язгуурыг олъё.</p>
 <section id="а.-хоёрчлон-хуваах-аргын-хүснэгт-if-функц-ашиглах" class="level4" data-number="F.4.2.1">
 <h4 data-number="F.4.2.1" class="anchored" data-anchor-id="а.-хоёрчлон-хуваах-аргын-хүснэгт-if-функц-ашиглах"><span class="header-section-number">F.4.2.1</span> А. Хоёрчлон хуваах аргын хүснэгт (<code>IF</code> функц ашиглах)</h4>
@@ -1096,37 +1193,63 @@ window.Quarto = {
 </tbody>
 </table>
 <p>Ердөө 5–6 мөр доош чирэхэд <span class="math inline">\(x \approx 3.04668053\)</span> болж <span class="math inline">\(|\varepsilon_a| &lt; 10^{-4}\%\)</span> нарийвчлалд хүрнэ.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Excel-ийн <em>Goal Seek</em> ба <em>Solver</em>-ийг Google Sheets дээр ашиглах нь
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Хэрэв далд тэгшитгэлийн язгуур эсвэл хязгаарлалттай оновчлолыг томьёоны хүснэгтгүйгээр хурдан бодох шаардлагатай бол <strong>Extensions → Add-ons → Get add-ons</strong> цэсээс Google-ийн албан ёсны үнэгүй <strong>Goal Seek</strong> эсвэл <strong>Solver</strong> нэмэлтийг суулгаж болно. <em>Goal Seek</em> нь зорилтот нүдийг (<code>Set cell</code> = <span class="math inline">\(f(x)\)</span>) <code>0</code> утгад хүргэхийн тулд хувьсагчийн нүдийг (<code>By changing cell</code> = <span class="math inline">\(x\)</span>) автоматаар олж өгдөг.</p>
-</div>
-</div>
+</section>
+<section id="в.-goal-seek-болон-solver-оор-шууд-бодох-нь-бүлэг-57" class="level4" data-number="F.4.2.3">
+<h4 data-number="F.4.2.3" class="anchored" data-anchor-id="в.-goal-seek-болон-solver-оор-шууд-бодох-нь-бүлэг-57"><span class="header-section-number">F.4.2.3</span> В. <em>Goal Seek</em> болон <em>Solver</em>-оор шууд бодох нь (Бүлэг 5–7)</h4>
+<p>Томьёоны давталтын хүснэгт байгуулахгүйгээр далд тэгшитгэлийн язгуур олох (жишээ нь Коулбрукийн тэгшитгэл) эсвэл хязгаарлалттай оновчлолын бодлого бодоход <strong>Goal Seek</strong> ба <strong>Solver</strong> хамгийн хурдан хэрэгсэл болдог.</p>
+<ul>
+<li><strong>Microsoft Excel дээр <em>Goal Seek</em> ашиглах:</strong>
+<ol type="1">
+<li>Жишээ нь <code>A2</code> нүдэнд анхны таамаг <code>3.5</code>, <code>B2</code> нүдэнд <code>=A2^3-6*A2^2+11*A2-6.1</code> гэж бичнэ.</li>
+<li><strong>Data → What-If Analysis → Goal Seek…</strong> цэсийг нээнэ.</li>
+<li><strong>Set cell:</strong> <code>B2</code>, <strong>To value:</strong> <code>0</code>, <strong>By changing cell:</strong> <code>A2</code> гэж оруулаад <strong>OK</strong> дарахад <code>A2</code> нүд <code>3.04668</code> болж бодогдоно.</li>
+</ol></li>
+<li><strong>Microsoft Excel дээр <em>Solver</em> идэвхжүүлэх ба ашиглах (Оновчлол — Бүлэг 7):</strong>
+<ol type="1">
+<li>Анх удаа ашиглахдаа <strong>File → Options → Add-ins</strong> цэс рүү орж доод талын <em>Manage: Excel Add-ins</em> хэсгийн <strong>Go…</strong> товчийг дарна. <strong>Solver Add-in</strong> (мөн хүсвэл <strong>Analysis ToolPak</strong>)-ийг чагтлаад <strong>OK</strong> дарна. <em>(macOS дээр: <strong>Tools → Excel Add-ins…</strong>)</em></li>
+<li><strong>Data</strong> табын баруун буланд <strong>Solver</strong> товч гарч ирнэ.</li>
+<li><strong>Set Objective:</strong> Зорилгын функцийн нүдийг сонгож <strong>Max</strong>, <strong>Min</strong>, эсвэл <strong>Value Of</strong> (язгуур олох бол <code>0</code>) тохируулна.</li>
+<li><strong>By Changing Variable Cells:</strong> Хувьсагчдын нүднүүдийг (<span class="math inline">\(x\)</span>, эсвэл 2D бодлогод <span class="math inline">\(x, y\)</span>) заана.</li>
+<li><strong>Subject to the Constraints:</strong> Шаардлагатай бол хязгаарлалтын нөхцөлүүдийг (<code>Add</code>) нэмнэ.</li>
+<li><strong>Select a Solving Method:</strong> Шугаман бус гөлгөр бодлогод <strong>GRG Nonlinear</strong>, шугаман програмчлалд <strong>Simplex LP</strong> сонгоно. <em>(Анхаар: Хэрэв шийд сөрөг тоо байж болох бол <strong>Make Unconstrained Variables Non-Negative</strong> чагтыг заавал авч хаяна.)</em></li>
+<li><strong>Solve</strong> дарж шийдийг гаргана.</li>
+</ol></li>
+<li><strong>Google Sheets дээр <em>Goal Seek</em> ба <em>Solver</em>:</strong> <strong>Extensions → Add-ons → Get add-ons</strong> цэсээс Google-ийн албан ёсны үнэгүй <strong>Goal Seek</strong> эсвэл <strong>Solver</strong> нэмэлтийг суулгаад дээрхтэй яг ижил зарчмаар (<code>Set cell</code>, <code>To value</code>, <code>By changing cell</code>) ажиллуулна.</li>
+</ul>
 <hr>
 </section>
 </section>
 <section id="жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811" class="level3" data-number="F.4.3">
 <h3 data-number="F.4.3" class="anchored" data-anchor-id="жишээ-f.3-шугаман-алгебрын-систем-бодох-бүлэг-811"><span class="header-section-number">F.4.3</span> Жишээ F.3: Шугаман алгебрын систем бодох (Бүлэг 8–11)</h3>
 <p><span class="math display">\[\begin{bmatrix} 3 &amp; -0.1 &amp; -0.2 \\ 0.1 &amp; 7 &amp; -0.3 \\ 0.3 &amp; -0.2 &amp; 10 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} = \begin{bmatrix} 7.85 \\ -19.3 \\ 71.4 \end{bmatrix}\]</span></p>
-<p>Google Sheets нь матрицын үндсэн үйлдлүүдийг нэмэлт багцгүйгээр дэмждэг бөгөөд үр дүн нь автоматаар зэргэлдээ нүднүүд рүү задарч (<em>spill</em>) бичигддэг.</p>
+<p>Матрицын функцүүд Google Sheets болон Microsoft Excel дээр яг ижил нэртэй:</p>
 <ol type="1">
 <li><p>Коэффициентийн матриц <span class="math inline">\(\mathbf{A}\)</span>-г <code>A5:C7</code> мужид, баруун талын вектор <span class="math inline">\(\mathbf{b}\)</span>-г <code>E5:E7</code> мужид шивнэ.</p></li>
 <li><p><strong>Детерминант шалгах</strong> (<code>B9</code> нүдэнд — тэгээс ялгаатай бол систем цор ганц шийдтэй):</p>
 <pre class="text"><code>=MDETERM(A5:C7)</code></pre></li>
-<li><p><strong>Урвуу матриц олох</strong> (<code>A12</code> нүдэнд бичихэд <code>A12:C14</code> руу автоматаар задарна):</p>
+<li><p><strong>Урвуу матриц олох</strong> (<code>A12</code> нүдэнд):</p>
 <pre class="text"><code>=MINVERSE(A5:C7)</code></pre></li>
-<li><p><strong>Шийд <span class="math inline">\(\mathbf{x} = \mathbf{A}^{-1}\mathbf{b}\)</span> олох</strong> (<code>G5</code> нүдэнд бичихэд <code>G5:G7</code> руу <code>[3, -2.5, 7]</code> гэж гарна):</p>
+<li><p><strong>Шийд <span class="math inline">\(\mathbf{x} = \mathbf{A}^{-1}\mathbf{b}\)</span> олох</strong> (<code>G5</code> нүдэнд — гаралт <code>[3, -2.5, 7]</code>):</p>
 <pre class="text"><code>=MMULT(MINVERSE(A5:C7), E5:E7)</code></pre></li>
 <li><p><strong>Үлдэгдэл (шалгалт) <span class="math inline">\(\mathbf{r} = \mathbf{A}\mathbf{x} - \mathbf{b}\)</span> тооцох</strong> (<code>I5</code> нүдэнд):</p>
-<pre class="text"><code>=ARRAYFORMULA(MMULT(A5:C7, G5:G7) - E5:E7)</code></pre></li>
+<ul>
+<li><strong>Google Sheets:</strong> <code>=ARRAYFORMULA(MMULT(A5:C7, G5:G7) - E5:E7)</code></li>
+<li><strong>Microsoft Excel:</strong> <code>=MMULT(A5:C7, G5:G7) - E5:E7</code></li>
+</ul></li>
 </ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Excel 365 / Google Sheets болон хуучин Excel (2019 ба өмнөх)-ийн массивын ялгаа
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Google Sheets болон Microsoft Excel 365 / 2021 хувилбаруудад <code>MINVERSE</code>, <code>MMULT</code>, <code>LINEST</code> томьёог ганц нүдэнд бичээд энгийн <code>Enter</code> дарахад үр дүн нь автоматаар зэргэлдээ нүднүүд рүү задарч (<em>Dynamic Array Spill</em>) бичигдэнэ. Харин <strong>Excel 2019 болон түүнээс өмнөх</strong> хувилбар ашиглаж байвал эхлээд үр дүн гарах бүх мужаа (ж.нь <code>G5:G7</code> эсвэл <code>A12:C14</code>) идэвхжүүлж, томьёогоо бичээд <strong><code>Ctrl + Shift + Enter</code></strong> (CSE) хослолоор баталгаажуулах шаардлагатай.</p>
+</div>
+</div>
 <hr>
 </section>
 <section id="жишээ-f.4-шугаман-ба-олон-гишүүнт-регресс-linest-бүлэг-14-ба-15" class="level3" data-number="F.4.4">
@@ -1139,11 +1262,16 @@ window.Quarto = {
 <li>Огтлолцол <span class="math inline">\(a_0\)</span>: <code>=INTERCEPT(C6:C13, A6:A13)</code></li>
 <li>Тодорхойлолтын коэффициент <span class="math inline">\(R^2\)</span>: <code>=RSQ(C6:C13, A6:A13)</code></li>
 </ul></li>
-<li><p><strong>Бүрэн регрессийн хүснэгт (<code>LINEST</code>):</strong> <code>I10</code> нүдэнд дараах томьёог бичвэл 5 мөр, 2 багана бүхий статистикийн хүснэгт гаргана (1-р мөр: <span class="math inline">\(a_1, a_0\)</span>; 2-р мөр: стандарт алдаанууд; 3-р мөр: <span class="math inline">\(R^2\)</span>, үнэлгээний стандарт алдаа <span class="math inline">\(s_{y/x}\)</span>; 4-р мөр: <span class="math inline">\(F\)</span>-статистик, чөлөөний зэрэг; 5-р мөр: регрессийн ба үлдэгдлийн квадратуудын нийлбэр):</p>
+<li><p><strong>Бүрэн регрессийн статистикийн хүснэгт (<code>LINEST</code>):</strong> <code>I10</code> нүдэнд дараах томьёог бичвэл 5 мөр, 2 багана бүхий хүснэгт гарна (1-р мөр: <span class="math inline">\(a_1, a_0\)</span>; 2-р мөр: стандарт алдаанууд; 3-р мөр: <span class="math inline">\(R^2\)</span>, үнэлгээний стандарт алдаа <span class="math inline">\(s_{y/x}\)</span>; 4-р мөр: <span class="math inline">\(F\)</span>-статистик, чөлөөний зэрэг; 5-р мөр: регрессийн ба үлдэгдлийн квадратуудын нийлбэр):</p>
 <pre class="text"><code>=LINEST(C6:C13, A6:A13, TRUE, TRUE)</code></pre></li>
 <li><p><strong>2-р зэргийн олон гишүүнт регресс (<span class="math inline">\(y = a_2 x^2 + a_1 x + a_0\)</span>):</strong> <code>A6:B13</code> (<span class="math inline">\(x\)</span> ба <span class="math inline">\(x^2\)</span> багана)-ыг хамтад нь дамжуулснаар (гаралтын 1-р мөрийн дараалал: <span class="math inline">\(a_2, a_1, a_0\)</span>):</p>
 <pre class="text"><code>=LINEST(C6:C13, A6:B13, TRUE, TRUE)</code></pre>
-<p><em>(Хэрэв туслах <span class="math inline">\(x^2\)</span> багана үүсгэхгүйгээр шууд бодох бол <code>=ARRAYFORMULA(LINEST(C6:C13, A6:A13^{1,2}, TRUE, TRUE))</code> хэлбэрийг ашиглаж болно.)</em></p></li>
+<p>Хэрэв туслах <span class="math inline">\(x^2\)</span> багана (<code>B6:B13</code>) үүсгэхгүйгээр ганц томьёогоор шууд бодох бол орчин тус бүрдээ дараах бичлэгийг ашиглана:</p>
+<ul>
+<li><strong>Google Sheets:</strong> <code>=ARRAYFORMULA(LINEST(C6:C13, A6:A13^{1,2}, TRUE, TRUE))</code></li>
+<li><strong>Microsoft Excel:</strong> <code>=LINEST(C6:C13, A6:A13^{1,2}, TRUE, TRUE)</code> <em>(хуучин Excel 2019 ба түүнээс өмнөх хувилбарт <code>Ctrl + Shift + Enter</code>)</em></li>
+</ul></li>
+<li><p><strong>Excel-ийн <em>Analysis ToolPak</em> давуу тал:</strong> Excel дээр <em>Analysis ToolPak</em> асаасан бол <strong>Data → Data Analysis → Regression</strong> сонголтоор ANOVA хүснэгт, <span class="math inline">\(p\)</span>-утга, 95%-ийн итгэх завсар, үлдэгдлийн графикийг бүрэн гаргаж болно. Мөн ижил цэс дотор 16-р бүлгийн <strong>Fourier Analysis (FFT)</strong> хэрэгсэл бэлэн байдаг.</p></li>
 </ul>
 <hr>
 </section>
@@ -1167,7 +1295,7 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre><
 </section>
 <section id="sec-sheets-iterative" class="level2" data-number="F.5">
 <h2 data-number="F.5" class="anchored" data-anchor-id="sec-sheets-iterative"><span class="header-section-number">F.5</span> Давталттай тооцоо (<em>Iterative Calculation</em>) ба Дулаан дамжууллын ЗУБ</h2>
-<p>Энгийн үед хоёр нүд бие биеэсээ хамаарсан томьёотой байвал Google Sheets <strong><code>#REF! Circular dependency detected</code></strong> (тойрог хамаарлын алдаа) заадаг. Гэтэл тоон аргад далд тэгшитгэл, Гаусс–Зейделийн систем, ялангуяа 24-р бүлгийн <strong>захын утгын бодлогыг (ЗУБ)</strong> төгсгөлөг ялгаврын аргаар бодоход энэхүү тойрог хамаарлыг зориуд идэвхжүүлэх нь маш ухаалаг шийдэл болдог.</p>
+<p>Энгийн үед хоёр нүд бие биеэсээ хамаарсан томьёотой байвал Google Sheets <strong><code>#REF! Circular dependency detected</code></strong>, харин Microsoft Excel <strong>«There are one or more circular references…»</strong> гэсэн анхааруулга өгдөг. Гэтэл тоон аргад далд тэгшитгэл, Гаусс–Зейделийн систем, ялангуяа 24-р бүлгийн <strong>захын утгын бодлогыг (ЗУБ)</strong> төгсгөлөг ялгаврын аргаар бодоход энэхүү тойрог хамаарлыг зориуд идэвхжүүлэх нь маш ухаалаг шийдэл болдог.</p>
 <section id="бодлого-савааны-дулаан-дамжуулал-бүлэг-24" class="level3" data-number="F.5.1">
 <h3 data-number="F.5.1" class="anchored" data-anchor-id="бодлого-савааны-дулаан-дамжуулал-бүлэг-24"><span class="header-section-number">F.5.1</span> Бодлого: Савааны дулаан дамжуулал (Бүлэг 24)</h3>
 <p><span class="math inline">\(L = 10\)</span> м урт савааны температурын тэгшитгэл:</p>
@@ -1175,21 +1303,25 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre><
 <p>Энд <span class="math inline">\(h' = 0.01\,\text{м}^{-2}\)</span>, <span class="math inline">\(T_a = 20^\circ\text{C}\)</span>, алхам <span class="math inline">\(\Delta x = 2\)</span> м (<span class="math inline">\(N = 5\)</span> сегмент). Төвийн хоёрдугаар ялгавраар дискретчилээд <span class="math inline">\(T_i\)</span>-г ялгаж бичвэл:</p>
 <p><span class="math display">\[T_i = \frac{T_{i-1} + T_{i+1} + h'\Delta x^2 T_a}{2 + h'\Delta x^2}\]</span></p>
 </section>
-<section id="google-sheets-дээр-бодох-алхам" class="level3" data-number="F.5.2">
-<h3 data-number="F.5.2" class="anchored" data-anchor-id="google-sheets-дээр-бодох-алхам"><span class="header-section-number">F.5.2</span> Google Sheets дээр бодох алхам</h3>
-<ol type="1">
-<li><strong>Давталттай тооцоог асаах:</strong> <strong>File → Settings → Calculation</strong> цэс рүү орж <strong>Iterative calculation</strong>-ийг <strong>On</strong> болгоно (<em>Max number of iterations:</em> <code>200</code>, <em>Threshold:</em> <code>0.0001</code>). <strong>Save settings</strong> дарна.</li>
-<li>Параметрүүдээ нэрлэнэ: <code>h_prime</code> = <code>0.01</code>, <code>T_a</code> = <code>20</code>, <code>d_x</code> = <code>2</code>.</li>
-<li><code>B10:B15</code> мужид температурын зангилаануудаа байрлуулна:
+<section id="р-алхам-давталттай-тооцоог-идэвхжүүлэх" class="level3" data-number="F.5.2">
+<h3 data-number="F.5.2" class="anchored" data-anchor-id="р-алхам-давталттай-тооцоог-идэвхжүүлэх"><span class="header-section-number">F.5.2</span> 1-р алхам: Давталттай тооцоог идэвхжүүлэх</h3>
+<ul>
+<li><strong>Google Sheets:</strong> <strong>File → Settings → Calculation</strong> → <strong>Iterative calculation: On</strong> (<em>Max number of iterations:</em> <code>200</code>, <em>Threshold:</em> <code>0.0001</code>) → <strong>Save settings</strong>.</li>
+<li><strong>Microsoft Excel (Windows):</strong> <strong>File → Options → Formulas</strong> → <em>Calculation options</em> хэсгээс <strong>Enable iterative calculation</strong> чагтлах (<em>Maximum Iterations:</em> <code>200</code>, <em>Maximum Change:</em> <code>0.0001</code>) → <strong>OK</strong>.</li>
+<li><strong>Microsoft Excel (macOS):</strong> <strong>Excel → Settings (Preferences) → Calculation</strong> → <strong>Use iterative calculation</strong> чагталж ижил утга оруулна.</li>
+</ul>
+</section>
+<section id="р-алхам-хүснэгтээ-байгуулж-бодох" class="level3" data-number="F.5.3">
+<h3 data-number="F.5.3" class="anchored" data-anchor-id="р-алхам-хүснэгтээ-байгуулж-бодох"><span class="header-section-number">F.5.3</span> 2-р алхам: Хүснэгтээ байгуулж бодох</h3>
+<p>Параметрүүдээ нэрлэнэ: <code>h_prime</code> = <code>0.01</code>, <code>T_a</code> = <code>20</code>, <code>d_x</code> = <code>2</code>. Дараа нь <code>B10:B15</code> мужид температурын зангилаануудаа байрлуулна:</p>
 <ul>
 <li><p><code>B10</code> (захын нөхцөл <span class="math inline">\(x=0\)</span>): <code>40</code></p></li>
 <li><p><code>B15</code> (захын нөхцөл <span class="math inline">\(x=10\)</span>): <code>200</code></p></li>
 <li><p><code>B11</code> (дотоод цэг <span class="math inline">\(x=2\)</span>):</p>
 <pre class="text"><code>=(B10 + B12 + h_prime*d_x^2*T_a)/(2 + h_prime*d_x^2)</code></pre></li>
 <li><p><code>B11</code> нүдийг <code>B14</code> хүртэл доош чирнэ.</p></li>
-</ul></li>
-</ol>
-<p>Google Sheets нь <code>B11:B14</code> нүднүүд дээр Гаусс–Зейделийн давталтыг автоматаар гүйцэтгэж, хормын дотор яг шийд рүү (<span class="math inline">\(65.97, 93.78, 124.54, 159.48^\circ\text{C}\)</span>) нийлүүлнэ.</p>
+</ul>
+<p>Google Sheets болон Excel хоёулаа <code>B11:B14</code> нүднүүд дээр Гаусс–Зейделийн давталтыг автоматаар гүйцэтгэж, хормын дотор яг шийд рүү (<span class="math inline">\(65.97, 93.78, 124.54, 159.48^\circ\text{C}\)</span>) нийлүүлнэ.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1200,179 +1332,261 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre><
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Яг энэ зарчмаар дөрвөлжин хавтангийн температурын тархалтыг (Лапласын тэгшитгэл <span class="math inline">\(\nabla^2 T = 0\)</span>) Google Sheets-ийн <span class="math inline">\(8 \times 8\)</span> мужид захын нөхцөлүүдээ хүрээнд нь бичээд, дотоод нүд бүрд 4 хөршийн дундаж томьёог (жишээ нь <code>=(F5+F7+E6+G6)/4</code>) хуулахад бодогдоно. Дараа нь тухайн мужаа идэвхжүүлэн <strong>Format → Conditional formatting → Color scale</strong> (хөх → шар → улаан) сонговол хавтангийн дулааны тархалт өнгөт зураг болж шууд харагдана.</p>
+<p>Яг энэ зарчмаар дөрвөлжин хавтангийн температурын тархалтыг (Лапласын тэгшитгэл <span class="math inline">\(\nabla^2 T = 0\)</span>) <span class="math inline">\(8 \times 8\)</span> мужид (<code>E5:L12</code>) захын нөхцөлүүдээ хүрээнд нь бичээд (дээд <code>100</code>, зүүн <code>75</code>, баруун <code>50</code>, доод <code>0</code>), дотоод нүд бүрд 4 хөршийн дундаж томьёог (ж.нь <code>=(F5+F7+E6+G6)/4</code>) хуулахад бодогдоно. Дараа нь мужаа идэвхжүүлэн өнгөт зураглал хийнэ:</p>
+<ul>
+<li><strong>Google Sheets:</strong> <strong>Format → Conditional formatting → Color scale</strong> (хөх → шар → улаан).</li>
+<li><strong>Microsoft Excel:</strong> <strong>Home → Conditional Formatting → Color Scales → Red–Yellow–Blue Color Scale</strong>.</li>
+</ul>
 </div>
 </div>
 <hr>
 </section>
 </section>
 <section id="sec-sheets-custom" class="level2" data-number="F.6">
-<h2 data-number="F.6" class="anchored" data-anchor-id="sec-sheets-custom"><span class="header-section-number">F.6</span> Нэрлэсэн функц (<em>Named Functions</em>) ба <code>Apps Script</code></h2>
-<p>Томьёогоо олон дахин хуулахын оронд Python-ы <code>def</code> шиг өөрийн функц бүтээх хоёр арга бий.</p>
-<section id="нэрлэсэн-функц-named-functions-код-бичихгүйгээр" class="level3" data-number="F.6.1">
-<h3 data-number="F.6.1" class="anchored" data-anchor-id="нэрлэсэн-функц-named-functions-код-бичихгүйгээр"><span class="header-section-number">F.6.1</span> 1. Нэрлэсэн функц (<em>Named Functions</em>) — Код бичихгүйгээр</h3>
-<p><strong>Data → Named functions → Add new function</strong> цэсээр орж өөрийн функц үүсгэнэ. Жишээ нь, дурын функцийн үнэлгээнээс харьцангуй алдааг (%) тооцдог <code>REL_ERR</code> функц үүсгэе:</p>
+<h2 data-number="F.6" class="anchored" data-anchor-id="sec-sheets-custom"><span class="header-section-number">F.6</span> Хэрэглэгчийн функц бүтээх: <code>LAMBDA</code>, Apps Script ба VBA</h2>
+<p>Томьёогоо олон дахин хуулахын оронд Python-ы <code>def</code> шиг дахин ашиглагдах өөрийн функц бүтээх хоёр түвшний арга бий.</p>
+<section id="код-бичихгүйгээр-функц-үүсгэх-жишээ-rel_err" class="level3" data-number="F.6.1">
+<h3 data-number="F.6.1" class="anchored" data-anchor-id="код-бичихгүйгээр-функц-үүсгэх-жишээ-rel_err"><span class="header-section-number">F.6.1</span> 1. Код бичихгүйгээр функц үүсгэх (Жишээ: <code>REL_ERR</code>)</h3>
+<p>Дурын жинхэнэ болон ойролцоо утгаас харьцангуй алдааг (%) тооцдог <code>=REL_ERR(C13, B13)</code> функц үүсгэе:</p>
 <ul>
-<li><strong>Function name:</strong> <code>REL_ERR</code></li>
-<li><strong>Argument placeholders:</strong> <code>true_val</code>, <code>approx_val</code></li>
-<li><strong>Formula definition:</strong> <code>=ABS((true_val - approx_val)/true_val)*100</code></li>
+<li><p><strong>Google Sheets (<em>Named Functions</em>):</strong> <strong>Data → Named functions → Add new function</strong> → <em>Function name:</em> <code>REL_ERR</code>, <em>Argument placeholders:</em> <code>true_val</code>, <code>approx_val</code>, <em>Formula definition:</em></p>
+<pre class="text"><code>=ABS((true_val - approx_val)/true_val)*100</code></pre></li>
+<li><p><strong>Microsoft Excel 365 / 2021+ (<code>LAMBDA</code>):</strong> <strong>Formulas → Name Manager → New…</strong> → <em>Name:</em> <code>REL_ERR</code>, <em>Refers to:</em></p>
+<pre class="text"><code>=LAMBDA(true_val, approx_val, ABS((true_val - approx_val)/true_val)*100)</code></pre></li>
 </ul>
-<p>Үүний дараа хүснэгтийн дурын нүдэнд <code>=REL_ERR(C13, B13)</code> гэж ашиглана. Мөн <code>LAMBDA</code>, <code>MAP</code>, <code>REDUCE</code> функцүүдийг ашиглан нэг нүднээс бүхэл хүснэгт үүсгэх дэвшилтэт тооцоо хийж болно.</p>
+<p>Үүнээс гадна Google Sheets болон Microsoft Excel 365 / 2024+ хувилбаруудад <strong><code>LAMBDA</code></strong>, <strong><code>MAP</code></strong>, <strong><code>REDUCE</code></strong> функцүүдийг хослуулан нэг нүднээс бүхэл давталтын хүснэгт үүсгэх дэвшилтэт тооцоо хийж болно.</p>
 </section>
-<section id="google-apps-script-нарийн-алгоритм-бичих" class="level3" data-number="F.6.2">
-<h3 data-number="F.6.2" class="anchored" data-anchor-id="google-apps-script-нарийн-алгоритм-бичих"><span class="header-section-number">F.6.2</span> 2. Google Apps Script — Нарийн алгоритм бичих</h3>
-<p>Хэрэв давталттай нарийн алгоритм (жишээ нь, хоёрчлон хуваах арга эсвэл Рунге–Куттын алхам) хэрэгтэй бол <strong>Extensions → Apps Script</strong> цэсийг нээгээд JavaScript дээр хэрэглэгчийн функц бичиж хадгална:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co">/**</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"> * f(x) = x^3 - 6x^2 + 11x - 6.1 тэгшитгэлийн язгуурыг хоёрчлон хуваах аргаар олох.</span></span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xl Зүүн хязгаар</span></span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xu Баруун хязгаар</span></span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> es Зөвшөөрөгдөх харьцангуй алдаа (ж.нь 1e-6)</span></span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@return</span><span class="co"> Олдсон язгуур</span></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@customfunction</span></span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a><span class="co"> */</span></span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">BISECT_POLY</span>(xl<span class="op">,</span> xu<span class="op">,</span> es) {</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> f <span class="op">=</span> <span class="kw">function</span>(x) { <span class="cf">return</span> x<span class="op">*</span>x<span class="op">*</span>x <span class="op">-</span> <span class="dv">6</span><span class="op">*</span>x<span class="op">*</span>x <span class="op">+</span> <span class="dv">11</span><span class="op">*</span>x <span class="op">-</span> <span class="fl">6.1</span><span class="op">;</span> }<span class="op">;</span></span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xu) <span class="op">&gt;</span> <span class="dv">0</span>) <span class="cf">throw</span> <span class="kw">new</span> <span class="bu">Error</span>(<span class="st">"Тэмдэг өөрчлөгдөхгүй байна."</span>)<span class="op">;</span></span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> xm <span class="op">=</span> xl<span class="op">,</span> xmOld <span class="op">=</span> xl<span class="op">;</span></span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> <span class="dv">60</span><span class="op">;</span> i<span class="op">++</span>) {</span>
-<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>    xm <span class="op">=</span> (xl <span class="op">+</span> xu) <span class="op">/</span> <span class="fl">2.0</span><span class="op">;</span></span>
-<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (i <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">&amp;&amp;</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>((xm <span class="op">-</span> xmOld) <span class="op">/</span> xm) <span class="op">&lt;</span> (es <span class="op">||</span> <span class="fl">1e-6</span>)) <span class="cf">break</span><span class="op">;</span></span>
-<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xm) <span class="op">&lt;</span> <span class="dv">0</span>) xu <span class="op">=</span> xm<span class="op">;</span> <span class="cf">else</span> xl <span class="op">=</span> xm<span class="op">;</span></span>
-<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>    xmOld <span class="op">=</span> xm<span class="op">;</span></span>
-<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> xm<span class="op">;</span></span>
-<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Хадгалсны дараа Google Sheets-ийн дурын нүдэнд <code>=BISECT_POLY(2.5, 3.5, 0.000001)</code> гэж дуудахад <code>3.0466805</code> гэсэн хариу шууд гарна.</p>
+<section id="нарийн-давталтын-алгоритм-бичих-apps-script-ба-vba" class="level3" data-number="F.6.2">
+<h3 data-number="F.6.2" class="anchored" data-anchor-id="нарийн-давталтын-алгоритм-бичих-apps-script-ба-vba"><span class="header-section-number">F.6.2</span> 2. Нарийн давталтын алгоритм бичих (Apps Script ба VBA)</h3>
+<p>Хоёрчлон хуваах арга эсвэл Рунге–Куттын алхам зэрэг <code>for</code>/<code>while</code> давталттай функцийг дараах байдлаар нэмнэ.</p>
+<section id="а.-google-sheets-apps-script-javascript" class="level4" data-number="F.6.2.1">
+<h4 data-number="F.6.2.1" class="anchored" data-anchor-id="а.-google-sheets-apps-script-javascript"><span class="header-section-number">F.6.2.1</span> А. Google Sheets — Apps Script (JavaScript)</h4>
+<p><strong>Extensions → Apps Script</strong> цэсийг нээж кодоо бичээд хадгалсны дараа нүдэнд <code>=BISECT_POLY(2.5, 3.5, 0.000001)</code> гэж дуудна:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co">/**</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="co"> * f(x) = x^3 - 6x^2 + 11x - 6.1 тэгшитгэлийн язгуурыг хоёрчлон хуваах аргаар олох.</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xl Зүүн хязгаар</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> xu Баруун хязгаар</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@param</span><span class="co"> </span><span class="cv">{number}</span><span class="co"> es Зөвшөөрөгдөх харьцангуй алдаа (ж.нь 1e-6)</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@return</span><span class="co"> Олдсон язгуур</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a><span class="co"> * </span><span class="an">@customfunction</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a><span class="co"> */</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">BISECT_POLY</span>(xl<span class="op">,</span> xu<span class="op">,</span> es) {</span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> f <span class="op">=</span> <span class="kw">function</span>(x) { <span class="cf">return</span> x<span class="op">*</span>x<span class="op">*</span>x <span class="op">-</span> <span class="dv">6</span><span class="op">*</span>x<span class="op">*</span>x <span class="op">+</span> <span class="dv">11</span><span class="op">*</span>x <span class="op">-</span> <span class="fl">6.1</span><span class="op">;</span> }<span class="op">;</span></span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xu) <span class="op">&gt;</span> <span class="dv">0</span>) <span class="cf">throw</span> <span class="kw">new</span> <span class="bu">Error</span>(<span class="st">"Тэмдэг өөрчлөгдөхгүй байна."</span>)<span class="op">;</span></span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">var</span> xm <span class="op">=</span> xl<span class="op">,</span> xmOld <span class="op">=</span> xl<span class="op">;</span></span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>  <span class="cf">for</span> (<span class="kw">var</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> <span class="dv">60</span><span class="op">;</span> i<span class="op">++</span>) {</span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>    xm <span class="op">=</span> (xl <span class="op">+</span> xu) <span class="op">/</span> <span class="fl">2.0</span><span class="op">;</span></span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (i <span class="op">&gt;</span> <span class="dv">0</span> <span class="op">&amp;&amp;</span> <span class="bu">Math</span><span class="op">.</span><span class="fu">abs</span>((xm <span class="op">-</span> xmOld) <span class="op">/</span> xm) <span class="op">&lt;</span> (es <span class="op">||</span> <span class="fl">1e-6</span>)) <span class="cf">break</span><span class="op">;</span></span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">f</span>(xl) <span class="op">*</span> <span class="fu">f</span>(xm) <span class="op">&lt;</span> <span class="dv">0</span>) xu <span class="op">=</span> xm<span class="op">;</span> <span class="cf">else</span> xl <span class="op">=</span> xm<span class="op">;</span></span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>    xmOld <span class="op">=</span> xm<span class="op">;</span></span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> xm<span class="op">;</span></span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="б.-microsoft-excel-vba-visual-basic-for-applications" class="level4" data-number="F.6.2.2">
+<h4 data-number="F.6.2.2" class="anchored" data-anchor-id="б.-microsoft-excel-vba-visual-basic-for-applications"><span class="header-section-number">F.6.2.2</span> Б. Microsoft Excel — VBA (Visual Basic for Applications)</h4>
+<p><code>Alt + F11</code> дарж VBA засварлагчийг нээгээд <strong>Insert → Module</strong> сонгон доорх кодыг бичнэ. Үүний дараа Excel-ийн дурын нүдэнд <code>=BISECT_POLY(2.5, 3.5, 0.000001)</code> гэж ашиглах бөгөөд файлаа заавал <strong>Excel Macro-Enabled Workbook (<code>.xlsm</code>)</strong> форматаар хадгална:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode vb code-with-copy"><code class="sourceCode monobasic"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">Function </span>BISECT_POLY(xl <span class="kw">As</span> <span class="dt">Double</span>, xu <span class="kw">As</span> <span class="dt">Double</span>, <span class="kw">Optional</span> es <span class="kw">As</span> <span class="dt">Double</span> = 0.000001) <span class="kw">As</span> <span class="dt">Double</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">Dim</span> xm <span class="kw">As</span> <span class="dt">Double</span>, xmOld <span class="kw">As</span> <span class="dt">Double</span>, fl <span class="kw">As</span> <span class="dt">Double</span>, fm <span class="kw">As</span> <span class="dt">Double</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">Dim</span> i <span class="kw">As</span> <span class="dt">Integer</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    fl = xl ^ 3 - 6 * xl ^ 2 + 11 * xl - 6.1</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>    xmOld = xl</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">For </span>i = 1 <span class="kw">To</span> 60</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>        xm = (xl + xu) / 2#</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>        fm = xm ^ 3 - 6 * xm ^ 2 + 11 * xm - 6.1</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>        <span class="kw">If </span>i &gt; 1 <span class="kw">And</span> xm &lt;&gt; 0 <span class="kw">Then</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>            <span class="kw">If </span>Abs((xm - xmOld) / xm) &lt; es <span class="kw">Then</span> Exit <span class="kw">For</span></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>        <span class="kw">End If</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>        <span class="kw">If </span>fl * fm &lt; 0 <span class="kw">Then</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>            xu = xm</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>        <span class="kw">Else</span></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>            xl = xm</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>            fl = fm</span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>        <span class="kw">End If</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>        xmOld = xm</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>    <span class="kw">Next </span>i</span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>    BISECT_POLY = xm</span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a><span class="kw">End Function</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
+</section>
 </section>
 </section>
 <section id="sec-sheets-charts" class="level2" data-number="F.7">
 <h2 data-number="F.7" class="anchored" data-anchor-id="sec-sheets-charts"><span class="header-section-number">F.7</span> Инженерийн график байгуулах зөвлөмж</h2>
-<p>Тоон аргын үр дүнг дүрслэхдээ <strong>Insert → Chart</strong> ашиглах бөгөөд инженерийн графикад дараах дөрвөн дүрмийг баримтална:</p>
+<p>Тоон аргын үр дүнг дүрслэхдээ Google Sheets болон Excel дээр дараах дөрвөн дүрмийг баримтална:</p>
 <ol type="1">
-<li><strong>Заавал <em>Scatter chart</em> (Цэгэн диаграмм) сонгох:</strong> Оюутнуудын хамгийн түгээмэл алдаа бол <strong>Line chart</strong> сонгох явдал юм. <em>Line chart</em> нь <span class="math inline">\(x\)</span> тэнхлэгийн утгуудыг тоо бус, текст шошго гэж үзэн хооронд нь ижил зайтай зурчихдаг тул тэгш бус зайтай өгөгдөл дээр муруйн хэлбэрийг бүрэн гажуудуулна. Харин <strong>Scatter chart</strong> нь <span class="math inline">\((x, y)\)</span> координатыг бодит масштабаар зөв байрлуулна.</li>
-<li><strong>Тренд шугам ба <span class="math inline">\(R^2\)</span> харуулах:</strong> <em>Chart editor → Customize → Series</em> хэсэгт <strong>Trendline</strong> сонголтыг идэвхжүүлж <em>Type</em> (Linear, Polynomial, Exponential, Power series), <em>Label → Use Equation</em>, мөн <strong>Show <span class="math inline">\(R^2\)</span></strong>-ийг чагталснаар регрессийн тэгшитгэл график дээр шууд гарна.</li>
-<li><strong>Логарифм масштаб ашиглах:</strong> Алдааны бууралт (<span class="math inline">\(\varepsilon_a, \varepsilon_t\)</span>) эсвэл нөхцөлийн тооны өсөлтийг харуулахдаа <em>Customize → Vertical axis → Logarithmic scale</em> (шаардлагатай бол <em>Horizontal axis</em>-т мөн адил) сонгоно.</li>
-<li><strong>Тайланд оруулах зураг татах:</strong> Графикийн баруун дээд буланд байрлах гурван цэг (<code>⋮</code>) → <strong>Download</strong> цэснээс <strong>PNG image (.png)</strong> эсвэл чанар алдахгүй <strong>Scalable Vector Graphics (.svg)</strong> / <strong>PDF</strong> форматаар хадгална.</li>
+<li><strong>Заавал <em>Scatter chart</em> (XY Цэгэн диаграмм) сонгох:</strong> Оюутнуудын хамгийн түгээмэл алдаа бол <strong>Line chart</strong> сонгох явдал юм. <em>Line chart</em> нь <span class="math inline">\(x\)</span> тэнхлэгийн утгуудыг тоо бус, текст шошго гэж үзэн хооронд нь ижил зайтай зурчихдаг тул тэгш бус зайтай өгөгдөл дээр муруйн хэлбэрийг бүрэн гажуудуулна.
+<ul>
+<li><strong>Google Sheets:</strong> <strong>Insert → Chart → Chart type: Scatter chart</strong>.</li>
+<li><strong>Microsoft Excel:</strong> <strong>Insert → Charts → Insert Scatter (X, Y)</strong> (цэгтэй эсвэл шулуун холбоостой).</li>
+</ul></li>
+<li><strong>Тренд шугам ба <span class="math inline">\(R^2\)</span> харуулах:</strong>
+<ul>
+<li><strong>Google Sheets:</strong> <em>Chart editor → Customize → Series → Trendline</em> чагталж <em>Type</em> (Linear, Polynomial, Exponential, Power), <em>Label → Use Equation</em>, <strong>Show <span class="math inline">\(R^2\)</span></strong> сонгоно.</li>
+<li><strong>Microsoft Excel:</strong> График дээр дарж баруун дээд <strong><code>+</code> (Chart Elements) → Trendline → More Options…</strong> нээгээд <strong>Display Equation on chart</strong> ба <strong>Display R-squared value on chart</strong>-ийг чагтална.</li>
+</ul></li>
+<li><strong>Логарифм масштаб ашиглах:</strong> Алдааны бууралт (<span class="math inline">\(\varepsilon_a, \varepsilon_t\)</span>) болон нөхцөлийн тооны өсөлтийг харуулахдаа:
+<ul>
+<li><strong>Google Sheets:</strong> <em>Customize → Vertical axis → Logarithmic scale</em>.</li>
+<li><strong>Microsoft Excel:</strong> Босоо тэнхлэгийн тоонууд дээр давхар товшиж <em>Format Axis → Axis Options → Logarithmic scale</em> чагтална.</li>
+</ul></li>
+<li><strong>Тайланд оруулах зураг татах:</strong>
+<ul>
+<li><strong>Google Sheets:</strong> Графикийн баруун дээд гурван цэг (<code>⋮</code>) → <strong>Download → PNG / SVG / PDF</strong>.</li>
+<li><strong>Microsoft Excel:</strong> График дээр баруун товч дарж <strong>Save as Picture…</strong> (PNG/SVG) сонгох эсвэл Word/PowerPoint руу вектор хэлбэрээр шууд хуулна.</li>
+</ul></li>
 </ol>
 <hr>
 </section>
 <section id="sec-sheets-colab" class="level2" data-number="F.8">
-<h2 data-number="F.8" class="anchored" data-anchor-id="sec-sheets-colab"><span class="header-section-number">F.8</span> Google Sheets-ийг Google Colab (Python)-тэй холбох</h2>
-<p>Орчин үеийн инженерийн ажлын урсгалд өгөгдлөө <strong>Google Sheets</strong> дээр цуглуулж цэгцлээд, нарийн тооцооллоо <strong>Google Colab</strong> (<a href="Appendix-E.html" class="quarto-xref"><span>Хавсралт E</span></a>) дээр <code>NumPy</code>/<code>SciPy</code>-аар хийж, үр дүнг нь буцаагаад Google Sheets руу бичих нь маш үр дүнтэй байдаг.</p>
-<section id="р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар" class="level3" data-number="F.8.1">
-<h3 data-number="F.8.1" class="anchored" data-anchor-id="р-арга-нийтэд-нээлттэй-хүснэгтийг-url-аар-шууд-унших-хамгийн-хялбар"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй хүснэгтийг URL-аар шууд унших (Хамгийн хялбар)</h3>
+<h2 data-number="F.8" class="anchored" data-anchor-id="sec-sheets-colab"><span class="header-section-number">F.8</span> Хүснэгтийг Python (Spyder ба Google Colab)-тэй холбох</h2>
+<p>Инженерийн ажлын урсгалд өгөгдлөө хүснэгт дээр цуглуулж цэгцлээд, нарийн тооцооллоо Python (<a href="Appendix-E.html" class="quarto-xref"><span>Хавсралт E</span></a>) дээр <code>NumPy</code>/<code>SciPy</code>-аар хийж, үр дүнг нь буцаагаад хүснэгт рүү хадгалах гурван үндсэн арга бий.</p>
+<section id="р-арга-нийтэд-нээлттэй-google-sheets-ийг-url-аар-унших" class="level3" data-number="F.8.1">
+<h3 data-number="F.8.1" class="anchored" data-anchor-id="р-арга-нийтэд-нээлттэй-google-sheets-ийг-url-аар-унших"><span class="header-section-number">F.8.1</span> 1-р арга: Нийтэд нээлттэй Google Sheets-ийг URL-аар унших</h3>
 <ol type="1">
-<li>Google Sheets дээрээ <strong>File → Share → Publish to web</strong> дарна.</li>
-<li>Унших хуудсаа (жишээ нь <code>Sheet1</code>), форматыг нь <strong>Comma-separated values (.csv)</strong> гэж сонгоод <strong>Publish</strong> дарж холбоосоо хуулна.</li>
+<li>Google Sheets дээрээ <strong>File → Share → Publish to web</strong> дарж хуудсаа <strong>Comma-separated values (.csv)</strong> форматаар нийтлэн холбоосоо хуулна.</li>
 <li>Google Colab эсвэл Spyder дээр ганц мөр кодоор уншина:</li>
 </ol>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>csv_url <span class="op">=</span> <span class="st">"https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?output=csv"</span></span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(csv_url)</span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>df.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>csv_url <span class="op">=</span> <span class="st">"https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?output=csv"</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_csv(csv_url)</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>df.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread" class="level3" data-number="F.8.2">
-<h3 data-number="F.8.2" class="anchored" data-anchor-id="р-арга-хувийн-google-sheets-ээс-унших-ба-үр-дүн-буцаан-бичих-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets-ээс унших ба үр дүн буцаан бичих (<code>gspread</code>)</h3>
-<p>Хүснэгтээ олон нийтэд нээхгүйгээр өөрийн Google Drive-аас уншиж, Python дээр бодсон үр дүнгээ шинэ хуудас (<em>worksheet</em>) болгон буцааж бичих бол Colab дээр бэлэн суусан <code>gspread</code> санг ашиглана:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> auth</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> gspread</span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.auth <span class="im">import</span> default</span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Google бүртгэлээ баталгаажуулах</span></span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>auth.authenticate_user()</span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>creds, _ <span class="op">=</span> default()</span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>gc <span class="op">=</span> gspread.authorize(creds)</span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Google Sheets файлыг нэрээр нь нээж өгөгдөл унших</span></span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>sh <span class="op">=</span> gc.<span class="bu">open</span>(<span class="st">"Lab04_ExperimentData"</span>)</span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>ws <span class="op">=</span> sh.worksheet(<span class="st">"RawData"</span>)</span>
-<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame(ws.get_all_records())</span>
-<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Python/NumPy дээр тоон шинжилгээ (жишээ нь, 2-р зэргийн регресс) хийх</span></span>
-<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> df[<span class="st">'x'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
-<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> df[<span class="st">'y'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>coeffs <span class="op">=</span> np.polyfit(x, y, <span class="dv">2</span>)</span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'y_fit'</span>] <span class="op">=</span> np.polyval(coeffs, x)</span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'residual'</span>] <span class="op">=</span> y <span class="op">-</span> df[<span class="st">'y_fit'</span>]</span>
-<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Үр дүнг шинэ хуудас руу буцаан бичих</span></span>
-<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
-<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.worksheet(<span class="st">"Results"</span>)</span>
-<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    ws_out.clear()</span>
-<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> gspread.WorksheetNotFound:</span>
-<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.add_worksheet(title<span class="op">=</span><span class="st">"Results"</span>, rows<span class="op">=</span><span class="st">"100"</span>, cols<span class="op">=</span><span class="st">"10"</span>)</span>
-<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a>ws_out.update([df.columns.values.tolist()] <span class="op">+</span> df.values.tolist())</span>
-<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Тооцооны үр дүн Google Sheets-ийн 'Results' хуудаст амжилттай бичигдлээ."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="р-арга-хувийн-google-sheets-google-colab-хоёр-талт-холболт-gspread" class="level3" data-number="F.8.2">
+<h3 data-number="F.8.2" class="anchored" data-anchor-id="р-арга-хувийн-google-sheets-google-colab-хоёр-талт-холболт-gspread"><span class="header-section-number">F.8.2</span> 2-р арга: Хувийн Google Sheets ↔︎ Google Colab хоёр талт холболт (<code>gspread</code>)</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> auth</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> gspread</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.auth <span class="im">import</span> default</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Google бүртгэл баталгаажуулах</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>auth.authenticate_user()</span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>creds, _ <span class="op">=</span> default()</span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>gc <span class="op">=</span> gspread.authorize(creds)</span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Хүснэгт нээж өгөгдөл унших</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>sh <span class="op">=</span> gc.<span class="bu">open</span>(<span class="st">"Lab04_ExperimentData"</span>)</span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>ws <span class="op">=</span> sh.worksheet(<span class="st">"RawData"</span>)</span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame(ws.get_all_records())</span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Python/NumPy дээр 2-р зэргийн регресс хийх</span></span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> df[<span class="st">'x'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> df[<span class="st">'y'</span>].to_numpy(dtype<span class="op">=</span><span class="bu">float</span>)</span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>coeffs <span class="op">=</span> np.polyfit(x, y, <span class="dv">2</span>)</span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'y_fit'</span>] <span class="op">=</span> np.polyval(coeffs, x)</span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'residual'</span>] <span class="op">=</span> y <span class="op">-</span> df[<span class="st">'y_fit'</span>]</span>
+<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Үр дүнг 'Results' хуудас руу буцаан бичих</span></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.worksheet(<span class="st">"Results"</span>)</span>
+<span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>    ws_out.clear()</span>
+<span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a><span class="cf">except</span> gspread.WorksheetNotFound:</span>
+<span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a>    ws_out <span class="op">=</span> sh.add_worksheet(title<span class="op">=</span><span class="st">"Results"</span>, rows<span class="op">=</span><span class="st">"100"</span>, cols<span class="op">=</span><span class="st">"10"</span>)</span>
+<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a>ws_out.update([df.columns.values.tolist()] <span class="op">+</span> df.values.tolist())</span>
+<span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Үр дүн Google Sheets-ийн 'Results' хуудаст амжилттай бичигдлээ."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="р-арга-microsoft-excel-.xlsx-python-pandas-ба-openpyxl" class="level3" data-number="F.8.3">
+<h3 data-number="F.8.3" class="anchored" data-anchor-id="р-арга-microsoft-excel-.xlsx-python-pandas-ба-openpyxl"><span class="header-section-number">F.8.3</span> 3-р арга: Microsoft Excel (<code>.xlsx</code>) ↔︎ Python (<code>pandas</code> ба <code>openpyxl</code>)</h3>
+<p>Локал Spyder орчинд эсвэл Google Colab руу байршуулсан <code>.xlsx</code> файлын дурын хуудсыг уншиж, тооцооллын үр дүнг шинэ Excel файл болгон хадгална:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Excel файлын тодорхой хуудсыг унших (openpyxl хөдөлгүүр ашиглана)</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_excel(<span class="st">"nap_appendix_f_sheets_template.xlsx"</span>, sheet_name<span class="op">=</span><span class="st">"4_Регресс"</span>, skiprows<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(df.head())</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Тооцооны үр дүнг олон хуудастай Excel файл болгон хадгалах</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>x_sim <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">51</span>)</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>df_out <span class="op">=</span> pd.DataFrame({<span class="st">"x"</span>: x_sim, <span class="st">"sin_x"</span>: np.sin(x_sim), <span class="st">"cos_x"</span>: np.cos(x_sim)})</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> pd.ExcelWriter(<span class="st">"numerical_results.xlsx"</span>, engine<span class="op">=</span><span class="st">"openpyxl"</span>) <span class="im">as</span> writer:</span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>    df_out.to_excel(writer, sheet_name<span class="op">=</span><span class="st">"Simulation"</span>, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Excel файл амжилттай хадгалагдлаа."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <hr>
 </section>
 </section>
 <section id="sec-sheets-troubleshooting" class="level2" data-number="F.9">
 <h2 data-number="F.9" class="anchored" data-anchor-id="sec-sheets-troubleshooting"><span class="header-section-number">F.9</span> Түгээмэл алдаа, нарийвчлалын хязгаар ба шийдэл</h2>
-<p>Google Sheets нь IEEE-754 давхар нарийвчлалтай (~15–16 утга бүхий орон) тооцоолол хийдэг тул ихэнх инженерийн бодлогод хангалттай боловч 11-р бүлгийн муу нөхцөлдсөн систем эсвэл хэт олон алхамтай бодлогод Python ашиглах нь зүйтэй. Хүснэгт дээр хамгийн их тохиолддог алдаануудыг <a href="Appendix-G.html#tbl-sheets-errors" class="quarto-xref">Хүснэгт&nbsp;<span>G.5</span></a> хүснэгтэд нэгтгэв.</p>
+<p>Google Sheets болон Microsoft Excel хоёулаа IEEE-754 давхар нарийвчлалтай (~15–16 утга бүхий орон) тооцоолол хийдэг. Гэвч 11-р бүлгийн муу нөхцөлдсөн систем эсвэл хэт олон алхамтай бодлогод Python ашиглах нь зүйтэй. Хоёр орчинд түгээмэл тохиолддог алдаануудыг <a href="#tbl-sheets-errors" class="quarto-xref">Хүснэгт&nbsp;<span>F.5</span></a> хүснэгтэд нэгтгэв.</p>
 <div id="tbl-sheets-errors" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sheets-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Хүснэгт&nbsp;F.4: Google Sheets дээр тоон аргын тооцоо хийхэд түгээмэл тохиолддог алдаа ба шийдэл
+Хүснэгт&nbsp;F.5: Google Sheets ба Microsoft Excel дээр тоон аргын тооцоо хийхэд түгээмэл тохиолддог алдаа ба шийдэл
 </figcaption>
 <div aria-describedby="tbl-sheets-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Алдааны мэдэгдэл / Шинж</th>
+<th style="text-align: left;">Хаана гарах</th>
 <th style="text-align: left;">Түгээмэл шалтгаан</th>
 <th style="text-align: left;">Засах арга</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><code>#ERROR!</code> (<em>Formula parse error</em>)</td>
+<td style="text-align: left;"><code>#ERROR!</code> / <em>There’s a problem with this formula</em></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Бүс нутгийн тохиргоо зөрж <code>,</code> болон <code>;</code> буруу бичигдсэн, эсвэл хаалт дутуу</td>
-<td style="text-align: left;"><strong>File → Settings → Locale</strong>-г <code>United States</code> болгох, хаалтаа шалгах</td>
+<td style="text-align: left;">Sheets: <em>Locale → United States</em>; Excel: системийн тусгаарлагч ба хаалтаа шалгах</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><code>#REF!</code> (<em>Circular dependency</em>)</td>
+<td style="text-align: left;"><code>#REF!</code> (<em>Circular dependency</em>) / <em>Circular reference warning</em></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Нүд өөрийгөө эсвэл хоорондоо тойрч дуудсан</td>
 <td style="text-align: left;">Санамсаргүй алдаа бол хаягаа засах; ЗУБ/Гаусс–Зейдель бол <strong>Iterative calculation</strong>-ийг асаах</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><code>#REF!</code> (<em>Array result was not expanded</em>)</td>
+<td style="text-align: left;"><code>#REF!</code> (<em>Array not expanded</em>) эсвэл <code>#SPILL!</code></td>
+<td style="text-align: left;">Sheets / Excel 365</td>
 <td style="text-align: left;"><code>MINVERSE</code>, <code>MMULT</code>, <code>LINEST</code>-ийн үр дүн задрах нүднүүдэд өөр утга саад болсон</td>
 <td style="text-align: left;">Доор болон баруун талын нүднүүдийг хоослох</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>#VALUE!</code></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Тоон үйлдэлд текст утга орсон (ж.нь <code>9,81</code> гэж таслалтай шивсэн), эсвэл матрицын хэмжээс зөрсөн</td>
 <td style="text-align: left;">Тоон форматыг шалгах; <code>MMULT(A, B)</code>-д <code>A</code>-ийн баганын тоо <code>B</code>-ийн мөрийн тоотой тэнцүү эсэхийг нягтлах</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>#DIV/0!</code></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Хуваарь тэг болсон (Ньютон–Рафсонд <span class="math inline">\(f'(x)=0\)</span>, эсвэл хоосон нүдэд хуваасан)</td>
 <td style="text-align: left;">Анхны цэг <span class="math inline">\(x_0\)</span>-ийг өөрчлөх, эсвэл <code>=IFERROR(томьёо, "")</code> ашиглах</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>#NAME?</code></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Функцийн нэр эсвэл нэрлэсэн мужийн (<em>Named range</em>) нэр буруу бичигдсэн</td>
 <td style="text-align: left;">Нэрээ шалгах; текст утга бол давхар хашилтад (<code>"..."</code>) хийх</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>#NUM!</code></td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Квадрат матриц биш, онцгой матриц (<code>MDETERM = 0</code>), эсвэл сөрөг тооноос язгуур авсан</td>
 <td style="text-align: left;">Матрицын детерминантыг шалгах, тооцооллын завсраа нягтлах</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">Татсан <code>.xlsx</code> файл дээр томьёо <code>0</code> эсвэл хоосон харагдах</td>
+<td style="text-align: left;">Excel</td>
+<td style="text-align: left;">Интернетээс татсан файл хамгаалалтын горимд (<em>Protected View</em>) нээгдсэн</td>
+<td style="text-align: left;">Дээд талын шар мөр дээрх <strong>Enable Editing</strong> товчийг дарах</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">Томьёо чирэхэд хариу буруу гарах</td>
+<td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Тогтмол параметрийн нүдийг <code>$</code> тэмдгээр бэхлээгүй</td>
-<td style="text-align: left;"><code>$B$5</code> болгон бэхлэх эсвэл <em>Named range</em> ашиглах</td>
+<td style="text-align: left;"><code>$B$5</code> болгон бэхлэх (<code>F4</code>) эсвэл <em>Named range</em> ашиглах</td>
 </tr>
 </tbody>
 </table>
@@ -1385,14 +1599,15 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre><
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Google Sheets жишиг хүснэгт нээх ба хуулах
+<span class="screen-reader-only">Note</span>Бэлэн жишиг хүснэгт нээх, хуулах ба Excel рүү татах
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Энэ хавсралтад орсон бүх жишээг (Эйлерийн арга, язгуур олох, матриц, <code>LINEST</code> регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗУБ) багтаасан бэлэн хүснэгтийг хөтөч дээрээ шууд нээж туршина уу:</p>
+<p>Энэ хавсралтад орсон бүх жишээг (Эйлерийн арга, язгуур олох, матриц, <code>LINEST</code> регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗУБ) багтаасан бэлэн хүснэгтийг хөтөч дээрээ шууд нээж турших эсвэл Microsoft Excel рүү татаж авах боломжтой:</p>
 <ul>
 <li><a href="https://docs.google.com/spreadsheets/d/1eiokfGN2BOR9YUxUJGfar11aAsvRUeQ2n3VHtRPCNzQ/edit?usp=sharing" target="_blank">Google Sheets дээр үзэх (Viewer)</a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/1eiokfGN2BOR9YUxUJGfar11aAsvRUeQ2n3VHtRPCNzQ/copy" target="_blank">Өөрийн Google Drive руу шууд хуулж авах (Make a copy)</a></li>
+<li><strong>Microsoft Excel дээр ашиглах:</strong> Дээрх холбоосоор нээгээд <strong>File → Download → Microsoft Excel (.xlsx)</strong> сонголтоор татаж авч шууд ажиллуулна (нээхдээ <em>Enable Editing</em> болон <em>Iterative calculation</em> идэвхтэй байгааг шалгаарай).</li>
 </ul>
 </div>
 </div>
@@ -2084,8 +2299,8 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./Appendix-G.html" class="pagination-link" aria-label="Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага">
-        <span class="nav-page-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./references.html" class="pagination-link" aria-label="Ашигласан материал">
+        <span class="nav-page-text">Ашигласан материал</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
