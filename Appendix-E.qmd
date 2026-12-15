@@ -649,15 +649,15 @@ Google Colab болон тоон аргын программчлалын үед 
 ## Номын кодуудыг хөтөч дээр шууд нээж турших
 Энэ хавсралтад орсон бүх жишээ, туршилтыг компьютертээ таталгүйгээр Google Colab орчинд шууд нээж ажиллуулах бол доорх товч дээр дарна уу:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/appendix_e_colab_starter.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/appendix_e_colab_starter.ipynb){target="_blank"}
 :::
 
 | Хэсэг | Хамрах бүлгүүд | Google Colab дэвтэр |
 | :--- | :--- | :--- |
-| **Гарааны дэвтэр** | Хавсралт E (Colab гарын авлага) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/appendix_e_colab_starter.ipynb) |
-| **I хэсэг** | Бүлэг 1–4: Загварчлал ба алдаа | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part01_modeling_errors.ipynb) |
-| **II хэсэг** | Бүлэг 5–7: Язгуур ба оновчлол | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part02_roots_optimization.ipynb) |
-| **III хэсэг** | Бүлэг 8–13: Шугаман системүүд | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part03_linear_systems.ipynb) |
-| **IV хэсэг** | Бүлэг 14–18: Муруй тааруулалт | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part04_curve_fitting.ipynb) |
-| **V хэсэг** | Бүлэг 19–21: Интегралчлал ба дифференциалчлал | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part05_integration_diff.ipynb) |
-| **VI хэсэг** | Бүлэг 22–24: Энгийн дифференциал тэгшитгэл | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part06_odes.ipynb) |
+| **Гарааны дэвтэр** | Хавсралт E (Colab гарын авлага) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/appendix_e_colab_starter.ipynb){target="_blank"} |
+| **I хэсэг** | Бүлэг 1–4: Загварчлал ба алдаа | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part01_modeling_errors.ipynb){target="_blank"} |
+| **II хэсэг** | Бүлэг 5–7: Язгуур ба оновчлол | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part02_roots_optimization.ipynb){target="_blank"} |
+| **III хэсэг** | Бүлэг 8–13: Шугаман системүүд | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part03_linear_systems.ipynb){target="_blank"} |
+| **IV хэсэг** | Бүлэг 14–18: Муруй тааруулалт | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part04_curve_fitting.ipynb){target="_blank"} |
+| **V хэсэг** | Бүлэг 19–21: Интегралчлал ба дифференциалчлал | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part05_integration_diff.ipynb){target="_blank"} |
+| **VI хэсэг** | Бүлэг 22–24: Энгийн дифференциал тэгшитгэл | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part06_odes.ipynb){target="_blank"} |
