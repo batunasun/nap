@@ -384,6 +384,9 @@ Google Sheets нь IEEE-754 давхар нарийвчлалтай (~15–16 у
 : Google Sheets дээр тоон аргын тооцоо хийхэд түгээмэл тохиолддог алдаа ба шийдэл {#tbl-sheets-errors}
 
 ::: {.callout-note}
-## Google Sheets жишиг хүснэгт хуулж ашиглах
-Энэ хавсралтад орсон бүх жишээг (Эйлерийн арга, язгуур олох, матриц, `LINEST` регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗУБ) багтаасан жишиг загвар файлыг (`nap_appendix_f_sheets_template.xlsx`) Google Drive руугаа байршуулж **Open with Google Sheets** сонголтоор нээн **File → Make a copy** хийж турших боломжтой.
+## Google Sheets жишиг хүснэгт нээх ба хуулах
+Энэ хавсралтад орсон бүх жишээг (Эйлерийн арга, язгуур олох, матриц, `LINEST` регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗУБ) багтаасан бэлэн хүснэгтийг хөтөч дээрээ шууд нээж туршина уу:
+
+* [Google Sheets дээр үзэх (Viewer)](https://docs.google.com/spreadsheets/d/1eiokfGN2BOR9YUxUJGfar11aAsvRUeQ2n3VHtRPCNzQ/edit?usp=sharing){target="_blank"}
+* [Өөрийн Google Drive руу шууд хуулж авах (Make a copy)](https://docs.google.com/spreadsheets/d/1eiokfGN2BOR9YUxUJGfar11aAsvRUeQ2n3VHtRPCNzQ/copy){target="_blank"}
 :::
