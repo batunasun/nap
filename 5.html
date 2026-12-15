@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -848,6 +848,19 @@ f(m) = \sqrt{\frac{mg}{c_d}} \tanh\left(\sqrt{\frac{c_d g}{m}} t\right) - v(t)
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>m <span class="op">=</span> <span class="dv">142</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>np.sqrt(m<span class="op">*</span>g<span class="op">/</span>cd)<span class="op">*</span>np.tanh(np.sqrt(cd<span class="op">*</span>g<span class="op">/</span>m)<span class="op">*</span>t)<span class="op">-</span>v</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>-0.0151594086184517</code></pre>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>NumPy 2.0-оос хойшхи хувилбарт консол NumPy-ийн скаляр утгыг төрөлтэй нь <code>np.float64(-0.01515940861845877)</code> гэж харуулна. Тооны утга нь номынхтой ижил бөгөөд зөвхөн дэлгэцийн хэлбэр өөр. Энгийн хэлбэрээр харахыг хүсвэл <code>print(...)</code> эсвэл <code>float(...)</code> ашиглана. Энэ бүлгийн болон дараагийн бүлгүүдийн консолын гаралтад мөн адил хамаарна.</p>
+</div>
+</div>
 <p>гарах бөгөөд энэ нь тэгд маш ойр байна. <a href="#eq-5-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.2</span></a> дахь гишүүд нь хурд илэрхийлж байгаа тул график шийдийн харьцангуй алдаа нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">abs</span>(np.sqrt(m<span class="op">*</span>g<span class="op">/</span>cd)<span class="op">*</span>np.tanh(np.sqrt(cd<span class="op">*</span>g<span class="op">/</span>m)<span class="op">*</span>t)<span class="op">-</span>v)<span class="op">/</span>v<span class="op">*</span><span class="dv">100</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>0.042109468384588</code></pre>
@@ -1788,7 +1801,7 @@ A_c = (B + y)y
 </figure>
 </div>
 <p>Урсгалын зарцуулалт <span class="math inline">\(Q = 20\text{ м}^3/\text{с}\)</span>, сувгийн ёроолын өргөн <span class="math inline">\(B = 3\text{ м}\)</span> байх үед критик гүн <span class="math inline">\(y\)</span>-ийг (a) график аргаар, (b) таллан хуваах аргаар, (c) хуурамч байрлалын аргаар бодож олно уу. (b) болон (c)-ийн хувьд <span class="math inline">\(x_l = 0.5\)</span> ба <span class="math inline">\(x_u = 2.5\text{ м}\)</span> анхны таамгуудыг ашиглаж, ойролцоо алдаа <span class="math inline">\(1 \times 10^{-6}\)</span>-аас доош орох эсвэл давталтын тоо 20-иос хэтрэх хүртэл давталт хийнэ үү. (b) ба (c)-ийн үр дүнг харьцуулна уу.</p>
-<p><strong>5.13</strong> Михаэлис-Ментений загвар (Michaelis-Menten model) нь ферментийн оролцоотой урвалуудын химийн кинетикийг дүрсэлдэг:</p>
+<p><strong>5.13</strong> Михаэлис–Ментений загвар (Michaelis-Menten model) нь ферментийн оролцоотой урвалуудын химийн кинетикийг дүрсэлдэг:</p>
 <p><span class="math display">\[
 \frac{dS}{dt} = -v_m \frac{S}{k_s + S}
 \]</span></p>

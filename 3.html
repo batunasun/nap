@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1543,7 +1543,7 @@ Temperature in degF is   98.6</code></pre>
 <p>Энэ номын үлдсэн хэсэгт бусад функцийг тоон аргаар үнэлэх функц боловсруулах нь олон тохиолдолд гарна. Шинэ тэгшитгэл бүрд зориулан тусгай функц бичиж болох ч илүү сайн хувилбар нь ерөнхий функц боловсруулж, шинжилж буй тэгшитгэлийн нэрийг аргумент болгон дамжуулах явдал юм. Бид үүнийг <em>function-function</em> (функц хүлээн авдаг функц) гэж нэрлэнэ. Үүнийг Python-д хэрхэн хэрэгжүүлэхийг дэлгэрэнгүй тайлбарлахаас өмнө <code>def</code> функц бүтэн боловсруулахгүйгээр энгийн хэрэглэгчийн функц тодорхойлох тохиромжтой арга болох <code>lambda</code> функцийг танилцуулъя.</p>
 <section id="sec-3-5-1" class="level3" data-number="3.5.1">
 <h3 data-number="3.5.1" class="anchored" data-anchor-id="sec-3-5-1"><span class="header-section-number">3.5.1</span> Lambda функцүүд</h3>
-<p><strong><code>lambda</code></strong> функц нь Python-ы <code>def</code> функц үүсгэхгүйгээр энгийн функц тодорхойлох боломжийг олгоно. Ерөнхий бичиглэл нь:</p>
+<p><strong><code>lambda</code></strong> функц нь Python-ийн <code>def</code> функц үүсгэхгүйгээр энгийн функц тодорхойлох боломжийг олгоно. Ерөнхий бичиглэл нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb51"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>function_name <span class="op">=</span> <span class="kw">lambda</span> arglist: expression</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Тодорхой жишээ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb52"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a>f1 <span class="op">=</span> <span class="kw">lambda</span> x, y: x<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> y<span class="op">**</span><span class="dv">2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1582,7 +1582,7 @@ Temperature in degF is   98.6</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb58"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. lambda функц дамжуулах: g(x) = pi * x^2 / 4</span></span>
 <span id="cb58-2"><a href="#cb58-2" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="kw">lambda</span> x: np.pi <span class="op">*</span> x<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">4</span></span>
 <span id="cb58-3"><a href="#cb58-3" aria-hidden="true" tabindex="-1"></a>midpoint(g, <span class="fl">1.5</span>, <span class="fl">2.78</span>)  <span class="co"># 3.596809429094953</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Энэ номын үлдсэн хэсэгт бид Python-ы функц хүлээн авдаг функцийг нарийн тоон аргад ашиглана. Мөн NumPy гэх мэт бусад модулийн ийм функцүүдийг хэрэглэнэ.</p>
+<p>Энэ номын үлдсэн хэсэгт бид Python-ийн функц хүлээн авдаг функцийг нарийн тоон аргад ашиглана. Мөн NumPy гэх мэт бусад модулийн ийм функцүүдийг хэрэглэнэ.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1598,7 +1598,7 @@ Temperature in degF is   98.6</code></pre>
 v(t) = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)
 \]</span></p>
 <p>Энд <span class="math inline">\(g = 9.81\)</span>, <span class="math inline">\(m = 68.1\)</span>, <span class="math inline">\(c_d = 0.25\)</span>.</p>
-<p><strong>Бодолт.</strong> Бие даасан хувьсагчийн утгуудын олонлог дээр функцийн дундаж утгыг Python-ы суурилагдсан командаар дараах байдлаар бодож болно:</p>
+<p><strong>Бодолт.</strong> Бие даасан хувьсагчийн утгуудын олонлог дээр функцийн дундаж утгыг Python-ийн суурилагдсан командаар дараах байдлаар бодож болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb59"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb59-2"><a href="#cb59-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
 <span id="cb59-3"><a href="#cb59-3" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span></span>

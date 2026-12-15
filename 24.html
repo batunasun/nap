@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -723,7 +723,7 @@ window.Quarto = {
 <li>Төгсгөлөг ялгаврын аргыг хэрхэн хэрэгжүүлэхийг мэдэх.</li>
 <li>Уламжлалтай захын нөхцөлийг төгсгөлөг ялгаврын аргад хэрхэн оруулдгийг ойлгох.</li>
 <li>Шугаман бус алгебрийн тэгшитгэлийн системийн язгуур олох аргуудыг хэрэглэн шугаман бус дифференциал тэгшитгэлийг төгсгөлөг ялгаврын аргаар бодож чаддаг болох.</li>
-<li>Захын утгын дифференциал тэгшитгэл бодох SciPy <code>integrate</code> дэд модулийн Python-ы <code>solve_bvp</code> функцтэй танилцах.</li>
+<li>Захын утгын дифференциал тэгшитгэл бодох SciPy <code>integrate</code> дэд модулийн Python-ийн <code>solve_bvp</code> функцтэй танилцах.</li>
 </ul>
 </div>
 </div>
@@ -936,7 +936,7 @@ z_a = z_{a1} + \frac{z_{a2} - z_{a1}}{T_{b2} - T_{b1}}(T_b - T_{b1})
 \frac{dz}{dx} &amp;= -0.05(200 - T)
 \end{aligned}
 \]</span></p>
-<p>Температурын анхны утга <span class="math inline">\(T(0) = 300\)</span> К-ийн хамт бид анхны утга <span class="math inline">\(z(0)\)</span>-д <span class="math inline">\(z_{a1} = -5\)</span> К/м гэсэн утгыг дур мэдэн таамаглана. Дараа нь хос дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(10\)</span> хүртэл интегралчлан шийдийг гаргана. Үүнийг эхлээд дифференциал тэгшитгэлүүдээр уламжлалыг тооцоолох функц тохируулж, Python-ы <code>solve_ivp</code> функцээр хийж болно:</p>
+<p>Температурын анхны утга <span class="math inline">\(T(0) = 300\)</span> К-ийн хамт бид анхны утга <span class="math inline">\(z(0)\)</span>-д <span class="math inline">\(z_{a1} = -5\)</span> К/м гэсэн утгыг дур мэдэн таамаглана. Дараа нь хос дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(10\)</span> хүртэл интегралчлан шийдийг гаргана. Үүнийг эхлээд дифференциал тэгшитгэлүүдээр уламжлалыг тооцоолох функц тохируулж, Python-ийн <code>solve_ivp</code> функцээр хийж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> dydx(x,y):</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    T <span class="op">=</span> y[<span class="dv">0</span>] <span class="op">;</span> z <span class="op">=</span> y[<span class="dv">1</span>]</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    dy <span class="op">=</span> np.zeros((<span class="dv">2</span>))</span>
@@ -1022,7 +1022,7 @@ hA_c\left(T_\infty - T(0)\right) = -kA_c\frac{dT}{dx}(0)
 <p><span id="eq-24-13"><span class="math display">\[
 z_{a1} = \frac{dT}{dx}(0) = \frac{1}{200}(300 - 200) = 0.5
 \tag{24.13}\]</span></span></p>
-<p>Шийдийг хос дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(10\)</span> хүртэл интегралчлан гаргана. Үүнийг Жишээ 24.2-ын адил эхлээд дифференциал тэгшитгэлүүдээр уламжлалын утгыг тооцоолох функц тохируулж, Python-ы <code>solve_ivp</code> функцээр хийж болно. Дараа нь шийдийг</p>
+<p>Шийдийг хос дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(10\)</span> хүртэл интегралчлан гаргана. Үүнийг Жишээ 24.2-ын адил эхлээд дифференциал тэгшитгэлүүдээр уламжлалын утгыг тооцоолох функц тохируулж, Python-ийн <code>solve_ivp</code> функцээр хийж болно. Дараа нь шийдийг</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>xi <span class="op">=</span> <span class="fl">0.</span> <span class="op">;</span> xf <span class="op">=</span> <span class="fl">10.</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>xspan <span class="op">=</span> np.linspace(xi,xf)</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>y0 <span class="op">=</span> np.array([<span class="fl">300.</span>,<span class="fl">0.5</span>])</span>
@@ -1597,7 +1597,7 @@ y(0) = 1 \qquad y(\pi/2) = 0
 <span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
 <span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'x'</span>)</span>
 <span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'y'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Скриптийг ажиллуулахад доорх график үүснэ. Энэ жишээнд боловсруулсан скрипт, функцуудыг бага зэрэг тохируулга хийн бусад захын утгын бодлогод хэрэглэж болохыг анхаарна уу. Үүнийг хэрхэн хийхийг сурах боломж олгох үүднээс бүлгийн төгсгөлд хэд хэдэн бодлого оруулсан.</p>
+<p>Скриптийг ажиллуулахад доорх график үүснэ. Энэ жишээнд боловсруулсан скрипт, функцүүдийг бага зэрэг тохируулга хийн бусад захын утгын бодлогод хэрэглэж болохыг анхаарна уу. Үүнийг хэрхэн хийхийг сурах боломж олгох үүднээс бүлгийн төгсгөлд хэд хэдэн бодлого оруулсан.</p>
 <p><img src="image/fig-24-code-bvp.png" class="img-fluid"></p>
 </div>
 </div>

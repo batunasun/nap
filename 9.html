@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1788,6 +1788,19 @@ T = 73.4523 e^{0.1x} - 53.4523 e^{-0.1x} + 20
 <span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'x'</span>)</span>
 <span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'T'</span>)</span>
 <span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Analytical (line) and numerical (points) solutions'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><code>np.linalg.solve</code> нь <code>np.matrix</code> оролтод <span class="math inline">\((4, 1)\)</span> хэлбэрийн матриц буцаадаг. NumPy-ийн шинэ хувилбарууд (2.x) хэмжээ нь 1 болох массивыг скаляр нүдэнд автоматаар хөрвүүлэхээ больсон тул <code>Tplot[i] = T[i-1]</code> мөр <code>ValueError</code> өгнө. Энэ тохиолдолд <code>Tplot[i] = T[i-1, 0]</code> гэж бичнэ.</p>
+</div>
+</div>
 <p><a href="#fig-9-9" class="quarto-xref">Зураг&nbsp;<span>9.9</span></a> -ийг ажиглавал тоон үр дүн нь математик шинжилгээгээр гарган авсан үр дүнд маш ойр байгааг бид харж байна.</p>
 <div id="fig-9-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1821,6 +1834,19 @@ T = 73.4523 e^{0.1x} - 53.4523 e^{-0.1x} + 20
   93.78
  124.54
  159.48</code></pre>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Энд <code>r</code> векторыг <code>np.array(([40.8],[0.8],[0.8],[200.8]))</code> гэж <span class="math inline">\((4, 1)\)</span> хэлбэрийн 2 хэмжээст массиваар үүсгэсэн тул NumPy 2.x дээр <code>tridiag</code> функц доторх <code>x[n-1] = r[n-1]/f[n-1]</code> мөр <code>ValueError</code> өгнө. 1 хэмжээст массив ашиглавал (<code>r = np.array([40.8, 0.8, 0.8, 200.8])</code>) код засваргүй ажиллаж, ижил үр дүн гаргана.</p>
+</div>
+</div>
 <p>Зангилаа бүр зөвхөн өөрийн зэргэлдээх зангилаануудаасаа л хамаардаг тул систем гурван диагональ хэлбэртэй гарч байна. Бид зангилаануудыг дараалуулан дугаарласан учраас үүсэх тэгшитгэлүүд гурван диагональ болсон. Халсан саваа гэх мэт нэг хэмжээст системүүдийн тэгшитгэлийн системийг бодоход ийм тохиолдлууд байнга гардаг. Бид эдгээрийн заримыг энэ бүлгийн төгсгөлд өгөгдсөн дараах бодлогуудад судлах болно.</p>
 </section>
 </section>

@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -665,7 +665,7 @@ window.Quarto = {
   <li><a href="#sec-17-1" id="toc-sec-17-1" class="nav-link" data-scroll-target="#sec-17-1"><span class="header-section-number">17.1</span> Интерполяцийн танилцуулга</a>
   <ul class="collapse">
   <li><a href="#sec-17-1-1" id="toc-sec-17-1-1" class="nav-link" data-scroll-target="#sec-17-1-1"><span class="header-section-number">17.1.1</span> Олон гишүүнтийн коэффициентийг тодорхойлох</a></li>
-  <li><a href="#sec-17-1-2" id="toc-sec-17-1-2" class="nav-link" data-scroll-target="#sec-17-1-2"><span class="header-section-number">17.1.2</span> Python NumPy функцууд: <code>polyfit</code> ба <code>polyval</code></a></li>
+  <li><a href="#sec-17-1-2" id="toc-sec-17-1-2" class="nav-link" data-scroll-target="#sec-17-1-2"><span class="header-section-number">17.1.2</span> Python NumPy функцүүд: <code>polyfit</code> ба <code>polyval</code></a></li>
   </ul></li>
   <li><a href="#sec-17-2" id="toc-sec-17-2" class="nav-link" data-scroll-target="#sec-17-2"><span class="header-section-number">17.2</span> Ньютоны интерполяцийн олон гишүүнт</a>
   <ul class="collapse">
@@ -724,7 +724,7 @@ window.Quarto = {
 <p>Энэ бүлгийн үндсэн зорилго нь таныг олон гишүүнт интерполяцитай танилцуулах явдал юм. Тусгайлан дараах зорилго, сэдвүүдийг хамруулна:</p>
 <ul>
 <li>Олон гишүүнтийн коэффициентийг хамтарсан тэгшитгэлээр тодорхойлох нь муу нөхцөлт бодлого болохыг ойлгох.</li>
-<li>Python-ы NumPy модулийн <code>polyfit</code>, <code>polyval</code> функцээр олон гишүүнтийн коэффициентийг тодорхойлж, интерполяци хийхийг мэдэх.</li>
+<li>Python-ийн NumPy модулийн <code>polyfit</code>, <code>polyval</code> функцээр олон гишүүнтийн коэффициентийг тодорхойлж, интерполяци хийхийг мэдэх.</li>
 <li>Ньютоны олон гишүүнтээр интерполяци хийхийг мэдэх.</li>
 <li>Лагранжийн олон гишүүнтээр интерполяци хийж чадах.</li>
 <li>Урвуу интерполяцийн бодлогыг язгуур олох бодлого болгон хувиргаж бодохыг мэдэх.</li>
@@ -831,7 +831,7 @@ f(x) = a_0 + a_1 x + a_2 x^2 + \cdots + a_{n-1} x^{n-1}
 </figcaption>
 </figure>
 </div>
-<p>Үргэлжлүүлэхийн өмнө Python NumPy-ийн олон гишүүнтийн функцууд коэффициентийг <span class="math inline">\(x\)</span>-ийн буурах зэргээр дүрсэлдгийг тэмдэглэх нь зүйтэй:</p>
+<p>Үргэлжлүүлэхийн өмнө Python NumPy-ийн олон гишүүнтийн функцүүд коэффициентийг <span class="math inline">\(x\)</span>-ийн буурах зэргээр дүрсэлдгийг тэмдэглэх нь зүйтэй:</p>
 <p><span id="eq-17-2"><span class="math display">\[
 f(x) = p_0 x^{n-1} + p_1 x^{n-2} + \cdots + p_{n-2} x + p_{n-1}
 \tag{17.2}\]</span></span></p>
@@ -911,10 +911,10 @@ z \equiv \frac{x - 400}{100}
 \]</span></p>
 <p>болж, нөхцөлт тоо нь <span class="math inline">\(3.23\)</span> болно.</p>
 <p>Бид бодлогыг ингэж шийдэж болох ч интерполяцийн олон гишүүнтээ ашиглахын тулд эхлээд температурыг дээрх <span class="math inline">\(z\)</span> хэлбэрт хөрвүүлэх шаардлагатай. Мөн интерполяцийн олон гишүүнтийн эрэмбэ өсөхөд анхны муу нөхцөлт байдал улам дорддогийг тэмдэглэх нь зүйтэй.</p>
-<p>Масштаблах замаар энэ бэрхшээлийг даван туулахын оронд ийм дутагдал гаргадаггүй өөр аргууд бий. Энэ бүлэгт бид компьютерт хэрэгжүүлэхэд тохиромжтой хоёр арга болох Ньютон ба Лагранжийн олон гишүүнтийг тайлбарлана. Үүний өмнө интерполяцийн олон гишүүнтийн коэффициентийг Python-ы бэлэн функцээр шууд хэрхэн үнэлэхийг товч тоймлоё.</p>
+<p>Масштаблах замаар энэ бэрхшээлийг даван туулахын оронд ийм дутагдал гаргадаггүй өөр аргууд бий. Энэ бүлэгт бид компьютерт хэрэгжүүлэхэд тохиромжтой хоёр арга болох Ньютон ба Лагранжийн олон гишүүнтийг тайлбарлана. Үүний өмнө интерполяцийн олон гишүүнтийн коэффициентийг Python-ийн бэлэн функцээр шууд хэрхэн үнэлэхийг товч тоймлоё.</p>
 </section>
 <section id="sec-17-1-2" class="level3" data-number="17.1.2">
-<h3 data-number="17.1.2" class="anchored" data-anchor-id="sec-17-1-2"><span class="header-section-number">17.1.2</span> Python NumPy функцууд: <code>polyfit</code> ба <code>polyval</code></h3>
+<h3 data-number="17.1.2" class="anchored" data-anchor-id="sec-17-1-2"><span class="header-section-number">17.1.2</span> Python NumPy функцүүд: <code>polyfit</code> ба <code>polyval</code></h3>
 <p><a href="14.html#sec-14-5-2" class="quarto-xref"><span>Хэсэг 14.5.2</span></a> -т үзсэнчлэн <code>polyfit</code> функцийг олон гишүүнт регрессэд хэрэглэж болно. Ийм хэрэглээнд өгөгдлийн цэгийн тоо үнэлж буй коэффициентийн тооноос их байдаг. Иймээс хамгийн бага квадратын шугам цэгүүдийн алийг нь ч заавал дайрахгүй, харин өгөгдлийн ерөнхий чиг хандлагыг дагана.</p>
 <p>Өгөгдлийн цэгийн тоо коэффициентийн тоотой тэнцүү үед <code>polyfit</code> интерполяцийн олон гишүүнт, өөрөөр хэлбэл өгөгдлийн цэгүүдийг шууд дайрах олон гишүүнтийн коэффициентийг тодорхойлно. Жишээлбэл, <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a> -ийн сүүлийн гурван нягтын утгыг дайрах параболын коэффициентийг <code>polyfit</code>-ээр тодорхойлж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> np.array([<span class="fl">300.</span>, <span class="fl">400.</span>, <span class="fl">500.</span>])</span>
@@ -2001,7 +2001,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tbody>
 </table>
 <p>Стандарт <span class="math inline">\(100\ \Omega\)</span> цагаан алтны эсэргүүцлийн термометр 100 °C-д <span class="math inline">\(139.27\ \Omega\)</span> эсэргүүцэлтэй. Эдгээр нөхцөлд гүүрний гаралтын хүчдэлийг олон гишүүнт интерполяциар үнэлнэ үү. Хэрэв гүүрний гаралт <span class="math inline">\(0\)</span> вольт гэж хэмжигдвэл хэмжсэн эсэргүүцлийг урвуу интерполяциар үнэлнэ үү. Та ямар дүгнэлт хийх вэ?</p>
-<p><strong>17.13</strong> Цахилгаан орны судалгаа зэрэг ахисан түвшний инженерийн шинжилгээнд Бесселийн функцууд байнга гардаг. Нэгдүгээр төрлийн нэгдүгээр эрэмбийн Бесселийн функцийн сонгосон утгуудыг өгөв:</p>
+<p><strong>17.13</strong> Цахилгаан орны судалгаа зэрэг ахисан түвшний инженерийн шинжилгээнд Бесселийн функцүүд байнга гардаг. Нэгдүгээр төрлийн нэгдүгээр эрэмбийн Бесселийн функцийн сонгосон утгуудыг өгөв:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2024,7 +2024,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p>Гурав ба дөрөвдүгээр эрэмбийн интерполяцийн олон гишүүнтээр <span class="math inline">\(J_1(2.1)\)</span>-ийг үнэлнэ үү. Тохиолдол бүрийн хувийн алдааг жинхэнэ утгатай харьцуулж тодорхойлно уу. Жинхэнэ утгыг Python-ы SciPy модулийн <code>special.jv</code> функцээр тодорхойлж болно.</p>
+<p>Гурав ба дөрөвдүгээр эрэмбийн интерполяцийн олон гишүүнтээр <span class="math inline">\(J_1(2.1)\)</span>-ийг үнэлнэ үү. Тохиолдол бүрийн хувийн алдааг жинхэнэ утгатай харьцуулж тодорхойлно уу. Жинхэнэ утгыг Python-ийн SciPy модулийн <code>special.jv</code> функцээр тодорхойлж болно.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">

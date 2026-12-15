@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -751,9 +751,9 @@ window.Quarto = {
 <h2 class="unnumbered anchored" data-anchor-id="танд-нэгэн-асуудал-тулгарлаа">Танд нэгэн асуудал тулгарлаа</h2>
 <p>Бид энэ номыг чөлөөт уналтын банжи үсрэгчийн хурдыг загварчлах бодлогоор эхэлсэн. Уг бодлого нь энэ бүлгийн сэдэв болох энгийн дифференциал тэгшитгэл томьёолж бодох явдал байсан. Одоо энэ бодлого руу буцаж, үсрэгч банжи олсны үзүүрт хүрэх үед юу болохыг тооцоолж илүү сонирхолтой болгоё.</p>
 <p>Үүний тулд олс сул эсвэл сунасан эсэхээс хамааран үсрэгчид өөр өөр хүч үйлчилнэ гэдгийг ухаарах ёстой. Олс сул бол чөлөөт уналтын нөхцөл бөгөөд цорын ганц хүчнүүд нь хүндийн хүч, эсэргүүцэл. Гэхдээ үсрэгч одоо доош төдийгүй дээш ч хөдөлж чадах тул эсэргүүцлийн хүчний тэмдгийг үргэлж хурдыг сааруулахаар өөрчлөх ёстой:</p>
-<p><span class="math display">\[
-\frac{dv}{dt} = g - \mathrm{sign}(v)\frac{c_d}{m}v^2 \tag{22.1a}
-\]</span></p>
+<p><span id="eq-22-1"><span class="math display">\[
+\frac{dv}{dt} = g - \mathrm{sign}(v)\frac{c_d}{m}v^2
+\tag{22.1}\]</span></span></p>
 <p>энд <span class="math inline">\(v\)</span> нь хурд (м/с), <span class="math inline">\(t\)</span> нь хугацаа (с), <span class="math inline">\(g\)</span> нь хүндийн хүчний хурдатгал <span class="math inline">\((9.81\ \text{м/с}^2)\)</span>, <span class="math inline">\(c_d\)</span> нь эсэргүүцлийн коэффициент (кг/м), <span class="math inline">\(m\)</span> нь масс (кг). <em>Тэмдгийн функц</em> (signum function) sign аргумент нь сөрөг эсвэл эерэг эсэхээс хамааран харгалзан <span class="math inline">\(-1\)</span> эсвэл <span class="math inline">\(1\)</span> буцаана. Иймд үсрэгч доош унаж байх үед (эерэг хурд, <span class="math inline">\(\mathrm{sign} = 1\)</span>) эсэргүүцлийн хүч сөрөг тул хурдыг багасгахаар үйлчилнэ. Харин үсрэгч дээш хөдөлж байх үед (сөрөг хурд, <span class="math inline">\(\mathrm{sign} = -1\)</span>) эсэргүүцлийн хүч эерэг болж мөн л хурдыг багасгана.</p>
 <p>Олс сунаж эхлэхэд тэр мэдээж үсрэгчид дээш чиглэсэн хүч үйлчилнэ. 8-р бүлэгт хийсэн адил энэ хүчний эхний ойролцоолол болгон Гукийн хуулийг хэрэглэж болно. Үүнээс гадна олс сунаж агших үеийн үрэлтийн нөлөөг тооцох сааруулах хүчийг ч оруулах ёстой. Эдгээр хүчин зүйлийг хүндийн хүч, эсэргүүцлийн хамт олс сунасан үед хэрэгжих хоёр дахь хүчний тэнцвэрт оруулж болно. Үр дүнд нь дараах дифференциал тэгшитгэл гарна:</p>
 <p><span class="math display">\[
@@ -761,10 +761,10 @@ window.Quarto = {
 \]</span></p>
 <p>энд <span class="math inline">\(k\)</span> нь олсны харимхайн тогтмол (Н/м), <span class="math inline">\(x\)</span> нь банжи үсрэлтийн тавцангаас доош хэмжсэн босоо зай (м), <span class="math inline">\(L\)</span> нь сунаагүй олсны урт (м), <span class="math inline">\(\gamma\)</span> нь сааруулалтын коэффициент (Н·с/м).</p>
 <p>Тэгшитгэл (22.1b) зөвхөн олс сунасан <span class="math inline">\((x &gt; L)\)</span> үед хүчинтэй тул пүршний хүч үргэлж сөрөг байна. Өөрөөр хэлбэл, тэр үргэлж үсрэгчийг буцааж дээш татахаар үйлчилнэ. Сааруулах хүч үсрэгчийн хурд өсөх тусам хэмжээгээрээ өсөж, үргэлж үсрэгчийг удаашруулахаар үйлчилнэ.</p>
-<p>Үсрэгчийн хурдыг загварчлахыг хүсвэл бид эхлээд олс бүрэн сунах хүртэл тэгшитгэл (22.1a)-г бодно. Дараа нь олс сунасан үеүдэд тэгшитгэл (22.1b) рүү шилжиж болно. Энэ нэлээд шууд боловч үсрэгчийн байрлалыг мэдэх шаардлагатай гэсэн үг. Үүнийг зайд зориулсан өөр нэг дифференциал тэгшитгэл томьёолж хийж болно:</p>
-<p><span class="math display">\[
-\frac{dx}{dt} = v \tag{22.2}
-\]</span></p>
+<p>Үсрэгчийн хурдыг загварчлахыг хүсвэл бид эхлээд олс бүрэн сунах хүртэл <a href="#eq-22-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.1</span></a> -г бодно. Дараа нь олс сунасан үеүдэд тэгшитгэл (22.1b) рүү шилжиж болно. Энэ нэлээд шууд боловч үсрэгчийн байрлалыг мэдэх шаардлагатай гэсэн үг. Үүнийг зайд зориулсан өөр нэг дифференциал тэгшитгэл томьёолж хийж болно:</p>
+<p><span id="eq-22-2"><span class="math display">\[
+\frac{dx}{dt} = v
+\tag{22.2}\]</span></span></p>
 <p>Иймд банжи үсрэгчийн хурдыг олох нь хоёр энгийн дифференциал тэгшитгэл бодохтой тэнцэх бөгөөд тэдгээрийн нэг нь хамааран хувьсагчийн нэгийн утгаас хамааран өөр хэлбэртэй байна. 22, 23-р бүлэгт энэ болон үүнтэй төстэй дифференциал тэгшитгэлийн бодлого бодох аргуудыг судална.</p>
 </section>
 <section id="sec-22-1" class="level2" data-number="22.1">
@@ -772,7 +772,7 @@ window.Quarto = {
 <p>Энэ бүлэг</p>
 <p><span id="eq-22-3"><span class="math display">\[
 \frac{dy}{dt} = f(t, y)
-\tag{22.1}\]</span></span></p>
+\tag{22.3}\]</span></span></p>
 <p>хэлбэрийн энгийн дифференциал тэгшитгэл бодоход зориулагдана.</p>
 <p>1-р бүлэгт бид чөлөөт уналтын банжи үсрэгчийн хурдын ийм тэгшитгэл бодох тоон аргыг боловсруулсан. Уг арга ерөнхийдөө</p>
 <p><span class="math display">\[
@@ -781,9 +781,9 @@ window.Quarto = {
 <p>хэлбэртэй байсныг сана. Математикаар:</p>
 <p><span id="eq-22-4"><span class="math display">\[
 y_{i+1} = y_i + \phi h
-\tag{22.2}\]</span></span></p>
+\tag{22.4}\]</span></span></p>
 <p>энд <span class="math inline">\(\phi\)</span> налууг <em>өсөлтийн функц</em> (increment function) гэнэ. Энэ тэгшитгэлийн дагуу <span class="math inline">\(\phi\)</span> налуугийн үнэлгээгээр хуучин <span class="math inline">\(y_i\)</span> утгаас <span class="math inline">\(h\)</span> зайд шинэ <span class="math inline">\(y_{i+1}\)</span> утга руу экстраполяци хийнэ. Шийдийн траекторыг ирээдүй рүү мөрдөхийн тулд энэ томьёог алхам алхмаар хэрэглэж болно. Өсөлтийн функцийн утга нэг <span class="math inline">\(i\)</span> цэг дэх мэдээлэлд үндэслэдэг тул ийм хандлагыг <em>нэг алхмын арга</em> (one-step method) гэнэ. Тэдгээрийг 1900-аад оны эхээр анх хэлэлцсэн хоёр хэрэглээний математикчийн нэрээр <em>Рунге–Куттын арга</em> гэж ч нэрлэдэг. <em>Олон алхмын арга</em> (multistep method) гэж нэрлэдэг өөр ангиллын аргууд шинэ утга руу экстраполяци хийх үндэс болгон өмнөх хэд хэдэн цэгийн мэдээллийг хэрэглэдэг. Бид олон алхмын аргуудыг 23-р бүлэгт товч тайлбарлана.</p>
-<p>Бүх нэг алхмын аргыг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.2</span></a> -ийн ерөнхий хэлбэрээр илэрхийлж болох бөгөөд цорын ганц ялгаа нь налууг үнэлэх арга. Хамгийн энгийн хандлага нь дифференциал тэгшитгэлээр <span class="math inline">\(t_i\)</span> дэх нэгдүгээр уламжлал хэлбэрийн налууг үнэлэх явдал. Өөрөөр хэлбэл, завсрын эхэн дэх налууг бүхэл завсрын дундаж налуугийн ойролцоолол болгон авна. Эйлерийн арга гэж нэрлэдэг энэ хандлагыг дараа хэлэлцэнэ. Үүний дараа илүү нарийвчлалтай таамаглал өгөх налуугийн өөр үнэлгээ хэрэглэдэг бусад нэг алхмын аргуудыг авч үзнэ.</p>
+<p>Бүх нэг алхмын аргыг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.4</span></a> -ийн ерөнхий хэлбэрээр илэрхийлж болох бөгөөд цорын ганц ялгаа нь налууг үнэлэх арга. Хамгийн энгийн хандлага нь дифференциал тэгшитгэлээр <span class="math inline">\(t_i\)</span> дэх нэгдүгээр уламжлал хэлбэрийн налууг үнэлэх явдал. Өөрөөр хэлбэл, завсрын эхэн дэх налууг бүхэл завсрын дундаж налуугийн ойролцоолол болгон авна. Эйлерийн арга гэж нэрлэдэг энэ хандлагыг дараа хэлэлцэнэ. Үүний дараа илүү нарийвчлалтай таамаглал өгөх налуугийн өөр үнэлгээ хэрэглэдэг бусад нэг алхмын аргуудыг авч үзнэ.</p>
 </section>
 <section id="sec-22-2" class="level2" data-number="22.2">
 <h2 data-number="22.2" class="anchored" data-anchor-id="sec-22-2"><span class="header-section-number">22.2</span> Эйлерийн арга</h2>
@@ -791,10 +791,10 @@ y_{i+1} = y_i + \phi h
 <p><span class="math display">\[
 \phi = f(t_i, y_i)
 \]</span></p>
-<p>энд <span class="math inline">\(f(t_i, y_i)\)</span> нь <span class="math inline">\(t_i\)</span>, <span class="math inline">\(y_i\)</span> дээр үнэлсэн дифференциал тэгшитгэл. Энэ үнэлгээг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.2</span></a> -д орлуулж болно:</p>
+<p>энд <span class="math inline">\(f(t_i, y_i)\)</span> нь <span class="math inline">\(t_i\)</span>, <span class="math inline">\(y_i\)</span> дээр үнэлсэн дифференциал тэгшитгэл. Энэ үнэлгээг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.4</span></a> -д орлуулж болно:</p>
 <p><span id="eq-22-5"><span class="math display">\[
 y_{i+1} = y_i + f(t_i, y_i)h
-\tag{22.3}\]</span></span></p>
+\tag{22.5}\]</span></span></p>
 <div id="fig-22-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-22-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -823,7 +823,7 @@ y = \frac{4}{1.3}\left(e^{0.8t} - e^{-0.5t}\right) + 2e^{-0.5t}
 \]</span></p>
 <p>гэж тодорхойлж болохыг анхаарна уу.</p>
 <p><strong>Бодолт</strong></p>
-<p>Эйлерийн аргыг <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a> -аар хэрэгжүүлж болно:</p>
+<p>Эйлерийн аргыг <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a> -аар хэрэгжүүлж болно:</p>
 <p><span class="math display">\[
 y(1) = y(0) + f(0, 2)(1)
 \]</span></p>
@@ -938,33 +938,33 @@ y(2) &amp;= y(1) + f(1,5)(1) \\
 <li>Компьютерийн хадгалж чадах үнэмшилтэй цифрийн тоо хязгаарлагдмалаас үүдэх <em>дугуйлалтын</em> алдаа.</li>
 </ol>
 <p>Таслалтын алдаа хоёр хэсгээс бүрдэнэ. Эхнийх нь уг аргыг нэг алхамд хэрэглэхэд гарах <em>локал таслалтын алдаа</em>. Хоёр дахь нь өмнөх алхмуудад гарсан ойролцооллоос үүдэх <em>дамжсан таслалтын алдаа</em>. Хоёрын нийлбэр нийт алдаа болно. Түүнийг <em>глобал таслалтын алдаа</em> гэнэ.</p>
-<p>Эйлерийн аргыг Тейлорын цувааны задаргаанаас шууд гаргаснаар таслалтын алдааны хэмжээ, шинж чанарын талаарх ойлголт авч болно. Үүний тулд интегралчилж буй дифференциал тэгшитгэл <a href="#eq-22-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.1</span></a> -ын ерөнхий хэлбэртэй гэдгийг ухаар, энд <span class="math inline">\(dy/dt = y'\)</span>, <span class="math inline">\(t\)</span>, <span class="math inline">\(y\)</span> нь харгалзан үл хамаарах ба хамааран хувьсагч. Шийд, өөрөөр хэлбэл <span class="math inline">\(y\)</span>-ийн зан төлөвийг тайлбарлах функц тасралтгүй уламжлалтай бол түүнийг <span class="math inline">\((t_i, y_i)\)</span> эхлэх утгын орчимд Тейлорын цувааны задаргаагаар дүрсэлж болно <a href="4.html#eq-4-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.14</span></a>:</p>
+<p>Эйлерийн аргыг Тейлорын цувааны задаргаанаас шууд гаргаснаар таслалтын алдааны хэмжээ, шинж чанарын талаарх ойлголт авч болно. Үүний тулд интегралчилж буй дифференциал тэгшитгэл <a href="#eq-22-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a> -ын ерөнхий хэлбэртэй гэдгийг ухаар, энд <span class="math inline">\(dy/dt = y'\)</span>, <span class="math inline">\(t\)</span>, <span class="math inline">\(y\)</span> нь харгалзан үл хамаарах ба хамааран хувьсагч. Шийд, өөрөөр хэлбэл <span class="math inline">\(y\)</span>-ийн зан төлөвийг тайлбарлах функц тасралтгүй уламжлалтай бол түүнийг <span class="math inline">\((t_i, y_i)\)</span> эхлэх утгын орчимд Тейлорын цувааны задаргаагаар дүрсэлж болно <a href="4.html#eq-4-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.14</span></a>:</p>
 <p><span id="eq-22-6"><span class="math display">\[
 y_{i+1} = y_i + y_i' h + \frac{y_i''}{2!}h^2 + \cdots + \frac{y_i^{(n)}}{n!}h^n + R_n
-\tag{22.4}\]</span></span></p>
+\tag{22.6}\]</span></span></p>
 <p>энд <span class="math inline">\(h = t_{i+1} - t_i\)</span>, <span class="math inline">\(R_n\)</span> = үлдэгдэл гишүүн бөгөөд</p>
 <p><span id="eq-22-7"><span class="math display">\[
 R_n = \frac{y^{(n+1)}(\xi)}{(n+1)!}h^{n+1}
-\tag{22.5}\]</span></span></p>
-<p>гэж тодорхойлогдоно, энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(t_i\)</span>-ээс <span class="math inline">\(t_{i+1}\)</span> хүртэлх завсарт хаа нэгтээ оршино. <a href="#eq-22-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.1</span></a> -ыг <a href="#eq-22-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.4</span></a>, <a href="#eq-22-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a> -д орлуулбал өөр хэлбэр гарна:</p>
+\tag{22.7}\]</span></span></p>
+<p>гэж тодорхойлогдоно, энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(t_i\)</span>-ээс <span class="math inline">\(t_{i+1}\)</span> хүртэлх завсарт хаа нэгтээ оршино. <a href="#eq-22-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a> -ыг <a href="#eq-22-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.6</span></a>, <a href="#eq-22-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.7</span></a> -д орлуулбал өөр хэлбэр гарна:</p>
 <p><span id="eq-22-8"><span class="math display">\[
 y_{i+1} = y_i + f(t_i,y_i)h + \frac{f'(t_i,y_i)}{2!}h^2 + \cdots + \frac{f^{(n-1)}(t_i,y_i)}{n!}h^n + O(h^{n+1})
-\tag{22.6}\]</span></span></p>
+\tag{22.8}\]</span></span></p>
 <p>энд <span class="math inline">\(O(h^{n+1})\)</span> нь локал таслалтын алдаа алхмын <span class="math inline">\((n+1)\)</span> зэрэгтэй пропорциональ болохыг заана.</p>
-<p><a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a>, <a href="#eq-22-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.6</span></a> -ыг харьцуулбал Эйлерийн арга <span class="math inline">\(f(t_i,y_i)h\)</span> гишүүнийг оролцуулсан хүртэлх Тейлорын цуваанд харгалзахыг харж болно. Үүнээс гадна яг шийдийг Тейлорын цувааны төгсгөлөг тооны гишүүнээр ойролцоолдог тул таслалтын алдаа гарахыг харьцуулалт харуулна. Ийнхүү бид яг шийдийн нэг хэсгийг таслах буюу орхидог. Жишээлбэл, Эйлерийн аргын таслалтын алдаа <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a> -д оруулаагүй Тейлорын цувааны үлдсэн гишүүдээс үүснэ. <a href="#eq-22-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.6</span></a> -аас <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a> -ыг хасвал</p>
+<p><a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a>, <a href="#eq-22-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.8</span></a> -ыг харьцуулбал Эйлерийн арга <span class="math inline">\(f(t_i,y_i)h\)</span> гишүүнийг оролцуулсан хүртэлх Тейлорын цуваанд харгалзахыг харж болно. Үүнээс гадна яг шийдийг Тейлорын цувааны төгсгөлөг тооны гишүүнээр ойролцоолдог тул таслалтын алдаа гарахыг харьцуулалт харуулна. Ийнхүү бид яг шийдийн нэг хэсгийг таслах буюу орхидог. Жишээлбэл, Эйлерийн аргын таслалтын алдаа <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a> -д оруулаагүй Тейлорын цувааны үлдсэн гишүүдээс үүснэ. <a href="#eq-22-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.8</span></a> -аас <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a> -ыг хасвал</p>
 <p><span id="eq-22-9"><span class="math display">\[
 E_t = \frac{f'(t_i,y_i)}{2!}h^2 + \cdots + O(h^{n+1})
-\tag{22.7}\]</span></span></p>
-<p>энд <span class="math inline">\(E_t\)</span> = жинхэнэ локал таслалтын алдаа. <span class="math inline">\(h\)</span> хангалттай бага үед <a href="#eq-22-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.7</span></a> -ийн дээд эрэмбийн гишүүд ихэвчлэн ач холбогдолгүй тул үр дүнг</p>
+\tag{22.9}\]</span></span></p>
+<p>энд <span class="math inline">\(E_t\)</span> = жинхэнэ локал таслалтын алдаа. <span class="math inline">\(h\)</span> хангалттай бага үед <a href="#eq-22-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.9</span></a> -ийн дээд эрэмбийн гишүүд ихэвчлэн ач холбогдолгүй тул үр дүнг</p>
 <p><span id="eq-22-10"><span class="math display">\[
 E_a = \frac{f'(t_i,y_i)}{2!}h^2
-\tag{22.8}\]</span></span></p>
+\tag{22.10}\]</span></span></p>
 <p>буюу</p>
 <p><span id="eq-22-11"><span class="math display">\[
 E_a = O(h^2)
-\tag{22.9}\]</span></span></p>
+\tag{22.11}\]</span></span></p>
 <p>гэж дүрсэлдэг, энд <span class="math inline">\(E_a\)</span> = ойролцоо локал таслалтын алдаа.</p>
-<p><a href="#eq-22-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.9</span></a> -ээс локал алдаа алхмын квадрат болон дифференциал тэгшитгэлийн нэгдүгээр уламжлалтай пропорциональ болохыг харж байна. Глобал таслалтын алдаа <span class="math inline">\(O(h)\)</span>, өөрөөр хэлбэл алхмын хэмжээтэй пропорциональ болохыг ч харуулж болно <span class="citation" data-cites="carnahan1969">(<a href="references.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Эдгээр ажиглалт зарим хэрэгтэй дүгнэлтэд хүргэнэ:</p>
+<p><a href="#eq-22-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.11</span></a> -ээс локал алдаа алхмын квадрат болон дифференциал тэгшитгэлийн нэгдүгээр уламжлалтай пропорциональ болохыг харж байна. Глобал таслалтын алдаа <span class="math inline">\(O(h)\)</span>, өөрөөр хэлбэл алхмын хэмжээтэй пропорциональ болохыг ч харуулж болно <span class="citation" data-cites="carnahan1969">(<a href="references.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Эдгээр ажиглалт зарим хэрэгтэй дүгнэлтэд хүргэнэ:</p>
 <ol type="1">
 <li>Алхмыг багасгаж глобал алдааг бууруулж болно.</li>
 <li>Суурь функц (дифференциал тэгшитгэлийн шийд) шугаман бол арга алдаагүй таамаглал өгнө, учир нь шулуун шугамын хоёрдугаар уламжлал тэг.</li>
@@ -979,7 +979,7 @@ E_a = O(h^2)
 <p>Тогтворжилтод шаардагдах алхмын хэмжээний талаарх ойлголтыг маш энгийн дифференциал тэгшитгэл судалж авч болно:</p>
 <p><span id="eq-22-12"><span class="math display">\[
 \frac{dy}{dt} = -ay
-\tag{22.10}\]</span></span></p>
+\tag{22.12}\]</span></span></p>
 <p><span class="math inline">\(y(0) = y_0\)</span> бол математик анализаар шийдийг</p>
 <p><span class="math display">\[
 y = y_0 e^{-at}
@@ -989,14 +989,14 @@ y = y_0 e^{-at}
 <p><span class="math display">\[
 y_{i+1} = y_i + \frac{dy_i}{dt}h
 \]</span></p>
-<p><a href="#eq-22-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.10</span></a> -ыг орлуулбал</p>
+<p><a href="#eq-22-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.12</span></a> -ыг орлуулбал</p>
 <p><span class="math display">\[
 y_{i+1} = y_i - a y_i h
 \]</span></p>
 <p>буюу</p>
 <p><span id="eq-22-13"><span class="math display">\[
 y_{i+1} = y_i(1 - ah)
-\tag{22.11}\]</span></span></p>
+\tag{22.13}\]</span></span></p>
 <p>Хаалтан дахь <span class="math inline">\(1 - ah\)</span> хэмжигдэхүүнийг <em>өсгөлтийн коэффициент</em> (amplification factor) гэнэ. Түүний абсолют утга нэгээс их бол шийд хязгааргүй өснө. Иймд тогтворжилт алхмын хэмжээ <span class="math inline">\(h\)</span>-ээс хамаарах нь тодорхой. Өөрөөр хэлбэл, <span class="math inline">\(h &gt; 2/a\)</span> бол <span class="math inline">\(i \to \infty\)</span> үед <span class="math inline">\(|y_i| \to \infty\)</span>. Энэ шинжилгээнд үндэслэн Эйлерийн аргыг <em>нөхцөлт тогтвортой</em> (conditionally stable) гэдэг.</p>
 <p>Аргаас үл хамааран алдаа нь үргэлж өсдөг зарим дифференциал тэгшитгэл байдгийг анхаарна уу. Ийм тэгшитгэлийг <em>муу нөхцөлт</em> (ill-conditioned) гэнэ.</p>
 <p>Нарийвчлалгүй байдал, тогтворгүй байдлыг ихэвчлэн андуурдаг. Энэ нь магадгүй (а) хоёулаа тоон шийд эвдрэх нөхцөлийг илэрхийлдэг, (б) хоёулаа алхмын хэмжээнээс хамаардгаас болдог. Гэвч эдгээр нь тусдаа асуудал. Жишээлбэл, нарийвчлал муутай арга маш тогтвортой байж болно. Бид 23-р бүлэгт хатуу системийг хэлэлцэхдээ энэ сэдэв рүү буцна.</p>
@@ -1047,7 +1047,7 @@ y_{i+1} = y_i(1 - ah)
 </figure>
 </div>
 <p>Функц эхлээд <code>h</code> өсөлтөөр үл хамаарах хувьсагчийн хүссэн мужид <code>t</code> массив үүсгэнэ. Алхмын хэмжээ мужийг бүхэл тоогоор хуваахгүй тохиолдолд сүүлийн утга мужийн эцсийн утгад хүрэхгүй. Ийм бол цуваа бүхэл мужийг хамрахын тулд эцсийн утгыг <code>t</code> массивт нэмнэ. Мөн хамааран хувьсагчийн <code>y</code> массивыг үүсгэж, эхний элементэд <code>y0</code>-ийг онооно.</p>
-<p>Энэ үед Эйлерийн арга <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.3</span></a>-ыг энгийн давталтаар хэрэгжүүлнэ:</p>
+<p>Энэ үед Эйлерийн арга <a href="#eq-22-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.5</span></a>-ыг энгийн давталтаар хэрэгжүүлнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    y[i<span class="op">+</span><span class="dv">1</span>] <span class="op">=</span> y[i] <span class="op">+</span> dydt(t[i],y[i],<span class="op">*</span>args)<span class="op">*</span>(t[i<span class="op">+</span><span class="dv">1</span>]<span class="op">-</span>t[i])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Үл хамаарах ба хамааран хувьсагчийн харгалзах утгууд дээрх уламжлалын утгыг үүсгэхэд <code>dydt</code> функцийг хэрхэн хэрэглэснийг анзаар. Мөн хугацааны алхмыг <code>t</code> массивын хөрш утгуудын ялгаварт үндэслэн автоматаар тооцсоныг анзаар. Эцсийн завсрыг тохируулсан байж болох тул энд <code>h</code>-г хэрэглэхгүй байх нь чухал.</p>
@@ -1101,34 +1101,34 @@ y_{i+1} = y_i(1 - ah)
 <p>Эйлерийн аргад завсрын эхэн дэх налуу</p>
 <p><span id="eq-22-14"><span class="math display">\[
 y_i' = f(t_i, y_i)
-\tag{22.12}\]</span></span></p>
+\tag{22.14}\]</span></span></p>
 <p>-г <span class="math inline">\(y_{i+1}\)</span> рүү шугаман экстраполяци хийхэд хэрэглэснийг сана:</p>
 <p><span id="eq-22-15"><span class="math display">\[
 y_{i+1}^0 = y_i + f(t_i, y_i)h
-\tag{22.13}\]</span></span></p>
-<p>Стандарт Эйлерийн аргад бид энд зогсох байсан. Харин Хойны аргад <a href="#eq-22-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.13</span></a> -аар тооцсон <span class="math inline">\(y_{i+1}^0\)</span> эцсийн хариу биш, завсрын таамаглал. Иймээс бид түүнийг <span class="math inline">\(0\)</span> дээд индексээр ялгасан. <a href="#eq-22-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.13</span></a> -ыг <em>таамаглагч тэгшитгэл</em> (predictor equation) гэнэ. Тэр завсрын төгсгөл дэх налууг тооцоолох боломж олгох үнэлгээ өгнө:</p>
+\tag{22.15}\]</span></span></p>
+<p>Стандарт Эйлерийн аргад бид энд зогсох байсан. Харин Хойны аргад <a href="#eq-22-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.15</span></a> -аар тооцсон <span class="math inline">\(y_{i+1}^0\)</span> эцсийн хариу биш, завсрын таамаглал. Иймээс бид түүнийг <span class="math inline">\(0\)</span> дээд индексээр ялгасан. <a href="#eq-22-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.15</span></a> -ыг <em>таамаглагч тэгшитгэл</em> (predictor equation) гэнэ. Тэр завсрын төгсгөл дэх налууг тооцоолох боломж олгох үнэлгээ өгнө:</p>
 <p><span id="eq-22-16"><span class="math display">\[
 y_{i+1}' = f(t_{i+1}, y_{i+1}^0)
-\tag{22.14}\]</span></span></p>
-<p>Ийнхүү хоёр налууг <a href="#eq-22-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.12</span></a> нийлүүлж завсрын дундаж налуу гаргаж болно:</p>
+\tag{22.16}\]</span></span></p>
+<p>Ийнхүү хоёр налууг <a href="#eq-22-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.14</span></a> нийлүүлж завсрын дундаж налуу гаргаж болно:</p>
 <p><span class="math display">\[
 \bar{y}' = \frac{f(t_i,y_i) + f(t_{i+1}, y_{i+1}^0)}{2}
 \]</span></p>
 <p>Дараа нь энэ дундаж налуугаар Эйлерийн аргыг хэрэглэн <span class="math inline">\(y_i\)</span>-ээс <span class="math inline">\(y_{i+1}\)</span> рүү шугаман экстраполяци хийнэ:</p>
 <p><span id="eq-22-17"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(t_i,y_i) + f(t_{i+1}, y_{i+1}^0)}{2}h
-\tag{22.15}\]</span></span></p>
+\tag{22.17}\]</span></span></p>
 <p>үүнийг <em>засварлагч тэгшитгэл</em> (corrector equation) гэнэ.</p>
 <p>Хойны арга бол <em>таамаглагч–засварлагч</em> (predictor-corrector) хандлага. Дөнгөж гаргасанчлан түүнийг товчоор дараах байдлаар илэрхийлж болно.</p>
 <p>Таамаглагч (<a href="#fig-22-4" class="quarto-xref">Зураг&nbsp;<span>22.4</span></a> а):</p>
 <p><span id="eq-22-18"><span class="math display">\[
 y_{i+1}^0 = y_i^m + f(t_i, y_i^m)h
-\tag{22.16}\]</span></span></p>
+\tag{22.18}\]</span></span></p>
 <p>Засварлагч (<a href="#fig-22-4" class="quarto-xref">Зураг&nbsp;<span>22.4</span></a> б):</p>
 <p><span id="eq-22-19"><span class="math display">\[
 y_{i+1}^j = y_i^m + \frac{f(t_i, y_i^m) + f(t_{i+1}, y_{i+1}^{j-1})}{2}h \qquad (j = 1, 2, \ldots, m)
-\tag{22.17}\]</span></span></p>
-<p><a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.17</span></a> -д <span class="math inline">\(y_{i+1}\)</span> тэнцүүгийн тэмдгийн хоёр талд байгаа тул түүнийг заасанчлан давталтат байдлаар хэрэглэж болно. Өөрөөр хэлбэл, <span class="math inline">\(y_{i+1}\)</span>-ийн сайжруулсан үнэлгээ гаргахын тулд хуучин үнэлгээг давтан хэрэглэж болно. Үйл явцыг <a href="#fig-22-5" class="quarto-xref">Зураг&nbsp;<span>22.5</span></a> -д дүрслэв.</p>
+\tag{22.19}\]</span></span></p>
+<p><a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.19</span></a> -д <span class="math inline">\(y_{i+1}\)</span> тэнцүүгийн тэмдгийн хоёр талд байгаа тул түүнийг заасанчлан давталтат байдлаар хэрэглэж болно. Өөрөөр хэлбэл, <span class="math inline">\(y_{i+1}\)</span>-ийн сайжруулсан үнэлгээ гаргахын тулд хуучин үнэлгээг давтан хэрэглэж болно. Үйл явцыг <a href="#fig-22-5" class="quarto-xref">Зураг&nbsp;<span>22.5</span></a> -д дүрслэв.</p>
 <div id="fig-22-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-22-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1174,7 +1174,7 @@ y_1' = f(t_1, y_1^0) = 4e^{0.8(1)} - 0.5(5) = 6.402164
 <p><span class="math display">\[
 \bar{y}' = \frac{3 + 6.402164}{2} = 4.701082
 \]</span></p>
-<p>Дараа нь энэ үр дүнг засварлагч <a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.17</span></a>-д орлуулж <span class="math inline">\(t = 1\)</span> дэх таамаглалыг гаргана:</p>
+<p>Дараа нь энэ үр дүнг засварлагч <a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.19</span></a>-д орлуулж <span class="math inline">\(t = 1\)</span> дэх таамаглалыг гаргана:</p>
 <p><span class="math display">\[
 y_1^1 = 2 + 4.701082(1) = 6.701082
 \]</span></p>
@@ -1182,7 +1182,7 @@ y_1^1 = 2 + 4.701082(1) = 6.701082
 <p><span class="math display">\[
 |\varepsilon_a| = \left|\frac{6.701082 - 5}{6.701082}\right| \times 100\% = 25.39\%
 \]</span></p>
-<p>Одоо шинэ үр дүнг <a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.17</span></a> -ийн баруун талд буцаан орлуулж <span class="math inline">\(y_1\)</span>-ийн үнэлгээг нарийвчилж болно:</p>
+<p>Одоо шинэ үр дүнг <a href="#eq-22-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.19</span></a> -ийн баруун талд буцаан орлуулж <span class="math inline">\(y_1\)</span>-ийн үнэлгээг нарийвчилж болно:</p>
 <p><span class="math display">\[
 y_1^2 = 2 + \frac{3 + 4e^{0.8(1)} - 0.5(6.701082)}{2}1 = 6.275811
 \]</span></p>
@@ -1283,40 +1283,40 @@ y_1^3 = 2 + \frac{3 + 4e^{0.8(1)} - 0.5(6.275811)}{2}1 = 6.382129
 </div>
 </div>
 </div>
-<p>Хойны аргын локал алдааны талаарх ойлголтыг тэр трапецын дүрэмтэй холбоотой болохыг ухаарснаар авч болно. Өмнөх жишээнд уламжлал хамааран хувьсагч <span class="math inline">\(y\)</span>, үл хамаарах хувьсагч <span class="math inline">\(t\)</span> хоёрын функц байсан. Дифференциал тэгшитгэл зөвхөн үл хамаарах хувьсагчийн функц байдаг олон гишүүнт зэрэг тохиолдолд таамаглагч алхам <a href="#eq-22-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.16</span></a> шаардлагагүй бөгөөд засварлагчийг давталт бүрд зөвхөн нэг удаа хэрэглэнэ. Ийм тохиолдолд техникийг товчоор</p>
+<p>Хойны аргын локал алдааны талаарх ойлголтыг тэр трапецын дүрэмтэй холбоотой болохыг ухаарснаар авч болно. Өмнөх жишээнд уламжлал хамааран хувьсагч <span class="math inline">\(y\)</span>, үл хамаарах хувьсагч <span class="math inline">\(t\)</span> хоёрын функц байсан. Дифференциал тэгшитгэл зөвхөн үл хамаарах хувьсагчийн функц байдаг олон гишүүнт зэрэг тохиолдолд таамаглагч алхам <a href="#eq-22-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.18</span></a> шаардлагагүй бөгөөд засварлагчийг давталт бүрд зөвхөн нэг удаа хэрэглэнэ. Ийм тохиолдолд техникийг товчоор</p>
 <p><span id="eq-22-20"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(t_i) + f(t_{i+1})}{2}h
-\tag{22.18}\]</span></span></p>
+\tag{22.20}\]</span></span></p>
 <p>гэж илэрхийлнэ.</p>
-<p><a href="#eq-22-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.18</span></a> -ийн баруун талын хоёр дахь гишүүн трапецын дүрэм <a href="19.html#eq-19-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.11</span></a>-тэй төстэйг анзаар. Хоёр аргын холбоог</p>
+<p><a href="#eq-22-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.20</span></a> -ийн баруун талын хоёр дахь гишүүн трапецын дүрэм <a href="19.html#eq-19-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.11</span></a>-тэй төстэйг анзаар. Хоёр аргын холбоог</p>
 <p><span id="eq-22-21"><span class="math display">\[
 \frac{dy}{dt} = f(t)
-\tag{22.19}\]</span></span></p>
+\tag{22.21}\]</span></span></p>
 <p>энгийн дифференциал тэгшитгэлээс эхэлж албан ёсоор харуулж болно. Энэ тэгшитгэлийг интегралчлалаар <span class="math inline">\(y\)</span>-ийн хувьд бодож болно:</p>
 <p><span id="eq-22-22"><span class="math display">\[
 \int_{y_i}^{y_{i+1}} dy = \int_{t_i}^{t_{i+1}} f(t)\,dt
-\tag{22.20}\]</span></span></p>
+\tag{22.22}\]</span></span></p>
 <p>үүнээс</p>
 <p><span id="eq-22-23"><span class="math display">\[
 y_{i+1} - y_i = \int_{t_i}^{t_{i+1}} f(t)\,dt
-\tag{22.21}\]</span></span></p>
+\tag{22.23}\]</span></span></p>
 <p>буюу</p>
 <p><span id="eq-22-24"><span class="math display">\[
 y_{i+1} = y_i + \int_{t_i}^{t_{i+1}} f(t)\,dt
-\tag{22.22}\]</span></span></p>
+\tag{22.24}\]</span></span></p>
 <p>Трапецын дүрэм <a href="19.html#eq-19-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.11</span></a></p>
 <p><span id="eq-22-25"><span class="math display">\[
 \int_{t_i}^{t_{i+1}} f(t)\,dt = \frac{f(t_i) + f(t_{i+1})}{2}h
-\tag{22.23}\]</span></span></p>
-<p>гэж тодорхойлогддогийг сана, энд <span class="math inline">\(h = t_{i+1} - t_i\)</span>. <a href="#eq-22-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.23</span></a> -ыг <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.22</span></a> -д орлуулбал</p>
+\tag{22.25}\]</span></span></p>
+<p>гэж тодорхойлогддогийг сана, энд <span class="math inline">\(h = t_{i+1} - t_i\)</span>. <a href="#eq-22-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.25</span></a> -ыг <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.24</span></a> -д орлуулбал</p>
 <p><span id="eq-22-26"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(t_i) + f(t_{i+1})}{2}h
-\tag{22.24}\]</span></span></p>
-<p>нь <a href="#eq-22-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.18</span></a> -той тэнцүү. Иймээс Хойны аргыг заримдаа трапецын дүрэм гэж нэрлэдэг.</p>
-<p><a href="#eq-22-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.24</span></a> трапецын дүрмийн шууд илэрхийлэл тул локал таслалтын алдаа <a href="19.html#eq-19-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.14</span></a></p>
+\tag{22.26}\]</span></span></p>
+<p>нь <a href="#eq-22-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.20</span></a> -той тэнцүү. Иймээс Хойны аргыг заримдаа трапецын дүрэм гэж нэрлэдэг.</p>
+<p><a href="#eq-22-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.26</span></a> трапецын дүрмийн шууд илэрхийлэл тул локал таслалтын алдаа <a href="19.html#eq-19-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.14</span></a></p>
 <p><span id="eq-22-27"><span class="math display">\[
 E_t = -\frac{f''(\xi)}{12}h^3
-\tag{22.25}\]</span></span></p>
+\tag{22.27}\]</span></span></p>
 <p>-ээр өгөгдөнө, энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(t_i\)</span>, <span class="math inline">\(t_{i+1}\)</span> хооронд. Иймд яг шийд квадрат функц үед дифференциал тэгшитгэлийн хоёрдугаар уламжлал тэг тул арга хоёрдугаар эрэмбийнх. Үүнээс гадна локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>. Иймээс алхмыг багасгахад алдаа Эйлерийн аргаас хурдан буурна.</p>
 </section>
 <section id="sec-22-3-2" class="level3" data-number="22.3.2">
@@ -1324,7 +1324,7 @@ E_t = -\frac{f''(\xi)}{12}h^3
 <p><a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> Эйлерийн аргын өөр нэг энгийн өөрчлөлтийг дүрсэлнэ. <em>Дундаж цэгийн арга</em> (midpoint method) гэж нэрлэдэг энэ техник Эйлерийн аргаар завсрын дундаж цэг дэх <span class="math inline">\(y\)</span>-ийн утгыг таамаглана (<a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> а):</p>
 <p><span id="eq-22-28"><span class="math display">\[
 y_{i+1/2} = y_i + f(t_i, y_i)\frac{h}{2}
-\tag{22.26}\]</span></span></p>
+\tag{22.28}\]</span></span></p>
 <div id="fig-22-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-22-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1338,34 +1338,34 @@ y_{i+1/2} = y_i + f(t_i, y_i)\frac{h}{2}
 <p>Дараа нь энэ таамагласан утгаар дундаж цэг дэх налууг тооцоолно:</p>
 <p><span id="eq-22-29"><span class="math display">\[
 y_{i+1/2}' = f(t_{i+1/2}, y_{i+1/2})
-\tag{22.27}\]</span></span></p>
+\tag{22.29}\]</span></span></p>
 <p>үүнийг бүхэл завсрын дундаж налуугийн хүчинтэй ойролцоолол гэж үзнэ. Дараа нь энэ налуугаар <span class="math inline">\(t_i\)</span>-ээс <span class="math inline">\(t_{i+1}\)</span> рүү шугаман экстраполяци хийнэ (<a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> б):</p>
 <p><span id="eq-22-30"><span class="math display">\[
 y_{i+1} = y_i + f(t_{i+1/2}, y_{i+1/2})h
-\tag{22.28}\]</span></span></p>
-<p><span class="math inline">\(y_{i+1}\)</span> хоёр талд байхгүй тул засварлагч <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.28</span></a>-ийг Хойны аргад хийсэн шиг шийдийг сайжруулахын тулд давталтат байдлаар хэрэглэх боломжгүйг анзаар.</p>
+\tag{22.30}\]</span></span></p>
+<p><span class="math inline">\(y_{i+1}\)</span> хоёр талд байхгүй тул засварлагч <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.30</span></a>-ийг Хойны аргад хийсэн шиг шийдийг сайжруулахын тулд давталтат байдлаар хэрэглэх боломжгүйг анзаар.</p>
 <p>Хойны аргыг хэлэлцсэний адил дундаж цэгийн аргыг ч Ньютон–Котесын интегралчлалын томьёотой холбож болно. Дундаж цэгийн арга гэж нэрлэдэг хамгийн энгийн задгай Ньютон–Котесын томьёог</p>
 <p><span id="eq-22-31"><span class="math display">\[
 \int_a^b f(x)\,dx \cong (b-a)f(x_1)
-\tag{22.29}\]</span></span></p>
+\tag{22.31}\]</span></span></p>
 <p>гэж дүрсэлж болохыг <a href="19.html#tbl-19-4" class="quarto-xref">Хүснэгт&nbsp;<span>19.4</span></a> -өөс сана, энд <span class="math inline">\(x_1\)</span> нь <span class="math inline">\((a,b)\)</span> завсрын дундаж цэг. Одоогийн тохиолдлын тэмдэглэгээгээр</p>
 <p><span id="eq-22-32"><span class="math display">\[
 \int_{t_i}^{t_{i+1}} f(t)\,dt \cong hf(t_{i+1/2})
-\tag{22.30}\]</span></span></p>
-<p>гэж илэрхийлж болно. Энэ томьёог <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.22</span></a> -д орлуулбал <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.28</span></a> гарна. Ийнхүү Хойны аргыг трапецын дүрэм гэж нэрлэж болдгийн адил дундаж цэгийн арга суурь болсон интегралчлалын томьёоноосоо нэрээ авсан.</p>
-<p>Дундаж цэгийн арга таамаглалын завсрын дундаж цэг дэх налуугийн үнэлгээг ашигладаг тул Эйлерийн аргаас давуу. Төв төгсгөлөг ялгавар урагшаа, арагшаа хувилбараас уламжлалын илүү сайн ойролцоолол болохыг тоон дифференциалчлалын хэлэлцүүлгээс (<a href="4.html#sec-4-3-4" class="quarto-xref"><span>Хэсэг 4.3.4</span></a>) сана. Ижил утгаар <a href="#eq-22-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.27</span></a> зэрэг төв ойролцоолол <span class="math inline">\(O(h^2)\)</span> локал таслалтын алдаатай, харин Эйлерийн аргын урагшаа ойролцоолол <span class="math inline">\(O(h)\)</span> алдаатай. Улмаар дундаж цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>.</p>
+\tag{22.32}\]</span></span></p>
+<p>гэж илэрхийлж болно. Энэ томьёог <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.24</span></a> -д орлуулбал <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.30</span></a> гарна. Ийнхүү Хойны аргыг трапецын дүрэм гэж нэрлэж болдгийн адил дундаж цэгийн арга суурь болсон интегралчлалын томьёоноосоо нэрээ авсан.</p>
+<p>Дундаж цэгийн арга таамаглалын завсрын дундаж цэг дэх налуугийн үнэлгээг ашигладаг тул Эйлерийн аргаас давуу. Төв төгсгөлөг ялгавар урагшаа, арагшаа хувилбараас уламжлалын илүү сайн ойролцоолол болохыг тоон дифференциалчлалын хэлэлцүүлгээс (<a href="4.html#sec-4-3-4" class="quarto-xref"><span>Хэсэг 4.3.4</span></a>) сана. Ижил утгаар <a href="#eq-22-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.29</span></a> зэрэг төв ойролцоолол <span class="math inline">\(O(h^2)\)</span> локал таслалтын алдаатай, харин Эйлерийн аргын урагшаа ойролцоолол <span class="math inline">\(O(h)\)</span> алдаатай. Улмаар дундаж цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>.</p>
 </section>
 </section>
 <section id="sec-22-4" class="level2" data-number="22.4">
 <h2 data-number="22.4" class="anchored" data-anchor-id="sec-22-4"><span class="header-section-number">22.4</span> Рунге–Куттын аргууд</h2>
-<p>Рунге–Куттын (RK) аргууд дээд эрэмбийн уламжлал тооцоолохыг шаардалгүйгээр Тейлорын цувааны хандлагын нарийвчлалд хүрнэ. Олон хувилбар бий боловч бүгдийг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.2</span></a> -ийн ерөнхий хэлбэрт оруулж болно:</p>
+<p>Рунге–Куттын (RK) аргууд дээд эрэмбийн уламжлал тооцоолохыг шаардалгүйгээр Тейлорын цувааны хандлагын нарийвчлалд хүрнэ. Олон хувилбар бий боловч бүгдийг <a href="#eq-22-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.4</span></a> -ийн ерөнхий хэлбэрт оруулж болно:</p>
 <p><span id="eq-22-33"><span class="math display">\[
 y_{i+1} = y_i + \phi h
-\tag{22.31}\]</span></span></p>
+\tag{22.33}\]</span></span></p>
 <p>энд <span class="math inline">\(\phi\)</span>-г <em>өсөлтийн функц</em> гэх бөгөөд завсрын төлөөлөх налуу гэж тайлбарлаж болно. Өсөлтийн функцийг ерөнхий хэлбэрээр</p>
 <p><span id="eq-22-34"><span class="math display">\[
 \phi = a_1 k_1 + a_2 k_2 + \cdots + a_n k_n
-\tag{22.32}\]</span></span></p>
+\tag{22.34}\]</span></span></p>
 <p>гэж бичиж болно, энд <span class="math inline">\(a\)</span>-үүд тогтмол, <span class="math inline">\(k\)</span>-үүд нь</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1377,13 +1377,13 @@ k_n &amp;= f(t_i + p_{n-1}h,\; y_i + q_{n-1,1}k_1 h + q_{n-1,2}k_2 h + \cdots + 
 \end{aligned}
 \]</span></p>
 <p>энд <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>-үүд тогтмол. <span class="math inline">\(k\)</span>-үүд рекуррент хамаарал болохыг анзаар. Өөрөөр хэлбэл, <span class="math inline">\(k_1\)</span> нь <span class="math inline">\(k_2\)</span>-ын тэгшитгэлд, <span class="math inline">\(k_2\)</span> нь <span class="math inline">\(k_3\)</span>-ын тэгшитгэлд орох гэх мэт. <span class="math inline">\(k\)</span> бүр функцийн нэг үнэлгээ тул энэ рекурс RK аргуудыг компьютерийн тооцоонд үр ашигтай болгодог.</p>
-<p><span class="math inline">\(n\)</span>-ээр заасан өсөлтийн функцийн гишүүний янз бүрийн тоог хэрэглэж янз бүрийн төрлийн RK арга зохиож болно. <span class="math inline">\(n = 1\)</span>-тэй нэгдүгээр эрэмбийн RK арга үнэндээ Эйлерийн арга болохыг анхаарна уу. <span class="math inline">\(n\)</span>-ийг сонгомогц <span class="math inline">\(a\)</span>, <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>-ийн утгыг <a href="#eq-22-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.31</span></a> -ыг Тейлорын цувааны задаргааны гишүүдтэй тэнцүүлж тодорхойлно. Иймд ядаж доод эрэмбийн хувилбаруудад гишүүний тоо <span class="math inline">\(n\)</span> ихэвчлэн хандлагын эрэмбийг илэрхийлнэ. Жишээлбэл, <a href="#sec-22-4-1" class="quarto-xref"><span>Хэсэг 22.4.1</span></a> -т хоёрдугаар эрэмбийн RK аргууд хоёр гишүүнтэй <span class="math inline">\((n = 2)\)</span> өсөлтийн функц хэрэглэнэ. Дифференциал тэгшитгэлийн шийд квадрат функц бол эдгээр хоёрдугаар эрэмбийн арга яг гарна. Үүнээс гадна гаргалгааны явцад <span class="math inline">\(h^3\)</span> ба түүнээс дээш гишүүдийг хаядаг тул локал таслалтын алдаа <span class="math inline">\(O(h^3)\)</span>, глобал алдаа <span class="math inline">\(O(h^2)\)</span>. <a href="#sec-22-4-2" class="quarto-xref"><span>Хэсэг 22.4.2</span></a> -т глобал таслалтын алдаа нь <span class="math inline">\(O(h^4)\)</span> байх дөрөвдүгээр эрэмбийн RK арга <span class="math inline">\((n = 4)\)</span>-ыг танилцуулна.</p>
+<p><span class="math inline">\(n\)</span>-ээр заасан өсөлтийн функцийн гишүүний янз бүрийн тоог хэрэглэж янз бүрийн төрлийн RK арга зохиож болно. <span class="math inline">\(n = 1\)</span>-тэй нэгдүгээр эрэмбийн RK арга үнэндээ Эйлерийн арга болохыг анхаарна уу. <span class="math inline">\(n\)</span>-ийг сонгомогц <span class="math inline">\(a\)</span>, <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>-ийн утгыг <a href="#eq-22-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a> -ыг Тейлорын цувааны задаргааны гишүүдтэй тэнцүүлж тодорхойлно. Иймд ядаж доод эрэмбийн хувилбаруудад гишүүний тоо <span class="math inline">\(n\)</span> ихэвчлэн хандлагын эрэмбийг илэрхийлнэ. Жишээлбэл, <a href="#sec-22-4-1" class="quarto-xref"><span>Хэсэг 22.4.1</span></a> -т хоёрдугаар эрэмбийн RK аргууд хоёр гишүүнтэй <span class="math inline">\((n = 2)\)</span> өсөлтийн функц хэрэглэнэ. Дифференциал тэгшитгэлийн шийд квадрат функц бол эдгээр хоёрдугаар эрэмбийн арга яг гарна. Үүнээс гадна гаргалгааны явцад <span class="math inline">\(h^3\)</span> ба түүнээс дээш гишүүдийг хаядаг тул локал таслалтын алдаа <span class="math inline">\(O(h^3)\)</span>, глобал алдаа <span class="math inline">\(O(h^2)\)</span>. <a href="#sec-22-4-2" class="quarto-xref"><span>Хэсэг 22.4.2</span></a> -т глобал таслалтын алдаа нь <span class="math inline">\(O(h^4)\)</span> байх дөрөвдүгээр эрэмбийн RK арга <span class="math inline">\((n = 4)\)</span>-ыг танилцуулна.</p>
 <section id="sec-22-4-1" class="level3" data-number="22.4.1">
 <h3 data-number="22.4.1" class="anchored" data-anchor-id="sec-22-4-1"><span class="header-section-number">22.4.1</span> Хоёрдугаар эрэмбийн Рунге–Куттын аргууд</h3>
-<p><a href="#eq-22-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.31</span></a> -ын хоёрдугаар эрэмбийн хувилбар</p>
+<p><a href="#eq-22-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a> -ын хоёрдугаар эрэмбийн хувилбар</p>
 <p><span id="eq-22-35"><span class="math display">\[
 y_{i+1} = y_i + (a_1 k_1 + a_2 k_2)h
-\tag{22.33}\]</span></span></p>
+\tag{22.35}\]</span></span></p>
 <p>энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1391,30 +1391,30 @@ k_1 &amp;= f(t_i, y_i) &amp;&amp; \text{(22.35a)} \\
 k_2 &amp;= f(t_i + p_1 h,\; y_i + q_{11}k_1 h) &amp;&amp; \text{(22.35b)}
 \end{aligned}
 \]</span></p>
-<p><span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span>-ийн утгыг <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a> -ыг хоёрдугаар эрэмбийн Тейлорын цуваатай тэнцүүлж тодорхойлно. Ингэснээр дөрвөн үл мэдэгдэх тогтмолыг үнэлэх гурван тэгшитгэл гаргаж болно <span class="citation" data-cites="chapra2010">(дэлгэрэнгүйг <a href="references.html#ref-chapra2010" role="doc-biblioref">Chapra and Canale 2010</a>-оос үз)</span>. Гурван тэгшитгэл:</p>
+<p><span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span>-ийн утгыг <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.35</span></a> -ыг хоёрдугаар эрэмбийн Тейлорын цуваатай тэнцүүлж тодорхойлно. Ингэснээр дөрвөн үл мэдэгдэх тогтмолыг үнэлэх гурван тэгшитгэл гаргаж болно <span class="citation" data-cites="chapra2010">(дэлгэрэнгүйг <a href="references.html#ref-chapra2010" role="doc-biblioref">Chapra and Canale 2010</a>-оос үз)</span>. Гурван тэгшитгэл:</p>
 <p><span id="eq-22-36"><span class="math display">\[
 a_1 + a_2 = 1
-\tag{22.34}\]</span></span></p>
+\tag{22.36}\]</span></span></p>
 <p><span id="eq-22-37"><span class="math display">\[
 a_2 p_1 = 1/2
-\tag{22.35}\]</span></span></p>
+\tag{22.37}\]</span></span></p>
 <p><span id="eq-22-38"><span class="math display">\[
 a_2 q_{11} = 1/2
-\tag{22.36}\]</span></span></p>
-<p>Дөрвөн үл мэдэгдэгчтэй гурван тэгшитгэлтэй тул эдгээрийг дутуу тодорхойлогдсон гэнэ. Иймд бусад гурвыг тодорхойлохын тулд үл мэдэгдэгчийн нэгний утгыг урьдчилан авах ёстой. <span class="math inline">\(a_2\)</span>-ийн утгыг заасан гэж бодъё. Тэгвэл <a href="#eq-22-36" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.34</span></a> -аас <a href="#eq-22-38" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.36</span></a> -ыг хамтад нь бодож:</p>
+\tag{22.38}\]</span></span></p>
+<p>Дөрвөн үл мэдэгдэгчтэй гурван тэгшитгэлтэй тул эдгээрийг дутуу тодорхойлогдсон гэнэ. Иймд бусад гурвыг тодорхойлохын тулд үл мэдэгдэгчийн нэгний утгыг урьдчилан авах ёстой. <span class="math inline">\(a_2\)</span>-ийн утгыг заасан гэж бодъё. Тэгвэл <a href="#eq-22-36" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.36</span></a> -аас <a href="#eq-22-38" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.38</span></a> -ыг хамтад нь бодож:</p>
 <p><span id="eq-22-39"><span class="math display">\[
 a_1 = 1 - a_2
-\tag{22.37}\]</span></span></p>
+\tag{22.39}\]</span></span></p>
 <p><span id="eq-22-40"><span class="math display">\[
 p_1 = q_{11} = \frac{1}{2a_2}
-\tag{22.38}\]</span></span></p>
+\tag{22.40}\]</span></span></p>
 <p><span class="math inline">\(a_2\)</span>-д төгсгөлгүй олон утга сонгож болох тул хоёрдугаар эрэмбийн RK арга төгсгөлгүй олон. Дифференциал тэгшитгэлийн шийд квадрат, шугаман эсвэл тогтмол бол бүх хувилбар яг ижил үр дүн өгнө. Харин шийд илүү төвөгтэй үед (ихэвчлэн тийм байдаг) өөр өөр үр дүн өгнө. Хамгийн түгээмэл хэрэглэдэг, илүүд үздэг гурван хувилбарыг дараа танилцуулна.</p>
 <section id="давталтгүй-хойны-арга-a_2-12" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="давталтгүй-хойны-арга-a_2-12">Давталтгүй Хойны арга <span class="math inline">\((a_2 = 1/2)\)</span></h4>
-<p><span class="math inline">\(a_2\)</span>-г <span class="math inline">\(1/2\)</span> гэж авбал <a href="#eq-22-39" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.37</span></a>, <a href="#eq-22-40" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.38</span></a> -ийг <span class="math inline">\(a_1 = 1/2\)</span>, <span class="math inline">\(p_1 = q_{11} = 1\)</span> гэж бодож болно. Эдгээр параметрийг <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a> -д орлуулбал</p>
+<p><span class="math inline">\(a_2\)</span>-г <span class="math inline">\(1/2\)</span> гэж авбал <a href="#eq-22-39" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.39</span></a>, <a href="#eq-22-40" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.40</span></a> -ийг <span class="math inline">\(a_1 = 1/2\)</span>, <span class="math inline">\(p_1 = q_{11} = 1\)</span> гэж бодож болно. Эдгээр параметрийг <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.35</span></a> -д орлуулбал</p>
 <p><span id="eq-22-41"><span class="math display">\[
 y_{i+1} = y_i + \left(\frac{1}{2}k_1 + \frac{1}{2}k_2\right)h
-\tag{22.39}\]</span></span></p>
+\tag{22.41}\]</span></span></p>
 <p>энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1426,10 +1426,10 @@ k_2 &amp;= f(t_i + h,\; y_i + k_1 h) &amp;&amp; \text{(22.41b)}
 </section>
 <section id="дундаж-цэгийн-арга-a_2-1" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="дундаж-цэгийн-арга-a_2-1">Дундаж цэгийн арга <span class="math inline">\((a_2 = 1)\)</span></h4>
-<p><span class="math inline">\(a_2\)</span>-г <span class="math inline">\(1\)</span> гэж авбал <span class="math inline">\(a_1 = 0\)</span>, <span class="math inline">\(p_1 = q_{11} = 1/2\)</span> бөгөөд <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a></p>
+<p><span class="math inline">\(a_2\)</span>-г <span class="math inline">\(1\)</span> гэж авбал <span class="math inline">\(a_1 = 0\)</span>, <span class="math inline">\(p_1 = q_{11} = 1/2\)</span> бөгөөд <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.35</span></a></p>
 <p><span id="eq-22-42"><span class="math display">\[
 y_{i+1} = y_i + k_2 h
-\tag{22.40}\]</span></span></p>
+\tag{22.42}\]</span></span></p>
 <p>болно, энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1441,10 +1441,10 @@ k_2 &amp;= f(t_i + h/2,\; y_i + k_1 h/2) &amp;&amp; \text{(22.42b)}
 </section>
 <section id="ралстоны-арга-a_2-34" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="ралстоны-арга-a_2-34">Ралстоны арга <span class="math inline">\((a_2 = 3/4)\)</span></h4>
-<p><span class="citation" data-cites="ralston1962">Ralston (<a href="references.html#ref-ralston1962" role="doc-biblioref">1962</a>)</span>, <span class="citation" data-cites="ralston1978">Ralston and Rabinowitz (<a href="references.html#ref-ralston1978" role="doc-biblioref">1978</a>)</span> нар <span class="math inline">\(a_2 = 3/4\)</span> сонгох нь хоёрдугаар эрэмбийн RK алгоритмуудын таслалтын алдааны хамгийн бага хязгаарыг өгдгийг тодорхойлсон. Энэ хувилбарт <span class="math inline">\(a_1 = 1/4\)</span>, <span class="math inline">\(p_1 = q_{11} = 2/3\)</span> бөгөөд <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.33</span></a></p>
+<p><span class="citation" data-cites="ralston1962">Ralston (<a href="references.html#ref-ralston1962" role="doc-biblioref">1962</a>)</span>, <span class="citation" data-cites="ralston1978">Ralston and Rabinowitz (<a href="references.html#ref-ralston1978" role="doc-biblioref">1978</a>)</span> нар <span class="math inline">\(a_2 = 3/4\)</span> сонгох нь хоёрдугаар эрэмбийн RK алгоритмуудын таслалтын алдааны хамгийн бага хязгаарыг өгдгийг тодорхойлсон. Энэ хувилбарт <span class="math inline">\(a_1 = 1/4\)</span>, <span class="math inline">\(p_1 = q_{11} = 2/3\)</span> бөгөөд <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.35</span></a></p>
 <p><span id="eq-22-43"><span class="math display">\[
 y_{i+1} = y_i + \left(\frac{1}{4}k_1 + \frac{3}{4}k_2\right)h
-\tag{22.41}\]</span></span></p>
+\tag{22.43}\]</span></span></p>
 <p>болно, энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1469,7 +1469,7 @@ k_2 &amp;= f\left(t_i + \frac{2}{3}h,\; y_i + \frac{2}{3}k_1 h\right) &amp;&amp;
 </div>
 <p><span id="eq-22-44"><span class="math display">\[
 y_{i+1} = y_i + \frac{1}{6}(k_1 + 2k_2 + 2k_3 + k_4)h
-\tag{22.42}\]</span></span></p>
+\tag{22.44}\]</span></span></p>
 <p>энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1479,7 +1479,7 @@ k_3 &amp;= f\left(t_i + \frac{1}{2}h,\; y_i + \frac{1}{2}k_2 h\right) &amp;&amp;
 k_4 &amp;= f(t_i + h,\; y_i + k_3 h) &amp;&amp; \text{(22.44d)}
 \end{aligned}
 \]</span></p>
-<p>Зөвхөн <span class="math inline">\(t\)</span>-ийн функц болох дифференциал тэгшитгэлд сонгодог дөрөвдүгээр эрэмбийн RK арга Симпсоны <span class="math inline">\(1/3\)</span> дүрэмтэй төстэйг анзаар. Үүнээс гадна дөрөвдүгээр эрэмбийн RK арга завсрын сайжруулсан дундаж налуу гаргахын тулд налуугийн олон үнэлгээ боловсруулдаг гэдгээрээ Хойны хандлагатай төстэй. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(k\)</span> бүр налууг илэрхийлнэ. Дараа нь <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.42</span></a> сайжруулсан налуу гаргахын тулд эдгээрийн жигнэсэн дунджийг авна.</p>
+<p>Зөвхөн <span class="math inline">\(t\)</span>-ийн функц болох дифференциал тэгшитгэлд сонгодог дөрөвдүгээр эрэмбийн RK арга Симпсоны <span class="math inline">\(1/3\)</span> дүрэмтэй төстэйг анзаар. Үүнээс гадна дөрөвдүгээр эрэмбийн RK арга завсрын сайжруулсан дундаж налуу гаргахын тулд налуугийн олон үнэлгээ боловсруулдаг гэдгээрээ Хойны хандлагатай төстэй. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(k\)</span> бүр налууг илэрхийлнэ. Дараа нь <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a> сайжруулсан налуу гаргахын тулд эдгээрийн жигнэсэн дунджийг авна.</p>
 <div id="fig-22-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-22-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1541,7 +1541,7 @@ y(1.0) &amp;= 2 + 4.201037(1.0) = 6.201037
 <p>Тав ба түүнээс дээш эрэмбийн RK арга боловсруулах бүрэн боломжтой. Жишээлбэл, Бутчерын <span class="citation" data-cites="butcher1964">(<a href="references.html#ref-butcher1964" role="doc-biblioref">Butcher 1964</a>)</span> тавдугаар эрэмбийн RK аргыг</p>
 <p><span id="eq-22-45"><span class="math display">\[
 y_{i+1} = y_i + \frac{1}{90}(7k_1 + 32k_3 + 12k_4 + 32k_5 + 7k_6)h
-\tag{22.43}\]</span></span></p>
+\tag{22.45}\]</span></span></p>
 <p>гэж бичнэ, энд</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1567,15 +1567,15 @@ k_6 &amp;= f\left(t_i + h,\; y_i - \tfrac{3}{7}k_1 h + \tfrac{2}{7}k_2 h + \tfra
 &amp;\ \ \vdots \\
 \frac{dy_n}{dt} &amp;= f_n(t, y_1, y_2, \ldots, y_n)
 \end{aligned}
-\tag{22.44}\]</span></span></p>
+\tag{22.46}\]</span></span></p>
 <p>гэж дүрсэлж болно. Ийм системийг бодоход <span class="math inline">\(t\)</span>-ийн эхлэх утган дээр <span class="math inline">\(n\)</span> анхны нөхцөл мэдэгдэж байх шаардлагатай.</p>
 <p>Жишээ нь энэ бүлгийн эхэнд тавьсан банжи үсрэгчийн хурд, байрлалын тооцоо. Үсрэлтийн чөлөөт уналтын хэсэгт энэ бодлого дараах дифференциал тэгшитгэлийн системийг бодохтой тэнцэнэ:</p>
 <p><span id="eq-22-47"><span class="math display">\[
 \frac{dx}{dt} = v
-\tag{22.45}\]</span></span></p>
+\tag{22.47}\]</span></span></p>
 <p><span id="eq-22-48"><span class="math display">\[
 \frac{dv}{dt} = g - \frac{c_d}{m}v^2
-\tag{22.46}\]</span></span></p>
+\tag{22.48}\]</span></span></p>
 <p>Үсрэгч үсэрдэг хөдөлгөөнгүй тавцанг <span class="math inline">\(x = 0\)</span> гэж тодорхойлбол анхны нөхцөл <span class="math inline">\(x(0) = v(0) = 0\)</span>.</p>
 <section id="sec-22-5-1" class="level3" data-number="22.5.1">
 <h3 data-number="22.5.1" class="anchored" data-anchor-id="sec-22-5-1"><span class="header-section-number">22.5.1</span> Эйлерийн арга</h3>
@@ -1596,7 +1596,7 @@ k_6 &amp;= f\left(t_i + h,\; y_i - \tfrac{3}{7}k_1 h + \tfrac{2}{7}k_2 h + \tfra
 <p><span class="math display">\[
 v(t) = \sqrt{\frac{gm}{c_d}}\tanh\left(\sqrt{\frac{gc_d}{m}}t\right)
 \]</span></p>
-<p>гэдгийг сана. Энэ үр дүнг <a href="#eq-22-47" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.45</span></a> -д орлуулж интегралчилбал зайн аналитик шийд гарна:</p>
+<p>гэдгийг сана. Энэ үр дүнг <a href="#eq-22-47" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.47</span></a> -д орлуулж интегралчилбал зайн аналитик шийд гарна:</p>
 <p><span class="math display">\[
 x(t) = \frac{m}{c_d}\ln\left[\cosh\left(\sqrt{\frac{gc_d}{m}}t\right)\right]
 \]</span></p>
@@ -1718,7 +1718,7 @@ v &amp;= 19.62 + \left(9.81 - \frac{0.25}{68.1}(19.62)^2\right)2 = 36.41368
 </section>
 <section id="sec-22-5-2" class="level3" data-number="22.5.2">
 <h3 data-number="22.5.2" class="anchored" data-anchor-id="sec-22-5-2"><span class="header-section-number">22.5.2</span> Рунге–Куттын аргууд</h3>
-<p>Энэ бүлгийн дээд эрэмбийн RK аргуудын алийг нь ч тэгшитгэлийн системд хэрэглэж болно. Гэхдээ налууг тодорхойлоход анхаарах ёстой. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> үүнийг дөрөвдүгээр эрэмбийн аргад зөв хийх арга замыг дүрслэхэд тустай. Өөрөөр хэлбэл, бид эхлээд анхны утган дээрх бүх хувьсагчийн налууг боловсруулна. Дараа нь эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-гаар завсрын дундаж цэг дэх хамааран хувьсагчдын таамаглал хийнэ. Эдгээр дундаж цэгийн утгаар эргээд дундаж цэг дэх налуугийн олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ийг тооцоолно. Дараа нь эдгээр шинэ налууг эхлэх цэг рүү буцааж авч дундаж цэгийн таамаглалын өөр олонлог хийх бөгөөд энэ нь дундаж цэг дэх налуугийн шинэ таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-д хүргэнэ. Дараа нь эдгээрээр завсрын төгсгөл дэх таамаглал хийж, тэдгээрээр завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-г боловсруулна. Эцэст нь <span class="math inline">\(k\)</span>-үүдийг өсөлтийн функцүүдийн олонлог болгон нийлүүлж <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.42</span></a> эхлэл рүү буцаан авчирч эцсийн таамаглал хийнэ. Дараах жишээ энэ хандлагыг дүрслэнэ.</p>
+<p>Энэ бүлгийн дээд эрэмбийн RK аргуудын алийг нь ч тэгшитгэлийн системд хэрэглэж болно. Гэхдээ налууг тодорхойлоход анхаарах ёстой. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> үүнийг дөрөвдүгээр эрэмбийн аргад зөв хийх арга замыг дүрслэхэд тустай. Өөрөөр хэлбэл, бид эхлээд анхны утган дээрх бүх хувьсагчийн налууг боловсруулна. Дараа нь эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-гаар завсрын дундаж цэг дэх хамааран хувьсагчдын таамаглал хийнэ. Эдгээр дундаж цэгийн утгаар эргээд дундаж цэг дэх налуугийн олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ийг тооцоолно. Дараа нь эдгээр шинэ налууг эхлэх цэг рүү буцааж авч дундаж цэгийн таамаглалын өөр олонлог хийх бөгөөд энэ нь дундаж цэг дэх налуугийн шинэ таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-д хүргэнэ. Дараа нь эдгээрээр завсрын төгсгөл дэх таамаглал хийж, тэдгээрээр завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-г боловсруулна. Эцэст нь <span class="math inline">\(k\)</span>-үүдийг өсөлтийн функцүүдийн олонлог болгон нийлүүлж <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a> эхлэл рүү буцаан авчирч эцсийн таамаглал хийнэ. Дараах жишээ энэ хандлагыг дүрслэнэ.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1732,7 +1732,7 @@ v &amp;= 19.62 + \left(9.81 - \frac{0.25}{68.1}(19.62)^2\right)2 = 36.41368
 <p><strong>Бодлогын өгөгдөл</strong></p>
 <p>Жишээ 22.4-т авч үзсэн бодлогыг дөрөвдүгээр эрэмбийн RK аргаар бодно уу.</p>
 <p><strong>Бодолт</strong></p>
-<p>Эхлээд дифференциал тэгшитгэлүүдийг <a href="#eq-22-46" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a> -гийн функцийн хэлбэрээр илэрхийлэх нь тохиромжтой:</p>
+<p>Эхлээд дифференциал тэгшитгэлүүдийг <a href="#eq-22-46" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.46</span></a> -гийн функцийн хэлбэрээр илэрхийлэх нь тохиромжтой:</p>
 <p><span class="math display">\[
 \begin{aligned}
 \frac{dx}{dt} &amp;= f_1(t,x,v) = v \\
@@ -1788,7 +1788,7 @@ k_{4,1} &amp;= f_1(2, 18.9134, 18.9634) = 18.9634 \\
 k_{4,2} &amp;= f_2(2, 18.9134, 18.9634) = 8.4898
 \end{aligned}
 \]</span></p>
-<p>Дараа нь <span class="math inline">\(k\)</span>-ийн утгуудаар <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.42</span></a> тооцоолж болно:</p>
+<p>Дараа нь <span class="math inline">\(k\)</span>-ийн утгуудаар <a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a> тооцоолж болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x(2) &amp;= 0 + \frac{1}{6}\left[0 + 2(9.8100 + 9.4567) + 18.9634\right]2 = 19.1656 \\
@@ -2033,10 +2033,10 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 <p><em>Махчин–олзны загварыг</em> (predator-prey model) XX зууны эхээр Италийн математикч Вито Вольтерра, Америкийн биологич Альфред Лотка нар бие даан боловсруулсан. Иймээс эдгээр тэгшитгэлийг ихэвчлэн <em>Лотка–Вольтеррагийн тэгшитгэл</em> гэнэ. Хамгийн энгийн хувилбар нь дараах хос дифференциал тэгшитгэл:</p>
 <p><span id="eq-22-49"><span class="math display">\[
 \frac{dx}{dt} = ax - bxy
-\tag{22.47}\]</span></span></p>
+\tag{22.49}\]</span></span></p>
 <p><span id="eq-22-50"><span class="math display">\[
 \frac{dy}{dt} = -cy + dxy
-\tag{22.48}\]</span></span></p>
+\tag{22.50}\]</span></span></p>
 <p>энд <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> = харгалзан олз ба махчны тоо, <span class="math inline">\(a\)</span> = олзны өсөлтийн хурд, <span class="math inline">\(c\)</span> = махчны үхлийн хурд, <span class="math inline">\(b\)</span>, <span class="math inline">\(d\)</span> = харгалзан махчин–олзны харилцан үйлчлэл олзны үхэл, махчны өсөлтөд нөлөөлөхийг тодорхойлох хурд. Хос шугаман (үржвэр хэлбэрийн, <span class="math inline">\(x \cdot y\)</span> агуулсан) гишүүд ийм тэгшитгэлийг шугаман бус болгодог. Тэгшитгэл бүр хоёр хамааран хувьсагчийг агуулдаг тул тэгшитгэлүүд мөн холбоост.</p>
 <p>Агаар мандлын шингэний динамикт үндэслэсэн энгийн шугаман бус загварын жишээ бол Америкийн цаг уурч Эдвард Лоренцын бүтээсэн <em>Лоренцын тэгшитгэл</em>:</p>
 <p><span class="math display">\[
@@ -2118,7 +2118,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 </figure>
 </div>
 <p>Харин таслалтын алдаа нь хамаагүй бага тул RK4 арга ижил хугацааны алхамтай сайн үр дүн өгнө. <a href="#fig-22-10" class="quarto-xref">Зураг&nbsp;<span>22.10</span></a> в-гийн адил хугацаагаар мөчлөгт хэв маяг гарч ирнэ. Махчны популяци эхэндээ бага тул олз экспоненциалаар өснө. Тодорхой үед олз маш олон болж махчны популяци өсөж эхэлнэ. Эцэст нь олширсон махчид олзыг цөөрүүлнэ. Энэ бууралт эргээд махчдыг цөөрөхөд хүргэнэ. Эцэст нь үйл явц дахин давтагдана. Хүлээсэнчлэн махчны оргил олзныхоос хоцорч байгааг анзаар. Мөн үйл явц тогтмол үетэй, өөрөөр хэлбэл тодорхой хугацаанд давтагддагийг ажигла.</p>
-<p>Илүү нарийвчлалтай RK4 шийдийн фазын хавтгайн дүрслэл (<a href="#fig-22-10" class="quarto-xref">Зураг&nbsp;<span>22.10</span></a> г) махчин, олзны харилцан үйлчлэл битүү, цагийн зүүний эсрэг тойрог замтай тэнцэхийг харуулна. Сонирхолтой нь, тойрог замын төвд тайван буюу <em>эгзэгтэй цэг</em> (critical point) бий. Энэ цэгийн яг байрлалыг <a href="#eq-22-49" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.47</span></a>, <a href="#eq-22-50" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.48</span></a> -г тогтонги төлөвт <span class="math inline">\((dy/dt = dx/dt = 0)\)</span> тавьж, <span class="math inline">\((x,y) = (0,0)\)</span> ба <span class="math inline">\((c/d, a/b)\)</span> гэж бодож тодорхойлж болно. Эхнийх нь махчин ч, олз ч байхгүйгээс эхэлбэл юу ч болохгүй гэсэн тривиал үр дүн. Сүүлийнх нь илүү сонирхолтой: анхны нөхцөлийг <span class="math inline">\(x = c/d\)</span>, <span class="math inline">\(y = a/b\)</span> гэж тавибал уламжлалууд тэг болж популяци тогтмол хэвээр үлдэнэ.</p>
+<p>Илүү нарийвчлалтай RK4 шийдийн фазын хавтгайн дүрслэл (<a href="#fig-22-10" class="quarto-xref">Зураг&nbsp;<span>22.10</span></a> г) махчин, олзны харилцан үйлчлэл битүү, цагийн зүүний эсрэг тойрог замтай тэнцэхийг харуулна. Сонирхолтой нь, тойрог замын төвд тайван буюу <em>эгзэгтэй цэг</em> (critical point) бий. Энэ цэгийн яг байрлалыг <a href="#eq-22-49" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.49</span></a>, <a href="#eq-22-50" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.50</span></a> -г тогтонги төлөвт <span class="math inline">\((dy/dt = dx/dt = 0)\)</span> тавьж, <span class="math inline">\((x,y) = (0,0)\)</span> ба <span class="math inline">\((c/d, a/b)\)</span> гэж бодож тодорхойлж болно. Эхнийх нь махчин ч, олз ч байхгүйгээс эхэлбэл юу ч болохгүй гэсэн тривиал үр дүн. Сүүлийнх нь илүү сонирхолтой: анхны нөхцөлийг <span class="math inline">\(x = c/d\)</span>, <span class="math inline">\(y = a/b\)</span> гэж тавибал уламжлалууд тэг болж популяци тогтмол хэвээр үлдэнэ.</p>
 <p>Одоо ижил хандлагаар <span class="math inline">\(a = 10\)</span>, <span class="math inline">\(b = 8/3\)</span>, <span class="math inline">\(r = 28\)</span> параметрийн утгатай Лоренцын тэгшитгэлийн траекторыг судалъя. <span class="math inline">\(x = y = z = 5\)</span> анхны нөхцөл хэрэглэж <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(20\)</span> хүртэл интегралчилна. Энэ тохиолдолд бид RK4 аргаар <span class="math inline">\(0.03125\)</span> хугацааны алхамтай шийд гаргана.</p>
 <p>Үр дүн Лотка–Вольтеррагийн тэгшитгэлийн зан төлөвөөс эрс өөр. <a href="#fig-22-11" class="quarto-xref">Зураг&nbsp;<span>22.11</span></a> -д харуулсанчлан <span class="math inline">\(x\)</span> хувьсагч сөргөөс эерэг утга руу үсчсэн, бараг санамсаргүй хэлбэлзлийн хэв маягтай мэт. Бусад <span class="math inline">\(y\)</span>, <span class="math inline">\(z\)</span> хувьсагч ч төстэй зан төлөв үзүүлнэ. Гэхдээ хэв маяг санамсаргүй шинжтэй ч хэлбэлзлийн давтамж, далайц нэлээд тогтвортой харагдана.</p>
 <div id="fig-22-11" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2144,7 +2144,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 </figcaption>
 </figure>
 </div>
-<p>Хоёр хувьсагчийн проекцоос гадна Python-ы Matplotlib модуль гурван хэмжээст фазын хавтгайн график харуулах боломжтой:</p>
+<p>Хоёр хувьсагчийн проекцоос гадна Python-ийн Matplotlib модуль гурван хэмжээст фазын хавтгайн график харуулах боломжтой:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> mpl_toolkits.mplot3d <span class="im">import</span> Axes3D</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>fig1 <span class="op">=</span> plt.figure(figsize<span class="op">=</span>[<span class="fl">7.</span>,<span class="fl">4.</span>])</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> fig1.add_subplot(<span class="dv">111</span>,projection<span class="op">=</span><span class="st">'3d'</span>)</span>
@@ -2160,7 +2160,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 <img src="image/fig-22-13.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-22-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;22.13: Python-ы Matplotlib модулиар үүсгэсэн Лоренцын тэгшитгэлийн гурван хэмжээст фазын дүрслэл.
+Зураг&nbsp;22.13: Python-ийн Matplotlib модулиар үүсгэсэн Лоренцын тэгшитгэлийн гурван хэмжээст фазын дүрслэл.
 </figcaption>
 </figure>
 </div>

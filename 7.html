@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1545,7 +1545,7 @@ f(x_1, x_2) = 2 + x_1 - x_2 + 2x_1^2 + 2x_1 x_2 + x_2^2
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>result <span class="op">=</span> minimize(f,x0)</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>xmin <span class="op">=</span> result.x</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>энд <code>xmin</code> нь <span class="math inline">\(f(x)\)</span> функцийн нэр болох <code>f</code>-ийн минимумыг өгөх <span class="math inline">\(x\)</span>-ийн утга юм. Анхны таамаг нь <code>x0</code>. Олон хэмжээст оновчлолын хувьд <code>x0</code> нь анхны таамгуудын массив байх ба <code>xmin</code> нь минимумд харгалзах үл хамаарах хувьсагчдын утгуудын массив байна. <code>result</code> объект нь шийдийн олон шинж чанарыг агуулна. Энд бид <code>x</code> шинж чанар буюу шийдийг нь харуулж байна.</p>
-<p><code>minimize</code> функц нь хүчирхэг бөгөөд олон талт юм. Энэ нь нэмэлт <code>method='solvername'</code> аргументаар дамжуулан 14 өөр бодох аргаас сонгох боломжийг олгодог. Энд бид зөвхөн функцийн утгуудыг ашигладаг (уламжлал шаарддаггүй) бөгөөд гөлгөр бус функцүүдтэй ажиллах чадвартай шууд хайлтын арга болох Нелдер-Мидийн (Nelder-Mead) алгоритмыг ашиглан Жишээ 7.4-ийн бодлогыг хэрхэн бодохыг харуулья:</p>
+<p><code>minimize</code> функц нь хүчирхэг бөгөөд олон талт юм. Энэ нь нэмэлт <code>method='solvername'</code> аргументаар дамжуулан 14 өөр бодох аргаас сонгох боломжийг олгодог. Энд бид зөвхөн функцийн утгуудыг ашигладаг (уламжлал шаарддаггүй) бөгөөд гөлгөр бус функцүүдтэй ажиллах чадвартай шууд хайлтын арга болох Нелдер–Мидийн (Nelder-Mead) алгоритмыг ашиглан Жишээ 7.4-ийн бодлогыг хэрхэн бодохыг харуулья:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> f(x):</span>
@@ -1632,7 +1632,7 @@ Minimum potential energy = -9.64 N*cm</code></pre>
 </section>
 <section id="sec-7-problems" class="level2" data-number="7.5">
 <h2 data-number="7.5" class="anchored" data-anchor-id="sec-7-problems"><span class="header-section-number">7.5</span> Бодлогууд</h2>
-<p><strong>7.1</strong> <a href="#eq-e7-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>7.2</span></a> -ийн язгуурыг тодорхойлохын тулд Ньютон-Рафсоны аргын гурван давталтыг гүйцэтгэнэ үү. Жишээ 7.1-ийн параметрийн утгууд болон <span class="math inline">\(t = 3\text{ с}\)</span> анхны таамгийг ашиглана уу.</p>
+<p><strong>7.1</strong> <a href="#eq-e7-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>7.2</span></a> -ийн язгуурыг тодорхойлохын тулд Ньютон–Рафсоны аргын гурван давталтыг гүйцэтгэнэ үү. Жишээ 7.1-ийн параметрийн утгууд болон <span class="math inline">\(t = 3\text{ с}\)</span> анхны таамгийг ашиглана уу.</p>
 <p><strong>7.2</strong> Дараах томьёо өгөгдөв:</p>
 <p><span class="math display">\[
 f(x) = -x^2 + 8x - 12
@@ -1807,7 +1807,7 @@ f(x, y) = 5x^2 - 5xy + 2.5y^2 - x - 1.5y
 </figure>
 </div>
 <p>энд <span class="math inline">\(x =\)</span> төгсгөлийн шилжилт, <span class="math inline">\(y =\)</span> төгсгөлийн момент. <span class="math inline">\(f(x, y)\)</span>-ийг минимумчлах <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн утгуудыг олно уу.</p>
-<p><strong>7.31</strong> <em>Стритер-Фелпсийн загварыг (Streeter-Phelps model)</em> бохир ус цутгах цэгийн доод талын гол дахь ууссан хүчилтөрөгчийн концентрацийг тооцоолоход ашиглаж болно (<a href="#fig-p7-31" class="quarto-xref">Зураг&nbsp;<span>7.17</span></a>):</p>
+<p><strong>7.31</strong> <em>Стритер–Фелпсийн загварыг (Streeter-Phelps model)</em> бохир ус цутгах цэгийн доод талын гол дахь ууссан хүчилтөрөгчийн концентрацийг тооцоолоход ашиглаж болно (<a href="#fig-p7-31" class="quarto-xref">Зураг&nbsp;<span>7.17</span></a>):</p>
 <p><span id="eq-p7-31"><span class="math display">\[
 o = o_s - \frac{k_d L_o}{k_d + k_s - k_a}\left(e^{-k_a t} - e^{-(k_d + k_s)t}\right) - \frac{S_b}{k_a}\left(1 - e^{-k_a t}\right)
 \tag{7.14}\]</span></span></p>

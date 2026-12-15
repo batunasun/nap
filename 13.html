@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1454,6 +1454,19 @@ Eigenvectors are:
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="ch">\n</span><span class="st">Resonant frequencies in Hz:</span><span class="ch">\n</span><span class="st">'</span>,wn)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>Resonant frequencies in Hz:
  [4.20663 2.93242 1.20079]</code></pre>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>NumPy-ийн шинэ хувилбаруудад <code>np.linalg.eig</code> нь хувийн утгуудыг бүгд бодит байсан ч комплекс төрлөөр (<code>complex128</code>) буцаадаг. Тиймээс дээрх гаралтууд <code>[698.59819+0.j 339.47789+0.j 56.92392+0.j]</code> хэлбэртэй харагдана. Бодит хэсгийг <code>e = e.real</code> гэж авбал номд харуулсантай ижил гаралт гарна.</p>
+</div>
+</div>
 <p>Харгалзах хувийн векторуудыг гурав дахь давхрын далайц нэгтэй тэнцүү байхаар масштаблаж болно.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>vt <span class="op">=</span> np.zeros((<span class="dv">3</span>,<span class="dv">3</span>))</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">3</span>):</span>

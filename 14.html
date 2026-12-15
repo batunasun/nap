@@ -616,7 +616,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ы түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -816,7 +816,7 @@ F_U = c_d v^2
 </section>
 <section id="sec-14-1" class="level2" data-number="14.1">
 <h2 data-number="14.1" class="anchored" data-anchor-id="sec-14-1"><span class="header-section-number">14.1</span> Статистикийн тойм</h2>
-<p>Хамгийн бага квадратын регрессийг тайлбарлахын өмнө статистикийн зарим үндсэн ойлголтыг эхлээд сөхөж харъя. Үүнд гистограммын диаграммаар өгөгдлийн олонлогийн тархалтыг ажиглах, мөн дундаж, стандарт хазайлт, үлдэгдлийн квадратын нийлбэр зэрэг түүврийн статистикуудыг тооцоолох зэрэг орно. Мөн өгөгдлийн хэлбэлзлийг тайлбарлахад хамгийн түгээмэл хэрэглэгддэг хэвийн тархалтыг авч үзнэ. Үүнээс гадна эдгээр статистикийг тооцоолж, тайлбарлах зургуудыг гаргахад Python-ыг хэрхэн ашиглаж болохыг харуулна. Хэрэв та эдгээр сэдвийг сайн мэддэг бол 14.2-р хэсэг рүү шууд шилжиж болно, гэхдээ энд ашигласан Python кодод анхаарал хандуулахыг зөвлөе.</p>
+<p>Хамгийн бага квадратын регрессийг тайлбарлахын өмнө статистикийн зарим үндсэн ойлголтыг эхлээд сөхөж харъя. Үүнд гистограммын диаграммаар өгөгдлийн олонлогийн тархалтыг ажиглах, мөн дундаж, стандарт хазайлт, үлдэгдлийн квадратын нийлбэр зэрэг түүврийн статистикуудыг тооцоолох зэрэг орно. Мөн өгөгдлийн хэлбэлзлийг тайлбарлахад хамгийн түгээмэл хэрэглэгддэг хэвийн тархалтыг авч үзнэ. Үүнээс гадна эдгээр статистикийг тооцоолж, тайлбарлах зургуудыг гаргахад Python-ийг хэрхэн ашиглаж болохыг харуулна. Хэрэв та эдгээр сэдвийг сайн мэддэг бол 14.2-р хэсэг рүү шууд шилжиж болно, гэхдээ энд ашигласан Python кодод анхаарал хандуулахыг зөвлөе.</p>
 <section id="sec-14-1-1" class="level3" data-number="14.1.1">
 <h3 data-number="14.1.1" class="anchored" data-anchor-id="sec-14-1-1"><span class="header-section-number">14.1.1</span> Тодорхойлох статистик</h3>
 <p>Инженерийн судалгааны явцад ямар нэг хэмжигдэхүүнийг хэд хэдэн удаа хэмжсэн гэж бодъё. Жишээлбэл, <a href="#tbl-14-2" class="quarto-xref">Хүснэгт&nbsp;<span>14.2</span></a> -т барилгын гангийн дээжүүд дээр хэмжсэн дулааны тэлэлтийн коэффициентийн 24 заалт агуулагдаж байна. Эдгээр заалтууд ямар нэг хүчин зүйл буюу хувьсагчаас, жишээлбэл дээжүүдийг хэмжсэн дараалал, дээжүүдийн найрлагын мэдэгдэхүйц өөрчлөлт (ийм зүйл болох магадлал бага) зэргээс хамаарсан хандлагатай байхыг бид хүлээхгүй, гэхдээ шаардлагатай бол үүнийг шалгаж болно. Хэрэв дээжүүдийг мөр дагуу зүүнээс баруун тийш хэмжсэн бол хэмжилтийг дээжийн дарааллын эсрэг зурсан график иймэрхүү байна:</p>
@@ -1451,7 +1451,7 @@ Bin boundaries:
 </figure>
 </div>
 <p>Тархалтын муруйг өгөгдлийн тоо 24 болон бин-ийн өргөн 0.05-аар үржүүлж баганан диаграмтай хэрхэн тааруулсныг анзаарна уу.</p>
-<p>Тохиромжтой байдлын үүднээс Python-ий <code>pylab</code> модуль нь гистограммын өгөгдлийг тооцоолж, баганан диаграмм байгуулдаг <code>hist</code> функцийг өгдөг. Энд мөн хэвийн тархалтын муруйг нэмж болно.</p>
+<p>Тохиромжтой байдлын үүднээс Python-ийн <code>pylab</code> модуль нь гистограммын өгөгдлийг тооцоолж, баганан диаграмм байгуулдаг <code>hist</code> функцийг өгдөг. Энд мөн хэвийн тархалтын муруйг нэмж болно.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>pylab.figure()</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>pylab.hist(ce,bins<span class="op">=</span><span class="dv">8</span>,<span class="bu">range</span><span class="op">=</span>[<span class="fl">6.39</span>,<span class="fl">6.79</span>])</span>
@@ -1472,7 +1472,7 @@ Bin boundaries:
 </section>
 <section id="sec-14-2" class="level2" data-number="14.2">
 <h2 data-number="14.2" class="anchored" data-anchor-id="sec-14-2"><span class="header-section-number">14.2</span> Санамсаргүй тоо ба загварчлал</h2>
-<p>Энэ хэсэгт бид Python-ы NumPy <code>random</code> дэд модулийн өгөгдсөн статистик тархалтыг дагасан санамсаргүй тоонуудын дарааллыг гаргадаг функцүүдийг тайлбарлана. Бид жигд болон хэвийн тархалтыг онцлон үзэх боловч өөр олон тархалтын сонголт бий.</p>
+<p>Энэ хэсэгт бид Python-ийн NumPy <code>random</code> дэд модулийн өгөгдсөн статистик тархалтыг дагасан санамсаргүй тоонуудын дарааллыг гаргадаг функцүүдийг тайлбарлана. Бид жигд болон хэвийн тархалтыг онцлон үзэх боловч өөр олон тархалтын сонголт бий.</p>
 <section id="sec-14-2-1" class="level3" data-number="14.2.1">
 <h3 data-number="14.2.1" class="anchored" data-anchor-id="sec-14-2-1"><span class="header-section-number">14.2.1</span> Жигд тархалтаас санамсаргүй тоо үүсгэх</h3>
 <p>Ерөнхийдөө жигд тархалтын нягтын функц нь:</p>
@@ -1480,7 +1480,7 @@ Bin boundaries:
 f(x) = \frac{1}{b-a} \qquad a \le x \le b
 \]</span></p>
 <p>Энэ нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-ийн хоорондох дурын дэд завсарт <span class="math inline">\(x\)</span>-ийн утга орох магадлал тогтмол гэсэн үг юм. Анхаарах зүйл: бодит санамсаргүй хувьсагчийн тархалтын хувьд <span class="math inline">\(x\)</span>-ийн тухайн нэг утгын магадлал тэг бөгөөд энэ нь <span class="math inline">\(x\)</span> тэнхлэг дээрх нэг цэгийн доорх <span class="math inline">\(f\)</span>-ийн талбайтай харгалзана.</p>
-<p>Жигд тархалтаас авсан <span class="math inline">\(n\)</span> санамсаргүй тоог <code>ndarray</code> хэлбэрээр гаргадаг Python-ы суурилагдсан функцийн синтакс нь:</p>
+<p>Жигд тархалтаас авсан <span class="math inline">\(n\)</span> санамсаргүй тоог <code>ndarray</code> хэлбэрээр гаргадаг Python-ийн суурилагдсан функцийн синтакс нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>xvals <span class="op">=</span> numpy.random.uniform(a,b,n)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1497,7 +1497,7 @@ f(x) = \frac{1}{b-a} \qquad a \le x \le b
 <p><span class="math display">\[
 v = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{g c_d}{m}}\, t\right)
 \]</span></p>
-<p><span class="math inline">\(m = 68.1\ \text{кг}\)</span> боловч <span class="math inline">\(c_d\)</span> нь нарийн мэдэгдэхгүй гэж үзье. Жишээлбэл, түүнийг 0.225-аас 0.275 хүртэлх санамсаргүй утгатай, өөрөөр хэлбэл <span class="math inline">\(0.25\ \text{кг/м}\)</span> дундаж утгын эргэн тойронд ойролцоогоор <span class="math inline">\(\pm 10\%\)</span> гэж үзэж болно. Python-ы NumPy <code>random.uniform</code> функцийг ашиглан өгөгдсөн завсарт <span class="math inline">\(c_d\)</span>-ийн 1,000 санамсаргүй утгыг үүсгэж, дараа нь эдгээр утгыг ашиглан <span class="math inline">\(t = 4\ \text{с}\)</span> дахь хурдны 1,000 утгыг тооцоолно уу. <span class="math inline">\(c_d\)</span> ба <span class="math inline">\(v\)</span>-ийн утгуудыг гистограммын диаграммаар харуулна уу.</p>
+<p><span class="math inline">\(m = 68.1\ \text{кг}\)</span> боловч <span class="math inline">\(c_d\)</span> нь нарийн мэдэгдэхгүй гэж үзье. Жишээлбэл, түүнийг 0.225-аас 0.275 хүртэлх санамсаргүй утгатай, өөрөөр хэлбэл <span class="math inline">\(0.25\ \text{кг/м}\)</span> дундаж утгын эргэн тойронд ойролцоогоор <span class="math inline">\(\pm 10\%\)</span> гэж үзэж болно. Python-ийн NumPy <code>random.uniform</code> функцийг ашиглан өгөгдсөн завсарт <span class="math inline">\(c_d\)</span>-ийн 1,000 санамсаргүй утгыг үүсгэж, дараа нь эдгээр утгыг ашиглан <span class="math inline">\(t = 4\ \text{с}\)</span> дахь хурдны 1,000 утгыг тооцоолно уу. <span class="math inline">\(c_d\)</span> ба <span class="math inline">\(v\)</span>-ийн утгуудыг гистограммын диаграммаар харуулна уу.</p>
 <p><strong>Бодолт</strong></p>
 <p><span class="math inline">\(c_d\)</span>-ийн санамсаргүй тоо үүсгэхээс өмнө эхлээд дундаж хурдыг тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -1571,7 +1571,7 @@ Sample std dev = 0.0144</code></pre>
 </section>
 <section id="sec-14-2-2" class="level3" data-number="14.2.2">
 <h3 data-number="14.2.2" class="anchored" data-anchor-id="sec-14-2-2"><span class="header-section-number">14.2.2</span> Хэвийн тархалтаас санамсаргүй тоо үүсгэх</h3>
-<p>Хэвийн тархалтаас авсан <span class="math inline">\(n\)</span> санамсаргүй тоог <code>ndarray</code> хэлбэрээр гаргадаг Python-ы суурилагдсан функцийн синтакс нь:</p>
+<p>Хэвийн тархалтаас авсан <span class="math inline">\(n\)</span> санамсаргүй тоог <code>ndarray</code> хэлбэрээр гаргадаг Python-ийн суурилагдсан функцийн синтакс нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>xvals <span class="op">=</span> numpy.random.normal(mu,sigma,n)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>энд <code>mu</code> = тархалтын дундаж, <code>sigma</code> = стандарт хазайлт. Гурав дахь аргументыг <code>...,n)</code>-ийн оронд <code>...,n,m)</code> гэж өгвөл <span class="math inline">\(n \times m\)</span> хоёр хэмжээст массив буцаах боломжтой.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -1624,10 +1624,23 @@ Sample std dev = 0.0144</code></pre>
 <span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'% Variation of velocity = </span><span class="sc">{0:7.2f}</span><span class="st"> %'</span>.<span class="bu">format</span>(range_v<span class="op">/</span>avg_v<span class="op">*</span><span class="dv">100</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>Mean = 0.2500
 Sigma = 0.0144
-Sample mean = 0.2495
-Sample std dev = 0.0145
-Average velocity = 33.1251 m/s
-% Variation of velocity = 3.01 %</code></pre>
+Sample mean = 0.2505
+Sample std dev = 0.0146
+Average velocity = 33.1040 m/s
+% Variation of velocity = 5.86 %</code></pre>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Орчуулагчийн тэмдэглэл
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Англи эхэд энэ жишээний хурдны хувьсал <span class="math inline">\(3.01\%\)</span> гэж гарсан нь Жишээ 14.3-ын жигд тархалтын үр дүнтэй яг ижил бөгөөд хэвийн тархалтын хувьд гарах боломжгүй утга юм: скриптийг 2 000 удаа давтан ажиллуулахад энэ үзүүлэлт <span class="math inline">\(4.4\)</span>–<span class="math inline">\(7.5\%\)</span> (медиан нь ойролцоогоор <span class="math inline">\(5.6\%\)</span>) хооронд гарсан. Хэвийн тархалтын сүүл урт тул 1 000 түүвэрт жигд тархалтынхаас өргөн мужийн утгууд орж, хурдны хамгийн их ба бага утгын зөрүү томордог. Дээрх гаралтыг скриптийг ажиллуулсан бодит үр дүнгээр солив; санамсаргүй тоо ашиглаж байгаа тул таны үр дүн бага зэрэг өөр гарна.</p>
+</div>
+</div>
 <div id="fig-14-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-14-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2620,7 +2633,7 @@ f(x) = p[0]x^n + p[1]x^{n-1} + \cdots + p[n-1]x + p[n]
 <h2 data-number="14.6" class="anchored" data-anchor-id="sec-14-6"><span class="header-section-number">14.6</span> Тохиолдлын судалгаа: Ферментийн кинетик</h2>
 <section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
-<p><em>Ферментүүд (enzymes)</em> нь амьд эсийн дотор явагдах химийн урвалын хурдыг түргэсгэх катализаторын үүрэг гүйцэтгэдэг. Ихэнх тохиолдолд тэдгээр нь нэг химийн бодис болох <em>субстратыг (substrate)</em> өөр нэг бодис болох <em>бүтээгдэхүүн (product)</em> болгон хувиргадаг. Ийм урвалыг тайлбарлахад <em>Михаэлис-Ментений загварыг (Michaelis-Menten model)</em> түгээмэл ашигладаг:</p>
+<p><em>Ферментүүд (enzymes)</em> нь амьд эсийн дотор явагдах химийн урвалын хурдыг түргэсгэх катализаторын үүрэг гүйцэтгэдэг. Ихэнх тохиолдолд тэдгээр нь нэг химийн бодис болох <em>субстратыг (substrate)</em> өөр нэг бодис болох <em>бүтээгдэхүүн (product)</em> болгон хувиргадаг. Ийм урвалыг тайлбарлахад <em>Михаэлис–Ментений загварыг (Michaelis-Menten model)</em> түгээмэл ашигладаг:</p>
 <p><span id="eq-14-29"><span class="math display">\[
 v = \frac{v_m S}{k_s + S}
 \tag{14.28}\]</span></span></p>
@@ -2631,11 +2644,11 @@ v = \frac{v_m S}{k_s + S}
 <img src="image/fig-14-16.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;14.24: Ферментийн кинетикийн Михаэлис-Ментений загварын хоёр хувилбар.
+Зураг&nbsp;14.24: Ферментийн кинетикийн Михаэлис–Ментений загварын хоёр хувилбар.
 </figcaption>
 </figure>
 </div>
-<p>Хэдийгээр Михаэлис-Ментений загвар нь сайн эхлэл болдог ч ферментийн кинетикийн нэмэлт шинж чанаруудыг тусгахын тулд үүнийг улам боловсронгуй болгон өргөтгөсөн байдаг. Ийм энгийн өргөтгөлийн нэг нь <em>аллостерик ферментүүд (allosteric enzymes)</em> бөгөөд энэ үед субстратын молекул нэг идэвхтэй төвд холбогдох нь бусад төвүүдэд дараагийн молекулууд холбогдох явцыг эрчимжүүлдэг. Харилцан үйлчлэлцэгч хоёр холбох төвтэй тохиолдолд дараах хоёрдугаар эрэмбийн хувилбар илүү сайн тохирол өгдөг:</p>
+<p>Хэдийгээр Михаэлис–Ментений загвар нь сайн эхлэл болдог ч ферментийн кинетикийн нэмэлт шинж чанаруудыг тусгахын тулд үүнийг улам боловсронгуй болгон өргөтгөсөн байдаг. Ийм энгийн өргөтгөлийн нэг нь <em>аллостерик ферментүүд (allosteric enzymes)</em> бөгөөд энэ үед субстратын молекул нэг идэвхтэй төвд холбогдох нь бусад төвүүдэд дараагийн молекулууд холбогдох явцыг эрчимжүүлдэг. Харилцан үйлчлэлцэгч хоёр холбох төвтэй тохиолдолд дараах хоёрдугаар эрэмбийн хувилбар илүү сайн тохирол өгдөг:</p>
 <p><span id="eq-14-30"><span class="math display">\[
 v = \frac{v_m S^2}{k_s^2 + S^2}
 \tag{14.29}\]</span></span></p>
@@ -2712,7 +2725,7 @@ v = \frac{5.257 S}{86.226 + S}
 <img src="image/fig-14-17.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-17-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;14.25: Хувиргасан нэгдүгээр эрэмбийн Михаэлис-Ментений загварын регрессийн үр дүн: (а) субстратын концентрациас хамаарах хурд — өгөгдөл ба загварын муруй, (б) тааруулсан <span class="math inline">\(v\)</span> утгуудаас хамаарах үлдэгдэл алдаа.
+Зураг&nbsp;14.25: Хувиргасан нэгдүгээр эрэмбийн Михаэлис–Ментений загварын регрессийн үр дүн: (а) субстратын концентрациас хамаарах хурд — өгөгдөл ба загварын муруй, (б) тааруулсан <span class="math inline">\(v\)</span> утгуудаас хамаарах үлдэгдэл алдаа.
 </figcaption>
 </figure>
 </div>
@@ -2734,11 +2747,11 @@ Estimated half-saturation constant = 2.813</code></pre>
 <img src="image/fig-14-18.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;14.26: Хувиргасан хоёрдугаар эрэмбийн Михаэлис-Ментений загварын регрессийн үр дүн: (а) субстратын концентрациас хамаарах хурд — өгөгдөл ба загварын муруй, (б) тааруулсан <span class="math inline">\(v\)</span> утгуудаас хамаарах үлдэгдэл алдаа.
+Зураг&nbsp;14.26: Хувиргасан хоёрдугаар эрэмбийн Михаэлис–Ментений загварын регрессийн үр дүн: (а) субстратын концентрациас хамаарах хурд — өгөгдөл ба загварын муруй, (б) тааруулсан <span class="math inline">\(v\)</span> утгуудаас хамаарах үлдэгдэл алдаа.
 </figcaption>
 </figure>
 </div>
-<p>Тааруулсан хоёрдугаар эрэмбийн Михаэлис-Ментений загвар нь:</p>
+<p>Тааруулсан хоёрдугаар эрэмбийн Михаэлис–Ментений загвар нь:</p>
 <p><span class="math display">\[
 v = \frac{0.408 S^2}{2.813^2 + S^2}
 \]</span></p>
