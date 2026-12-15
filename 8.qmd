@@ -834,6 +834,10 @@ B2.shape
 
 Матрицууд нь зэрэгцээ шугаман тэгшитгэлүүдийг илэрхийлэхэд маш товч тэмдэглэгээ өгдөг нь тодорхой байна. Жишээлбэл, $3 \times 3$ шугаман тэгшитгэлийн систем болох:
 
+::: {.callout-tip appearance="minimal"}
+**Excel / Google Sheets дээр:** `MDETERM`, `MINVERSE`, `MMULT` функцээр $\mathbf{A}\mathbf{x} = \mathbf{b}$ системийг бодох заавар: @sec-sheets-linalg.
+:::
+
 $$
 \begin{aligned}
 a_{11} x_1 + a_{12} x_2 + a_{13} x_3 &= b_1 \\
