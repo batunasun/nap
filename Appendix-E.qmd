@@ -185,9 +185,9 @@ print(f"Машины эпсилон (float64): {np.finfo(float).eps:.4e}")
 | **I хэсэг (Бүлэг 1–4):** Загварчлал, алдааны шинжилгээ | `numpy`, `math`, `sys` | `np.finfo()`, `np.arange()`, `np.linspace()` |
 | **II хэсэг (Бүлэг 5–7):** Язгуур олох ба оновчлол | `scipy.optimize` | `bisect()`, `brentq()`, `newton()`, `root()`, `minimize_scalar()`, `minimize()` |
 | **III хэсэг (Бүлэг 8–13):** Шугаман систем, матриц, хувийн утга | `numpy.linalg`, `scipy.linalg` | `solve()`, `lu()`, `inv()`, `cond()`, `norm()`, `eig()` |
-| **IV хэсэг (Бүлэг 14–18):** Регресс, Фурье, интерполяци, сплайн | `scipy.optimize`, `scipy.fft`, `scipy.interpolate` | `curve_fit()`, `np.polyfit()`, `fft()`, `fftfreq()`, `CubicSpline()`, `interp1d()` |
+| **IV хэсэг (Бүлэг 14–18):** Регресс, Фурье, интерполяц, сплайн | `scipy.optimize`, `scipy.fft`, `scipy.interpolate` | `curve_fit()`, `np.polyfit()`, `fft()`, `fftfreq()`, `CubicSpline()`, `interp1d()` |
 | **V хэсэг (Бүлэг 19–21):** Тоон интегралчлал ба дифференциалчлал | `scipy.integrate`, `numpy` | `quad()`, `simpson()`, `trapezoid()`, `np.gradient()`, `np.diff()` |
-| **VI хэсэг (Бүлэг 22–24):** Энгийн дифференциал тэгшитгэл (ЭДТ) | `scipy.integrate` | `solve_ivp()` (RK45, Radau, BDF), `solve_bvp()` |
+| **VI хэсэг (Бүлэг 22–24):** Ердийн дифференциал тэгшитгэл (ЕДТ) | `scipy.integrate` | `solve_ivp()` (RK45, Radau, BDF), `solve_bvp()` |
 | **Хавсралт A:** График дүрслэл | `matplotlib.pyplot` | `plot()`, `subplots()`, `semilogy()`, `contour()`, `savefig()` |
 
 : Номын бүлгүүд ба Google Colab дахь шинжлэх ухааны сангуудын зураглал {#tbl-book-libs}
@@ -309,7 +309,7 @@ Python нь нэг удаа `import` хийсэн модулийг санах о
 
 ## Өгөгдөл оруулах, гаргах ба хэвлэлийн чанартай график {#sec-colab-io}
 
-Дөрөвдүгээр хэсгийн регресс, интерполяци, Фурьегийн шинжилгээний бодлогуудад туршилтын өгөгдөл бүхий `.csv`, `.txt`, эсвэл `.xlsx` файлтай ажиллах шаардлага гардаг.
+Дөрөвдүгээр хэсгийн регресс, интерполяц, Фурьегийн шинжилгээний бодлогуудад туршилтын өгөгдөл бүхий `.csv`, `.txt`, эсвэл `.xlsx` файлтай ажиллах шаардлага гардаг.
 
 ### Өгөгдлийн файл унших гурван зам
 
@@ -401,7 +401,7 @@ Google Colab-ийн хамгийн том давуу тал нь тоон арг
 
 $$\frac{dv}{dt} = g - \frac{c_d}{m}v^2, \qquad v(0) = 0$$
 
-Эйлерийн аргаар бодож, алхмын хэмжээ $h$-ийг гулсуураар өөрчлөхөд жинхэнэ харьцангуй алдаа $\varepsilon_t$ хэрхэн багасахыг туршиж үзье. Доорх кодыг Colab нүдэнд хуулахад баруун талд нь автоматаар гулсуур гарч ирнэ:
+Эйлерийн аргаар бодож, алхмын хэмжээ $h$-ийг гулсуураар өөрчлөхөд харьцангуй бодит алдаа $\varepsilon_t$ хэрхэн багасахыг туршиж үзье. Доорх кодыг Colab нүдэнд хуулахад баруун талд нь автоматаар гулсуур гарч ирнэ:
 
 ```python
 #@title Эйлерийн арга: Алхмын хэмжээ h-ийн нөлөөг судлах
@@ -448,7 +448,7 @@ ax1.legend()
 
 ax2.plot(t_num[1:], et[1:], 'bs-', linewidth=1.5)
 ax2.set_xlabel('Хугацаа, $t$ (с)')
-ax2.set_ylabel(r'Жинхэнэ харьцангуй алдаа, $|\varepsilon_t|$ (%)')
+ax2.set_ylabel(r'Харьцангуй бодит алдаа, $|\varepsilon_t|$ (%)')
 ax2.set_title('Алдааны өөрчлөлт')
 ax2.grid(True, linestyle=':')
 
@@ -637,7 +637,7 @@ Google Colab болон тоон аргын программчлалын үед 
 | `FileNotFoundError` | Файлын нэр/том жижиг үсэг зөрсөн, сесс салж түр файл устсан, эсвэл Drive холбоогүй | Зүүн талын **Files** самбараас замыг шалгаад файлаа дахин байршуулах |
 | `ModuleNotFoundError` | Сангийн нэр буруу бичсэн, эсвэл Colab-д суугаагүй сан дуудсан | Нэрийг нягтлах; шаардлагатай бол `!pip install -q сангийн_нэр` ажиллуулах |
 | `ValueError: operands could not be broadcast together` | Хоёр `NumPy` массивын хэмжээс (*shape*) зөрсөн (жишээ нь `(10,)` ба `(10, 1)`) | `print(a.shape, b.shape)` гэж шалгаад `reshape()` эсвэл `flatten()` ашиглах |
-| `RuntimeWarning: overflow` эсвэл `nan` / `inf` гарах | Алгоритм сарниж байна (Ньютон–Рафсоны анхны цэг буруу, эсвэл ЭДТ-ийн алхам $h$ хэт том) | Анхны ойролцооллыг өөрчлөх, алхмын хэмжээ $h$-ийг багасгах, хатуу системд `Radau`/`BDF` сонгох |
+| `RuntimeWarning: overflow` эсвэл `nan` / `inf` гарах | Алгоритм сарниж байна (Ньютон–Рафсоны анхны цэг буруу, эсвэл ЕДТ-ийн алхам $h$ хэт том) | Анхны ойролцооллыг өөрчлөх, алхмын хэмжээ $h$-ийг багасгах, хатуу системд `Radau`/`BDF` сонгох |
 | Нүд зогсохгүй удаан эргэх | `while` давталтын зогсох нөхцөл биелэхгүй төгсгөлгүй эргэж байна | Нүдний зогсоох (**■**) товч эсвэл **Runtime → Interrupt execution** дарж, `maxit` хязгаар нэмэх |
 | `UnicodeDecodeError` эсвэл монгол үсэг эвдрэх | CSV/TXT файлын кодчилол `utf-8` биш (Windows-1251 гэх мэт) | `encoding='utf-8-sig'` эсвэл `encoding='cp1251'` параметр нэмж унших |
 | Графикийн тэнхлэгийн нэр давхцах / таслагдах | Олон дэд график (*subplots*) хоорондоо зай багатай | `plt.tight_layout()` дуудаж, хадгалахдаа `bbox_inches='tight'` өгөх |
@@ -660,4 +660,4 @@ Google Colab болон тоон аргын программчлалын үед 
 | **III хэсэг** | Бүлэг 8–13: Шугаман системүүд | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part03_linear_systems.ipynb){target="_blank"} |
 | **IV хэсэг** | Бүлэг 14–18: Муруй тааруулалт | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part04_curve_fitting.ipynb){target="_blank"} |
 | **V хэсэг** | Бүлэг 19–21: Интегралчлал ба дифференциалчлал | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part05_integration_diff.ipynb){target="_blank"} |
-| **VI хэсэг** | Бүлэг 22–24: Энгийн дифференциал тэгшитгэл | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part06_odes.ipynb){target="_blank"} |
+| **VI хэсэг** | Бүлэг 22–24: Ердийн дифференциал тэгшитгэл | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part06_odes.ipynb){target="_blank"} |
