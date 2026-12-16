@@ -526,13 +526,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяци</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяц</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяци</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяц</span></span></a>
   </div>
 </li>
       </ul>
@@ -569,8 +569,8 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./part-6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
@@ -590,7 +590,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгын бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгатай бодлого</span></span></a>
   </div>
 </li>
       </ul>
@@ -741,15 +741,15 @@ window.Quarto = {
 </div>
 <section id="танд-нэгэн-асуудал-тулгарлаа" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="танд-нэгэн-асуудал-тулгарлаа">Танд нэгэн асуудал тулгарлаа</h2>
-<p>1-р бүлэгт бид хүчний тэнцвэрээр банжи үсрэгч шиг чөлөөтэй унаж буй биеийн хязгаарын хурдыг <span class="math inline">\(v_t = \sqrt{mg/c_d}\)</span> гэж гаргасан. Үүнд <span class="math inline">\(v_t\)</span> — хязгаарын хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (ойролцоогоор <span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м). Хязгаарын хурдыг урьдчилан тооцоолохоос гадна энэ тэгшитгэлийг хувиргаж эсэргүүцлийн коэффициентыг олж болно:</p>
+<p>1-р бүлэгт бид хүчний тэнцвэрээр банжи үсрэгч шиг чөлөөтэй унаж буй биеийн тогтворжсон хурдыг <span class="math inline">\(v_t = \sqrt{mg/c_d}\)</span> гэж гаргасан. Үүнд <span class="math inline">\(v_t\)</span> — тогтворжсон хурд (м/с), <span class="math inline">\(g\)</span> — чөлөөт уналтын хурдатгал (ойролцоогоор <span class="math inline">\(9.81\text{ м/с}^2\)</span>), <span class="math inline">\(m\)</span> — масс (кг), <span class="math inline">\(c_d\)</span> — эсэргүүцлийн коэффициент (кг/м). Тогтворжсон хурдыг урьдчилан тооцоолохоос гадна энэ тэгшитгэлийг хувиргаж эсэргүүцлийн коэффициентыг олж болно:</p>
 <p><span id="eq-2-1"><span class="math display">\[
 c_d = \frac{mg}{v_t^2}
 \tag{2.1}\]</span></span></p>
-<p>Иймд масс нь мэдэгдэж буй хэд хэдэн үсрэгчийн хязгаарын хурдыг хэмжвэл энэ тэгшитгэлээр эсэргүүцлийн коэффициентыг үнэлэх боломжтой. Энэ зорилгоор цуглуулсан өгөгдлийг <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтэд үзүүлэв. Энэ бүлэгт Python-оор ийм өгөгдлийг хэрхэн шинжлэхийг үзнэ. Мөн эсэргүүцлийн коэффициент зэрэг хэмжигдэхүүнийг тооцоолохоос гадна <code>pylab</code> модулийн график боломжууд шинжилгээнд нэмэлт ойлголт өгдгийг харуулна.</p>
+<p>Иймд масс нь мэдэгдэж буй хэд хэдэн үсрэгчийн тогтворжсон хурдыг хэмжвэл энэ тэгшитгэлээр эсэргүүцлийн коэффициентыг үнэлэх боломжтой. Энэ зорилгоор цуглуулсан өгөгдлийг <a href="#tbl-2-1" class="quarto-xref"><span>2.1</span></a>-р хүснэгтэд үзүүлэв. Энэ бүлэгт Python-оор ийм өгөгдлийг хэрхэн шинжлэхийг үзнэ. Мөн эсэргүүцлийн коэффициент зэрэг хэмжигдэхүүнийг тооцоолохоос гадна <code>pylab</code> модулийн график боломжууд шинжилгээнд нэмэлт ойлголт өгдгийг харуулна.</p>
 <div id="tbl-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Хүснэгт&nbsp;2.1: Хэд хэдэн үсрэгчийн масс болон харгалзах хязгаарын хурдны хэмжилтийн өгөгдөл.
+Хүснэгт&nbsp;2.1: Хэд хэдэн үсрэгчийн масс болон харгалзах тогтворжсон хурдны хэмжилтийн өгөгдөл.
 </figcaption>
 <div aria-describedby="tbl-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1410,7 +1410,7 @@ c_d = \frac{mg}{v_t^2}
 </section>
 <section id="олон-муруй-давхарлах-ба-тайлбар-legend" class="level3" data-number="2.5.2">
 <h3 data-number="2.5.2" class="anchored" data-anchor-id="олон-муруй-давхарлах-ба-тайлбар-legend"><span class="header-section-number">2.5.2</span> Олон муруй давхарлах ба тайлбар (Legend)</h3>
-<p>Нэг график дээр хоёр муруй зурж, тайлбар (legend) өгч болно. Жишээлбэл, эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span> 20%-иар өсөж <span class="math inline">\(0.30\)</span> болвол юу болохыг судалъя. <code>plot()</code> бүрд <code>label</code> өгөөд <code>pylab.legend()</code> дуудна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Хязгаарын хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурч байгааг графикаас харна:</p>
+<p>Нэг график дээр хоёр муруй зурж, тайлбар (legend) өгч болно. Жишээлбэл, эсэргүүцлийн коэффициент <span class="math inline">\(c_d\)</span> 20%-иар өсөж <span class="math inline">\(0.30\)</span> болвол юу болохыг судалъя. <code>plot()</code> бүрд <code>label</code> өгөөд <code>pylab.legend()</code> дуудна (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a>). Тогтворжсон хурд ойролцоогоор <span class="math inline">\(8\text{ м/с}\)</span>-ээр буурч байгааг графикаас харна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>cd1 <span class="op">=</span> <span class="fl">0.25</span></span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>v1 <span class="op">=</span> math.sqrt(m <span class="op">*</span> g <span class="op">/</span> cd1) <span class="op">*</span> np.tanh(math.sqrt(cd1 <span class="op">*</span> g <span class="op">/</span> m) <span class="op">*</span> tm)</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1515,7 +1515,7 @@ c_d = \frac{mg}{v_t^2}
 </div>
 <section id="таамаглал-ба-зүй-тогтлын-шинжилгээ" class="level3" data-number="2.7.1">
 <h3 data-number="2.7.1" class="anchored" data-anchor-id="таамаглал-ба-зүй-тогтлын-шинжилгээ"><span class="header-section-number">2.7.1</span> Таамаглал ба зүй тогтлын шинжилгээ</h3>
-<p>Ингэснээр эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\)</span> бөгөөд <span class="math inline">\(0.251\)</span>-ээс <span class="math inline">\(0.313\text{ кг/м}\)</span> хүртэл утгатай болохыг харна. Одоо (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон дээрх дундаж <span class="math inline">\(c_d\)</span>-ээр хязгаарын хурдыг урьдчилан тооцоолж (<code>vpred</code>), хэмжсэн хязгаарын хурдтай харьцуулж үзье. Тооцоолсон болон хэмжсэн утга бүрэн тохирвол цэгүүд <span class="math inline">\(45^\circ\)</span>-ийн (1:1) шулуун дээр оршино. Үүнийг үнэлэхэд туслахаар тасархай шулууныг давхар зурна. Энд хэвлэлтийн өөр нэг форматыг харуулав (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
+<p>Ингэснээр эсэргүүцлийн коэффициентын дундаж нь <span class="math inline">\(0.285\)</span> бөгөөд <span class="math inline">\(0.251\)</span>-ээс <span class="math inline">\(0.313\text{ кг/м}\)</span> хүртэл утгатай болохыг харна. Одоо (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) томьёо болон дээрх дундаж <span class="math inline">\(c_d\)</span>-ээр тогтворжсон хурдыг урьдчилан тооцоолж (<code>vpred</code>), хэмжсэн тогтворжсон хурдтай харьцуулж үзье. Тооцоолсон болон хэмжсэн утга бүрэн тохирвол цэгүүд <span class="math inline">\(45^\circ\)</span>-ийн (1:1) шулуун дээр оршино. Үүнийг үнэлэхэд туслахаар тасархай шулууныг давхар зурна. Энд хэвлэлтийн өөр нэг форматыг харуулав (<a href="#fig-2-5" class="quarto-xref">Зураг&nbsp;<span>2.5</span></a>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>vpred <span class="op">=</span> np.sqrt(m <span class="op">*</span> g <span class="op">/</span> cdavg)</span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>np.set_printoptions(precision<span class="op">=</span><span class="dv">3</span>)</span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(vpred)  <span class="co"># [[53.607 45.49 49.783 55.96 56.51 47.377 52.734]]</span></span>
@@ -1523,7 +1523,7 @@ c_d = \frac{mg}{v_t^2}
 <span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>pylab.plot(vt, vpred, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'o'</span>, mfc<span class="op">=</span><span class="st">'w'</span>, mec<span class="op">=</span><span class="st">'k'</span>)</span>
 <span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>pylab.plot([<span class="dv">48</span>, <span class="dv">56</span>], [<span class="dv">48</span>, <span class="dv">56</span>], ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, lw<span class="op">=</span><span class="fl">1.0</span>)</span>
 <span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span>
-<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн хязгаарын хурдны харьцуулалт'</span>)</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>pylab.title(<span class="st">'Таамагласан ба хэмжсэн тогтворжсон хурдны харьцуулалт'</span>)</span>
 <span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'Хэмжсэн утга (м/с)'</span>)</span>
 <span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'Таамагласан утга (м/с)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Эхний <code>plot</code> командад <code>mfc</code> (тэмдэглэгээний дүүргэлтийн өнгө), <code>mec</code> (тэмдэглэгээний хүрээний өнгө) тодорхойлолтыг, хоёр дахь <code>plot</code> командад <code>lw</code> (шугамын өргөн) аргументыг нэмсэн.</p>
@@ -1533,7 +1533,7 @@ c_d = \frac{mg}{v_t^2}
 <img src="image/fig-2-5.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.5: Таамагласан болон хэмжсэн хязгаарын хурдны харьцуулалт.
+Зураг&nbsp;2.5: Таамагласан болон хэмжсэн тогтворжсон хурдны харьцуулалт.
 </figcaption>
 </figure>
 </div>

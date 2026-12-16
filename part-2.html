@@ -491,13 +491,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяци</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяц</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяци</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяц</span></span></a>
   </div>
 </li>
       </ul>
@@ -534,8 +534,8 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./part-6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Энгийн дифференциал тэгшитгэл">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
@@ -555,7 +555,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгын бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгатай бодлого</span></span></a>
   </div>
 </li>
       </ul>
@@ -683,7 +683,7 @@ f(x) = ax^2 + bx + c = 0
 <p>Энэ хэсгийн эхний хоёр бүлэг язгуур олоход зориулагдана. <a href="./5.html">5-р бүлэг</a> язгуур олох <em>хаших аргуудад</em> (bracketing methods) төвлөрнө. Эдгээр арга нь язгуурыг хашсан, өөрөөр хэлбэл дотроо агуулсан таамгуудаас эхэлж, уг завсрын өргөнийг системтэйгээр багасгадаг. <em>Таллан хуваах арга</em> (bisection) ба <em>хуурамч байрлалын арга</em> (false position) гэсэн хоёр аргыг авч үзнэ. Эдгээр аргын мөн чанарыг дүрслэн ойлгуулахад график аргуудыг ашиглана. Мөн язгуурыг урьдчилан өгсөн нарийвчлалтай үнэлэхэд хэр их тооцоо шаардагдахыг тодорхойлоход туслах алдааны томьёонуудыг гарган авна.</p>
 <p><a href="./6.html">6-р бүлэгт</a> <em>нээлттэй аргуудыг</em> (open methods) авч үзнэ. Эдгээр арга нь мөн туршиж шалгах системтэй давталт ашигладаг боловч анхны таамгууд язгуурыг хашсан байхыг шаарддаггүй. Эдгээр нь хаших аргуудаас тооцооллын хувьд ихэвчлэн илүү үр ашигтай боловч үргэлж амжилттай ажилладаггүйг бид олж мэднэ. <em>Үл хөдлөх цэгийн давталт</em>, <em>Вегштейн</em>, <em>Ньютон–Рафсон</em>, <em>огтлогчийн</em> (secant) арга зэрэг хэд хэдэн нээлттэй аргыг тайлбарлана.</p>
 <p>Нээлттэй аргуудыг нэг бүрчлэн тайлбарласны дараа <em>Брентийн язгуур олох арга</em> хэмээх хосолмол аргыг хэлэлцэнэ. Энэ арга нь хаших аргуудын найдвартай байдлыг хадгалахын зэрэгцээ нээлттэй аргуудын хурдыг ашигладаг. Иймээс энэ нь SciPy-ийн <code>optimize</code> дэд модульд байдаг Python-ийн язгуур олох <code>brentq</code> функцийн үндэс болдог. <code>brentq</code> функцийг инженерчлэл, шинжлэх ухааны бодлого шийдвэрлэхэд хэрхэн ашиглахыг үзүүлсний дараа 6-р бүлэг <em>олон гишүүнтийн</em> язгуурыг олох тусгай аргуудын товч хэлэлцүүлгээр төгсөнө. Тухайлбал, NumPy модульд байдаг, энэ зорилгод зориулсан Python-ийн тохиромжтой бэлэн боломжуудыг тайлбарлана.</p>
-<p><a href="./7.html">7-р бүлэг</a> <em>оновчлолын</em> тухай өгүүлнэ. Эхлээд нэг хувьсагчийн функцийн оновчтой утгыг олох <em>алтан огтлолын хайлт</em> (golden-section search) ба <em>параболын интерполяци</em> (parabolic interpolation) гэсэн хоёр хаших аргыг тайлбарлана. Дараа нь алтан огтлолын хайлт ба квадрат интерполяцийг хослуулсан найдвартай, хосолмол аргыг хэлэлцэнэ. Мөн л Брентийн боловсруулсан энэ арга нь SciPy-ийн <code>optimize</code> дэд модульд байдаг, Python-ийн нэг хэмжээст оновчлолын <code>minimize_scalar</code> функцийн үндэс болдог. <code>minimize_scalar</code> функцийг тайлбарлаж, жишээгээр үзүүлсний дараа бүлгийн сүүлийн хэсэгт олон хэмжээст функцийн оновчлолыг товч тайлбарлана. Энд SciPy-ийн <code>optimize</code> дэд модулийн энэ чиглэлийн боломж болох <code>minimize</code> функцийг тайлбарлаж, хэрэглээг нь үзүүлэхэд гол анхаарлаа хандуулна. Эцэст нь инженерчлэл, шинжлэх ухааны оновчлолын бодлогыг Python ашиглан хэрхэн шийдэж болох жишээгээр бүлэг төгсөнө.</p>
+<p><a href="./7.html">7-р бүлэг</a> <em>оновчлолын</em> тухай өгүүлнэ. Эхлээд нэг хувьсагчийн функцийн оновчтой утгыг олох <em>алтан огтлолын хайлт</em> (golden-section search) ба <em>параболын интерполяц</em> (parabolic interpolation) гэсэн хоёр хаших аргыг тайлбарлана. Дараа нь алтан огтлолын хайлт ба квадрат интерполяцийг хослуулсан найдвартай, хосолмол аргыг хэлэлцэнэ. Мөн л Брентийн боловсруулсан энэ арга нь SciPy-ийн <code>optimize</code> дэд модульд байдаг, Python-ийн нэг хэмжээст оновчлолын <code>minimize_scalar</code> функцийн үндэс болдог. <code>minimize_scalar</code> функцийг тайлбарлаж, жишээгээр үзүүлсний дараа бүлгийн сүүлийн хэсэгт олон хэмжээст функцийн оновчлолыг товч тайлбарлана. Энд SciPy-ийн <code>optimize</code> дэд модулийн энэ чиглэлийн боломж болох <code>minimize</code> функцийг тайлбарлаж, хэрэглээг нь үзүүлэхэд гол анхаарлаа хандуулна. Эцэст нь инженерчлэл, шинжлэх ухааны оновчлолын бодлогыг Python ашиглан хэрхэн шийдэж болох жишээгээр бүлэг төгсөнө.</p>
 <div class="callout callout-style-simple callout-tip no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
