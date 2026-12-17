@@ -79,6 +79,10 @@ format:
 
     css: custom.css
 
+    # Туршилтын хувилбар: хайлтын системд бүртгүүлэхгүй. Нийтэд гаргахдаа доорх 2 мөрийг устгана.
+    include-in-header:
+      - text: '<meta name="robots" content="noindex, nofollow">'
+
     toc: true
     number-sections: true
     code-copy: true
