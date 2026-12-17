@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1263,14 +1263,14 @@ y_{i+1} = y_i + \frac{f(t_i,y_i) + f(t_{i+1}, y_{i+1}^0)}{2}h
 <p><span id="eq-23-6"><span class="math display">\[
 y_{i+1}^0 = y_{i-1} + f(t_i, y_i)2h
 \tag{23.6}\]</span></span></p>
-<p>Энэ томьёо <span class="math inline">\(2h\)</span> том алхам хэрэглэх үнээр <span class="math inline">\(O(h^3)\)</span>-т хүрнэ. Үүнээс гадна тэгшитгэл хамаарагч хувьсагчийн өмнөх <span class="math inline">\(y_{i-1}\)</span> утгыг агуулдаг тул өөрөө эхэлдэггүйг анхаарна уу. Ердийн анхны нөхцөлтэй бодлогод ийм утга байхгүй. Ийм учраас <a href="#eq-23-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.5</span></a>, <a href="#eq-23-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.6</span></a><span></span>-г <em>өөрөө эхэлдэггүй Хойны арга</em> (non-self-starting Heun method) гэнэ. <a href="#fig-23-7" class="quarto-xref">Зураг&nbsp;<span>23.7</span></a><span></span>-д дүрсэлсэнчлэн <a href="#eq-23-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.6</span></a> дахь уламжлалын үнэлгээ одоо таамаглал хийх завсрын эхэнд бус дундаж цэгт байрлана. Энэ төвлөлт таамаглагчийн локал алдааг <span class="math inline">\(O(h^3)\)</span> болгон сайжруулна.</p>
+<p>Энэ томьёо <span class="math inline">\(2h\)</span> том алхам хэрэглэх үнээр <span class="math inline">\(O(h^3)\)</span>-т хүрнэ. Үүнээс гадна тэгшитгэл хамаарагч хувьсагчийн өмнөх <span class="math inline">\(y_{i-1}\)</span> утгыг агуулдаг тул өөрөө эхэлдэггүйг анхаарна уу. Ердийн анхны нөхцөлтэй бодлогод ийм утга байхгүй. Ийм учраас <a href="#eq-23-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.5</span></a>, <a href="#eq-23-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.6</span></a><span></span>-г <em>өөрөө эхэлдэггүй Хойны арга</em> (non-self-starting Heun method) гэнэ. <a href="#fig-23-7" class="quarto-xref">Зураг&nbsp;<span>23.7</span></a><span></span>-д дүрсэлсэнчлэн <a href="#eq-23-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.6</span></a> дахь уламжлалын үнэлгээ одоо таамаглал хийх завсрын эхэнд бус дунд цэгт байрлана. Энэ төвлөлт таамаглагчийн локал алдааг <span class="math inline">\(O(h^3)\)</span> болгон сайжруулна.</p>
 <div id="fig-23-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-23-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-23-7.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-23-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;23.7: Өөрөө эхэлдэггүй Хойны аргын график дүрслэл. (a) Таамаглагч болгон хэрэглэсэн дундаж цэгийн арга. (b) Залруулагч болгон хэрэглэсэн трапецын дүрэм.
+Зураг&nbsp;23.7: Өөрөө эхэлдэггүй Хойны аргын график дүрслэл. (a) Таамаглагч болгон хэрэглэсэн дунд цэгийн арга. (b) Залруулагч болгон хэрэглэсэн трапецын дүрэм.
 </figcaption>
 </figure>
 </div>
@@ -1343,7 +1343,7 @@ y_2^0 = 2 + \left[4e^{0.8(1)} - 0.5(6.36087)\right]2 = 13.44346 \qquad \varepsil
 <section id="sec-23-2-2" class="level3" data-number="23.2.2">
 <h3 data-number="23.2.2" class="anchored" data-anchor-id="sec-23-2-2"><span class="header-section-number">23.2.2</span> Алдааны үнэлгээ</h3>
 <p>Үр ашгийг дээшлүүлэхээс гадна өөрөө эхэлдэггүй Хойны аргыг локал таслалтын алдааг үнэлэхэд ч хэрэглэж болно. <a href="#sec-23-1" class="quarto-xref"><span>Хэсэг 23.1</span></a> дахь дасан зохицох RK аргуудын адил алдааны үнэлгээ алхмын хэмжээг өөрчлөх шалгуур өгнө.</p>
-<p>Таамаглагч дундаж цэгийн дүрэмтэй тэнцүү гэдгийг ухаарч алдааны үнэлгээг гаргаж болно. Иймд түүний локал таслалтын алдаа (<a href="19.html#tbl-19-4" class="quarto-xref">Хүснэгт&nbsp;<span>19.4</span></a>):</p>
+<p>Таамаглагч дунд цэгийн дүрэмтэй тэнцүү гэдгийг ухаарч алдааны үнэлгээг гаргаж болно. Иймд түүний локал таслалтын алдаа (<a href="19.html#tbl-19-4" class="quarto-xref">Хүснэгт&nbsp;<span>19.4</span></a>):</p>
 <p><span id="eq-23-10"><span class="math display">\[
 E_p = \frac{1}{3}h^3 y^{(3)}(\xi_p) = \frac{1}{3}h^3 f''(\xi_p)
 \tag{23.10}\]</span></span></p>
@@ -1363,7 +1363,7 @@ E_c = -\frac{1}{12}h^3 y^{(3)}(\xi_c) = -\frac{1}{12}h^3 f''(\xi_c)
 <p><span id="eq-23-14"><span class="math display">\[
 0 = y_{i+1}^m - y_{i+1}^0 - \frac{5}{12}h^3 y^{(3)}(\xi)
 \tag{23.14}\]</span></span></p>
-<p>энд <span class="math inline">\(\xi\)</span> одоо <span class="math inline">\(t_{i-1}\)</span>, <span class="math inline">\(t_i\)</span> хооронд. Одоо <a href="#eq-23-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.14</span></a><span></span>-ийг <span class="math inline">\(5\)</span>-д хувааж дахин эмхэтгэвэл</p>
+<p>энд <span class="math inline">\(\xi\)</span> одоо <span class="math inline">\(t_{i-1}\)</span>, <span class="math inline">\(t_{i+1}\)</span> хооронд.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Одоо <a href="#eq-23-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.14</span></a><span></span>-ийг <span class="math inline">\(5\)</span>-д хувааж дахин эмхэтгэвэл</p>
 <p><span id="eq-23-15"><span class="math display">\[
 \frac{y_{i+1}^0 - y_{i+1}^m}{5} = -\frac{1}{12}h^3 y^{(3)}(\xi)
 \tag{23.15}\]</span></span></p>
@@ -1389,7 +1389,7 @@ E_c = -\frac{y_{i+1}^0 - y_{i+1}^m}{5}
 <p><span class="math display">\[
 E_c = -\frac{6.360865 - 5.607005}{5} = -0.150772
 \]</span></p>
-<p>нь яг алдаатай сайн таарна:<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>нь яг алдаатай сайн таарна:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <p><span class="math display">\[
 E_t = 6.194631 - 6.360865 = -0.1662341
 \]</span></p>
@@ -1784,7 +1784,7 @@ Q_{\text{out}} = C\pi r^2\sqrt{2gy}
 </section>
 <section id="бодолт" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="бодолт">Бодолт</h3>
-<p>Оргилуур ажиллаж байх үед савны эзэлхүүн <span class="math inline">\(V\)</span> (м³)-ий өөрчлөлтийн хурдыг<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> орох, гарах урсгалын энгийн тэнцвэрээр тодорхойлно:</p>
+<p>Оргилуур ажиллаж байх үед савны эзэлхүүн <span class="math inline">\(V\)</span> (м³)-ий өөрчлөлтийн хурдыг<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> орох, гарах урсгалын энгийн тэнцвэрээр тодорхойлно:</p>
 <p><span id="eq-23-29"><span class="math display">\[
 \frac{dV}{dt} = Q_{\text{in}} - Q_{\text{out}}
 \tag{23.29}\]</span></span></p>
@@ -1816,7 +1816,7 @@ Q_{\text{out}} = C\pi r^2\sqrt{2gy}
 <span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>        siphon.sw <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>siphon.sw <span class="op">=</span> <span class="dv">0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Функц эхлээд түвшин <code>ylow</code>-ээс доор эсэхийг шалгана. Тийм бол шилжүүлэгч үргэлж тэг. <code>ylow</code>-ээс доор биш бол <code>yhigh</code>-ээс дээш эсэхийг шалгаж, <a href="#fig-23-13" class="quarto-xref">Зураг&nbsp;<span>23.13</span></a><span></span>-ын дагуу шилжүүлэгчийг нэг болгоно. <span class="math inline">\(y\)</span> түвшин <code>ylow</code>, <code>yhigh</code> хооронд бол функц шилжүүлэгчид өөрчлөлт хийхгүй. Энд тусгай анхаарал шаардагдана. <code>siphon</code> функц шилжүүлэгчийг өөрчлөхгүй бол өмнө тогтоосон утгыг хадгалах ёстой. Үүнийг шилжүүлэгчийг <code>siphon.sw</code> гэж лавлаж, функцээс гадна урьдчилан тэг болгож зохицуулна.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Энэ функц буцаах үр дүнгүйг анзаарна. Дараа нь энэ функцийг <span class="math inline">\(y\)</span>-ийн уламжлалыг тооцоолох функцэд оруулж болно:</p>
+<p>Функц эхлээд түвшин <code>ylow</code>-ээс доор эсэхийг шалгана. Тийм бол шилжүүлэгч үргэлж тэг. <code>ylow</code>-ээс доор биш бол <code>yhigh</code>-ээс дээш эсэхийг шалгаж, <a href="#fig-23-13" class="quarto-xref">Зураг&nbsp;<span>23.13</span></a><span></span>-ын дагуу шилжүүлэгчийг нэг болгоно. <span class="math inline">\(y\)</span> түвшин <code>ylow</code>, <code>yhigh</code> хооронд бол функц шилжүүлэгчид өөрчлөлт хийхгүй. Энд тусгай анхаарал шаардагдана. <code>siphon</code> функц шилжүүлэгчийг өөрчлөхгүй бол өмнө тогтоосон утгыг хадгалах ёстой. Үүнийг шилжүүлэгчийг <code>siphon.sw</code> гэж лавлаж, функцээс гадна урьдчилан тэг болгож зохицуулна.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> Энэ функц буцаах үр дүнгүйг анзаарна. Дараа нь энэ функцийг <span class="math inline">\(y\)</span>-ийн уламжлалыг тооцоолох функцэд оруулж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> dydt(t,y,ylow,yhigh,Qin):</span>
 <span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> y <span class="op">&lt;</span> <span class="dv">0</span>: y <span class="op">=</span> <span class="dv">0</span></span>
 <span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>    siphon(t,y,ylow,yhigh)</span>
@@ -1983,7 +1983,7 @@ f(x) = \frac{1}{(x-0.3)^2 + 0.01} + \frac{1}{(x-0.9)^2 + 0.04} - 6
 \frac{d^2\theta}{dt^2} + \frac{g}{l}\theta = 0
 \]</span></p>
 <p>гэж шугаманчилж болно. <code>solve_ivp</code> функцээр <span class="math inline">\(l = 0.6\)</span> м үед шугаман бус ба шугаман загвар хоёуланд <span class="math inline">\(\theta\)</span>-г хугацааны функцээр бодно уу. Эхлээд бага шилжилтийн анхны нөхцөл <span class="math inline">\((\theta = \pi/8,\ d\theta/dt = 0)\)</span>-тэй тохиолдлыг бод. Дараа нь их шилжилт <span class="math inline">\((\theta = \pi/2)\)</span>-д тооцоог давт. Тохиолдол бүрд үр дүнг <span class="math inline">\(\theta\)</span>–хугацааны графикаар үзүүлнэ.</p>
-<p><strong>23.11</strong> <a href="#sec-23-1-3" class="quarto-xref"><span>Хэсэг 23.1.3</span></a><span></span>-т тайлбарласан <code>solve_ivp</code> функцийн <code>events</code> боломжоор<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <span class="math inline">\(1\)</span> м урт шугаман дүүжингийн үеийг тодорхойлно уу. Дараах анхны нөхцөлүүдэд үеийг тооцоол: (a) <span class="math inline">\(\theta = \pi/8\)</span>, (b) <span class="math inline">\(\theta = \pi/4\)</span>, (c) <span class="math inline">\(\theta = \pi/2\)</span>. Гурван тохиолдлын бүгдэд анхны өнцөг хурдыг тэг болго. Үеийг тооцоолох сайн арга нь дүүжин нумынхаа ёроол <span class="math inline">\((\theta = 0)\)</span>-д хүрэх хугацааг тодорхойлох явдал.</p>
+<p><strong>23.11</strong> <a href="#sec-23-1-3" class="quarto-xref"><span>Хэсэг 23.1.3</span></a><span></span>-т тайлбарласан <code>solve_ivp</code> функцийн <code>events</code> боломжоор<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <span class="math inline">\(1\)</span> м урт шугаман дүүжингийн үеийг тодорхойлно уу. Дараах анхны нөхцөлүүдэд үеийг тооцоол: (a) <span class="math inline">\(\theta = \pi/8\)</span>, (b) <span class="math inline">\(\theta = \pi/4\)</span>, (c) <span class="math inline">\(\theta = \pi/2\)</span>. Гурван тохиолдлын бүгдэд анхны өнцөг хурдыг тэг болго. Үеийг тооцоолох сайн арга нь дүүжин нумынхаа ёроол <span class="math inline">\((\theta = 0)\)</span>-д хүрэх хугацааг тодорхойлох явдал.</p>
 <p><strong>23.12</strong> 23.11-р бодлогыг 23.10-р бодлогод тайлбарласан шугаман бус дүүжинд давтана уу.</p>
 <p><strong>23.13</strong> Дараах систем химийн урвалын кинетикийн загварчлалд гарч болох хатуу дифференциал тэгшитгэлийн сонгодог жишээ:</p>
 <p><span class="math display">\[
@@ -1993,8 +1993,8 @@ f(x) = \frac{1}{(x-0.3)^2 + 0.01} + \frac{1}{(x-0.9)^2 + 0.04} - 6
 \frac{dc_3}{dt} &amp;= 0.013c_1 - 1000c_1c_3 - 2500c_2c_3
 \end{aligned}
 \]</span></p>
-<p>Эдгээр тэгшитгэлийг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(2\)</span> хүртэл <span class="math inline">\(c_1(0) = c_2(0) = 1\)</span>, <span class="math inline">\(c_3(0) = 0\)</span> анхны нөхцөлтэйгөөр бодно уу.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <code>solve_ivp</code> функцийн RK45, LSODA аргаар гаргасан шийдийг харьцуул. Арга тус бүрд <span class="math inline">\(c_1\)</span>, <span class="math inline">\(c_2\)</span>-ийн графикийг, <span class="math inline">\(c_3\)</span>-ийг тусад нь үүсгэ.</p>
-<p><strong>23.14</strong> Дараах хоёрдугаар эрэмбийн дифференциал тэгшитгэлийг хатуу гэж үздэг<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>:</p>
+<p>Эдгээр тэгшитгэлийг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(2\)</span> хүртэл <span class="math inline">\(c_1(0) = c_2(0) = 1\)</span>, <span class="math inline">\(c_3(0) = 0\)</span> анхны нөхцөлтэйгөөр бодно уу.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> <code>solve_ivp</code> функцийн RK45, LSODA аргаар гаргасан шийдийг харьцуул. Арга тус бүрд <span class="math inline">\(c_1\)</span>, <span class="math inline">\(c_2\)</span>-ийн графикийг, <span class="math inline">\(c_3\)</span>-ийг тусад нь үүсгэ.</p>
+<p><strong>23.14</strong> Дараах хоёрдугаар эрэмбийн дифференциал тэгшитгэлийг хатуу гэж үздэг<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>:</p>
 <p><span class="math display">\[
 \frac{d^2y}{dx^2} = -1001\frac{dy}{dx} - 1000y
 \]</span></p>
@@ -2632,12 +2632,13 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 575-р хуудсанд <span class="math inline">\(-0.150722\)</span> гэж хэвлэжээ. <span class="math inline">\(-(6.360865 - 5.607005)/5 = -0.150772\)</span> тул зассан.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 583-р хуудсанд <span class="math inline">\(V\)</span>-ийн нэгжийг м³/с гэж хэвлэжээ. <span class="math inline">\(V\)</span> нь эзэлхүүн тул м³ болгон зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p>Дэд программ дотор статик хувьсагч тодорхойлох боломжтой өөр программчлалын хэлнүүд бий. Ийм статик хувьсагч утгаа дэд программын нэг гүйцэтгэлээс дараагийнх хүртэл хадгалдаг. Python-д статик хувьсагч байхгүй тул тойрч гарах арга олох хэрэгтэй. Энэ бол нэг нь. Үүнээс боловсронгуй өөр аргууд ч бий.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 586-р хуудсанд 23.1.2 хэсэг гэж заажээ. Үйл явдлын боломжийг 23.1.3 хэсэгт тайлбарласан тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 587-р хуудсанд «дээр үзүүлсэн анхны нөхцөлтэйгөөр» гэсэн боловч анхны нөхцөлийг хэвлээгүй тул энэ сонгодог бодлогод хэрэглэдэг утгуудыг нэмэв.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 587-р хуудсанд зүүн талын уламжлалыг <span class="math inline">\(d^2y/dt^2\)</span> гэж хэвлэжээ. Үл хамаарах хувьсагч нь <span class="math inline">\(x\)</span> тул <span class="math inline">\(d^2y/dx^2\)</span> болгон зассан.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 575-р хуудсанд <span class="math inline">\(t_{i-1}\)</span>, <span class="math inline">\(t_i\)</span> хооронд гэж хэвлэжээ. Таамаглагч <span class="math inline">\(t_{i-1}\)</span>-ээс <span class="math inline">\(t_{i+1}\)</span>, залруулагч <span class="math inline">\(t_i\)</span>-ээс <span class="math inline">\(t_{i+1}\)</span> хүртэлх завсрыг хамардаг тул зассан.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 575-р хуудсанд <span class="math inline">\(-0.150722\)</span> гэж хэвлэжээ. <span class="math inline">\(-(6.360865 - 5.607005)/5 = -0.150772\)</span> тул зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 583-р хуудсанд <span class="math inline">\(V\)</span>-ийн нэгжийг м³/с гэж хэвлэжээ. <span class="math inline">\(V\)</span> нь эзэлхүүн тул м³ болгон зассан.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Дэд программ дотор статик хувьсагч тодорхойлох боломжтой өөр программчлалын хэлнүүд бий. Ийм статик хувьсагч утгаа дэд программын нэг гүйцэтгэлээс дараагийнх хүртэл хадгалдаг. Python-д статик хувьсагч байхгүй тул тойрч гарах арга олох хэрэгтэй. Энэ бол нэг нь. Үүнээс боловсронгуй өөр аргууд ч бий.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 586-р хуудсанд 23.1.2 хэсэг гэж заажээ. Үйл явдлын боломжийг 23.1.3 хэсэгт тайлбарласан тул зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 587-р хуудсанд «дээр үзүүлсэн анхны нөхцөлтэйгөөр» гэсэн боловч анхны нөхцөлийг хэвлээгүй тул энэ сонгодог бодлогод хэрэглэдэг утгуудыг нэмэв.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 587-р хуудсанд зүүн талын уламжлалыг <span class="math inline">\(d^2y/dt^2\)</span> гэж хэвлэжээ. Үл хамаарах хувьсагч нь <span class="math inline">\(x\)</span> тул <span class="math inline">\(d^2y/dx^2\)</span> болгон зассан.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

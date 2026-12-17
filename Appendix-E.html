@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1199,18 +1199,20 @@ window.Quarto = {
 </section>
 <section id="р-арга-github-аас-шууд-татаж-ашиглах" class="level3" data-number="E.5.3">
 <h3 data-number="E.5.3" class="anchored" data-anchor-id="р-арга-github-аас-шууд-татаж-ашиглах"><span class="header-section-number">E.5.3</span> 3-р арга: GitHub-аас шууд татаж ашиглах</h3>
-<p>GitHub дээрх нээлттэй санд байгаа скриптийг нэг мөр командаар татаж болно (<code>ХЭРЭГЛЭГЧ</code>, <code>САН</code> гэснийг өөрийн хаягаар солино):</p>
+<p>Хавсралт D-ийн 37 функц номын GitHub репозиторын <a href="https://github.com/batunasun/nap/tree/main/scripts" target="_blank"><code>scripts/</code></a> хавтаст <code>функцийн_нэр_mod.py</code> нэртэй бэлэн байгаа. Хэрэгтэйг нь нэг мөр командаар татна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Нэг ширхэг .py файл татах</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>wget <span class="op">-</span>q https:<span class="op">//</span>raw.githubusercontent.com<span class="op">/</span>ХЭРЭГЛЭГЧ<span class="op">/</span>САН<span class="op">/</span>main<span class="op">/</span>bisect_mod.py</span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Эсвэл бүхэл репозиторыг хуулах</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># !git clone -q https://github.com/ХЭРЭГЛЭГЧ/САН.git</span></span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co"># import sys</span></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co"># sys.path.append('/content/САН')</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="op">!</span>wget <span class="op">-</span>q https:<span class="op">//</span>raw.githubusercontent.com<span class="op">/</span>batunasun<span class="op">/</span>nap<span class="op">/</span>main<span class="op">/</span>scripts<span class="op">/</span>newtraph_mod.py</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> newtraph_mod <span class="im">import</span> newtraph</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Эсвэл бүх функцийг нэг дор татах</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co"># !git clone -q --depth 1 https://github.com/batunasun/nap.git</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co"># import sys</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="co"># sys.path.append('/content/nap/scripts')</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Өөрийн нээлттэй репозиторт хадгалсан файлыг мөн адил татаж болно. Хаяг дахь <code>batunasun/nap/main/scripts</code> хэсгийг өөрийнхөөрөө солиход хангалттай.</p>
 </section>
 <section id="р-арга-google-drive-дээр-өөрийн-байнгын-сан-үүсгэх" class="level3" data-number="E.5.4">
 <h3 data-number="E.5.4" class="anchored" data-anchor-id="р-арга-google-drive-дээр-өөрийн-байнгын-сан-үүсгэх"><span class="header-section-number">E.5.4</span> 4-р арга: Google Drive дээр өөрийн байнгын сан үүсгэх</h3>
-<p>Бүтэн улирлын турш бичсэн бүх алгоритмаа (<code>bisect.py</code>, <code>gauss.py</code>, <code>rk4.py</code> гэх мэт) Google Drive-ийнхаа <code>MyDrive/NAP_scripts</code> хавтсанд хадгалж, аль ч дэвтрээсээ дуудах боломжтой:</p>
+<p>Бүтэн улирлын турш бичсэн бүх алгоритмаа (<code>bisect_mod.py</code>, <code>gauss_mod.py</code>, <code>rk4_mod.py</code> гэх мэт) Google Drive-ийнхаа <code>MyDrive/NAP_scripts</code> хавтсанд хадгалж, аль ч дэвтрээсээ дуудах боломжтой:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> google.colab <span class="im">import</span> drive</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1223,6 +1225,19 @@ window.Quarto = {
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Одоо тухайн хавтсан дахь дурын .py файлыг import хийнэ</span></span>
 <span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a><span class="co"># from rk4_mod import rk4</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Файлаа <code>bisect.py</code> гэж нэрлэж болохгүй
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Python-д <code>bisect</code> нэртэй стандарт модуль бий. Иймд <code>bisect.py</code> гэж нэрлэвэл таны функцийн оронд стандарт модуль дуудагдаж болно. Файлын нэрийн төгсгөлд <code>_mod</code> залгаж ийм давхцлаас сэргийлнэ.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1313,7 +1328,7 @@ window.Quarto = {
 </section>
 <section id="sec-colab-interactive" class="level2" data-number="E.7">
 <h2 data-number="E.7" class="anchored" data-anchor-id="sec-colab-interactive"><span class="header-section-number">E.7</span> Тоон туршилт, интерактив загварчлал ба аналитик шалгалт</h2>
-<p>Google Colab-ийн хамгийн том давуу тал нь тоон аргуудын параметр (алхмын хэмжээ <span class="math inline">\(h\)</span>, олон гишүүнтийн зэрэг <span class="math inline">\(n\)</span>, анхны ойролцоолол <span class="math inline">\(x_0\)</span>) өөрчлөгдөхөд шийд ба алдаа хэрхэн хувирахыг амьдаар турших боломж юм.</p>
+<p>Google Colab-ийн хамгийн том давуу тал нь тоон аргуудын параметр (алхмын хэмжээ <span class="math inline">\(h\)</span>, олон гишүүнтийн зэрэг <span class="math inline">\(n\)</span>, анхны таамаг <span class="math inline">\(x_0\)</span>) өөрчлөгдөхөд шийд ба алдаа хэрхэн хувирахыг амьдаар турших боломж юм.</p>
 <section id="colab-forms-param-эйлерийн-аргын-алдааны-шинжилгээ" class="level3" data-number="E.7.1">
 <h3 data-number="E.7.1" class="anchored" data-anchor-id="colab-forms-param-эйлерийн-аргын-алдааны-шинжилгээ"><span class="header-section-number">E.7.1</span> 1. Colab Forms (<code>#@param</code>) — Эйлерийн аргын алдааны шинжилгээ</h3>
 <p><a href="1.html" class="quarto-xref"><span>1</span></a>-р болон <a href="22.html" class="quarto-xref"><span>22</span></a>-р бүлэгт авч үзсэн чөлөөтэй унах шүхэрчний хурдны дифференциал тэгшитгэлийг:</p>
@@ -1509,7 +1524,7 @@ window.Quarto = {
 <span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Нүд 3 (Text нүд — Инженерийн дүгнэлт):</strong></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2. Дүгнэлт</span></span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="ss">* </span>$x_0 = 3.5$ анхны ойролцооллоос эхэлсэн Ньютон–Рафсоны арга ердөө **5 итерацийн** дараа $\varepsilon_a &lt; 10^{-6}$ нөхцөлийг хангаж, $x \approx 3.04668053$ язгуурыг олсон.</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="ss">* </span>$x_0 = 3.5$ анхны таамгаас эхэлсэн Ньютон–Рафсоны арга ердөө **5 итерацийн** дараа $\varepsilon_a &lt; 10^{-6}$ нөхцөлийг хангаж, $x \approx 3.04668053$ язгуурыг олсон.</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="ss">* </span>Ижил нөхцөлийг хангахад таллан хуваах арга 19 итераци шаарддаг тул Ньютон–Рафсоны арга квадрат нийлэлттэй, хамаагүй хурдан болох нь хагас логарифм графикаас тодорхой харагдаж байна.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="хураалгахын-өмнөх-5-шалгах-зүйл" class="level3" data-number="E.9.2">

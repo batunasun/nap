@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -672,7 +672,7 @@ window.Quarto = {
   <li><a href="#sec-22-3" id="toc-sec-22-3" class="nav-link" data-scroll-target="#sec-22-3"><span class="header-section-number">22.3</span> Эйлерийн аргын сайжруулалт</a>
   <ul class="collapse">
   <li><a href="#sec-22-3-1" id="toc-sec-22-3-1" class="nav-link" data-scroll-target="#sec-22-3-1"><span class="header-section-number">22.3.1</span> Хойны арга</a></li>
-  <li><a href="#sec-22-3-2" id="toc-sec-22-3-2" class="nav-link" data-scroll-target="#sec-22-3-2"><span class="header-section-number">22.3.2</span> Дундаж цэгийн арга</a></li>
+  <li><a href="#sec-22-3-2" id="toc-sec-22-3-2" class="nav-link" data-scroll-target="#sec-22-3-2"><span class="header-section-number">22.3.2</span> Дунд цэгийн арга</a></li>
   </ul></li>
   <li><a href="#sec-22-4" id="toc-sec-22-4" class="nav-link" data-scroll-target="#sec-22-4"><span class="header-section-number">22.4</span> Рунге–Куттын аргууд</a>
   <ul class="collapse">
@@ -735,7 +735,7 @@ window.Quarto = {
 <ul>
 <li>Эйлер</li>
 <li>Хойн (Heun)</li>
-<li>Дундаж цэг</li>
+<li>Дунд цэг</li>
 <li>Дөрөвдүгээр эрэмбийн RK</li>
 </ul></li>
 <li>Хойны аргын залруулагчийг хэрхэн давтахыг мэдэх.</li>
@@ -1320,8 +1320,8 @@ E_t = -\frac{f''(\xi)}{12}h^3
 <p>-ээр өгөгдөнө, энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(t_i\)</span>, <span class="math inline">\(t_{i+1}\)</span> хооронд. Иймд яг шийд квадрат функц үед дифференциал тэгшитгэлийн хоёрдугаар уламжлал тэг тул арга хоёрдугаар эрэмбийнх. Үүнээс гадна локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>. Иймээс алхмыг багасгахад алдаа Эйлерийн аргаас хурдан буурна.</p>
 </section>
 <section id="sec-22-3-2" class="level3" data-number="22.3.2">
-<h3 data-number="22.3.2" class="anchored" data-anchor-id="sec-22-3-2"><span class="header-section-number">22.3.2</span> Дундаж цэгийн арга</h3>
-<p><a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> Эйлерийн аргын өөр нэг энгийн өөрчлөлтийг дүрсэлнэ. <em>Дундаж цэгийн арга</em> (midpoint method) гэж нэрлэдэг энэ техник Эйлерийн аргаар завсрын дундаж цэг дэх <span class="math inline">\(y\)</span>-ийн утгыг таамаглана (<a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> (a)):</p>
+<h3 data-number="22.3.2" class="anchored" data-anchor-id="sec-22-3-2"><span class="header-section-number">22.3.2</span> Дунд цэгийн арга</h3>
+<p><a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> Эйлерийн аргын өөр нэг энгийн өөрчлөлтийг дүрсэлнэ. <em>Дунд цэгийн арга</em> (midpoint method) гэж нэрлэдэг энэ техник Эйлерийн аргаар завсрын дунд цэг дэх <span class="math inline">\(y\)</span>-ийн утгыг таамаглана (<a href="#fig-22-6" class="quarto-xref">Зураг&nbsp;<span>22.6</span></a> (a)):</p>
 <p><span id="eq-22-28"><span class="math display">\[
 y_{i+1/2} = y_i + f(t_i, y_i)\frac{h}{2}
 \tag{22.28}\]</span></span></p>
@@ -1331,11 +1331,11 @@ y_{i+1/2} = y_i + f(t_i, y_i)\frac{h}{2}
 <img src="image/fig-22-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-22-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;22.6: Дундаж цэгийн аргын график дүрслэл. (a) Таамаглагч ба (b) залруулагч.
+Зураг&nbsp;22.6: Дунд цэгийн аргын график дүрслэл. (a) Таамаглагч ба (b) залруулагч.
 </figcaption>
 </figure>
 </div>
-<p>Дараа нь энэ таамагласан утгаар дундаж цэг дэх налууг тооцоолно:</p>
+<p>Дараа нь энэ таамагласан утгаар дунд цэг дэх налууг тооцоолно:</p>
 <p><span id="eq-22-29"><span class="math display">\[
 y_{i+1/2}' = f(t_{i+1/2}, y_{i+1/2})
 \tag{22.29}\]</span></span></p>
@@ -1344,16 +1344,16 @@ y_{i+1/2}' = f(t_{i+1/2}, y_{i+1/2})
 y_{i+1} = y_i + f(t_{i+1/2}, y_{i+1/2})h
 \tag{22.30}\]</span></span></p>
 <p><span class="math inline">\(y_{i+1}\)</span> хоёр талд байхгүй тул залруулагч (<a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.30</span></a>)-ийг Хойны аргад хийсэн шиг шийдийг сайжруулахын тулд итерацийн байдлаар хэрэглэх боломжгүйг анзаар.</p>
-<p>Хойны аргыг хэлэлцсэний адил дундаж цэгийн аргыг ч Ньютон–Котесын интегралчлалын томьёотой холбож болно. Дундаж цэгийн арга гэж нэрлэдэг хамгийн энгийн нээлттэй Ньютон–Котесын томьёог</p>
+<p>Хойны аргыг хэлэлцсэний адил дунд цэгийн аргыг ч Ньютон–Котесын интегралчлалын томьёотой холбож болно. Дунд цэгийн арга гэж нэрлэдэг хамгийн энгийн нээлттэй Ньютон–Котесын томьёог</p>
 <p><span id="eq-22-31"><span class="math display">\[
 \int_a^b f(x)\,dx \cong (b-a)f(x_1)
 \tag{22.31}\]</span></span></p>
-<p>гэж дүрсэлж болохыг <a href="19.html#tbl-19-4" class="quarto-xref">Хүснэгт&nbsp;<span>19.4</span></a><span></span>-өөс сана, энд <span class="math inline">\(x_1\)</span> нь <span class="math inline">\((a,b)\)</span> завсрын дундаж цэг. Одоогийн тохиолдлын тэмдэглэгээгээр</p>
+<p>гэж дүрсэлж болохыг <a href="19.html#tbl-19-4" class="quarto-xref">Хүснэгт&nbsp;<span>19.4</span></a><span></span>-өөс сана, энд <span class="math inline">\(x_1\)</span> нь <span class="math inline">\((a,b)\)</span> завсрын дунд цэг. Одоогийн тохиолдлын тэмдэглэгээгээр</p>
 <p><span id="eq-22-32"><span class="math display">\[
 \int_{t_i}^{t_{i+1}} f(t)\,dt \cong hf(t_{i+1/2})
 \tag{22.32}\]</span></span></p>
-<p>гэж илэрхийлж болно. Энэ томьёог <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.24</span></a><span></span>-д орлуулбал <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.30</span></a> гарна. Ийнхүү Хойны аргыг трапецын дүрэм гэж нэрлэж болдгийн адил дундаж цэгийн арга суурь болсон интегралчлалын томьёоноосоо нэрээ авсан.</p>
-<p>Дундаж цэгийн арга таамаглалын завсрын дундаж цэг дэх налуугийн үнэлгээг ашигладаг тул Эйлерийн аргаас давуу. Төвийн төгсгөлөг ялгавар урагш, хойш хувилбараас уламжлалын илүү сайн ойролцоолол болохыг тоон дифференциалчлалын хэлэлцүүлгээс (<a href="4.html#sec-4-3-4" class="quarto-xref"><span>Хэсэг 4.3.4</span></a>) сана. Ижил утгаар <a href="#eq-22-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.29</span></a> зэрэг төвийн ойролцоолол <span class="math inline">\(O(h^2)\)</span> локал таслалтын алдаатай, харин Эйлерийн аргын урагш ойролцоолол <span class="math inline">\(O(h)\)</span> алдаатай. Улмаар дундаж цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>.</p>
+<p>гэж илэрхийлж болно. Энэ томьёог <a href="#eq-22-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.24</span></a><span></span>-д орлуулбал <a href="#eq-22-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.30</span></a> гарна. Ийнхүү Хойны аргыг трапецын дүрэм гэж нэрлэж болдгийн адил дунд цэгийн арга суурь болсон интегралчлалын томьёоноосоо нэрээ авсан.</p>
+<p>Дунд цэгийн арга таамаглалын завсрын дунд цэг дэх налуугийн үнэлгээг ашигладаг тул Эйлерийн аргаас давуу. Төвийн төгсгөлөг ялгавар урагш, хойш хувилбараас уламжлалын илүү сайн ойролцоолол болохыг тоон дифференциалчлалын хэлэлцүүлгээс (<a href="4.html#sec-4-3-4" class="quarto-xref"><span>Хэсэг 4.3.4</span></a>) сана. Ижил утгаар <a href="#eq-22-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.29</span></a> зэрэг төвийн ойролцоолол <span class="math inline">\(O(h^2)\)</span> локал таслалтын алдаатай, харин Эйлерийн аргын урагш ойролцоолол <span class="math inline">\(O(h)\)</span> алдаатай. Улмаар дунд цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span>, <span class="math inline">\(O(h^2)\)</span>.</p>
 </section>
 </section>
 <section id="sec-22-4" class="level2" data-number="22.4">
@@ -1424,8 +1424,8 @@ k_2 &amp;= f(t_i + h,\; y_i + k_1 h) &amp;&amp; \text{(22.41b)}
 \]</span></p>
 <p><span class="math inline">\(k_1\)</span> нь завсрын эхэн дэх, <span class="math inline">\(k_2\)</span> нь завсрын төгсгөл дэх налуу болохыг анхаарна уу. Улмаар энэ хоёрдугаар эрэмбийн RK арга үнэндээ залруулагчийг давтаагүй Хойны техник.</p>
 </section>
-<section id="дундаж-цэгийн-арга-a_2-1" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="дундаж-цэгийн-арга-a_2-1">Дундаж цэгийн арга <span class="math inline">\((a_2 = 1)\)</span></h4>
+<section id="дунд-цэгийн-арга-a_2-1" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="дунд-цэгийн-арга-a_2-1">Дунд цэгийн арга <span class="math inline">\((a_2 = 1)\)</span></h4>
 <p><span class="math inline">\(a_2\)</span>-г <span class="math inline">\(1\)</span> гэж авбал <span class="math inline">\(a_1 = 0\)</span>, <span class="math inline">\(p_1 = q_{11} = 1/2\)</span> бөгөөд <a href="#eq-22-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.35</span></a></p>
 <p><span id="eq-22-42"><span class="math display">\[
 y_{i+1} = y_i + k_2 h
@@ -1437,7 +1437,7 @@ k_1 &amp;= f(t_i, y_i) &amp;&amp; \text{(22.42a)} \\
 k_2 &amp;= f(t_i + h/2,\; y_i + k_1 h/2) &amp;&amp; \text{(22.42b)}
 \end{aligned}
 \]</span></p>
-<p>Энэ бол дундаж цэгийн арга.</p>
+<p>Энэ бол дунд цэгийн арга.</p>
 </section>
 <section id="ралстоны-арга-a_2-34" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="ралстоны-арга-a_2-34">Ралстоны арга <span class="math inline">\((a_2 = 3/4)\)</span></h4>
@@ -1507,14 +1507,14 @@ k_4 &amp;= f(t_i + h,\; y_i + k_3 h) &amp;&amp; \text{(22.44d)}
 <p><span class="math display">\[
 k_1 = f(0,2) = 4e^{0.8(0)} - 0.5(2) = 3
 \]</span></p>
-<p>Энэ утгаар дундаж цэг дэх <span class="math inline">\(y\)</span>-ийн утга, налууг тооцоолно:</p>
+<p>Энэ утгаар дунд цэг дэх <span class="math inline">\(y\)</span>-ийн утга, налууг тооцоолно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 y(0.5) &amp;= 2 + 3(0.5) = 3.5 \\
 k_2 &amp;= f(0.5, 3.5) = 4e^{0.8(0.5)} - 0.5(3.5) = 4.217299
 \end{aligned}
 \]</span></p>
-<p>Энэ налууг эргээд дундаж цэг дэх <span class="math inline">\(y\)</span>-ийн өөр утга, өөр налуу тооцоход хэрэглэнэ:</p>
+<p>Энэ налууг эргээд дунд цэг дэх <span class="math inline">\(y\)</span>-ийн өөр утга, өөр налуу тооцоход хэрэглэнэ:</p>
 <p><span class="math display">\[
 \begin{aligned}
 y(0.5) &amp;= 2 + 4.217299(0.5) = 4.108649 \\
@@ -1718,7 +1718,7 @@ v &amp;= 19.62 + \left(9.81 - \frac{0.25}{68.1}(19.62)^2\right)2 = 36.41368
 </section>
 <section id="sec-22-5-2" class="level3" data-number="22.5.2">
 <h3 data-number="22.5.2" class="anchored" data-anchor-id="sec-22-5-2"><span class="header-section-number">22.5.2</span> Рунге–Куттын аргууд</h3>
-<p>Энэ бүлгийн дээд эрэмбийн RK аргуудын алийг нь ч тэгшитгэлийн системд хэрэглэж болно. Гэхдээ налууг тодорхойлоход анхаарах ёстой. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> үүнийг дөрөвдүгээр эрэмбийн аргад зөв хийх арга замыг дүрслэхэд тустай. Өөрөөр хэлбэл, бид эхлээд анхны утган дээрх бүх хувьсагчийн налууг боловсруулна. Дараа нь эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-гаар завсрын дундаж цэг дэх хамаарагч хувьсагчдын таамаглал хийнэ. Эдгээр дундаж цэгийн утгаар эргээд дундаж цэг дэх налуугийн олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ийг тооцоолно. Дараа нь эдгээр шинэ налууг эхлэх цэг рүү буцааж авч дундаж цэгийн таамаглалын өөр олонлог хийх бөгөөд энэ нь дундаж цэг дэх налуугийн шинэ таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-д хүргэнэ. Дараа нь эдгээрээр завсрын төгсгөл дэх таамаглал хийж, тэдгээрээр завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-г боловсруулна. Эцэст нь <span class="math inline">\(k\)</span>-үүдийг өсөлтийн функцүүдийн олонлог болгон нийлүүлж (<a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a><span></span>-ийн адил) эхлэл рүү буцаан авчирч эцсийн таамаглал хийнэ. Дараах жишээ энэ хандлагыг дүрслэнэ.</p>
+<p>Энэ бүлгийн дээд эрэмбийн RK аргуудын алийг нь ч тэгшитгэлийн системд хэрэглэж болно. Гэхдээ налууг тодорхойлоход анхаарах ёстой. <a href="#fig-22-7" class="quarto-xref">Зураг&nbsp;<span>22.7</span></a> үүнийг дөрөвдүгээр эрэмбийн аргад зөв хийх арга замыг дүрслэхэд тустай. Өөрөөр хэлбэл, бид эхлээд анхны утган дээрх бүх хувьсагчийн налууг боловсруулна. Дараа нь эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-гаар завсрын дунд цэг дэх хамаарагч хувьсагчдын таамаглал хийнэ. Эдгээр дунд цэгийн утгаар эргээд дунд цэг дэх налуугийн олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ийг тооцоолно. Дараа нь эдгээр шинэ налууг эхлэх цэг рүү буцааж авч дунд цэгийн таамаглалын өөр олонлог хийх бөгөөд энэ нь дунд цэг дэх налуугийн шинэ таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-д хүргэнэ. Дараа нь эдгээрээр завсрын төгсгөл дэх таамаглал хийж, тэдгээрээр завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-г боловсруулна. Эцэст нь <span class="math inline">\(k\)</span>-үүдийг өсөлтийн функцүүдийн олонлог болгон нийлүүлж (<a href="#eq-22-44" class="quarto-xref">Тэгшитгэл&nbsp;<span>22.44</span></a><span></span>-ийн адил) эхлэл рүү буцаан авчирч эцсийн таамаглал хийнэ. Дараах жишээ энэ хандлагыг дүрслэнэ.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1746,28 +1746,28 @@ k_{1,1} &amp;= f_1(0,0,0) = 0 \\
 k_{1,2} &amp;= f_2(0,0,0) = 9.81 - \frac{0.25}{68.1}(0)^2 = 9.81
 \end{aligned}
 \]</span></p>
-<p>энд <span class="math inline">\(k_{i,j}\)</span> нь <span class="math inline">\(j\)</span>-р хамаарагч хувьсагчийн <span class="math inline">\(k\)</span>-ийн <span class="math inline">\(i\)</span>-р утга. Дараа нь эхний алхмын дундаж цэг дэх <span class="math inline">\(x\)</span>, <span class="math inline">\(v\)</span>-ийн эхний утгуудыг тооцоолох ёстой:</p>
+<p>энд <span class="math inline">\(k_{i,j}\)</span> нь <span class="math inline">\(j\)</span>-р хамаарагч хувьсагчийн <span class="math inline">\(k\)</span>-ийн <span class="math inline">\(i\)</span>-р утга. Дараа нь эхний алхмын дунд цэг дэх <span class="math inline">\(x\)</span>, <span class="math inline">\(v\)</span>-ийн эхний утгуудыг тооцоолох ёстой:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x(1) &amp;= x(0) + k_{1,1}\frac{h}{2} = 0 + 0\,\frac{2}{2} = 0 \\
 v(1) &amp;= v(0) + k_{1,2}\frac{h}{2} = 0 + 9.81\,\frac{2}{2} = 9.81
 \end{aligned}
 \]</span></p>
-<p>үүгээр дундаж цэгийн налуугийн эхний олонлогийг тооцоолж болно:</p>
+<p>үүгээр дунд цэгийн налуугийн эхний олонлогийг тооцоолж болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 k_{2,1} &amp;= f_1(1, 0, 9.81) = 9.8100 \\
 k_{2,2} &amp;= f_2(1, 0, 9.81) = 9.4567
 \end{aligned}
 \]</span></p>
-<p>Эдгээрээр дундаж цэгийн таамаглалын хоёр дахь олонлогийг тодорхойлно:</p>
+<p>Эдгээрээр дунд цэгийн таамаглалын хоёр дахь олонлогийг тодорхойлно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x(1) &amp;= x(0) + k_{2,1}\frac{h}{2} = 0 + 9.8100\,\frac{2}{2} = 9.8100 \\
 v(1) &amp;= v(0) + k_{2,2}\frac{h}{2} = 0 + 9.4567\,\frac{2}{2} = 9.4567
 \end{aligned}
 \]</span></p>
-<p>үүгээр дундаж цэгийн налуугийн хоёр дахь олонлогийг тооцоолж болно:</p>
+<p>үүгээр дунд цэгийн налуугийн хоёр дахь олонлогийг тооцоолж болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 k_{3,1} &amp;= f_1(1, 9.8100, 9.4567) = 9.4567 \\
@@ -2176,7 +2176,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 <ol type="a">
 <li><p>Аналитикаар.</p></li>
 <li><p><span class="math inline">\(h = 0.5\)</span>, <span class="math inline">\(0.25\)</span>-тай Эйлерийн аргаар.</p></li>
-<li><p><span class="math inline">\(h = 0.5\)</span>-тай дундаж цэгийн аргаар.</p></li>
+<li><p><span class="math inline">\(h = 0.5\)</span>-тай дунд цэгийн аргаар.</p></li>
 <li><p><span class="math inline">\(h = 0.5\)</span>-тай дөрөвдүгээр эрэмбийн RK аргаар.</p></li>
 </ol>
 <p>Эдгээр тооцоог гараар хийх эсвэл аргуудын функцийн тодорхойлолттой Python скрипт үүсгэхийг сонгож болно.</p>
@@ -2197,7 +2197,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 \frac{dy}{dt} = -y + t^2
 \]</span></p>
 <ol type="a">
-<li>Залруулагчийг давтаагүй Хойны арга, (b) <span class="math inline">\(\varepsilon_s &lt; 0.1\%\)</span> болтол залруулагчийг давтсан Хойны арга, (c) дундаж цэгийн арга, (d) Ралстоны аргаар шийдээ гарга. Эдгээр тооцоог гараар хийх эсвэл аргуудын функцийн тодорхойлолттой Python скрипт үүсгэхийг сонгож болно.</li>
+<li>Залруулагчийг давтаагүй Хойны арга, (b) <span class="math inline">\(\varepsilon_s &lt; 0.1\%\)</span> болтол залруулагчийг давтсан Хойны арга, (c) дунд цэгийн арга, (d) Ралстоны аргаар шийдээ гарга. Эдгээр тооцоог гараар хийх эсвэл аргуудын функцийн тодорхойлолттой Python скрипт үүсгэхийг сонгож болно.</li>
 </ol>
 <p><strong>22.4</strong> Организмын популяцийн өсөлт инженерчлэл, шинжлэх ухаанд олон хэрэглээтэй. Хамгийн энгийн загваруудын нэг нь популяци <span class="math inline">\(p\)</span>-ийн өөрчлөлтийн хурд аль ч <span class="math inline">\(t\)</span> хугацаанд байгаа популяцитай пропорциональ гэж үздэг:</p>
 <p><span class="math display">\[
@@ -2322,7 +2322,7 @@ p_0 = 3.035\ \text{тэрбум} \qquad k_{gm} = 0.0281 \qquad p_{\max} = 12.06\
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> heuniter(dydt,tspan,y0,h,es<span class="op">=</span><span class="fl">1.e-8</span>,maxiter<span class="op">=</span><span class="dv">30</span>,<span class="op">*</span>args)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>энд <code>dydt</code> = үл хамаарах ба хамаарагч хувьсагчийн утга болон <code>dydt</code>-д шаардагдах нэмэлт аргументуудаар уламжлалыг тооцоолох функц, <code>tspan</code> = үл хамаарах хувьсагчийн эхний ба эцсийн утгыг агуулсан массив, <code>y0</code> = хамаарагч хувьсагчийн анхны утга, <code>h</code> = алхмын хэмжээ, <code>es</code> = харьцангуй алдааны зөвшөөрөгдөх хэмжээ, <code>maxiter</code> = Хойны залруулагчийг нийлүүлэхэд зөвшөөрөх итерацийн дээд тоо, <code>*args</code> = <code>dydt</code>-д дамжуулах нэмэлт аргументууд.</p>
 <p>Функцээ 22.2-р бодлогод тайлбарласан дифференциал тэгшитгэлийг бодож туршина уу. Оронд нь <span class="math inline">\(0.05\)</span> алхам хэрэглэ. Анхдагч алдааны зөвшөөрөгдөх хэмжээг <span class="math inline">\(1\%\)</span> гэж заасантай харьцуул. Үр дүнгээ нэг график дээр зурна.</p>
-<p><strong>22.11</strong> Дундаж цэгийн аргаар нэг дифференциал тэгшитгэл бодох Python функц боловсруулна уу. Функцийн тодорхойлолтын мөр:</p>
+<p><strong>22.11</strong> Дунд цэгийн аргаар нэг дифференциал тэгшитгэл бодох Python функц боловсруулна уу. Функцийн тодорхойлолтын мөр:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> midpt(dydt,tspan,y0,h,<span class="op">*</span>args)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>энд <code>dydt</code> = үл хамаарах ба хамаарагч хувьсагчийн утга болон нэмэлт аргументуудаар уламжлалыг тооцоолох функц, <code>tspan</code> = үл хамаарах хувьсагчийн эхний ба эцсийн утгыг агуулсан массив, <code>y0</code> = хамаарагч хувьсагчийн анхны утга, <code>h</code> = алхмын хэмжээ, <code>*args</code> = <code>dydt</code>-д дамжуулах нэмэлт аргументууд. Функцээ 22.2-р бодлогод тайлбарласан дифференциал тэгшитгэлийг бодож туршина уу. Оронд нь <span class="math inline">\(0.05\)</span> алхам хэрэглэ. Үр дүнгээ зурна.</p>
 <p><strong>22.12</strong> Дөрөвдүгээр эрэмбийн RK аргаар нэг дифференциал тэгшитгэл бодох Python функц боловсруулна уу. Функцийн тодорхойлолтын мөр:</p>
@@ -2673,7 +2673,7 @@ f(z) = \frac{200z}{5+z}e^{-2z/30}
 <p>Англи эхийн хоёр дахь тэгшитгэлд эхний гишүүн <span class="math inline">\(-\dfrac{k_2}{m_2}(x_1 - x_2)\)</span> гэж хэвлэгдсэн нь тэмдгийн алдаа; энд зассан.</p>
 </div>
 </div>
-<p><strong>22.23</strong> <a href="#sec-22-6" class="quarto-xref"><span>Хэсэг 22.6</span></a> дахь Лоренцын тэгшитгэлийн загварчлалыг давтах боловч шийдийг дундаж цэгийн аргаар үүсгэнэ үү.</p>
+<p><strong>22.23</strong> <a href="#sec-22-6" class="quarto-xref"><span>Хэсэг 22.6</span></a> дахь Лоренцын тэгшитгэлийн загварчлалыг давтах боловч шийдийг дунд цэгийн аргаар үүсгэнэ үү.</p>
 <p><strong>22.24</strong> <a href="#sec-22-6" class="quarto-xref"><span>Хэсэг 22.6</span></a> дахь Лоренцын тэгшитгэлийн загварчлалыг <span class="math inline">\(r = 99.96\)</span> утгатай гүйцэтгэнэ үү. «Илүү гөлгөр» шийд гаргахын тулд <span class="math inline">\(h = 0.001\)</span> алхам хэрэглэ. Үр дүнгээ уг хэсэгт гаргасантай харьцуулна.</p>
 <p><strong>22.25</strong> <a href="#fig-p22-25" class="quarto-xref">Зураг&nbsp;<span>22.18</span></a> тасралтгүй урсгалтай, хутгуурт реактор (CSTR) дахь бактерийн өсгөвөр ба түүний тэжээлийн эх үүсвэр (субстрат)-ийн концентрацийг захирах кинетик харилцан үйлчлэлийг харуулна.</p>
 <div id="fig-p22-25" class="quarto-float quarto-figure quarto-figure-center anchored">

@@ -69,9 +69,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -626,7 +626,10 @@ window.Quarto = {
     <h2 id="toc-title">Дэд гарчиг</h2>
    
   <ul>
-  <li><a href="#өмнөх-үг" id="toc-өмнөх-үг" class="nav-link active" data-scroll-target="#өмнөх-үг">Өмнөх үг</a></li>
+  <li><a href="#өмнөх-үг" id="toc-өмнөх-үг" class="nav-link active" data-scroll-target="#өмнөх-үг">Өмнөх үг</a>
+  <ul class="collapse">
+  <li><a href="#талархал" id="toc-талархал" class="nav-link" data-scroll-target="#талархал">Талархал</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -675,6 +678,16 @@ window.Quarto = {
 <p>Энэхүү сурах бичгийн үндсэн зорилго нь Python хэлийг гүнзгийрүүлэн заах биш гэдгийг энд тодотгоё. Гэхдээ уншигчаас Python дээр ажиллаж байсан туршлага шаардахгүй: тоон аргуудыг хэрэгжүүлэхэд хангалттай программчлалын суурь мэдлэгийг ном маань өөрөө олгоно. Бид индуктив арга барилыг баримталсан. Өөрөөр хэлбэл, оюутнууд Python-ийн боломжуудыг хэрэглээгээр дамжуулан, яг хэрэгцээ гарсан үед нь («just in time») сурч, улмаар энэ туршлагаа аажмаар нэгтгэн дүгнэж, хэлний талаарх илүү өргөн мэдлэг болгоно. Оюутнуудад чиглэл өгч, өөрсдөө код бичихэд нь загвар болох Python кодын олон жишээг оруулсан. Хөгжүүлэлтийн нэгдсэн орчны (IDE) хувьд бид Spyder-ийг зориуд сонгосон. Учир нь энэ орчин оюутанд харьцангуй ээлтэй интерфэйстэй бөгөөд MATLAB-тай төстэй олон боломжтой. Үүнд командын цонх, редактор, хувьсагчийн хөтөч (variable explorer), алдаа олох хэрэгслүүд (debugging tools), хэрэгтэй тусламжийн хэсэг багтана. Python-д гаршсан программистууд бидний орхигдуулсан зарим боломжийн талаар сэтгэл дундуур байж магадгүй. Гэвч энэ номын гол зорилго нь STEM (science, technology, engineering, and mathematics) чиглэлийн оюутнуудыг тоон аргад сургаж, чадавхжуулах явдал гэдгийг онцолъё.</p>
 <p>Орчуулгын нэмэлт болгон номын төгсгөлд хоёр гарын авлага хавсаргав. Компьютертээ Python суулгах боломжгүй эсвэл хөтөч дээр шууд ажиллах бол Google Colab орчны гарын авлагыг (<a href="Appendix-E.html" class="quarto-xref"><span>Хавсралт E — Орчуулгын нэмэлт 1: Google Colab орчинд ажиллах гарын авлага</span></a>), тоон аргын алгоритмыг хүснэгтэн тооцоолуур дээр алхам алхмаар харж ойлгох бол Google Sheets ба Microsoft Excel-ийн гарын авлагыг (<a href="Appendix-F.html" class="quarto-xref"><span>Хавсралт F — Орчуулгын нэмэлт 2: Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></a>) үзнэ үү. Номын хэсэг бүрийн эхэнд тухайн хэсгийн кодыг Colab дээр нээх товч бий. Англи эхтэй зэрэгцүүлэн уншихад анхаарах нэг зүйл: зарим бүлэгт жишээний тэгшитгэл, зургийг дугаарласан тул тэгшитгэл, зургийн дугаар эх номынхоос 1–2-оор зөрж болно. Номын доторх бүх лавлагаа энэ орчуулгын дугаарлалтаар зөв заана.</p>
 <p>Оюутнуудад тоон аргаар бодлого бодох бат бөх суурь тавьж өгөх нь бидний үндсэн зорилго боловч энэ анхны алхмыг нь сонирхолтой, таатай болгохыг мөн зорьсон. Инженерчлэл, шинжлэх ухаан, бодлого бодох, математик, тийм ээ, программчлалд ч дуртай, сурах эрмэлзэлтэй оюутнууд эцсийн дүндээ илүү сайн мэргэжилтэн болдог гэдэгт бид итгэдэг. Хэрэв манай ном эдгээр хичээлийг шимтэн судлах сонирхол төрүүлж, үнэ цэнийг нь мэдрүүлж чадвал бид хүчин чармайлтаа үр дүнд хүрсэн гэж үзнэ.</p>
+<section id="талархал" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="талархал">Талархал</h2>
+<p>Энэ төсөлд McGraw Hill-ийн багийн хэд хэдэн гишүүн хувь нэмрээ оруулсан. Урам өгч, дэмжиж, чиглүүлсэн Хитер Эрволино (Heather Ervolino, бүтээгдэхүүн хөгжүүлэгч), Бет Бетчер (Beth Bettcher, портфолио менежер), Лиза Грейнжер (Lisa Granger, маркетингийн менежер), Жени Макати (Jeni McAtee, агуулгын төслийн менежер) нарт онцгойлон талархъя.</p>
+<p>Хамтран ажилладаг хүмүүс маань, ялангуяа Тафтсын их сургуулийн Грег Койл (Greg Coyle), Жон Ламонтань (Jon Lamontagne), Колорадогийн их сургуулийн Скотт Роу (Scott Rowe) нар биднийг ихэд дэмжиж, хэрэгтэй санал өгсөн. Хэдэн жилийн өмнө Корнеллийн их сургуулийн Кристин Шумейкер (Christine Shoemaker) тоон аргын сурах бичгээ Python хувилбараар бичихийг бидэнд анх санал болгосон бөгөөд тэр ном өнөөдөр ийнхүү бэлэн боллоо.</p>
+<p>Дээрх хүмүүсээс үнэтэй зөвлөгөө авсан ч энэ номд байж болох аливаа алдаа, дутагдлыг бид өөрсдөө хариуцна гэдгийг онцолъё.</p>
+<p>Эцэст нь, энэ төсөлд зарцуулсан бүх хугацаанд биднийг хайрлаж, тэвчээртэй хүлээж, дэмжиж байсан гэр бүлийнхэндээ талархал илэрхийлье.</p>
+<p><strong>Steven C. Chapra</strong><br>
+Тафтсын их сургууль, Медфорд, Массачусетс</p>
+<p><strong>David E. Clough</strong><br>
+Колорадогийн их сургууль</p>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
@@ -829,6 +842,7 @@ White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
 Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
 </div>
 </div>
+</section>
 </section>
 
 </main> <!-- /main -->

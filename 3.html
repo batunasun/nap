@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1562,11 +1562,11 @@ Temperature in degF is   98.6</code></pre>
 </section>
 <section id="sec-3-5-2" class="level3" data-number="3.5.2">
 <h3 data-number="3.5.2" class="anchored" data-anchor-id="sec-3-5-2"><span class="header-section-number">3.5.2</span> Функц хүлээн авдаг функцүүд (Function Functions)</h3>
-<p>Функц хүлээн авдаг функц нь өөртөө аргумент болгон дамжуулсан бусад функцийн дээр үйлдэл хийдэг функц юм. Python нь функцийн нэртэй аргументыг шууд хүлээн авдаг. Энгийн жишээ болгоод <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> гэсэн хоёр <span class="math inline">\(x\)</span> утгын дундаж цэг дээр өөр <span class="math inline">\(f(x)\)</span> функцийн утгыг тооцоолдог функц үүсгэе. Үүний Python код:</p>
+<p>Функц хүлээн авдаг функц нь өөртөө аргумент болгон дамжуулсан бусад функцийн дээр үйлдэл хийдэг функц юм. Python нь функцийн нэртэй аргументыг шууд хүлээн авдаг. Энгийн жишээ болгоод <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> гэсэн хоёр <span class="math inline">\(x\)</span> утгын дунд цэг дээр өөр <span class="math inline">\(f(x)\)</span> функцийн утгыг тооцоолдог функц үүсгэе. Үүний Python код:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb57"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb57-2"><a href="#cb57-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb57-3"><a href="#cb57-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> midpoint(f, x1, x2):</span>
-<span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""x1 болон x2-ийн дундаж цэг дээр f(x)-ийн утгыг бодно."""</span></span>
+<span id="cb57-4"><a href="#cb57-4" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""x1 болон x2-ийн дунд цэг дээр f(x)-ийн утгыг бодно."""</span></span>
 <span id="cb57-5"><a href="#cb57-5" aria-hidden="true" tabindex="-1"></a>    xmid <span class="op">=</span> (x1 <span class="op">+</span> x2) <span class="op">/</span> <span class="dv">2</span></span>
 <span id="cb57-6"><a href="#cb57-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> f(xmid)</span>
 <span id="cb57-7"><a href="#cb57-7" aria-hidden="true" tabindex="-1"></a></span>

@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -2183,7 +2183,7 @@ d_3 &amp; e_3 &amp; f_3 &amp; g_3 &amp; h_3 &amp; 0 &amp; \cdots &amp; 0 \\
 =
 \begin{Bmatrix} r_1 \\ r_2 \\ r_3 \\ \vdots \\ \vdots \\ r_{n-2} \\ r_{n-1} \\ r_n \end{Bmatrix}
 \]</span></p>
-<p><a href="#sec-9-4-1" class="quarto-xref"><span>Хэсэг 9.4.1</span></a><span></span>-д гурван диагональ системд ашигласан алгоритмтай төстэйгээр гол элемент сонголтгүйгээр ийм шугаман алгебрын тэгшитгэлийн системийг бодох <code>pentadiag</code> Python функц боловсруулна уу. Үүнийгээ дараах тохиолдол дээр шалгана уу:</p>
+<p><a href="#sec-9-4-1" class="quarto-xref"><span>Хэсэг 9.4.1</span></a><span></span>-д гурван диагональ системд ашигласан алгоритмтай төстэйгээр гол элемент сонголтгүйгээр ийм шугаман алгебрын тэгшитгэлийн системийг бодох <code>pentadiag</code> Python функц боловсруулна уу. Үүнийгээ дараах тохиолдол дээр шалгана уу:<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
 <p><span class="math display">\[
 \begin{bmatrix}
 8 &amp; -2 &amp; -1 &amp; 0 &amp; 0 \\
@@ -2198,7 +2198,7 @@ d_3 &amp; e_3 &amp; f_3 &amp; g_3 &amp; h_3 &amp; 0 &amp; \cdots &amp; 0 \\
 \]</span></p>
 <p>Хариугаа <a href="8.html" class="quarto-xref"><span>8</span></a>-р бүлгийн бодолтын арга, жишээлбэл <code>np.linalg.solve</code> ашиглан шалгана уу.</p>
 <p><strong>9.17</strong> <a href="#fig-9-6" class="quarto-xref">Зураг&nbsp;<span>9.6</span></a><span></span>-д үндэслэн хэсэгчилсэн гол элемент сонголттой Гауссын зайлуулах аргыг хэрэгжүүлэх <code>gausspivot2</code> Python функц боловсруулна уу. Кодыг шийдээс гадна тодорхойлогчийг (зөв тэмдэгтэйгээр нь) тооцоолж буцаадаг байхаар өөрчилнө үү. Функц нь мөрүүдийн байрыг сольсны дараа гол элемент бүрийн абсолют утгыг хүлцэлтэй (tolerance) харьцуулан шалгах замаар бөхсөн эсвэл бараг бөхсөн байдлыг илрүүлдэг байх ёстой. Хүлцэл нь аргументуудын нэг байх бөгөөд анхдагч утгаараа <span class="math inline">\(1 \times 10^{-12}\)</span> байна. Утга нь хүлцлээс бага үед функц алдааны мэдэгдэл буцаана. Программаа Бодлого 9.5-ын тэгшитгэлүүд болон <span class="math inline">\(1 \times 10^{-5}\)</span> хүлцэлтэйгаар шалгана уу.</p>
-<p><strong>9.18</strong> <a href="#sec-9-5" class="quarto-xref"><span>Хэсэг 9.5</span></a><span></span>-д тайлбарласанчлан төгсгөлөг ялгаврын ойролцооллоор дамжуулан дифференциал тэгшитгэлийг бодоход шугаман алгебрын тэгшитгэлүүд үүсэж болдог. Жишээлбэл, урсгалын тэнхлэг <span class="math inline">\(x\)</span>-ийн дагуу гол дахь химийн бодисын тогтворжсон төлөвийн массын балансаас дараах дифференциал тэгшитгэл гарна:<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p><strong>9.18</strong> <a href="#sec-9-5" class="quarto-xref"><span>Хэсэг 9.5</span></a><span></span>-д тайлбарласанчлан төгсгөлөг ялгаврын ойролцооллоор дамжуулан дифференциал тэгшитгэлийг бодоход шугаман алгебрын тэгшитгэлүүд үүсэж болдог. Жишээлбэл, урсгалын тэнхлэг <span class="math inline">\(x\)</span>-ийн дагуу гол дахь химийн бодисын тогтворжсон төлөвийн массын балансаас дараах дифференциал тэгшитгэл гарна:<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
 <p><span class="math display">\[
 0 = D\frac{d^2 c}{dx^2} - U\frac{dc}{dx} - kc
 \]</span></p>
@@ -2206,7 +2206,7 @@ d_3 &amp; e_3 &amp; f_3 &amp; g_3 &amp; h_3 &amp; 0 &amp; \cdots &amp; 0 \\
 <ol type="a">
 <li>Төгсгөлөг ялгаврын аргуудыг ашиглан энэ дифференциал тэгшитгэлийг эквивалент алгебрын тэгшитгэлийн системд хувиргана уу. Нэгдүгээр уламжлалын хувьд хойш ялгаврын (backward difference) ойролцоолол, хоёрдугаар уламжлалын хувьд төвийн ялгаврын (centered-difference) ойролцооллыг ашиглана уу.</li>
 <li><span class="math inline">\(\Delta x = L/(n + 1)\)</span>-тэй тэнцүү <span class="math inline">\(n\)</span> дотоод зангилаа ашиглан <span class="math inline">\(0 \le x \le L\)</span> муж дээр эдгээр тэгшитгэлийг бодох <code>YourLastName_StreamCalc</code> нэртэй Python функц боловсруулна уу. Функц нь концентрациуд болон зайнуудыг буцаах ёстой. Функц нь <span class="math inline">\(D, U, k, c_0, c_L, L\)</span> болон <span class="math inline">\(n\)</span> аргументуудыг агуулсан байх ёстой.</li>
-<li>Дараах утгууд өгөгдсөн үед <span class="math inline">\(0 \le x \le 10\text{ м}\)</span> муж дээр тэгшитгэлүүдийг бодож, концентрацийн зайнаас хамаарах графикийг байгуулна уу. Сайн ойролцоолол гарган авахын тулд 25 дотоод зангилаа ашиглана уу: <span class="math inline">\(D = 2\text{ м}^2/\text{өдөр}\)</span>, <span class="math inline">\(U = 1\text{ м/өдөр}\)</span>, <span class="math inline">\(k = 0.21/\text{өдөр}\)</span>, <span class="math inline">\(c(0) = 80\text{ мг/л}\)</span>, <span class="math inline">\(c(10) = 20\text{ мг/л}\)</span>.</li>
+<li>Дараах утгууд өгөгдсөн үед <span class="math inline">\(0 \le x \le 10\text{ м}\)</span> муж дээр тэгшитгэлүүдийг бодож, концентрацийн зайнаас хамаарах графикийг байгуулна уу. Сайн ойролцоолол гарган авахын тулд 25 дотоод зангилаа ашиглана уу: <span class="math inline">\(D = 2\text{ м}^2/\text{өдөр}\)</span>, <span class="math inline">\(U = 1\text{ м/өдөр}\)</span>, <span class="math inline">\(k = 0.21/\text{өдөр}\)</span><a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>, <span class="math inline">\(c(0) = 80\text{ мг/л}\)</span>, <span class="math inline">\(c(10) = 20\text{ мг/л}\)</span>.</li>
 </ol>
 <p><strong>9.19</strong> Жигд ачаалалтай дам нурууны хүчний балансаас дараах тэгшитгэл гарна:</p>
 <p><span class="math display">\[
@@ -2392,7 +2392,9 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
 <li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 228-р хуудсанд энэ догол мөрийн сүүлийн хэсэг хоёр удаа хэвлэгдсэн бөгөөд давталтад нь Python-ийн оронд MATLAB гэж бичжээ. Давхардлыг хассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 232-р хуудсанд <code>maxrow</code> функцийн сүүлийн оноолтыг <code>amax = avec[i]</code> гэж бичжээ. <code>avec[i]</code> сөрөг үед дараагийн харьцуулалт буруу болж, хамгийн их абсолют утгатай гол элемент сонгогдохгүй байж болох тул <code>amax = abs(avec[i])</code> болгож зассан. Мөн эх номд тасарсан гурван мөрийг нөхсөн.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 239-р хуудсанд <span class="math inline">\(2.82\)</span> кг гэж хэвлэжээ. Энэ утгад шийд сөрөг гарах бөгөөд <span class="math inline">\(0.282\)</span> кг үед <span class="math inline">\(90\)</span>, <span class="math inline">\(60\)</span>, <span class="math inline">\(80\)</span> гэсэн бүхэл тоон шийдтэй тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 241-р хуудсанд хоёрдугаар уламжлалыг <span class="math inline">\(d^2c/dc^2\)</span> гэж хэвлэжээ. <span class="math inline">\(d^2c/dx^2\)</span> болгож зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Матрицын сүүлийн элементийг эх номын 241-р хуудсанд <span class="math inline">\(-15\)</span> гэж хэвлэжээ. Бусад диагональ элемент бүгд эерэг тул <span class="math inline">\(15\)</span> байсан байж болзошгүй. Систем аль ч тохиолдолд цор ганц шийдтэй тул эх номын утгыг хэвээр үлдээв.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 241-р хуудсанд хоёрдугаар уламжлалыг <span class="math inline">\(d^2c/dc^2\)</span> гэж хэвлэжээ. <span class="math inline">\(d^2c/dx^2\)</span> болгож зассан.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 241-р хуудсанд <span class="math inline">\(k = 0.21/\text{d}\)</span> гэж хэвлэжээ. Энэ нь «<span class="math inline">\(0.2\ 1/\text{d}\)</span>» гэснийг нийлүүлж хэвлэсэн байж болзошгүй. Утгыг эх номын хэвээр үлдээв.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

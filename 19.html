@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1758,7 +1758,7 @@ P[a \le x \le b] = F(b) - F(a)
 <pre class="text"><code>92.24197472531215</code></pre>
 <p>Ийнхүү <span class="math inline">\(\mu\)</span> ба <span class="math inline">\(\sigma\)</span>-ийн эдгээр утгын хувьд <span class="math inline">\(x\)</span>-ийн санамсаргүй түүвэр <span class="math inline">\(-6\)</span> ба <span class="math inline">\(12\)</span>-ын хооронд байх магадлал ойролцоогоор <span class="math inline">\(92\%\)</span> байна.</p>
 <ol start="2" type="a">
-<li>хэсэгт <code>trap_cumulative</code> функцийг дараах байдлаар ашиглаж болно:</li>
+<li>хэсэгт <code>trap_cumulative</code> функцийг дараах байдлаар ашиглаж болно:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> <span class="fl">0.</span></span>
@@ -1820,7 +1820,7 @@ P[a \le x \le b] = F(b) - F(a)
 <tr class="odd">
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">1</td>
-<td style="text-align: left;">Дундаж цэгийн арга</td>
+<td style="text-align: left;">Дунд цэгийн арга</td>
 <td style="text-align: left;"><span class="math inline">\((b-a)f(x_1)\)</span></td>
 <td style="text-align: left;"><span class="math inline">\((1/3)h^3 f''(\xi)\)</span></td>
 </tr>
@@ -2739,7 +2739,7 @@ V = \pi H^2 \frac{3r - H}{3}
 </figcaption>
 </figure>
 </div>
-<p><strong>19.24</strong> Ижил алхамтай өгөгдөлд нийлмэл Симпсоны <span class="math inline">\(1/3\)</span> дүрмийг хэрэгжүүлэх <code>simp3</code> нэртэй Python функц боловсруулна уу. Функц нь (1) оролтын массивууд ижил урттай эсэх, (2) өгөгдөл ижил алхамтай эсэхийг шалгаж, үгүй бол алдааны мэдээлэл буцаана. Хэрэв өгөгдлийн цэг ердөө хоёр бол трапецын дүрмийг ашиглана. Өгөгдлийн цэгийн тоо тэгш, хэрчмийн тоо сондгой бол сүүлийн дөрвөн цэгт (гурван хэрчимд) Симпсоны <span class="math inline">\(3/8\)</span> дүрмийг ашиглана.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Функцээ 19.11-р бодлогын өгөгдлөөр туршина уу. Үр дүнгээ SciPy <code>integrate</code> дэд модулийн <code>simps</code> функцийнхтэй харьцуулна уу. (1) ба (2) алдааг зориуд үүсгэх, өгөгдлийг ердөө хоёр цэг болгох, хэрчмийн тоог тэгшээс сондгой болгох замаар функцийнхээ бүх боломжийг шалгана уу.</p>
+<p><strong>19.24</strong> Ижил алхамтай өгөгдөлд нийлмэл Симпсоны <span class="math inline">\(1/3\)</span> дүрмийг хэрэгжүүлэх <code>simp3</code> нэртэй Python функц боловсруулна уу. Функц нь (1) оролтын массивууд ижил урттай эсэх, (2) өгөгдөл ижил алхамтай эсэхийг шалгаж, үгүй бол алдааны мэдээлэл буцаана. Хэрэв өгөгдлийн цэг ердөө хоёр бол трапецын дүрмийг ашиглана. Өгөгдлийн цэгийн тоо тэгш, хэрчмийн тоо сондгой бол сүүлийн дөрвөн цэгт (гурван хэрчимд) Симпсоны <span class="math inline">\(3/8\)</span> дүрмийг ашиглана.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Функцээ 19.11-р бодлогын өгөгдлөөр туршина уу. Үр дүнгээ SciPy <code>integrate</code> дэд модулийн <code>simps</code> функцийнхтэй харьцуулна уу. (1) ба (2) алдааг зориуд үүсгэх, өгөгдлийг ердөө хоёр цэг болгох, хэрчмийн тоог тэгшээс сондгой болгох замаар функцийнхээ бүх боломжийг шалгана уу.</p>
 <p><strong>19.25</strong> Шуурганы үед тэгш өнцөгт тэнгэр баганадсан барилгын нэг талд <a href="#fig-p19-25" class="quarto-xref">Зураг&nbsp;<span>19.24</span></a><span></span>-д дүрсэлсэнчлэн хүчтэй салхи үйлчилнэ. 19.9-р бодлогод тайлбарласанчлан хамгийн тохиромжтой доод эрэмбийн Ньютон–Котесын томьёонуудыг (трапецын, Симпсоны <span class="math inline">\(1/3\)</span> ба <span class="math inline">\(3/8\)</span> дүрмүүд) ашиглан барилгад үйлчлэх хүч (кН) ба хүчний үйлчлэлийн шугамыг (м) тодорхойлно уу.</p>
 <div id="fig-p19-25" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2798,7 +2798,7 @@ W = \int_{V_1}^{V_2} P\, dV
 <p><span class="math display">\[
 \left(p + \frac{a}{v^2}\right)(v - b) = k
 \]</span></p>
-<p>энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(k\)</span> нь тогтмолууд. <span class="math inline">\(p\)</span>-г <span class="math inline">\(v\)</span>-ээр илэрхийлж, хий анхны эзэлхүүнээс эцсийн эзэлхүүн хүртэл тэлэхэд хийх ажлыг тооцоолох Python скрипт бичнэ үү. Шийдээ <span class="math inline">\(a = 0.01\)</span> кПа·м³, <span class="math inline">\(b = 0.001\)</span> м³, анхны даралт ба эзэлхүүн харгалзан <span class="math inline">\(100\)</span> кПа, <span class="math inline">\(1\)</span> м³, эцсийн эзэлхүүн <span class="math inline">\(2\)</span> м³ байхад туршина уу. Эцсийн даралтыг мөн тооцоолно уу.</p>
+<p>энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(k\)</span> нь тогтмолууд. <span class="math inline">\(p\)</span>-г <span class="math inline">\(v\)</span>-ээр илэрхийлж, хий анхны эзэлхүүнээс эцсийн эзэлхүүн хүртэл тэлэхэд хийх ажлыг тооцоолох Python скрипт бичнэ үү. Шийдээ <span class="math inline">\(a = 0.01\)</span> кПа·м⁶<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>, <span class="math inline">\(b = 0.001\)</span> м³, анхны даралт ба эзэлхүүн харгалзан <span class="math inline">\(100\)</span> кПа, <span class="math inline">\(1\)</span> м³, эцсийн эзэлхүүн <span class="math inline">\(2\)</span> м³ байхад туршина уу. Эцсийн даралтыг мөн тооцоолно уу.</p>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
@@ -2958,7 +2958,9 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
 <hr>
 <ol>
 <li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 475-р хуудсанд илтгэгчийн сөрөг тэмдгийг орхиж <span class="math inline">\(e^{\frac{(x-\mu)^2}{2\sigma^2}}\)</span> гэж хэвлэжээ. Нягтын функц (мөн доорх код) сөрөг илтгэгчтэй тул зассан. Мөн (b) дэх мужийг «<span class="math inline">\(= 5 \le x \le 5\)</span>» гэж хэвлэснийг <span class="math inline">\(-5 \le x \le 5\)</span> болгов.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 485-р хуудсанд «сүүлийн гурван өгөгдлийн цэгт» гэж бичжээ. Симпсоны <span class="math inline">\(3/8\)</span> дүрэмд дөрвөн цэг (гурван хэрчим) шаардлагатай тул зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> <code>np.linspace(a,b,100)</code> нь <span class="math inline">\(100\)</span> цэг буюу <span class="math inline">\(99\)</span> хэрчим үүсгэдэг. Бодлогод заасан <span class="math inline">\(100\)</span> хэрчмийг яг авах бол <code>np.linspace(a,b,101)</code> гэж бичнэ. Графикт мэдэгдэхүйц ялгаа гарахгүй тул кодыг эх номын хэвээр үлдээв.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 485-р хуудсанд «сүүлийн гурван өгөгдлийн цэгт» гэж бичжээ. Симпсоны <span class="math inline">\(3/8\)</span> дүрэмд дөрвөн цэг (гурван хэрчим) шаардлагатай тул зассан.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 485-р хуудсанд кПа·м³ гэж хэвлэжээ. <span class="math inline">\(a/v^2\)</span> гишүүн даралттай нэмэгдэх тул <span class="math inline">\(a\)</span>-гийн нэгж кПа·м⁶ байх ёстой. Иймд зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

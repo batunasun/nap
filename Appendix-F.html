@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -962,7 +962,7 @@ window.Quarto = {
 <tr class="odd">
 <td style="text-align: left;"><strong>III хэсэг (Бүлэг 8–13):</strong> Шугаман систем, матриц</td>
 <td style="text-align: left;"><code>MMULT</code>, <code>MINVERSE</code>, <code>MDETERM</code>, <code>TRANSPOSE</code>, <code>MUNIT</code></td>
-<td style="text-align: left;"><span class="math inline">\(\mathbf{A}\mathbf{x}=\mathbf{b}\)</span> бодох, детерминант шалгах, Гаусс–Зейделийн итераци</td>
+<td style="text-align: left;"><span class="math inline">\(\mathbf{A}\mathbf{x}=\mathbf{b}\)</span> бодох, тодорхойлогч шалгах, Гаусс–Зейделийн итераци</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>IV хэсэг (Бүлэг 14–18):</strong> Муруй тааруулалт</td>
@@ -1295,7 +1295,7 @@ window.Quarto = {
 <p>Матрицын функцүүд Google Sheets болон Microsoft Excel дээр яг ижил нэртэй:</p>
 <ol type="1">
 <li><p>Коэффициентийн матриц <span class="math inline">\(\mathbf{A}\)</span>-г <code>A5:C7</code> мужид, баруун талын вектор <span class="math inline">\(\mathbf{b}\)</span>-г <code>E5:E7</code> мужид шивнэ.</p></li>
-<li><p><strong>Детерминант шалгах</strong> (<code>B9</code> нүдэнд — тэгээс ялгаатай бол систем цор ганц шийдтэй):</p>
+<li><p><strong>Тодорхойлогч шалгах</strong> (<code>B9</code> нүдэнд — тэгээс ялгаатай бол систем цор ганц шийдтэй):</p>
 <pre class="text"><code>=MDETERM(A5:C7)</code></pre></li>
 <li><p><strong>Урвуу матриц олох</strong> (<code>A12</code> нүдэнд):</p>
 <pre class="text"><code>=MINVERSE(A5:C7)</code></pre></li>
@@ -1324,7 +1324,7 @@ window.Quarto = {
 <h4 data-number="F.4.3.1" class="anchored" data-anchor-id="sec-sheets-gs"><span class="header-section-number">F.4.3.1</span> Гаусс–Зейделийн итерацийг хүснэгтээр гүйцэтгэх (Бүлэг 12)</h4>
 <p>Урвуу матриц ашиглахын оронд ижил системийг итерацийн аргаар бодож болно. Энэ системийн матриц <strong>диагоналиар давамгай</strong> (<span class="math inline">\(|a_{ii}| &gt; \sum_{j \ne i} |a_{ij}|\)</span>) тул Гаусс–Зейделийн итераци заавал нийлнэ. Итерацийн томьёо нь:</p>
 <p><span class="math display">\[x_1^{\text{шинэ}} = \frac{b_1 - a_{12}x_2 - a_{13}x_3}{a_{11}}, \quad x_2^{\text{шинэ}} = \frac{b_2 - a_{21}x_1^{\text{шинэ}} - a_{23}x_3}{a_{22}}, \quad x_3^{\text{шинэ}} = \frac{b_3 - a_{31}x_1^{\text{шинэ}} - a_{32}x_2^{\text{шинэ}}}{a_{33}}\]</span></p>
-<p>Урвуу матриц болон шалгалтын хүснэгттэй давхцахгүйн тулд хүснэгтийг 22-р мөрнөөс эхлүүлнэ. 23-р мөрөнд анхны ойролцоолол <span class="math inline">\(x_1 = x_2 = x_3 = 0\)</span>-ийг бичээд 24-р мөрөнд дараах томьёонуудыг оруулна:</p>
+<p>Урвуу матриц болон шалгалтын хүснэгттэй давхцахгүйн тулд хүснэгтийг 22-р мөрнөөс эхлүүлнэ. 23-р мөрөнд анхны таамаг <span class="math inline">\(x_1 = x_2 = x_3 = 0\)</span>-ийг бичээд 24-р мөрөнд дараах томьёонуудыг оруулна:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -1474,7 +1474,7 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre>
 <h3 data-number="F.5.1" class="anchored" data-anchor-id="sec-sheets-bvp"><span class="header-section-number">F.5.1</span> Жишээ F.6: Савааны дулаан дамжуулал (Бүлэг 24)</h3>
 <p><span class="math inline">\(L = 10\)</span> м урт савааны температурын тэгшитгэл:</p>
 <p><span class="math display">\[\frac{d^2 T}{dx^2} + h'(T_a - T) = 0, \qquad T(0) = 40^\circ\text{C}, \quad T(10) = 200^\circ\text{C}\]</span></p>
-<p>Энд <span class="math inline">\(h' = 0.01\,\text{м}^{-2}\)</span>, <span class="math inline">\(T_a = 20^\circ\text{C}\)</span>, алхам <span class="math inline">\(\Delta x = 2\)</span> м (<span class="math inline">\(N = 5\)</span> сегмент). Төвийн хоёрдугаар ялгавраар дискретчилээд <span class="math inline">\(T_i\)</span>-г ялгаж бичвэл:</p>
+<p>Энд <span class="math inline">\(h' = 0.01\,\text{м}^{-2}\)</span>, <span class="math inline">\(T_a = 20^\circ\text{C}\)</span>, алхам <span class="math inline">\(\Delta x = 2\)</span> м (<span class="math inline">\(N = 5\)</span> хэрчим). Төвийн хоёрдугаар ялгавраар дискретчилээд <span class="math inline">\(T_i\)</span>-г ялгаж бичвэл:</p>
 <p><span class="math display">\[T_i = \frac{T_{i-1} + T_{i+1} + h'\Delta x^2 T_a}{2 + h'\Delta x^2}\]</span></p>
 </section>
 <section id="р-алхам-итерацийн-тооцоог-идэвхжүүлэх" class="level3" data-number="F.5.2">
@@ -1517,7 +1517,7 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre>
 </section>
 <section id="sec-sheets-rk4" class="level3" data-number="F.5.4">
 <h3 data-number="F.5.4" class="anchored" data-anchor-id="sec-sheets-rk4"><span class="header-section-number">F.5.4</span> Жишээ F.7: Хойн ба Рунге–Куттын 4-р эрэмбийн (RK4) арга (Бүлэг 22)</h3>
-<p>F.1 жишээний шүхэрчний бодлогыг ижил параметрүүд (<code>g_acc</code>, <code>m_kg</code>, <code>c_d</code>, <code>h_dt</code>)-ээр илүү үнэн зөв аргаар бодъё. Хүснэгт бүр нэг алхамд налуугийн утгыг (<code>k</code>) тусдаа баганад тооцдог тул аргын бүтэц нүдээр тод харагдана. Бэлэн загварт энэ жишээ <strong><code>7_ЭДТ_RK4</code></strong> хуудсанд байгаа бөгөөд параметрүүдийг <code>1_Эйлер</code> хуудасны нэрлэсэн мужаас авдаг. Иймд <code>h_dt</code>-г өөрчлөхөд хоёр хуудас зэрэг шинэчлэгдэнэ.</p>
+<p>F.1 жишээний шүхэрчний бодлогыг ижил параметрүүд (<code>g_acc</code>, <code>m_kg</code>, <code>c_d</code>, <code>h_dt</code>)-ээр илүү үнэн зөв аргаар бодъё. Хүснэгт бүр нэг алхамд налуугийн утгыг (<code>k</code>) тусдаа баганад тооцдог тул аргын бүтэц нүдээр тод харагдана. Бэлэн загварт энэ жишээ <strong><code>7_ЕДТ_RK4</code></strong> хуудсанд байгаа бөгөөд параметрүүдийг <code>1_Эйлер</code> хуудасны нэрлэсэн мужаас авдаг. Иймд <code>h_dt</code>-г өөрчлөхөд хоёр хуудас зэрэг шинэчлэгдэнэ.</p>
 <p><strong>RK4 хүснэгт</strong> (<span class="math inline">\(v_{i+1} = v_i + \tfrac{h}{6}(k_1 + 2k_2 + 2k_3 + k_4)\)</span>):</p>
 <table class="caption-top table">
 <colgroup>
@@ -1863,7 +1863,7 @@ F16 нүдэнд (хойш) : =(3*C16 - 4*C15 + C14)/(2*(B16-B15))</code></pre>
 <td style="text-align: left;"><code>#NUM!</code></td>
 <td style="text-align: left;">Sheets / Excel</td>
 <td style="text-align: left;">Квадрат матриц биш, онцгой матриц (<code>MDETERM = 0</code>), эсвэл сөрөг тооноос язгуур авсан</td>
-<td style="text-align: left;">Матрицын детерминантыг шалгах, тооцооллын завсраа нягтлах</td>
+<td style="text-align: left;">Матрицын тодорхойлогчийг шалгах, тооцооллын завсраа нягтлах</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Татсан <code>.xlsx</code> файл дээр томьёо <code>0</code> эсвэл хоосон харагдах</td>
