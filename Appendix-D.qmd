@@ -3,7 +3,7 @@
 Энэ хавсралтад номд үзүүлсэн функцүүд болон урт кодын хэсгүүдийг жагсаав. «Байрлал» баганад функцийг тодорхойлсон бүлэг, зураг байгаа бол түүнийг заав.
 
 ::: {.callout-tip appearance="minimal"}
-**Google Colab дээр:** Эдгээр функцийг Colab дэвтэрт `.py` модуль болгон дуудаж ашиглах дөрвөн арга: @sec-colab-modules.
+**Google Colab дээр:** Эдгээр функцийг Colab дэвтэрт `.py` модуль болгон дуудаж ашиглах дөрвөн арга: @sec-colab-modules. Доорх 37 функцийн бэлэн `.py` файлууд GitHub дээрх [`scripts/`](https://github.com/batunasun/nap/tree/main/scripts){target="_blank"} хавтаст бий.
 :::
 
 ## Функцүүд {.unnumbered}
