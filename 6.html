@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -467,7 +467,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -485,7 +485,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Итерацийн аргууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -578,7 +578,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./22.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны утгын бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -590,7 +590,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгатай бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
       </ul>
@@ -721,46 +721,46 @@ window.Quarto = {
 <p>Энэхүү бүлгийн үндсэн зорилго нь нэг шугаман бус алгебрын тэгшитгэлийн язгуурыг олох нээлттэй аргуудтай (open methods) танилцуулахад оршино. Тодруулбал, дараах сэдэв, зорилгуудыг хамарна:</p>
 <ul>
 <li>Язгуур олох хаших болон нээлттэй аргуудын ялгааг таньж мэдэх.</li>
-<li>Үл хөдлөх цэгийн давталтын арга (fixed-point iteration method) болон түүний нийлэлтийн шинж чанарыг хэрхэн үнэлэхийг ойлгох.</li>
+<li>Үл хөдлөх цэгийн итерацийн арга (fixed-point iteration method) болон түүний нийлэлтийн шинж чанарыг хэрхэн үнэлэхийг ойлгох.</li>
 <li>Нийлэлтийг сайжруулж, тогтворжилтыг хангах зорилгоор үл хөдлөх цэгийн давталтын өргөтгөл болох Вегштейний аргыг (Wegstein method) хэрэгжүүлэх.</li>
 <li>Ньютон–Рафсоны аргаар (Newton-Raphson method) язгуур олох бодлогыг хэрхэн бодохыг мэдэх болон квадрат нийлэлтийн (quadratic convergence) ойлголтыг үнэлэх.</li>
-<li>Огтлогчийн (secant) болон өөрчилсөн огтлогчийн (modified secant) аргуудыг хэрхэн хэрэгжүүлэхийг мэдэх.</li>
+<li>Огтлогчийн (secant) болон сайжруулсан огтлогчийн (modified secant) аргуудыг хэрхэн хэрэгжүүлэхийг мэдэх.</li>
 <li>Брентийн арга (Brent’s method) нь язгуурыг найдвартай бөгөөд үр ашигтай олохын тулд найдвартай хаших аргуудыг хурдан нээлттэй аргуудтай хэрхэн хослуулдгийг ойлгох.</li>
 <li>Язгуурыг үнэлэхийн тулд Python-ийн SciPy модулийн суурилагдсан аргуудыг ашиглаж сурах.</li>
 <li>Олон гишүүнтийг хувиргах болон түүний язгуурыг тодорхойлоход Python-ийн суурилагдсан боломжуудыг хэрхэн ашиглахыг мэдэх.</li>
 </ul>
 </div>
 </div>
-<p>5-р бүлгийн хаших аргуудын хувьд язгуур нь доод ба дээд хязгаараар тодорхойлогдох завсар дотор оршдог. Эдгээр аргыг давтан хэрэглэх нь язгуурын жинхэнэ утгад үргэлж илүү ойр үнэлгээг өгдөг. Тооцоолол ахих тусам жинхэнэ утга руу дөхдөг тул ийм аргуудыг <em>нийлдэг (convergent)</em> гэж нэрлэдэг (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (а)).</p>
-<p>Харин энэ бүлэгт тайлбарлах нээлттэй аргууд нь язгуурыг заавал хаших шаардлагагүй зөвхөн нэг эсвэл хоёр анхны утга шаарддаг. Иймд заримдаа тооцоолол ахих тусам тэдгээр нь сарних (diverge) буюу язгуураас холдож болдог (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (б)). Гэвч эдгээр арга нийлсэн тохиолдолд (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (в)) хаших аргуудаас хамаагүй илүү хурдан нийлдэг. Бид нээлттэй аргуудын тухай хэлэлцүүлгээ тэдгээрийн ерөнхий хэлбэрийг харуулах, мөн нийлэлтийн ойлголтыг тайлбарлахад тохиромжтой энгийн аргаар эхлүүлнэ.</p>
+<p><a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлгийн хаших аргуудын хувьд язгуур нь доод ба дээд хязгаараар тодорхойлогдох завсар дотор оршдог. Эдгээр аргыг давтан хэрэглэх нь язгуурын жинхэнэ утгад үргэлж илүү ойр үнэлгээг өгдөг. Тооцоолол ахих тусам жинхэнэ утга руу дөхдөг тул ийм аргуудыг <em>нийлдэг (convergent)</em> гэж нэрлэдэг (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (a)).</p>
+<p>Харин энэ бүлэгт тайлбарлах нээлттэй аргууд нь язгуурыг заавал хаших шаардлагагүй зөвхөн нэг эсвэл хоёр анхны утга шаарддаг. Иймд заримдаа тооцоолол ахих тусам тэдгээр нь сарних (diverge) буюу язгуураас холдож болдог (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (b)). Гэвч эдгээр арга нийлсэн тохиолдолд (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a> (c)) хаших аргуудаас хамаагүй илүү хурдан нийлдэг. Бид нээлттэй аргуудын тухай хэлэлцүүлгээ тэдгээрийн ерөнхий хэлбэрийг харуулах, мөн нийлэлтийн ойлголтыг тайлбарлахад тохиромжтой энгийн аргаар эхлүүлнэ.</p>
 <div id="fig-6-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-6-1.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.1: Язгуур олох хаших (а) болон нээлттэй (б), (в) аргуудын үндсэн ялгааг харуулсан график дүрслэл. Таллан хуваах арга болох (а)-д язгуур нь <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span>-ээр тодорхойлогдсон завсарт хязгаарлагддаг. Харин Ньютон–Рафсоны арга болох (б) ба (в)-д дүрсэлсэн нээлттэй аргын хувьд <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> рүү давталттайгаар шилжүүлэх томьёог ашигладаг. Иймд функцийн хэлбэр болон анхны таамгийн утгаас хамааран арга нь (б) дээрх шиг сарниж, эсвэл (в) дээрх шиг хурдан нийлж болно.
+Зураг&nbsp;6.1: Язгуур олох хаших (a) болон нээлттэй (b), (c) аргуудын үндсэн ялгааг харуулсан график дүрслэл. Таллан хуваах арга болох (a)-д язгуур нь <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span>-ээр тодорхойлогдсон завсарт хязгаарлагддаг. Харин Ньютон–Рафсоны арга болох (b) ба (c)-д дүрсэлсэн нээлттэй аргын хувьд <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> рүү итерацийн замаар шилжүүлэх томьёог ашигладаг. Иймд функцийн хэлбэр болон анхны таамгийн утгаас хамааран арга нь (b) дээрх шиг сарниж, эсвэл (c) дээрх шиг хурдан нийлж болно.
 </figcaption>
 </figure>
 </div>
 <section id="sec-6-1" class="level2" data-number="6.1">
 <h2 data-number="6.1" class="anchored" data-anchor-id="sec-6-1"><span class="header-section-number">6.1</span> Үл хөдлөх цэгийн давталт</h2>
-<p>Инженерчлэл болон шинжлэх ухааны тооцооллыг гүйцэтгэхэд үр дүнг гарган авахын тулд тэрхүү үр дүнгийнхээ анхны үнэлгээнээс эхлэх шаардлага байнга бөгөөд жам ёсоор гардаг. Үүнийг ерөнхий нөхцөл байдлаар <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (а)-д дүрсэлсэн болно. Тооцоолол нь ганц томьёогоор илэрхийлэгдэх үед <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (б) нь тохиромжтой дүрслэл болно.</p>
+<p>Инженерчлэл болон шинжлэх ухааны тооцооллыг гүйцэтгэхэд үр дүнг гарган авахын тулд тэрхүү үр дүнгийнхээ анхны үнэлгээнээс эхлэх шаардлага байнга бөгөөд жам ёсоор гардаг. Үүнийг ерөнхий нөхцөл байдлаар <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (a)-д дүрсэлсэн болно. Тооцоолол нь ганц томьёогоор илэрхийлэгдэх үед <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (b) нь тохиромжтой дүрслэл болно.</p>
 <div id="fig-6-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-6-2.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.2: (а) Хэмжигдэхүүний гаралтын утгыг тодорхойлох тооцоолол хийхийн тулд уг хэмжигдэхүүний оролтын утга шаардагдах ерөнхий нөхцөл байдал. (б) Тооцоолол нь ганц томьёо байх тусгай тохиолдол.
+Зураг&nbsp;6.2: (a) Хэмжигдэхүүний гаралтын утгыг тодорхойлох тооцоолол хийхийн тулд уг хэмжигдэхүүний оролтын утга шаардагдах ерөнхий нөхцөл байдал. (b) Тооцоолол нь ганц томьёо байх тусгай тохиолдол.
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> дахь тооцоолол хүчинтэй байхын тулд оролтын <span class="math inline">\(x\)</span> нь гаралтын <span class="math inline">\(x\)</span>-тэй ижил утгатай байх ёстой. Энэ нь хариугаа олохоос өмнө хариугаа мэдэж байх шаардлагатай болох сонгодог бэрхшээлийг үүсгэж, «Яах вэ?» гэсэн асуултыг дэвшүүлдэг. <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (б) дээр үндэслэсэн нэг арга бол тооцооллыг дараах байдлаар дахин томьёолж:</p>
+<p><a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> дахь тооцоолол хүчинтэй байхын тулд оролтын <span class="math inline">\(x\)</span> нь гаралтын <span class="math inline">\(x\)</span>-тэй ижил утгатай байх ёстой. Энэ нь хариугаа олохоос өмнө хариугаа мэдэж байх шаардлагатай болох сонгодог бэрхшээлийг үүсгэж, «Яах вэ?» гэсэн асуултыг дэвшүүлдэг. <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (b) дээр үндэслэсэн нэг арга бол тооцооллыг дараах байдлаар дахин томьёолж:</p>
 <p><span class="math display">\[
 f(x) = x - g(x)
 \]</span></p>
-<p>5-р бүлгийн таллан хуваах арга эсвэл энэ бүлгийн дараагийн хэсгүүдэд танилцуулах аргуудыг ашиглан бодлогыг бодох явдал юм. <a href="#fig-6-3" class="quarto-xref">Зураг&nbsp;<span>6.3</span></a> -т дүрсэлсэн өөр нэг схем бол <em>үл хөдлөх цэгийн давталт (fixed-point iteration)</em> буюу <em>дараалсан орлуулалт (successive substitution)</em> гэж нэрлэгддэг тойрог тооцоолол (circular calculation) хийх явдал юм. Энд бид <span class="math inline">\(x_i\)</span> гэсэн үнэлгээнээс эхэлж, тооцооллыг гүйцэтгэн <span class="math inline">\(x_{i+1}\)</span> үр дүнг гарган авна. Ихэвчлэн <span class="math inline">\(x_{i+1} \neq x_i\)</span> байх бөгөөд энэ нь хайрцаг дахь тооцоолол эсвэл тэгшитгэл хангагдаагүй байгааг илтгэнэ.</p>
+<p><a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлгийн таллан хуваах арга эсвэл энэ бүлгийн дараагийн хэсгүүдэд танилцуулах аргуудыг ашиглан бодлогыг бодох явдал юм. <a href="#fig-6-3" class="quarto-xref">Зураг&nbsp;<span>6.3</span></a><span></span>-т дүрсэлсэн өөр нэг схем бол <em>үл хөдлөх цэгийн давталт (fixed-point iteration)</em> буюу <em>дараалсан орлуулалт (successive substitution)</em> гэж нэрлэгддэг тойрог тооцоолол (circular calculation) хийх явдал юм. Энд бид <span class="math inline">\(x_i\)</span> гэсэн үнэлгээнээс эхэлж, тооцооллыг гүйцэтгэн <span class="math inline">\(x_{i+1}\)</span> үр дүнг гарган авна. Ихэвчлэн <span class="math inline">\(x_{i+1} \neq x_i\)</span> байх бөгөөд энэ нь хайрцаг дахь тооцоолол эсвэл тэгшитгэл хангагдаагүй байгааг илтгэнэ.</p>
 <div id="fig-6-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -771,7 +771,7 @@ f(x) = x - g(x)
 </figcaption>
 </figure>
 </div>
-<p>Үл хөдлөх цэгийн давталтын арга нь энэ схемийг дараах томьёонд үндэслэн:</p>
+<p>Үл хөдлөх цэгийн итерацийн арга нь энэ схемийг дараах томьёонд үндэслэн:</p>
 <p><span id="eq-6-1"><span class="math display">\[
 x_{i+1} = g(x_i)
 \tag{6.1}\]</span></span></p>
@@ -779,8 +779,8 @@ x_{i+1} = g(x_i)
 <p><span class="math display">\[
 x = e^{-x} \qquad \text{эсвэл} \qquad x = -\ln(x),
 \]</span></p>
-<p>гэж дахин бичиж болох бөгөөд аль аль нь <span class="math inline">\(x = g(x)\)</span> хэлбэртэй байна. Бид дээрх давталтын схемүүд нийлнэ гэж далд утгаар таамагласан. Гэвч энэ нь үргэлж тийм байдаггүй бөгөөд үл хөдлөх цэгийн давталтын томоохон хязгаарлалт болдог. Схем нь ихэвчлэн сарнидаг. Бид үүнийг доорх жишээн дээр судлах болно.</p>
-<p>Энэ номын бусад олон давталтын томьёоны нэгэн адил абсолют харьцангуй алдааг дараах байдлаар тодорхойлж болно:</p>
+<p>гэж дахин бичиж болох бөгөөд аль аль нь <span class="math inline">\(x = g(x)\)</span> хэлбэртэй байна. Бид дээрх итерацийн схемүүд нийлнэ гэж далд утгаар таамагласан. Гэвч энэ нь үргэлж тийм байдаггүй бөгөөд үл хөдлөх цэгийн давталтын томоохон хязгаарлалт болдог. Схем нь ихэвчлэн сарнидаг. Бид үүнийг доорх жишээн дээр судлах болно.</p>
+<p>Энэ номын бусад олон итерацийн томьёоны нэгэн адил абсолют харьцангуй алдааг дараах байдлаар тодорхойлж болно:</p>
 <p><span id="eq-6-2"><span class="math display">\[
 e_a = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| 100\%
 \tag{6.2}\]</span></span></p>
@@ -809,7 +809,7 @@ e_a = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| 100\%
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Давталт</th>
+<th style="text-align: center;">Итераци</th>
 <th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(g(x_i)\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(\varepsilon_a\)</span></th>
@@ -908,7 +908,7 @@ e_a = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| 100\%
 </tr>
 </tbody>
 </table>
-<p>Язгуурын жинхэнэ утга нь <span class="math inline">\(0.567143140453502\)</span> (15 утга бүхий оронгийн нарийвчлалтайгаар) бөгөөд үүнийг хүснэгтэд абсолют алдаа <span class="math inline">\(\varepsilon_t\)</span> болон сүүлийн баганын харьцааг тооцоолоход ашигласан болно. Сүүлийн баганын утгууд бүгд <span class="math inline">\(0.57\)</span>-д ойр байгааг анхаарна уу. Энэ нь алдаа нь өмнөх давталтын алдаатай пропорциональ, энэ тохиолдолд ойролцоогоор <span class="math inline">\(60\%\)</span> байгааг харуулж байна. <em>Шугаман нийлэлт (linear convergence)</em> гэж нэрлэгддэг энэ шинж чанар нь үл хөдлөх цэгийн давталтын онцлог юм.</p>
+<p>Язгуурын жинхэнэ утга нь <span class="math inline">\(0.567143140453502\)</span> (15 утгатай цифрийн нарийвчлалтайгаар) бөгөөд үүнийг хүснэгтэд абсолют алдаа <span class="math inline">\(\varepsilon_t\)</span> болон сүүлийн баганын харьцааг тооцоолоход ашигласан болно. Сүүлийн баганын утгууд бүгд <span class="math inline">\(0.57\)</span>-д ойр байгааг анхаарна уу. Энэ нь алдаа нь өмнөх итерацийн алдаатай пропорциональ, энэ тохиолдолд ойролцоогоор <span class="math inline">\(60\%\)</span> байгааг харуулж байна. <em>Шугаман нийлэлт (linear convergence)</em> гэж нэрлэгддэг энэ шинж чанар нь үл хөдлөх цэгийн давталтын онцлог юм.</p>
 <p>Цааш нь харуулахын тулд бид одоо жинхэнэ шийдэд нэлээд ойр <span class="math inline">\(x_0 = 0.5\)</span> анхны таамгаас эхлэн өөр нэг хувилбар болох <span class="math inline">\(x = g(x) = -\ln(x)\)</span> томьёоллыг сонгоё. Доорх хүснэгтийг үзнэ үү.</p>
 <table class="caption-top table">
 <colgroup>
@@ -921,7 +921,7 @@ e_a = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| 100\%
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Давталт</th>
+<th style="text-align: center;">Итераци</th>
 <th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(g(x_i)\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(\varepsilon_a\)</span></th>
@@ -964,10 +964,10 @@ e_a = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| 100\%
 </tr>
 </tbody>
 </table>
-<p>Энд бидний үл хөдлөх цэгийн давталтын схем сарниж байгаа нь тодорхой байна.</p>
+<p>Энд бидний үл хөдлөх цэгийн итерацийн схем сарниж байгаа нь тодорхой байна.</p>
 </div>
 </div>
-<p>Жишээ 6.1-ийн хувьд <span class="math inline">\(f(x) = 0\)</span> болон <span class="math inline">\(x = g(x)\)</span> томьёоллуудын ялгааг <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> -т дүрсэлсэн байна. (б) дэд зурагт <span class="math inline">\(x = g(x)\)</span> томьёоллыг дараах хоёр функц болгон салгасан:</p>
+<p>Жишээ 6.1-ийн хувьд <span class="math inline">\(f(x) = 0\)</span> болон <span class="math inline">\(x = g(x)\)</span> томьёоллуудын ялгааг <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a><span></span>-т дүрсэлсэн байна. (b) дэд зурагт <span class="math inline">\(x = g(x)\)</span> томьёоллыг дараах хоёр функц болгон салгасан:</p>
 <p><span id="eq-6-3"><span class="math display">\[
 f_1(x) = x \qquad \text{ба} \qquad f_2(x) = e^{-x}
 \tag{6.3}\]</span></span></p>
@@ -977,11 +977,11 @@ f_1(x) = x \qquad \text{ба} \qquad f_2(x) = e^{-x}
 <img src="image/fig-6-4.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.4: <span class="math inline">\(f(x) = 0\)</span> язгуур олох нөхцөл байдал (а) болон <span class="math inline">\(x = g(x)\)</span> үл хөдлөх цэгийн давталтын нөхцөл байдал (б)-ын график дүрслэл. (а)-д язгуур нь <span class="math inline">\(f(x)\)</span> функцийн муруй <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэг дээр оршино. (б)-д энэ нь <span class="math inline">\(g(x)\)</span> функцийн муруй <span class="math inline">\(45^\circ\)</span>-ийн шулууныг огтлох цэг дээр оршино.
+Зураг&nbsp;6.4: <span class="math inline">\(f(x) = 0\)</span> язгуур олох нөхцөл байдал (a) болон <span class="math inline">\(x = g(x)\)</span> үл хөдлөх цэгийн давталтын нөхцөл байдал (b)-ын график дүрслэл. (a)-д язгуур нь <span class="math inline">\(f(x)\)</span> функцийн муруй <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэг дээр оршино. (b)-д энэ нь <span class="math inline">\(g(x)\)</span> функцийн муруй <span class="math inline">\(45^\circ\)</span>-ийн шулууныг огтлох цэг дээр оршино.
 </figcaption>
 </figure>
 </div>
-<p>Ерөнхийдөө шийд нь <span class="math inline">\(g(x)\)</span>-ийн <span class="math inline">\(x\)</span>-ээс хамаарах муруй болон <span class="math inline">\(45^\circ\)</span>-ийн шулууны огтлолцол дээр оршино гэдгийг бид мэдэх бөгөөд энэ нь шийд дээр <span class="math inline">\(g(x)\)</span> нь <span class="math inline">\(x\)</span>-тэй тэнцүү байх шаардлагыг илэрхийлнэ. Энэ хамаарлыг ашиглан Жишээ 6.1-д илэрсэн нийлдэг болон сарнидаг схемийн ялгааг тайлбарлаж болно. <a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a> -д бид үүнийг дүрслэн харуулав. <span class="math inline">\(x = g(x) = e^{-x}\)</span> томьёолол язгуур руу хэрхэн нийлж, харин <span class="math inline">\(x = g(x) = -\ln(x)\)</span> томьёолол хэрхэн сарниж байгааг та тодорхой харж болно. Энэ жишээний хувьд хоёр загвар хоёулаа мушгиа (spiraling) хэлбэртэй байна. Мөн монотон нийлэлт эсвэл сарнилт байж болох ба үүнийг <a href="#fig-6-6" class="quarto-xref">Зураг&nbsp;<span>6.6</span></a> -д дүрсэлсэн болно.</p>
+<p>Ерөнхийдөө шийд нь <span class="math inline">\(g(x)\)</span>-ийн <span class="math inline">\(x\)</span>-ээс хамаарах муруй болон <span class="math inline">\(45^\circ\)</span>-ийн шулууны огтлолцол дээр оршино гэдгийг бид мэдэх бөгөөд энэ нь шийд дээр <span class="math inline">\(g(x)\)</span> нь <span class="math inline">\(x\)</span>-тэй тэнцүү байх шаардлагыг илэрхийлнэ. Энэ хамаарлыг ашиглан Жишээ 6.1-д илэрсэн нийлдэг болон сарнидаг схемийн ялгааг тайлбарлаж болно. <a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a><span></span>-д бид үүнийг дүрслэн харуулав. <span class="math inline">\(x = g(x) = e^{-x}\)</span> томьёолол язгуур руу хэрхэн нийлж, харин <span class="math inline">\(x = g(x) = -\ln(x)\)</span> томьёолол хэрхэн сарниж байгааг та тодорхой харж болно. Энэ жишээний хувьд хоёр загвар хоёулаа мушгиа (spiraling) хэлбэртэй байна. Мөн монотон нийлэлт эсвэл сарнилт байж болох ба үүнийг <a href="#fig-6-6" class="quarto-xref">Зураг&nbsp;<span>6.6</span></a><span></span>-д дүрсэлсэн болно.</p>
 <div id="fig-6-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -998,26 +998,26 @@ f_1(x) = x \qquad \text{ба} \qquad f_2(x) = e^{-x}
 <img src="image/fig-6-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.6: Үл хөдлөх цэгийн давталтын хувилбаруудын монотон нийлэлт (а) ба сарнилт (б).
+Зураг&nbsp;6.6: Үл хөдлөх цэгийн давталтын хувилбаруудын монотон нийлэлт (a) ба сарнилт (b).
 </figcaption>
 </figure>
 </div>
-<p>Үл хөдлөх цэгийн давталтын үйл явцыг ойлгохын тулд онолын гаргалгааг ашиглаж болно. Chapra болон Canale <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">2021</a>)</span>-д тайлбарласанчлан аливаа давталтын алдаа нь өмнөх давталтын алдааг <span class="math inline">\(g(x)\)</span>-ийн налалтын абсолют утгаар үржүүлсэнтэй шугаман пропорциональ болохыг харуулж болно, өөрөөр хэлбэл:</p>
+<p>Үл хөдлөх цэгийн итерацийн үйл явцыг ойлгохын тулд онолын гаргалгааг ашиглаж болно. Chapra болон Canale <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">2021</a>)</span>-д тайлбарласанчлан аливаа итерацийн алдаа нь өмнөх итерацийн алдааг <span class="math inline">\(g(x)\)</span>-ийн налууын абсолют утгаар үржүүлсэнтэй шугаман пропорциональ болохыг харуулж болно, өөрөөр хэлбэл:</p>
 <p><span id="eq-6-4"><span class="math display">\[
 E_{i+1} = E_i |g'(\xi)|
 \tag{6.4}\]</span></span></p>
 <p>энд <span class="math inline">\(x = \xi\)</span> нь язгуурын орчимд орших цэг юм.</p>
-<p>Үүний үр дүнд, хэрэв <span class="math inline">\(|g'| &lt; 1\)</span> бол абсолют алдаа давталт бүрд буурна. Харин <span class="math inline">\(|g'| &gt; 1\)</span> үед эдгээр алдаа өснө. Нэмж дурдахад, хэрэв <span class="math inline">\(g' &gt; 0\)</span> бол алдаанууд эерэг байх ба <a href="#fig-6-6" class="quarto-xref">Зураг&nbsp;<span>6.6</span></a> -д дүрсэлсэнчлэн монотон нийлэлт эсвэл сарнилт явагдана. Харин Жишээ 6.1-ийн хувьд <span class="math inline">\(g' &lt; 0\)</span> байгаа тул алдаанууд давталт бүрд тэмдгээ өөрчилнө. Энэ нь <a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a> -д харуулсан «дотогш мушгирах» нөхцөл байдлыг үүсгэнэ.</p>
+<p>Үүний үр дүнд, хэрэв <span class="math inline">\(|g'| &lt; 1\)</span> бол абсолют алдаа итераци бүрд буурна. Харин <span class="math inline">\(|g'| &gt; 1\)</span> үед эдгээр алдаа өснө. Нэмж дурдахад, хэрэв <span class="math inline">\(g' &gt; 0\)</span> бол алдаанууд эерэг байх ба <a href="#fig-6-6" class="quarto-xref">Зураг&nbsp;<span>6.6</span></a><span></span>-д дүрсэлсэнчлэн монотон нийлэлт эсвэл сарнилт явагдана. Харин Жишээ 6.1-ийн хувьд <span class="math inline">\(g' &lt; 0\)</span> байгаа тул алдаанууд итераци бүрд тэмдгээ өөрчилнө. Энэ нь <a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a><span></span>-д харуулсан «дотогш мушгирах» нөхцөл байдлыг үүсгэнэ.</p>
 <p>Энгийн үл хөдлөх цэгийн давталтыг шинжилж, дүрсэлж, ойлгосны дараа хоёр асуулт гарч ирнэ:</p>
 <ul>
-<li>5-р бүлэгт таллан хуваах аргыг сайжруулах боломжит хувилбар болгон хуурамч байрлалын аргыг хөгжүүлсэнтэй адил үл хөдлөх цэгийн давталтыг сайжруулах ижил төстэй боломж байгаа юу?</li>
+<li><a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлэгт таллан хуваах аргыг сайжруулах боломжит хувилбар болгон хуурамч байрлалын аргыг хөгжүүлсэнтэй адил үл хөдлөх цэгийн давталтыг сайжруулах ижил төстэй боломж байгаа юу?</li>
 <li>Үл хөдлөх цэгийн давталт сарнидаг тохиолдолд нийлдэг схем гарган авч чадах ямар нэгэн өөрчлөлт байгаа юу?</li>
 </ul>
 <p>Бид эдгээр асуултад дараагийн хэсэгт хариулна.</p>
 </section>
 <section id="sec-6-2" class="level2" data-number="6.2">
 <h2 data-number="6.2" class="anchored" data-anchor-id="sec-6-2"><span class="header-section-number">6.2</span> Вегштейний арга</h2>
-<p>Хуурамч байрлалын аргад шийд нь <span class="math inline">\(x\)</span> тэнхлэг дээр оршдогийг мэдэж байсан тул бид хоёр таамгийн хоорондох шугаман хамаарлыг ашиглан шулуун шугам <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэгээр дараагийн үнэлгээг тодорхойлсон. Үл хөдлөх цэгийн давталтад судалсан <span class="math inline">\(x = g(x)\)</span> нөхцөл байдлын хувьд шийд нь <span class="math inline">\(x\)</span> тэнхлэг дээр бус, харин <span class="math inline">\(g(x)\)</span>-ийн <span class="math inline">\(x\)</span>-ээс хамаарах графикийн <span class="math inline">\(45^\circ\)</span>-ийн шулуун дээр оршдогийг бид мэднэ. Энэ нь хоёр анхны таамгийг дайрсан шулуун шугамыг тэрхүү <span class="math inline">\(45^\circ\)</span>-ийн шулуунтай огтлолцох цэг хүртэл нь үргэлжлүүлж шийдийн дараагийн үнэлгээг тодорхойлох боломжийг олгоно. Энэ бол <a href="#fig-6-7" class="quarto-xref">Зураг&nbsp;<span>6.7</span></a> -д дүрсэлсэн <em>Вегштейний аргын (Wegstein method)</em> үндэс юм.</p>
+<p>Хуурамч байрлалын аргад шийд нь <span class="math inline">\(x\)</span> тэнхлэг дээр оршдогийг мэдэж байсан тул бид хоёр таамгийн хоорондох шугаман хамаарлыг ашиглан шулуун шугам <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэгээр дараагийн үнэлгээг тодорхойлсон. Үл хөдлөх цэгийн давталтад судалсан <span class="math inline">\(x = g(x)\)</span> нөхцөл байдлын хувьд шийд нь <span class="math inline">\(x\)</span> тэнхлэг дээр бус, харин <span class="math inline">\(g(x)\)</span>-ийн <span class="math inline">\(x\)</span>-ээс хамаарах графикийн <span class="math inline">\(45^\circ\)</span>-ийн шулуун дээр оршдогийг бид мэднэ. Энэ нь хоёр анхны таамгийг дайрсан шулуун шугамыг тэрхүү <span class="math inline">\(45^\circ\)</span>-ийн шулуунтай огтлолцох цэг хүртэл нь үргэлжлүүлж шийдийн дараагийн үнэлгээг тодорхойлох боломжийг олгоно. Энэ бол <a href="#fig-6-7" class="quarto-xref">Зураг&nbsp;<span>6.7</span></a><span></span>-д дүрсэлсэн <em>Вегштейний аргын (Wegstein method)</em> үндэс юм.</p>
 <div id="fig-6-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1028,7 +1028,7 @@ E_{i+1} = E_i |g'(\xi)|
 </figcaption>
 </figure>
 </div>
-<p>Зургийг дараах байдлаар тайлбарлая. Хоёр анхны таамаг <span class="math inline">\(x_0\)</span> ба <span class="math inline">\(x_1\)</span> шаардагдах боловч таллан хуваах аргаас ялгаатай нь тэдгээр нь язгуурыг хаших шаардлагагүй. <span class="math inline">\([x_0, g(x_0)]\)</span> болон <span class="math inline">\([x_1, g(x_1)]\)</span> цэгүүдийг дайрсан шулуун шугамыг <span class="math inline">\(45^\circ\)</span>-ийн шулуунтай огтлолцох цэг хүртэл нь проекцлоно. Энэ нь <span class="math inline">\(x_2\)</span>-ийн байрлалыг тогтооно. Энэ үйл явцыг давтах боловч одоо <span class="math inline">\([x_1, g(x_1)]\)</span> ба <span class="math inline">\([x_2, g(x_2)]\)</span> цэгүүдийг ашиглан <span class="math inline">\(x_3\)</span>-ийг олно. Давталт бүрд язгуурын сүүлийн хоёр үнэлгээ болох <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i-1}\)</span>-ийг ашиглан дараагийн үнэлгээ <span class="math inline">\(x_{i+1}\)</span>-ийг тодорхойлно. Зураг дээр язгуур руу хурдан нийлж байгаа нь харагдаж байна.</p>
+<p>Зургийг дараах байдлаар тайлбарлая. Хоёр анхны таамаг <span class="math inline">\(x_0\)</span> ба <span class="math inline">\(x_1\)</span> шаардагдах боловч таллан хуваах аргаас ялгаатай нь тэдгээр нь язгуурыг хаших шаардлагагүй. <span class="math inline">\([x_0, g(x_0)]\)</span> болон <span class="math inline">\([x_1, g(x_1)]\)</span> цэгүүдийг дайрсан шулуун шугамыг <span class="math inline">\(45^\circ\)</span>-ийн шулуунтай огтлолцох цэг хүртэл нь проекцлоно. Энэ нь <span class="math inline">\(x_2\)</span>-ийн байрлалыг тогтооно. Энэ үйл явцыг давтах боловч одоо <span class="math inline">\([x_1, g(x_1)]\)</span> ба <span class="math inline">\([x_2, g(x_2)]\)</span> цэгүүдийг ашиглан <span class="math inline">\(x_3\)</span>-ийг олно. Итераци бүрд язгуурын сүүлийн хоёр үнэлгээ болох <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i-1}\)</span>-ийг ашиглан дараагийн үнэлгээ <span class="math inline">\(x_{i+1}\)</span>-ийг тодорхойлно. Зураг дээр язгуур руу хурдан нийлж байгаа нь харагдаж байна.</p>
 <p>Вегштейний аргыг хэрхэн алгоритм хэлбэрээр илэрхийлэх вэ?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Бид <span class="math inline">\([x_i, g(x_i)]\)</span> болон <span class="math inline">\([x_{i-1}, g(x_{i-1})]\)</span> цэгүүдийн хоорондох шулуун шугамын ерөнхий хэлбэрийг бичихээс эхэлнэ:</p>
 <p><span class="math display">\[
 \frac{x - x_i}{g(x) - g(x_i)} = \frac{x - x_{i-1}}{g(x) - g(x_{i-1})}
@@ -1037,11 +1037,11 @@ E_{i+1} = E_i |g'(\xi)|
 <p><span class="math display">\[
 \frac{x_{i+1} - x_i}{x_{i+1} - g(x_i)} = \frac{x_i - x_{i-1}}{g(x_i) - g(x_{i-1})}
 \]</span></p>
-<p>болох бөгөөд үүнийг алгебрын аргаар <span class="math inline">\(x_{i+1}\)</span>-ийн хувьд бодвол Вегштейний давталтын томьёо гарна:</p>
+<p>болох бөгөөд үүнийг алгебрын аргаар <span class="math inline">\(x_{i+1}\)</span>-ийн хувьд<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> бодвол Вегштейний итерацийн томьёо гарна:</p>
 <p><span id="eq-6-5"><span class="math display">\[
 x_{i+1} = \frac{x_i g(x_{i-1}) - x_{i-1} g(x_i)}{x_i - x_{i-1} - g(x_i) + g(x_{i-1})}
 \tag{6.5}\]</span></span></p>
-<p>Анхны таамгууд өгөгдсөн үед бид <a href="#eq-6-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.5</span></a> -ийг давталттайгаар хэрэглэн шинэ үнэлгээ гарган авч болно. Үл хөдлөх цэгийн давталтын нэгэн адил бид харьцангуй алдааг <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a> -оор үнэлж болно.</p>
+<p>Анхны таамгууд өгөгдсөн үед бид <a href="#eq-6-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.5</span></a><span></span>-ийг итерацийн замаар хэрэглэн шинэ үнэлгээ гарган авч болно. Үл хөдлөх цэгийн давталтын нэгэн адил бид харьцангуй алдааг <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a><span></span>-оор үнэлж болно.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1056,12 +1056,12 @@ x_{i+1} = \frac{x_i g(x_{i-1}) - x_{i-1} g(x_i)}{x_i - x_{i-1} - g(x_i) + g(x_{i
 <p>Жишээ 6.1-ийн <span class="math inline">\(x = g(x)\)</span> хоёр функцийн хэлбэрт Вегштейний аргыг хэрэглэнэ үү: (a) <span class="math inline">\(x = e^{-x}\)</span> болон (b) <span class="math inline">\(x = -\ln(x)\)</span>.</p>
 <p><strong>Бодолт</strong></p>
 <ol type="a">
-<li><span class="math inline">\(x_0 = 0\)</span> ба <span class="math inline">\(x_1 = 0.25\)</span> анхны таамгууд өгөгдсөн үед бид <span class="math inline">\(g(x_0) = 1\)</span> болон <span class="math inline">\(g(x_1) = 0.7780\)</span> гэж тооцоолж болно. Дараа нь <a href="#eq-6-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.5</span></a> -ийг ашиглан дараах байдлаар тооцоолно:</li>
+<li><span class="math inline">\(x_0 = 0\)</span> ба <span class="math inline">\(x_1 = 0.25\)</span> анхны таамгууд өгөгдсөн үед бид <span class="math inline">\(g(x_0) = 1\)</span> болон <span class="math inline">\(g(x_1) = 0.7788\)</span><a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> гэж тооцоолж болно. Дараа нь <a href="#eq-6-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.5</span></a><span></span>-ийг ашиглан дараах байдлаар тооцоолно:</li>
 </ol>
 <p><span class="math display">\[
-x_2 = \frac{0.25(1) - 0(0.7780)}{0.25 - 0 - 0.7780 + 1} = 0.53056
+x_2 = \frac{0.25(1) - 0(0.7788)}{0.25 - 0 - 0.7788 + 1} = 0.53056
 \]</span></p>
-<p>үүний хувийн харьцангуй алдаа нь:</p>
+<p>үүний харьцангуй алдаа (хувиар) нь:</p>
 <p><span class="math display">\[
 \varepsilon_a = \left|\frac{0.53056 - 0.25}{0.53056}\right| = 52.88\%
 \]</span></p>
@@ -1144,7 +1144,7 @@ x_2 = \frac{0.25(1) - 0(0.7780)}{0.25 - 0 - 0.7780 + 1} = 0.53056
 </tr>
 </tbody>
 </table>
-<p>Жишээ 6.1 дахь үл хөдлөх цэгийн давталтын хүснэгттэй харьцуулахад энд нийлэлт хамаагүй илүү хурдан байна. Үүнийг нэг давталтаас дараагийн давталт руу шилжихэд абсолют бодит алдааны харьцангуй бууралт <span class="math inline">\(1\%\)</span>-аас доош утгад хүрч байгаагаар баталж болно.</p>
+<p>Жишээ 6.1 дахь үл хөдлөх цэгийн давталтын хүснэгттэй харьцуулахад энд нийлэлт хамаагүй илүү хурдан байна. Үүнийг нэг итерациас дараагийн итераци руу шилжихэд абсолют бодит алдааны харьцангуй бууралт <span class="math inline">\(1\%\)</span>-аас доош утгад хүрч байгаагаар баталж болно.</p>
 <ol start="2" type="a">
 <li>Дараа нь бид Вегштейний томьёог <span class="math inline">\(x = -\ln(x)\)</span> тэгшитгэлд хэрэглэе.</li>
 </ol>
@@ -1231,21 +1231,21 @@ x_2 = \frac{0.25(1) - 0(0.7780)}{0.25 - 0 - 0.7780 + 1} = 0.53056
 <p><strong>Бодлогын өгөгдөл</strong></p>
 <p>Үл хөдлөх цэгийн давталт болон Вегштейний аргын Python функцүүдийг боловсруулж, тэдгээрийг Жишээ 6.1 ба 6.2-ын функцүүд дээр шалгана уу.</p>
 <p><strong>Бодолт</strong></p>
-<p>Үл хөдлөх цэгийн давталтын аргын Python функцийг доор харуулав.</p>
+<p>Үл хөдлөх цэгийн итерацийн аргын Python функцийг доор харуулав.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> fixpt(g,x0,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц x=g(x) тэгшитгэлийг үл хөдлөх цэгийн давталтаар бодно.</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл итерацийн тоо</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = g(x) функцийн нэр</span></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн анхны таамаг</span></span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = итерацийн хамгийн их тоо</span></span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = шийдийн үнэлгээ</span></span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = итерацийн тоо</span></span>
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>        x1 <span class="op">=</span> g(x0)</span>
@@ -1271,18 +1271,18 @@ Number of iterations = 23</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> wegstein(g,x0,x1,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц x=g(x) тэгшитгэлийг Вегштейний аргаар бодно.</span></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл итерацийн тоо</span></span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">      g = g(x) функцийн нэр</span></span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн эхний анхны таамаг</span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = x-ийн хоёр дахь анхны таамаг</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = итерацийн хамгийн их тоо</span></span>
 <span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
 <span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x2 = шийдийн үнэлгээ</span></span>
 <span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = итерацийн тоо</span></span>
 <span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>        x2 <span class="op">=</span> (x1<span class="op">*</span>g(x0)<span class="op">-</span>x0<span class="op">*</span>g(x1))<span class="op">/</span>(x1<span class="op">-</span>x0<span class="op">-</span>g(x1)<span class="op">+</span>g(x0))</span>
@@ -1291,9 +1291,9 @@ Number of iterations = 23</code></pre>
 <span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>        x0 <span class="op">=</span> x1</span>
 <span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>        x1 <span class="op">=</span> x2</span>
 <span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x2,ea,i<span class="op">+</span><span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><span class="math inline">\(x = e^{-x}\)</span> тэгшитгэлийн шийд дээр функцийг шалгавал:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="fl">0.4</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>x1 <span class="op">=</span> <span class="fl">0.45</span></span>
+<p><span class="math inline">\(x = e^{-x}\)</span> тэгшитгэлийн шийд дээр функцийг шалгавал:<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>x1 <span class="op">=</span> <span class="fl">0.25</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>(xsoln,ea,n) <span class="op">=</span> wegstein(g,x0,x1,Ea<span class="op">=</span><span class="fl">1.e-5</span>)</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = </span><span class="sc">{0:8.5g}</span><span class="st">'</span>.<span class="bu">format</span>(xsoln))</span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Relative error = </span><span class="sc">{0:8.4g}</span><span class="st">'</span>.<span class="bu">format</span>(ea))</span>
@@ -1302,7 +1302,7 @@ Number of iterations = 23</code></pre>
 <pre class="text"><code>Solution =  0.56714
 Relative error = 1.038e-08
 Number of iterations = 6</code></pre>
-<p>Үл хөдлөх цэгийн аргын 23 давталттай харьцуулахад Вегштейний арга ердөө зургаан давталтаар алдааны шаардлагад хүрч байгааг анхаарна уу.</p>
+<p>Үл хөдлөх цэгийн аргын 23 итерацитай харьцуулахад Вегштейний арга ердөө зургаан итерациар алдааны шаардлагад хүрч байгааг анхаарна уу.</p>
 <p><code>wegstein</code> функцийг мөн туршилтын кодыг дараах байдлаар өөрчлөн байгалиасаа сарнидаг <span class="math inline">\(x = -\ln(x)\)</span> тэгшитгэлийг бодоход ашиглаж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
@@ -1315,7 +1315,7 @@ Number of iterations = 6</code></pre>
 <span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = </span><span class="sc">{0:8.5g}</span><span class="st">'</span>.<span class="bu">format</span>(xsoln))</span>
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Relative error = </span><span class="sc">{0:8.4g}</span><span class="st">'</span>.<span class="bu">format</span>(ea))</span>
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Number of iterations = </span><span class="sc">{0:5d}</span><span class="st">'</span>.<span class="bu">format</span>(n))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>мөн адил зургаан давталтаар амжилттай шийд гарган авна:</p>
+<p>мөн адил зургаан итерациар амжилттай шийд гарган авна:</p>
 <pre class="text"><code>Solution =  0.56714
 Relative error = 6.805e-09
 Number of iterations = 6</code></pre>
@@ -1323,9 +1323,9 @@ Number of iterations = 6</code></pre>
 </div>
 <p>Цааш үргэлжлүүлэхээс өмнө дурдах нь зүйтэй гурван тайлбар байна:</p>
 <ul>
-<li>Өмнө дурдсанчлан инженерчлэл болон шинжлэх ухааны олон бодлого <span class="math inline">\(x = g(x)\)</span> хэлбэрээр жам ёсоор гарч ирдэг бөгөөд үл хөдлөх цэгийн давталтын аргаар ихэвчлэн нийлдэг. Ийм тохиолдолд тойрог аргуудыг ашиглан шийд олох нь таатай байж болно. Вегштейний арга нь нийлэлтийг хурдасгаж, байгалиасаа сарнидаг тооцооллыг тогтворжуулдаг болох нь батлагдсан.</li>
-<li><a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (а)-тай холбоотойгоор, тойрог тооцоолол нь ганц томьёоноос хамаагүй илүү зүйлийг багтааж, хэдэн арваас хэдэн зуун мөр код хүрч болно. Энэ хэсэгт танилцуулсан ижил зарчим, аргууд ийм нөхцөлд хэрэглэгдэнэ; гэвч системийг <span class="math inline">\(f(x) = x - g(x) = 0\)</span> хэлбэрт хялбархан хувиргах боломжгүй бөгөөд тоон шийд олоход хүндрэлтэй шугаман бус тэгшитгэлийн систем үүсгэдэг. Бид ийм шугаман бус системүүд рүү хожим 12-р бүлэгт эргэн орно.</li>
-<li><span class="math inline">\(x = g(x)\)</span> эсвэл <span class="math inline">\(f(x) = 0\)</span> тэгшитгэлийн шийд нь ихэвчлэн өөр давталтын тооцооллын дотор шингэсэн (embedded) байдаг бөгөөд илүү том бодлогыг бодох явцад хэдэн мянган удаа гүйцэтгэгдэх шаардлагатай болж болно. Энэ тохиолдолд үр ашиг болон хурдан нийлэлтийн ач холбогдол улам бүр нэмэгддэг. Мөн давуу тал нь анхны таамгуудыг ихэвчлэн тэгшитгэлийг хамгийн сүүлд бодсон давталтаас авдаг бөгөөд энэ нь дараагийн шийдэд маш ойр байж нийлэлтийг дахин сайжруулдаг.</li>
+<li>Өмнө дурдсанчлан инженерчлэл болон шинжлэх ухааны олон бодлого <span class="math inline">\(x = g(x)\)</span> хэлбэрээр жам ёсоор гарч ирдэг бөгөөд үл хөдлөх цэгийн итерацийн аргаар ихэвчлэн нийлдэг. Ийм тохиолдолд тойрог аргуудыг ашиглан шийд олох нь таатай байж болно. Вегштейний арга нь нийлэлтийг хурдасгаж, байгалиасаа сарнидаг тооцооллыг тогтворжуулдаг болох нь батлагдсан.</li>
+<li><a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> (a)-тай холбоотойгоор, тойрог тооцоолол нь ганц томьёоноос хамаагүй илүү зүйлийг багтааж, хэдэн арваас хэдэн зуун мөр код хүрч болно. Энэ хэсэгт танилцуулсан ижил зарчим, аргууд ийм нөхцөлд хэрэглэгдэнэ; гэвч системийг <span class="math inline">\(f(x) = x - g(x) = 0\)</span> хэлбэрт хялбархан хувиргах боломжгүй бөгөөд тоон шийд олоход хүндрэлтэй шугаман бус тэгшитгэлийн систем үүсгэдэг. Бид ийм шугаман бус системүүд рүү хожим <a href="12.html" class="quarto-xref"><span>12</span></a>-р бүлэгт эргэн орно.</li>
+<li><span class="math inline">\(x = g(x)\)</span> эсвэл <span class="math inline">\(f(x) = 0\)</span> тэгшитгэлийн шийд нь ихэвчлэн өөр итерацийн тооцооллын дотор шингэсэн (embedded) байдаг бөгөөд илүү том бодлогыг бодох явцад хэдэн мянган удаа гүйцэтгэгдэх шаардлагатай болж болно. Энэ тохиолдолд үр ашиг болон хурдан нийлэлтийн ач холбогдол улам бүр нэмэгддэг. Мөн давуу тал нь анхны таамгуудыг ихэвчлэн тэгшитгэлийг хамгийн сүүлд бодсон итерациас авдаг бөгөөд энэ нь дараагийн шийдэд маш ойр байж нийлэлтийг дахин сайжруулдаг.</li>
 </ul>
 </section>
 <section id="sec-6-3" class="level2" data-number="6.3">
@@ -1337,11 +1337,11 @@ Number of iterations = 6</code></pre>
 <img src="image/fig-6-8.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.8: Ньютон–Рафсоны аргын график дүрслэл. <span class="math inline">\(f'(x_i)\)</span> налалттай <span class="math inline">\(x\)</span>-ийн функцийн шүргэгчийг <span class="math inline">\([x_i, f(x_i)]\)</span> цэгээс <span class="math inline">\(x\)</span> тэнхлэг хүртэл үргэлжлүүлж язгуурын үнэлгээ <span class="math inline">\(x_{i+1}\)</span>-ийг гарган авна.
+Зураг&nbsp;6.8: Ньютон–Рафсоны аргын график дүрслэл. <span class="math inline">\(f'(x_i)\)</span> налуутай <span class="math inline">\(x\)</span>-ийн функцийн шүргэгчийг <span class="math inline">\([x_i, f(x_i)]\)</span> цэгээс <span class="math inline">\(x\)</span> тэнхлэг хүртэл үргэлжлүүлж язгуурын үнэлгээ <span class="math inline">\(x_{i+1}\)</span>-ийг гарган авна.
 </figcaption>
 </figure>
 </div>
-<p>Ньютон–Рафсоны томьёог <a href="#fig-6-8" class="quarto-xref">Зураг&nbsp;<span>6.8</span></a> -аас шууд гарган авч болох бөгөөд уламжлал <span class="math inline">\(f'(x_i)\)</span> нь дараах байдлаар өгөгдөнө:</p>
+<p>Ньютон–Рафсоны томьёог <a href="#fig-6-8" class="quarto-xref">Зураг&nbsp;<span>6.8</span></a><span></span>-аас шууд гарган авч болох бөгөөд уламжлал <span class="math inline">\(f'(x_i)\)</span> нь дараах байдлаар өгөгдөнө:</p>
 <p><span class="math display">\[
 f'(x_i) = \frac{f(x_i) - 0}{x_i - x_{i+1}}
 \]</span></p>
@@ -1363,19 +1363,19 @@ x_{i+1} = x_i - \frac{f(x_i)}{f'(x_i)}
 <p><strong>Бодлогын өгөгдөл</strong></p>
 <p><span class="math inline">\(x_0 = 0\)</span> гэсэн анхны таамгийг ашиглан Ньютон–Рафсоны аргаар <span class="math inline">\(f(x) = x - e^{-x}\)</span> функцийн язгуурыг үнэлнэ үү.</p>
 <p><strong>Бодолт</strong></p>
-<p>Функцийн нэгдүгээр эрэмбийн уламжлалыг дараах байдлаар тооцоолж болно:</p>
+<p>Функцийн нэгдүгээр уламжлалыг дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 f'(x) = 1 + e^{-x}
 \]</span></p>
-<p>үүнийг анхны функцийн хамт <a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a> -д орлуулбал:</p>
+<p>үүнийг анхны функцийн хамт <a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a><span></span>-д орлуулбал:</p>
 <p><span class="math display">\[
 x_{i+1} = x_i - \frac{x_i - e^{-x_i}}{1 + e^{-x_i}}
 \]</span></p>
-<p><span class="math inline">\(x_0 = 0\)</span> анхны таамгаас эхлэн энэ тэгшитгэлийг давталттайгаар хэрэглэхэд доорх хүснэгтэд үзүүлсэн үр дүн гарна.</p>
+<p><span class="math inline">\(x_0 = 0\)</span> анхны таамгаас эхлэн энэ тэгшитгэлийг итерацийн замаар хэрэглэхэд доорх хүснэгтэд үзүүлсэн үр дүн гарна.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th style="text-align: center;">Давталт</th>
+<th style="text-align: center;">Итераци</th>
 <th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f(x_i)\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f'(x_i)\)</span></th>
@@ -1421,11 +1421,11 @@ x_{i+1} = x_i - \frac{x_i - e^{-x_i}}{1 + e^{-x_i}}
 <p>Схем язгуур руу хэр хурдан нийлж байгааг ажиглана уу. Бодит абсолют алдаа нь үл хөдлөх цэгийн давталтаас хамаагүй хурдан, тэр ч байтугай Вегштейний аргаас ч бага зэрэг хурдан буурч байгааг анзаарна уу (Жишээ 6.1 ба 6.2-той харьцуулна уу).</p>
 </div>
 </div>
-<p>Язгуур олох бусад аргуудын нэгэн адил <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a> -ийг зогсоох шалгуур болгон ашиглаж болно. Нэмж дурдахад, онолын шинжилгээ <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span> нь нийлэлтийн хурдны талаар дараах илэрхийллээр ойлголт өгдөг:</p>
+<p>Язгуур олох бусад аргуудын нэгэн адил <a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a><span></span>-ийг зогсоох шалгуур болгон ашиглаж болно. Нэмж дурдахад, онолын шинжилгээ <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span> нь нийлэлтийн хурдны талаар дараах илэрхийллээр ойлголт өгдөг:</p>
 <p><span id="eq-6-7"><span class="math display">\[
 E_{t,i+1} = \frac{-f''(x_r)}{2f'(x_r)} E_{t,i}^2
 \tag{6.7}\]</span></span></p>
-<p><a href="#eq-6-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.7</span></a> нь алдаа өмнөх алдааны квадраттай ойролцоогоор пропорциональ байх ёстойг харуулж байна. Өөрөөр хэлбэл, нарийвчлалын утга бүхий оронгийн тоо давталт бүрд ойролцоогоор хоёр дахин нэмэгддэг. Энэ шинж чанарыг <em>квадрат нийлэлт (quadratic convergence)</em> гэж нэрлэх бөгөөд энэ нь уг арга алдартай болсны гол шалтгаануудын нэг юм.</p>
+<p><a href="#eq-6-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.7</span></a> нь алдаа өмнөх алдааны квадраттай ойролцоогоор пропорциональ байх ёстойг харуулж байна. Өөрөөр хэлбэл, үнэн зөв утгатай цифрийн тоо итераци бүрд ойролцоогоор хоёр дахин нэмэгддэг. Энэ төлөв байдлыг <em>квадрат нийлэлт (quadratic convergence)</em> гэж нэрлэх бөгөөд энэ нь уг арга алдартай болсны гол шалтгаануудын нэг юм.</p>
 <p>Ньютон–Рафсоны арга нь ихэвчлэн маш үр ашигтай боловч муу ажиллах тохиолдлууд байдаг. Онцгой тохиолдол болох давхар язгуурыг өөр эх сурвалжид авч үзсэн болно <span class="citation" data-cites="chapra2021">(<a href="references.html#ref-chapra2021" role="doc-biblioref">Chapra and Canale 2021</a>)</span>. Гэвч энгийн язгууртай ажиллах үед ч хүндрэл гарч болно. Үүнийг дараах жишээнд харуулав.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1456,7 +1456,7 @@ x_{i+1} = x_i - \frac{x_i^{10} - 1}{10 x_i^9}
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Давталт</th>
+<th style="text-align: center;">Итераци</th>
 <th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f(x_i)\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f'(x_i)\)</span></th>
@@ -1548,21 +1548,21 @@ x_{i+1} = x_i - \frac{x_i^{10} - 1}{10 x_i^9}
 </tbody>
 </table>
 <p>Эхний муу үнэлгээний дараа энэ арга язгуур руу маш удаан нийлж байгааг бид харж байна. Хүртвэр <span class="math inline">\(f(x_i)\)</span> болон хуваарь <span class="math inline">\(f'(x_i)\)</span> гишүүдийн хэмжээг анхаарна уу.</p>
-<p>Энэ удаан нийлэлт яагаад үүсэж байна вэ? <a href="#fig-6-9" class="quarto-xref">Зураг&nbsp;<span>6.9</span></a> -д харуулсанчлан эхний хэдэн давталтын график нь ойлголт өгөхөд тусална. Анхны таамаг нь налалт тэгд ойр байгаа бүсэд байгааг анхаарна уу. Иймд тэрхүү налалтад хувааснаар эхний давталт шийдийн үнэлгээг анхны таамгаас маш хол буюу <span class="math inline">\(51.65\)</span> руу «шидэх» бөгөөд хүснэгтээс харахад тэнд <span class="math inline">\(f(x)\)</span> нь <span class="math inline">\(\sim 10^{17}\)</span> гэсэн маш том утгатай байна. Энэ нь мөн <span class="math inline">\(f'(x)\)</span>-ийн хувьд <span class="math inline">\(\sim 10^{16}\)</span> гэсэн харгалзах том утгыг өгнө. Тэндээс шийд нь хангалттай нарийвчлалтайгаар язгуур руу нийлэхээсээ өмнө 40 гаруй давталтын турш аажмаар дөхдөг.</p>
+<p>Энэ удаан нийлэлт яагаад үүсэж байна вэ? <a href="#fig-6-9" class="quarto-xref">Зураг&nbsp;<span>6.9</span></a><span></span>-д харуулсанчлан эхний хэдэн итерацийн график нь ойлголт өгөхөд тусална. Анхны таамаг нь налуу тэгд ойр байгаа бүсэд байгааг анхаарна уу. Иймд тэрхүү налууад хувааснаар эхний итераци шийдийн үнэлгээг анхны таамгаас маш хол буюу <span class="math inline">\(51.65\)</span> руу «шидэх» бөгөөд хүснэгтээс харахад тэнд <span class="math inline">\(f(x)\)</span> нь <span class="math inline">\(\sim 10^{17}\)</span> гэсэн маш том утгатай байна. Энэ нь мөн <span class="math inline">\(f'(x)\)</span>-ийн хувьд <span class="math inline">\(\sim 10^{16}\)</span> гэсэн харгалзах том утгыг өгнө. Тэндээс шийд нь хангалттай үнэн зөвөөр язгуур руу нийлэхээсээ өмнө 40 гаруй итерацийн турш аажмаар дөхдөг.</p>
 <div id="fig-6-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-6-9.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.9: Удаан нийлэлттэй тохиолдол дахь Ньютон–Рафсоны аргын график дүрслэл. Доторх жижиг зурагт тэгд ойр налалт нь эхэндээ шийдийг хэрхэн маш хол шидэж, улмаар язгуур руу удаан нийлүүлж байгааг харуулав.
+Зураг&nbsp;6.9: Удаан нийлэлттэй тохиолдол дахь Ньютон–Рафсоны аргын график дүрслэл. Доторх жижиг зурагт тэгд ойр налуу нь эхэндээ шийдийг хэрхэн маш хол шидэж, улмаар язгуур руу удаан нийлүүлж байгааг харуулав.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Жишээ 6.5 нь нэлээд ховор, онцгой (pathological) жишээ боловч удаан нийлэлт гарах боломж болон нийлэлт нь анхны таамгаас хэр мэдрэмтгий байдгийг харуулж байна. <span class="math inline">\(0.9\)</span> гэсэн анхны таамагтай үед уг арга гурван давталтын дотор нийлдэг.</p>
-<p>Функцийн шинж чанараас үүдэлтэй удаан нийлэлтээс гадна <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> -т дүрсэлсэнчлэн өөр бусад хүндрэлүүд гарч болно. Жишээлбэл, <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (а)-д язгуурын орчимд нугаралтын цэг (inflection point), өөрөөр хэлбэл <span class="math inline">\(f''(x) = 0\)</span> тохиолдох үеийг дүрсэлжээ. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (б)-д Ньютон–Рафсоны арга локал минимумын (мөн максимумын орчимд ч тохиолдож болно) эргэн тойронд хэлбэлзэх хандлагатай байдгийг харуулав. Ийм хэлбэлзэл үргэлжилсээр байж болох эсвэл <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (б) дээрх шиг тэгд ойр налалтад хүрч, улмаар үнэлгээ сонирхож буй бүсээс маш хол шидэгдэж болно. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (в)-д нэг язгуурт ойр байгаа анхны таамаг хэд хэдэн язгуур алгасан өөр байрлал руу хэрхэн үсэрч болохыг харуулжээ. Сонирхож буй бүсээс холдох энэ хандлага нь тэгд ойр налалтуудтай таарснаас болж үүсдэг. Мэдээжийн хэрэг тэг налалт буюу <span class="math inline">\(f'(x) = 0\)</span> нь Ньютон–Рафсоны томьёонд (<a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a>) тэгд хуваах алдаа үүсгэдэг тул жинхэнэ сүйрэл болдог. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (г)-д үзүүлсэнчлэн шийд хэвтээ чиглэлд харваж, <span class="math inline">\(x\)</span> тэнхлэгтэй хэзээ ч огтлолцохгүй.</p>
+<p>Жишээ 6.5 нь нэлээд ховор, онцгой (pathological) жишээ боловч удаан нийлэлт гарах боломж болон нийлэлт нь анхны таамгаас хэр мэдрэмтгий байдгийг харуулж байна. <span class="math inline">\(0.9\)</span> гэсэн анхны таамагтай үед уг арга гурван итерацийн дотор нийлдэг.</p>
+<p>Функцийн шинж чанараас үүдэлтэй удаан нийлэлтээс гадна <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a><span></span>-т дүрсэлсэнчлэн өөр бусад хүндрэлүүд гарч болно. Жишээлбэл, <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (a)-д язгуурын орчимд нугаралтын цэг (inflection point), өөрөөр хэлбэл <span class="math inline">\(f''(x) = 0\)</span> тохиолдох үеийг дүрсэлжээ. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (b)-д Ньютон–Рафсоны арга локал минимумын (мөн максимумын орчимд ч тохиолдож болно) эргэн тойронд хэлбэлзэх хандлагатай байдгийг харуулав. Ийм хэлбэлзэл үргэлжилсээр байж болох эсвэл <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (b) дээрх шиг тэгд ойр налууад хүрч, улмаар үнэлгээ сонирхож буй бүсээс маш хол шидэгдэж болно. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (c)-д нэг язгуурт ойр байгаа анхны таамаг хэд хэдэн язгуур алгасан өөр байрлал руу хэрхэн үсэрч болохыг харуулжээ. Сонирхож буй бүсээс холдох энэ хандлага нь тэгд ойр налуууудтай таарснаас болж үүсдэг. Мэдээжийн хэрэг тэг налуу буюу <span class="math inline">\(f'(x) = 0\)</span> нь Ньютон–Рафсоны томьёонд (<a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a>) тэгд хуваах алдаа үүсгэдэг тул жинхэнэ сүйрэл болдог. <a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a> (d)-д үзүүлсэнчлэн шийд хэвтээ чиглэлд харваж, <span class="math inline">\(x\)</span> тэнхлэгтэй хэзээ ч огтлолцохгүй.</p>
 <div id="fig-6-10" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1573,7 +1573,7 @@ x_{i+1} = x_i - \frac{x_i^{10} - 1}{10 x_i^9}
 </figcaption>
 </figure>
 </div>
-<p>Ньютон–Рафсоны аргын нийлэлтийн ерөнхий шалгуур байдаггүй. Түүний нийлэлт нь функцийн шинж чанар болон анхны таамгийн нарийвчлалаас хамаардаг. Гол арга зам нь шийдэд хангалттай ойр орчинд байрлах анхны таамагтай байх явдал юм. Харин зарим функцийн хувьд ямар ч таамаг ажиллахгүй! Сайн таамгуудыг ихэвчлэн физик бодлогын нөхцөлийн талаарх мэдлэг дээр тулгуурлан эсвэл функцийн шинж чанар, шийдийн талаар ойлголт өгөх график зэрэг хэрэгслийг ашиглан сонгодог. Өмнө дурдсанчлан, хэрэв Ньютон–Рафсоны арга нь түүнийг олон удаа дууддаг өөр тооцоололд шингэсэн байвал өмнөх удаагийн шийд нь дараагийн удаад маш сайн анхны таамаг болно. Энэ нь мөн сайн компьютерын программ хангамж удаан нийлэлт эсвэл сарнилтын асуудлыг таньж мэдэхээр бүтээгдсэн байх ёстойг харуулж байна.</p>
+<p>Ньютон–Рафсоны аргын нийлэлтийн ерөнхий шалгуур байдаггүй. Түүний нийлэлт нь функцийн шинж чанар болон анхны таамгийн үнэн зөв байдлаас хамаардаг. Гол арга зам нь шийдэд хангалттай ойр орчинд байрлах анхны таамагтай байх явдал юм. Харин зарим функцийн хувьд ямар ч таамаг ажиллахгүй! Сайн таамгуудыг ихэвчлэн физик бодлогын нөхцөлийн талаарх мэдлэг дээр тулгуурлан эсвэл функцийн төлөв байдал, шийдийн талаар ойлголт өгөх график зэрэг хэрэгслийг ашиглан сонгодог. Өмнө дурдсанчлан, хэрэв Ньютон–Рафсоны арга нь түүнийг олон удаа дууддаг өөр тооцоололд шингэсэн байвал өмнөх удаагийн шийд нь дараагийн удаад маш сайн анхны таамаг болно. Энэ нь мөн сайн компьютерын программ хангамж удаан нийлэлт эсвэл сарнилтын асуудлыг таньж мэдэхээр бүтээгдсэн байх ёстойг харуулж байна.</p>
 <section id="sec-6-3-1" class="level3" data-number="6.3.1">
 <h3 data-number="6.3.1" class="anchored" data-anchor-id="sec-6-3-1"><span class="header-section-number">6.3.1</span> Python функц: <code>newtraph</code></h3>
 <p>Ньютон–Рафсоны аргын алгоритмыг Python функц болгон хялбархан боловсруулж болно (<a href="#fig-6-11" class="quarto-xref">Зураг&nbsp;<span>6.11</span></a>). <code>newtraph</code> функц нь <span class="math inline">\(f(x)\)</span> болон <span class="math inline">\(f'(x)\)</span>-ийн хувьд <code>f</code> болон <code>fp</code> функцүүдийн аль алинд нь хандах боломжтой байх ёстойг анхаарна уу. Эдгээр нь тусдаа функцийн тодорхойлолт (<code>def</code>) эсвэл аргументуудад шууд оруулсан <code>lambda</code> функцүүд байж болно. Жишээлбэл, <span class="math inline">\(x_0 = 5\)</span> анхны таамагтайгаар <span class="math inline">\(f(x) = x^2 - 9\)</span> функцийн язгуурыг бодвол:</p>
@@ -1600,19 +1600,19 @@ Number of iterations =      5</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> newtraph(f,fp,x0,Ea<span class="op">=</span><span class="fl">1.e-7</span>,maxit<span class="op">=</span><span class="dv">30</span>):</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Энэ функц f(x)=0 тэгшитгэлийг Ньютон-Рафсоны аргаар бодно.</span></span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл давталтын тоо</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Харьцангуй алдаа Ea-аас (анхдагч утга 1.e-7) бага болох эсвэл итерацийн тоо</span></span>
 <span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="co">    maxit-д (анхдагч утга 30) хүрэх хүртэл аргыг давтана.</span></span>
 <span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
 <span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a><span class="co">      f = f(x) функцийн нэр</span></span>
 <span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="co">      fp = f'(x) функцийн нэр</span></span>
 <span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="co">      x0 = x-ийн анхны таамаг</span></span>
 <span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co">      Ea = харьцангуй алдааны босго</span></span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = давталтын хамгийн их тоо</span></span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">      maxit = итерацийн хамгийн их тоо</span></span>
 <span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
 <span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a><span class="co">      x1 = шийдийн үнэлгээ</span></span>
 <span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a><span class="co">      f(x1) = шийдийн үнэлгээ дээрх тэгшитгэлийн алдаа</span></span>
 <span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a><span class="co">      ea = харьцангуй алдаа</span></span>
-<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = давталтын тоо</span></span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a><span class="co">      i+1 = итерацийн тоо</span></span>
 <span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(maxit):</span>
 <span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>        x1 <span class="op">=</span> x0 <span class="op">-</span> f(x0)<span class="op">/</span>fp(x0)</span>
@@ -1660,16 +1660,17 @@ f(m) = \sqrt{\frac{mg}{c_d}} \tanh\left(\sqrt{\frac{g c_d}{m}} t\right) - v
 <p>NumPy модульд <code>sech</code> функц байхгүй тул бид дараах функцийг нэмнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sech(x): <span class="co"># numpy-д sech(x) байдаггүй</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">1</span><span class="op">/</span>np.cosh(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>мөн <code>newtraph</code> функцийг дуудаж үр дүнг харуулах код нь:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.25</span> <span class="co"># кг/м</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dv">36</span> <span class="co"># м/с</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># с</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="dv">140</span> <span class="co"># кг</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>(xsoln,fxsoln,ea,n) <span class="op">=</span> newtraph(<span class="kw">lambda</span> m: f(m,cd,t,v),<span class="kw">lambda</span> m: fp(m,cd,t,v),x0,Ea<span class="op">=</span><span class="fl">1.e-5</span>)</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = </span><span class="sc">{0:8.5g}</span><span class="st">'</span>.<span class="bu">format</span>(xsoln))</span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Function value at solution = </span><span class="sc">{0:8.5e}</span><span class="st">'</span>.<span class="bu">format</span>(fxsoln))</span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Relative error = </span><span class="sc">{0:8.4g}</span><span class="st">'</span>.<span class="bu">format</span>(ea))</span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Number of iterations = </span><span class="sc">{0:5d}</span><span class="st">'</span>.<span class="bu">format</span>(n))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>мөн <code>newtraph</code> функцийг дуудаж үр дүнг харуулах код нь:<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>g <span class="op">=</span> <span class="fl">9.81</span> <span class="co"># м/с2</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>cd <span class="op">=</span> <span class="fl">0.25</span> <span class="co"># кг/м</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>v <span class="op">=</span> <span class="dv">36</span> <span class="co"># м/с</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> <span class="dv">4</span> <span class="co"># с</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>x0 <span class="op">=</span> <span class="dv">140</span> <span class="co"># кг</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>(xsoln,fxsoln,ea,n) <span class="op">=</span> newtraph(<span class="kw">lambda</span> m: f(m,cd,t,v),<span class="kw">lambda</span> m: fp(m,cd,t,v),x0,Ea<span class="op">=</span><span class="fl">1.e-5</span>)</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = </span><span class="sc">{0:8.5g}</span><span class="st">'</span>.<span class="bu">format</span>(xsoln))</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Function value at solution = </span><span class="sc">{0:8.5e}</span><span class="st">'</span>.<span class="bu">format</span>(fxsoln))</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Relative error = </span><span class="sc">{0:8.4g}</span><span class="st">'</span>.<span class="bu">format</span>(ea))</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Number of iterations = </span><span class="sc">{0:5d}</span><span class="st">'</span>.<span class="bu">format</span>(n))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Үр дүн нь:</p>
 <pre class="text"><code>Solution = 142.74
 Function value at solution = -2.84217e-14
@@ -1677,45 +1678,45 @@ Relative error = 9.908e-08
 Number of iterations =     3</code></pre>
 </div>
 </div>
-<p>Анхны таамаг сайн байсан хэдий ч нийлэлт маш хурдан явагдсаныг тэмдэглэх нь чухал. Илүү хол анхны таамаг, жишээлбэл <span class="math inline">\(x_0 = 70\text{ кг}\)</span> авахад шийд мөн адил гарах боловч зургаан давталт шаардана. <span class="math inline">\(280\text{ кг}\)</span> анхны таамгийн хувьд шийд найман давталт шаардана. Эндээс харахад Ньютон–Рафсоны арга нь анхны таамгийн өргөн хүрээнд тогтвортой бөгөөд үр ашигтай ажиллаж байна.</p>
+<p>Анхны таамаг сайн байсан хэдий ч нийлэлт маш хурдан явагдсаныг тэмдэглэх нь чухал. Илүү хол анхны таамаг, жишээлбэл <span class="math inline">\(x_0 = 70\text{ кг}\)</span> авахад шийд мөн адил гарах боловч зургаан итераци шаардана. <span class="math inline">\(280\text{ кг}\)</span> анхны таамгийн хувьд шийд найман итераци шаардана. Эндээс харахад Ньютон–Рафсоны арга нь анхны таамгийн өргөн хүрээнд тогтвортой бөгөөд үр ашигтай ажиллаж байна.</p>
 <p>Энэ жишээнд <span class="math inline">\(f'(x)\)</span>-ийг гарган авах нь амархан биш бөгөөд аналитик алдаа гаргах эрсдэлтэй. Аналитик уламжлалыг нь олоход төвөгтэй эсвэл практикт боломжгүй функцүүд түгээмэл тохиолддог. Гэсэн хэдий ч Ньютон–Рафсоны арга нь бодох аргачлалын хувьд сонирхол татсан хэвээр байна. Дараагийн хэсэгт үүний өөр нэг хувилбарыг санал болгоно.</p>
 </section>
 </section>
 <section id="sec-6-4" class="level2" data-number="6.4">
 <h2 data-number="6.4" class="anchored" data-anchor-id="sec-6-4"><span class="header-section-number">6.4</span> Огтлогчийн аргууд</h2>
-<p>Уламжлалыг нь тооцоолоход хүндрэлтэй функцүүдийн хувьд уламжлалыг хойш чиглэсэн ялгавраар (backward difference) ойролцоолон бодож болно:</p>
+<p>Уламжлалыг нь тооцоолоход хүндрэлтэй функцүүдийн хувьд уламжлалыг хойш ялгавраар (backward difference) ойролцоолон бодож болно:</p>
 <p><span class="math display">\[
 f'(x_i) \cong \frac{f(x_i) - f(x_{i-1})}{x_i - x_{i-1}}
 \]</span></p>
-<p>Энэ ойролцооллыг Ньютон–Рафсоны томьёонд (<a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a>) орлуулснаар дараах давталтын томьёо гарна:</p>
+<p>Энэ ойролцооллыг Ньютон–Рафсоны томьёонд (<a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a>) орлуулснаар дараах итерацийн томьёо гарна:</p>
 <p><span id="eq-6-8"><span class="math display">\[
 x_{i+1} = x_i - \frac{f(x_i)(x_i - x_{i-1})}{f(x_i) - f(x_{i-1})}
 \tag{6.10}\]</span></span></p>
 <p><a href="#eq-6-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.10</span></a> нь <em>огтлогчийн аргын (secant method)</em> томьёо юм. Энэ арга нь <span class="math inline">\(x\)</span>-ийн хоёр анхны үнэлгээ шаарддаг болохыг анхаарна уу. Гэвч эдгээр үнэлгээ нь таллан хуваах арга шиг язгуурыг хаших шаардлагагүй; харин энэ нөхцөл байдал нь Вегштейний аргатай төстэй юм.</p>
-<p>Хэрэв хоёр давталтын утга хоорондоо ойр биш бол уламжлалын хойш чиглэсэн ялгаврын ойролцоолол муу байж болно. Уламжлалыг үнэлэхийн тулд хоёр давталтын утгыг ашиглахын оронд өөр нэг арга нь уламжлалыг тухайн цэгт нь үнэлэхийн тулд <span class="math inline">\(x_i\)</span>-ийн бага зэргийн гажуудлыг (perturbation) ашиглах явдал юм:</p>
+<p>Хэрэв хоёр итерацийн утга хоорондоо ойр биш бол уламжлалын хойш ялгаврын ойролцоолол муу байж болно. Уламжлалыг үнэлэхийн тулд хоёр итерацийн утгыг ашиглахын оронд өөр нэг арга нь уламжлалыг тухайн цэгт нь үнэлэхийн тулд <span class="math inline">\(x_i\)</span>-ийн бага зэргийн гажуудлыг (perturbation) ашиглах явдал юм:</p>
 <p><span class="math display">\[
 f'(x_i) \cong \frac{f(x_i + \delta x_i) - f(x_i)}{\delta x_i}
 \]</span></p>
-<p>энд <span class="math inline">\(\delta\)</span> нь бага хэмжээний гажуудлын хувь, жишээлбэл <span class="math inline">\(1 \times 10^{-6}\)</span> юм. Энэ ойролцооллыг <a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a> -д орлуулбал дараах давталтын тэгшитгэл гарна:</p>
+<p>энд <span class="math inline">\(\delta\)</span> нь бага хэмжээний гажуудлын хувь, жишээлбэл <span class="math inline">\(1 \times 10^{-6}\)</span> юм. Энэ ойролцооллыг <a href="#eq-6-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.6</span></a><span></span>-д орлуулбал дараах итерацийн тэгшитгэл гарна:</p>
 <p><span id="eq-6-9"><span class="math display">\[
 x_{i+1} = x_i - \frac{f(x_i)(\delta x_i)}{f(x_i + \delta x_i) - f(x_i)}
 \tag{6.11}\]</span></span></p>
-<p>Үүнийг <em>өөрчилсөн огтлогчийн арга (modified secant method)</em> гэж нэрлэдэг. Доорх жишээнд харуулсанчлан энэ арга нь аналитик уламжлал өгөх шаардлагагүйгээр Ньютон–Рафсоны аргын үр ашигт хүрэх тохиромжтой боломжийг олгодог.</p>
+<p>Үүнийг <em>сайжруулсан огтлогчийн арга (modified secant method)</em> гэж нэрлэдэг. Доорх жишээнд харуулсанчлан энэ арга нь аналитик уламжлал өгөх шаардлагагүйгээр Ньютон–Рафсоны аргын үр ашигт хүрэх тохиромжтой боломжийг олгодог.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Жишээ 6.7: Өөрчилсөн огтлогчийн арга
+<span class="screen-reader-only">Tip</span>Жишээ 6.7: Сайжруулсан огтлогчийн арга
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p>Өөрчилсөн огтлогчийн аргыг ашиглан <span class="math inline">\(0.25\text{ кг/м}\)</span> эсэргүүцлийн коэффициенттэй, 4 секундийн чөлөөт уналтын дараа <span class="math inline">\(36\text{ м/с}\)</span> хурдтай байх банжи үсрэгчийн массыг тодорхойлно уу. Анхны таамаг болгон <span class="math inline">\(50\text{ кг}\)</span>, гажуудлын хувийг <span class="math inline">\(1 \times 10^{-6}\)</span> гэж авна уу.</p>
+<p>Сайжруулсан огтлогчийн аргыг ашиглан <span class="math inline">\(0.25\text{ кг/м}\)</span> эсэргүүцлийн коэффициенттэй, 4 секундийн чөлөөт уналтын дараа <span class="math inline">\(36\text{ м/с}\)</span> хурдтай байх банжи үсрэгчийн массыг тодорхойлно уу. Анхны таамаг болгон <span class="math inline">\(50\text{ кг}\)</span>, гажуудлын хувийг <span class="math inline">\(1 \times 10^{-6}\)</span> гэж авна уу.</p>
 <p><strong>Бодолт</strong></p>
-<p>Параметрүүдийг <a href="#eq-6-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.11</span></a> -д орлуулбал:</p>
-<p>Эхний давталт:</p>
+<p>Параметрүүдийг <a href="#eq-6-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.11</span></a><span></span>-д орлуулбал:</p>
+<p>Эхний итераци:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x_0 &amp;= 50 &amp; f(x_0) &amp;= -4.57938708 \\
@@ -1728,7 +1729,7 @@ x_1 = 50 - \frac{10^{-6} \times 50(-4.57938708)}{(-4.57938112) - (-4.57938708)} 
 <p><span class="math display">\[
 \varepsilon_t = \left|\frac{142.7376 - 88.3993}{142.7376}\right| \cong 38\% \qquad \varepsilon_a = \left|\frac{88.3993 - 50}{88.3993}\right| \cong 43.4\%
 \]</span></p>
-<p>Хоёр дахь давталт:</p>
+<p>Хоёр дахь итераци:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x_1 &amp;= 88.399311 &amp; f(x_1) &amp;= -1.69220770 \\
@@ -1754,7 +1755,7 @@ x_2 = 88.3993 - \frac{10^{-6} \times 88.3993(-1.69220770)}{(-1.69220351) - (-1.6
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Давталт</th>
+<th style="text-align: center;">Итераци</th>
 <th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f(x_i)\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(f((1+\delta)x_i)\)</span></th>
@@ -1822,27 +1823,27 @@ x_2 = 88.3993 - \frac{10^{-6} \times 88.3993(-1.69220770)}{(-1.69220351) - (-1.6
 </table>
 </div>
 </div>
-<p><span class="math inline">\(\delta\)</span>-ийн тохиромжтой утгыг сонгох нь автомат биш юм. Хэрэв <span class="math inline">\(\delta\)</span> хэт бага бол <a href="#eq-6-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.11</span></a> -ийн хуваарьт ойролцоо хэмжигдэхүүнүүдийг хасах үед үүсэх тоймлолын алдаанаас болж арга бүтэлгүйтэж болно. Хэрэв хэт том бол <span class="math inline">\(f'(x)\)</span>-ийн үнэлгээ маш муу болох тул арга үр ашиггүй, бүр сарнидаг болж болно. Гэсэн хэдий ч зөв сонгосон тохиолдолд уламжлалыг тооцоолоход хүндрэлтэй бөгөөд хоёр анхны таамаг гаргахад төвөгтэй үед энэ нь тохиромжтой хувилбар болдог.</p>
-<p>Цаашлаад, хамгийн ерөнхий утгаараа нэг хувьсагчийн функц гэдэг нь өөрт нь дамжуулсан утгуудад ганц утга буцаадаг объект төдий юм. Ингэж харвал функцүүд нь энэ бүлгийн өмнөх жишээнүүдэд бодсон нэг мөр тэгшитгэл шиг үргэлж энгийн томьёо байдаггүй. Жишээлбэл, функц нь тооцоолоход ихээхэн хугацаа шаардагдах олон мөр кодоос бүрдэж болно. Зарим тохиолдолд функц нь бүр тусдаа программ хангамжийг ч төлөөлж болно. Ийм нөхцөлд огтлогчийн болон өөрчилсөн огтлогчийн аргууд маш үнэ цэнтэй болох нь батлагддаг.</p>
+<p><span class="math inline">\(\delta\)</span>-ийн тохиромжтой утгыг сонгох нь автомат биш юм. Хэрэв <span class="math inline">\(\delta\)</span> хэт бага бол <a href="#eq-6-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.11</span></a><span></span>-ийн хуваарьт ойролцоо хэмжигдэхүүнүүдийг хасах үед үүсэх тоймлолтын алдаанаас болж арга бүтэлгүйтэж болно. Хэрэв хэт том бол <span class="math inline">\(f'(x)\)</span>-ийн үнэлгээ маш муу болох тул арга үр ашиггүй, бүр сарнидаг болж болно. Гэсэн хэдий ч зөв сонгосон тохиолдолд уламжлалыг тооцоолоход хүндрэлтэй бөгөөд хоёр анхны таамаг гаргахад төвөгтэй үед энэ нь тохиромжтой хувилбар болдог.</p>
+<p>Цаашлаад, хамгийн ерөнхий утгаараа нэг хувьсагчийн функц гэдэг нь өөрт нь дамжуулсан утгуудад ганц утга буцаадаг объект төдий юм. Ингэж харвал функцүүд нь энэ бүлгийн өмнөх жишээнүүдэд бодсон нэг мөр тэгшитгэл шиг үргэлж энгийн томьёо байдаггүй. Жишээлбэл, функц нь тооцоолоход ихээхэн хугацаа шаардагдах олон мөр кодоос бүрдэж болно. Зарим тохиолдолд функц нь бүр тусдаа программ хангамжийг ч төлөөлж болно. Ийм нөхцөлд огтлогчийн болон сайжруулсан огтлогчийн аргууд маш үнэ цэнтэй болох нь батлагддаг.</p>
 </section>
 <section id="sec-6-5" class="level2" data-number="6.5">
 <h2 data-number="6.5" class="anchored" data-anchor-id="sec-6-5"><span class="header-section-number">6.5</span> Брентийн арга</h2>
-<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан эрлийз (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Теодорус Декерийн <span class="citation" data-cites="dekker1969">(<a href="references.html#ref-dekker1969" role="doc-biblioref">1969</a>)</span> өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
-<p>Хаших аргаар найдвартай таллан хуваах аргыг (5.4-р хэсэг) ашигладаг бол хоёр өөр нээлттэй аргыг хэрэглэдэг. Эхнийх нь <a href="#sec-6-4" class="quarto-xref"><span>Хэсэг 6.4</span></a> -т тайлбарласан огтлогчийн арга юм. Дараагийн дэд хэсэгт тайлбарлах хоёр дахь нь урвуу квадрат интерполяц юм.</p>
+<p>Хаших аргуудын найдвартай байдлыг нээлттэй аргуудын хурдтай хослуулсан хосолмол (hybrid) аргатай байх нь сайхан биш гэж үү? Брентийн язгуур олох арга нь боломжтой бүх үед хурдан нээлттэй аргыг ашиглах боловч шаардлагатай үед найдвартай хаших арга руу буцдаг ухаалаг алгоритм юм. Энэ аргыг Ричард Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span><a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> Теодорус Декерийн <span class="citation" data-cites="dekker1969">(<a href="references.html#ref-dekker1969" role="doc-biblioref">1969</a>)</span> өмнөх алгоритм дээр үндэслэн боловсруулжээ.</p>
+<p>Хаших аргаар найдвартай таллан хуваах аргыг (<a href="5.html#sec-5-4" class="quarto-xref"><span>5.4</span></a>-р хэсэг) ашигладаг бол хоёр өөр нээлттэй аргыг хэрэглэдэг. Эхнийх нь <a href="#sec-6-4" class="quarto-xref"><span>Хэсэг 6.4</span></a><span></span>-т тайлбарласан огтлогчийн арга юм. Дараагийн дэд хэсэгт тайлбарлах хоёр дахь нь урвуу квадрат интерполяц юм.</p>
 <section id="sec-6-5-1" class="level3" data-number="6.5.1">
 <h3 data-number="6.5.1" class="anchored" data-anchor-id="sec-6-5-1"><span class="header-section-number">6.5.1</span> Урвуу квадрат интерполяц</h3>
-<p><em>Урвуу квадрат интерполяц (Inverse quadratic interpolation)</em> нь үзэл санааны хувьд огтлогчийн аргатай төстэй. <a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> (а)-д дүрсэлсэнчлэн огтлогчийн арга нь хоёр таамгийг дайрсан шулуун шугамыг тооцоолоход суурилдаг (<a href="#eq-6-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.10</span></a>). Энэ шулуун шугам <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэг нь язгуурын шинэ үнэлгээг илэрхийлнэ. Энэ нь 5-р бүлгийн хуурамч байрлалын аргатай дүйцэхүйц боловч тэнд хоёр таамаг язгуурыг заавал хашсан байх ёстой.</p>
+<p><em>Урвуу квадрат интерполяц (Inverse quadratic interpolation)</em> нь үзэл санааны хувьд огтлогчийн аргатай төстэй. <a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> (a)-д дүрсэлсэнчлэн огтлогчийн арга нь хоёр таамгийг дайрсан шулуун шугамыг тооцоолоход суурилдаг (<a href="#eq-6-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.10</span></a>). Энэ шулуун шугам <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэг нь язгуурын шинэ үнэлгээг илэрхийлнэ. Энэ нь <a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлгийн хуурамч байрлалын аргатай дүйцэхүйц боловч тэнд хоёр таамаг язгуурыг заавал хашсан байх ёстой.</p>
 <div id="fig-6-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-6-12.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.12: (а) Огтлогчийн арга болон (б) урвуу квадрат интерполяцийн харьцуулалт. Квадрат функцийг <span class="math inline">\(x\)</span>-ээр бус <span class="math inline">\(y\)</span>-ээр бичсэн тул (б) дэх аргыг «урвуу» гэж нэрлэдгийг анхаарна уу. Хоёр таамаг язгуурыг хашсан (а)-ийн хувьд энэ нөхцөл байдал нь хуурамч байрлалын аргатай ижил юм.
+Зураг&nbsp;6.12: (a) Огтлогчийн арга болон (b) урвуу квадрат интерполяцийн харьцуулалт. Квадрат функцийг <span class="math inline">\(x\)</span>-ээр бус <span class="math inline">\(y\)</span>-ээр бичсэн тул (b) дэх аргыг «урвуу» гэж нэрлэдгийг анхаарна уу. Хоёр таамаг язгуурыг хашсан (a)-ийн хувьд энэ нөхцөл байдал нь хуурамч байрлалын аргатай ижил юм.
 </figcaption>
 </figure>
 </div>
-<p>Одоо бидэнд гурван цэг байна гэж үзье. Энэ тохиолдолд бид уг гурван цэгийг (<a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> (б) дэх хар дугуйнууд) дайрсан <span class="math inline">\(x\)</span>-ийн квадрат функцийг тодорхойлж болно. Шугаман огтлогчийн аргын нэгэн адил энэ парабол <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэг нь язгуурын шинэ үнэлгээ болно. Мөн зурагт харуулсанчлан шулуун шугамын оронд муруй ашиглах нь ихэвчлэн илүү сайн үнэлгээ өгдөг.</p>
+<p>Одоо бидэнд гурван цэг байна гэж үзье. Энэ тохиолдолд бид уг гурван цэгийг (<a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> (b) дэх хар дугуйнууд) дайрсан <span class="math inline">\(x\)</span>-ийн квадрат функцийг тодорхойлж болно. Шугаман огтлогчийн аргын нэгэн адил энэ парабол <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэг нь язгуурын шинэ үнэлгээ болно. Мөн зурагт харуулсанчлан шулуун шугамын оронд муруй ашиглах нь ихэвчлэн илүү сайн үнэлгээ өгдөг.</p>
 <p>Хэдийгээр энэ нь томоохон сайжруулалт мэт санагдах боловч уг аргад нэгэн үндсэн дутагдал бий: парабол нь <span class="math inline">\(x\)</span> тэнхлэгийг огт огтлохгүй байж болно! Үүссэн парабол нь комплекс хосмог язгууруудтай үед ийм тохиолдол гарна. Үүнийг <a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a> дахь параболоор дүрсэлсэн болно.</p>
 <div id="fig-6-13" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1872,11 +1873,11 @@ x_i &amp;= a y_i^2 + b y_i + c
 \end{aligned}
 \]</span></p>
 <p>эдгээрийг <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>-ийн хувьд бодож гарган авч болно.</p>
-<p>18.2-р дэд хэсэгт үзэхчлэн <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a> -т үзүүлсэн хэлбэрийг <em>Лагранжийн олон гишүүнт (Lagrange polynomial)</em> гэж нэрлэдэг. Язгуур <span class="math inline">\(x_{i+1}\)</span> нь <span class="math inline">\(y = 0\)</span> утгад харгалзах бөгөөд үүнийг <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a> -т орлуулбал:</p>
+<p><a href="18.html#sec-18-2" class="quarto-xref"><span>18.2</span></a>-р дэд хэсэгт үзэхчлэн <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a><span></span>-т үзүүлсэн хэлбэрийг <em>Лагранжийн олон гишүүнт (Lagrange polynomial)</em> гэж нэрлэдэг. Язгуур <span class="math inline">\(x_{i+1}\)</span> нь <span class="math inline">\(y = 0\)</span> утгад харгалзах бөгөөд үүнийг <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a><span></span>-т орлуулбал:</p>
 <p><span id="eq-6-11"><span class="math display">\[
 x_{i+1} = \frac{y_{i-1} y_i}{(y_{i-2} - y_{i-1})(y_{i-2} - y_i)} x_{i-2} + \frac{y_{i-2} y_i}{(y_{i-1} - y_{i-2})(y_{i-1} - y_i)} x_{i-1} + \frac{y_{i-2} y_{i-1}}{(y_i - y_{i-2})(y_i - y_{i-1})} x_i
 \tag{6.13}\]</span></span></p>
-<p><a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a> -т харуулсанчлан ийм «хажуу тийш харсан» парабол нь <span class="math inline">\(x\)</span> тэнхлэгийг үргэлж огтолдог.</p>
+<p><a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a><span></span>-т харуулсанчлан ийм «хажуу тийш харсан» парабол нь <span class="math inline">\(x\)</span> тэнхлэгийг үргэлж огтолдог.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1888,9 +1889,9 @@ x_{i+1} = \frac{y_{i-1} y_i}{(y_{i-2} - y_{i-1})(y_{i-2} - y_i)} x_{i-2} + \frac
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p><a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a> -т дүрсэлсэн <span class="math inline">\((1, 2)\)</span>, <span class="math inline">\((2, 1)\)</span> болон <span class="math inline">\((4, 5)\)</span> цэгүүдийн хувьд <span class="math inline">\(x\)</span> болон <span class="math inline">\(y\)</span>-ийн аль алинаар нь квадрат тэгшитгэлүүдийг байгуулна уу. Эхнийх буюу <span class="math inline">\(y = f(x)\)</span>-ийн хувьд язгуурууд нь комплекс болохыг харуулна уу. Хоёр дахь буюу <span class="math inline">\(x = g(y)\)</span>-ийн хувьд урвуу квадрат интерполяц (<a href="#eq-6-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.13</span></a>) ашиглан язгуурын үнэлгээг тодорхойлно уу.</p>
+<p><a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a><span></span>-т дүрсэлсэн <span class="math inline">\((1, 2)\)</span>, <span class="math inline">\((2, 1)\)</span> болон <span class="math inline">\((4, 5)\)</span> цэгүүдийн хувьд <span class="math inline">\(x\)</span> болон <span class="math inline">\(y\)</span>-ийн аль алинаар нь квадрат тэгшитгэлүүдийг байгуулна уу. Эхнийх буюу <span class="math inline">\(y = f(x)\)</span>-ийн хувьд язгуурууд нь комплекс болохыг харуулна уу. Хоёр дахь буюу <span class="math inline">\(x = g(y)\)</span>-ийн хувьд урвуу квадрат интерполяц (<a href="#eq-6-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.13</span></a>) ашиглан язгуурын үнэлгээг тодорхойлно уу.</p>
 <p><strong>Бодолт</strong></p>
-<p>Бодлогын эхний хэсгийг бодох нэг арга нь дээр дурдсан гурван шугаман тэгшитгэлийг <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн байрыг солин бичих явдал юм:</p>
+<p>Бодлогын эхний хэсгийг бодох нэг арга нь дээр дурдсан гурван шугаман тэгшитгэлийн системийг <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн байрыг солин бичих явдал юм:</p>
 <p><span class="math display">\[
 \begin{aligned}
 2 &amp;= a(1^2) + b(1) + c \\
@@ -1906,7 +1907,7 @@ y = x^2 - 4x + 5
 <p><span class="math display">\[
 x = \frac{4 \pm \sqrt{(-4)^2 - (4)(1)(5)}}{(2)(1)} = 2 \pm i
 \]</span></p>
-<p>Харин бодлогын хоёр дахь хэсгийн хувьд бид <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a> -ийг ашиглан <span class="math inline">\(y\)</span>-ийн квадрат олон гишүүнтийг дараах байдлаар байгуулж болно:</p>
+<p>Харин бодлогын хоёр дахь хэсгийн хувьд бид <a href="#eq-6-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.12</span></a><span></span>-ийг ашиглан <span class="math inline">\(y\)</span>-ийн квадрат олон гишүүнтийг дараах байдлаар байгуулж болно:</p>
 <p><span class="math display">\[
 g(y) = \frac{(y - 1)(y - 5)}{(2 - 1)(2 - 5)}(1) + \frac{(y - 2)(y - 5)}{(1 - 2)(1 - 5)}(2) + \frac{(y - 2)(y - 1)}{(5 - 2)(5 - 1)}(4)
 \]</span></p>
@@ -1914,7 +1915,7 @@ g(y) = \frac{(y - 1)(y - 5)}{(2 - 1)(2 - 5)}(1) + \frac{(y - 2)(y - 5)}{(1 - 2)(
 <p><span class="math display">\[
 g(y) = 0.5y^2 - 2.5y + 4
 \]</span></p>
-<p>Эцэст нь <a href="#eq-6-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.13</span></a> -ийг ашиглан язгуурыг тодорхойлбол:</p>
+<p>Эцэст нь <a href="#eq-6-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.13</span></a><span></span>-ийг ашиглан язгуурыг тодорхойлбол:</p>
 <p><span class="math display">\[
 x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2) + \frac{(-2)(-1)}{(5 - 2)(5 - 1)}(4) = 4
 \]</span></p>
@@ -1925,7 +1926,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <section id="sec-6-5-2" class="level3" data-number="6.5.2">
 <h3 data-number="6.5.2" class="anchored" data-anchor-id="sec-6-5-2"><span class="header-section-number">6.5.2</span> Брентийн аргын алгоритм</h3>
 <p>Брентийн язгуур олох аргын ерөнхий санаа нь боломжтой бүх үед хурдан, нээлттэй аргуудын нэгийг ашиглах явдал юм. Хэрэв эдгээр нь хүлээн зөвшөөрөгдөхгүй үр дүн гаргавал, жишээлбэл язгуурын үнэлгээ хашсан завсраас гадуур гарвал алгоритм нь илүү найдвартай таллан хуваах арга руу буцдаг. Таллан хуваах арга нь удаан байж болох ч хашсан завсар дотор заавал орох үнэлгээг гарган авдаг. Язгуурыг зөвшөөрөгдөх нарийвчлалын хүрээнд олох хүртэл энэ үйл явцыг давтана. Хүлээгдэж буйчлан эхэндээ таллан хуваах арга давамгайлдаг боловч язгуурт ойртох тусам арга нь илүү хурдан нээлттэй аргууд руу шилждэг.</p>
-<p><a href="#fig-6-14" class="quarto-xref">Зураг&nbsp;<span>6.14</span></a> -т Клив Молерийн <span class="citation" data-cites="moler2004">(Cleve <a href="references.html#ref-moler2004" role="doc-biblioref">Moler 2004</a>)</span> боловсруулсан MATLAB m-файл дээр суурилсан <code>brentsimp</code> Python функцийг харуулав. Энэ нь Брентийн аргын хялбаршуулсан хувилбарыг илэрхийлнэ. Бид дараагийн хэсэгт Python-ийн SciPy модулиас авах боломжтой илүү боловсронгуй <code>brentq</code> функцийг танилцуулах болно.</p>
+<p><a href="#fig-6-14" class="quarto-xref">Зураг&nbsp;<span>6.14</span></a><span></span>-т Клив Молерийн <span class="citation" data-cites="moler2004">(Cleve <a href="references.html#ref-moler2004" role="doc-biblioref">Moler 2004</a>)</span> боловсруулсан MATLAB m-файл дээр суурилсан <code>brentsimp</code> Python функцийг харуулав. Энэ нь Брентийн аргын хялбаршуулсан хувилбарыг илэрхийлнэ. Бид дараагийн хэсэгт Python-ийн SciPy модулиас авах боломжтой илүү боловсронгуй <code>brentq</code> функцийг танилцуулах болно.</p>
 <div id="fig-6-14" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-6-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1982,7 +1983,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 </figure>
 </div>
 <p><code>brentsimp</code> функц нь функцийн нэр <code>f</code> болон язгуурыг хаших ёстой хоёр анхны таамаг болох <code>xl</code> ба <code>xu</code> гэсэн аргументуудтай. Дараа нь хайлтын завсрыг тодорхойлох гурван хувьсагчийг (<code>a</code>, <code>b</code>, <code>c</code>) анхны утгатай болгож, захын цэгүүд дээр <code>f</code>-ийг тооцоолно.</p>
-<p>Үүний дараа үндсэн давталт руу орно. Шаардлагатай бол алгоритмыг үр дүнтэй ажиллуулахад шаардагдах нөхцөлүүдийг хангахын тулд гурван цэгийг байр сэлгэнэ. Энэ үед зогсоох шалгууруудын аль нэг нь хангагдсан бол давталт зогсоно. Үгүй бол шийдвэр гаргах бүтэц нь гурван аргын аль нэгийг сонгож, үр дүн нь хүлээн зөвшөөрөгдөхүйц эсэхийг шалгана. Дараа нь төгсгөлийн хэсэгт шинэ <code>b</code> цэг дээр <code>f</code>-ийг тооцоолж, давталтыг үргэлжлүүлнэ. Зогсоох шалгууруудын аль нэг нь хангагдахад давталт дуусаж, язгуурын эцсийн үнэлгээг буцаана. Алгоритмд давталтын тооны хязгаар тавигдаагүй байгааг анхаарна уу.</p>
+<p>Үүний дараа үндсэн давталт руу орно. Шаардлагатай бол алгоритмыг үр дүнтэй ажиллуулахад шаардагдах нөхцөлүүдийг хангахын тулд гурван цэгийг байр сэлгэнэ. Энэ үед зогсоох шалгууруудын аль нэг нь хангагдсан бол давталт зогсоно. Үгүй бол шийдвэр гаргах бүтэц нь гурван аргын аль нэгийг сонгож, үр дүн нь хүлээн зөвшөөрөгдөхүйц эсэхийг шалгана. Дараа нь төгсгөлийн хэсэгт шинэ <code>b</code> цэг дээр <code>f</code>-ийг тооцоолж, давталтыг үргэлжлүүлнэ. Зогсоох шалгууруудын аль нэг нь хангагдахад давталт дуусаж, язгуурын эцсийн үнэлгээг буцаана. Алгоритмд итерацийн тооны хязгаар тавигдаагүй байгааг анхаарна уу.</p>
 </section>
 </section>
 <section id="sec-6-6" class="level2" data-number="6.6">
@@ -2006,7 +2007,7 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <p>алдааны мэдэгдэл гарна:</p>
 <pre class="text"><code>ValueError: f(a) and f(b) must have different signs</code></pre>
 <p><code>brentq</code> функц нь эхлээд анхны таамгууд шийдийг хашиж байгаа эсэхийг шалгадаг. Хэрэв тийм биш бол дээр харуулсан шиг алдааны мэдэгдэл гаргана. Үүний дараа шинэ язгуурын үнэлгээ анхны хашсан завсраас гадуур гарах зэрэг хүлээн зөвшөөрөгдөхгүй үр дүн гарахгүй л бол хурдан аргууд болох огтлогчийн арга болон урвуу квадрат интерполяцийг ашигладаг.</p>
-<p><code>brentq</code> функцийг дуудахдаа нэмэлт аргументууд оруулж болно. Эдгээрийг SciPy модулийн «Help» баримт бичигт тайлбарласан байх бөгөөд хамгийн их давталтын тоог тохируулах (анхдагч утга <span class="math inline">\(= 300\)</span>) болон нийлэлтийн нарийвчлалыг (<span class="math inline">\(10^{-12}\)</span> ба <span class="math inline">\(10^{-16}\)</span> гэж маш өндөр тохируулсан) зааж өгөх зэрэг орно. Уг алгоритм нь Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span>-ийн ном болон Пресс ба бусад <span class="citation" data-cites="press1992">(<a href="references.html#ref-press1992" role="doc-biblioref">1992</a>)</span>-ийн Fortran код дээр суурилсан.</p>
+<p><code>brentq</code> функцийг дуудахдаа нэмэлт аргументууд оруулж болно. Эдгээрийг SciPy модулийн «Help» баримт бичигт тайлбарласан байх бөгөөд хамгийн их итерацийн тоог тохируулах (анхдагч утга <span class="math inline">\(= 100\)</span>)<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> болон нийлэлтийн хүлцлийг (<span class="math inline">\(10^{-12}\)</span> ба <span class="math inline">\(10^{-16}\)</span> орчим буюу маш бага тохируулсан) зааж өгөх зэрэг орно. Уг алгоритм нь Брент <span class="citation" data-cites="brent1973">(<a href="references.html#ref-brent1973" role="doc-biblioref">1973</a>)</span>-ийн ном болон Пресс ба бусад <span class="citation" data-cites="press1992">(<a href="references.html#ref-press1992" role="doc-biblioref">1992</a>)</span>-ийн Fortran код дээр суурилсан.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2022,15 +2023,15 @@ x_{i+1} = \frac{(-1)(-5)}{(2 - 1)(2 - 5)}(1) + \frac{(-2)(-5)}{(1 - 2)(1 - 5)}(2
 <p><strong>Бодолт</strong></p>
 <p>Дараах Python кодыг Spyder редакторын цонхонд оруулна.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> brentq</span>
-<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentq(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">10</span><span class="op">-</span><span class="dv">1</span>,<span class="fl">.01</span>,<span class="fl">1.1</span>,xtol<span class="op">=</span><span class="fl">1.e-6</span>,rtol<span class="op">=</span><span class="fl">1.e-6</span>,maxiter<span class="op">=</span><span class="dv">100</span>,full_output<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentq(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">10</span><span class="op">-</span><span class="dv">1</span>,<span class="fl">.01</span>,<span class="fl">1.1</span>,xtol<span class="op">=</span><span class="fl">1.e-7</span>,rtol<span class="op">=</span><span class="fl">1.e-7</span>,maxiter<span class="op">=</span><span class="dv">100</span>,full_output<span class="op">=</span><span class="va">True</span>)</span>
 <span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution is '</span>,xsoln)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Давталтын хязгаарыг хязгаарлах болон нийлэлтийн нарийвчлалыг суллахын тулд нэмэлт аргументуудыг оруулсан. Мөн <code>full_output</code> аргументыг <code>True</code> болгосноор илүү дэлгэрэнгүй гаралт авахыг хүссэн байна. Консол дахь гаралт нь:</p>
+<p>Итерацийн хязгаарыг хязгаарлах болон нийлэлтийн нарийвчлалыг суллахын тулд нэмэлт аргументуудыг оруулсан. Мөн<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <code>full_output</code> аргументыг <code>True</code> болгосноор илүү дэлгэрэнгүй гаралт авахыг хүссэн байна. Консол дахь гаралт нь:</p>
 <pre class="text"><code>Solution is (0.9999999983840661,       converged: True
            flag: 'converged'
  function_calls: 11
      iterations: 10
            root: 0.9999999983840661)</code></pre>
-<p>Жишээ 6.5-д Ньютон–Рафсоны арга 40 гаруй давталтаар олсон үнэлгээнээс илүү нарийвчлалтай язгуурын үнэлгээнд хүрэхэд ердөө арван давталт шаардагдсаныг анхаарна уу.</p>
+<p>Жишээ 6.5-д Ньютон–Рафсоны арга 40 гаруй итерациар олсон үнэлгээнээс илүү нарийвчлалтай язгуурын үнэлгээнд хүрэхэд ердөө арван итераци шаардагдсаныг анхаарна уу.</p>
 <p>Доор бид <code>brentsimp</code> функцийг илүү өргөн анхны таамгуудтайгаар шалгахад язгуурыг амжилттай олж байна.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>xsoln <span class="op">=</span> brentsimp(<span class="kw">lambda</span> x: x<span class="op">**</span><span class="dv">10</span><span class="op">-</span><span class="dv">1</span>,<span class="fl">0.1</span>,<span class="dv">5</span>)</span>
 <span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'Solution = '</span>,xsoln)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2051,7 +2052,7 @@ f_n(x) = a_1 x^n + a_2 x^{n-1} + \cdots + a_{n-1} x^2 + a_n x + a_{n+1}
 <li>ганц язгуур олохыг зэрэг бууруулахтай (deflation) хослуулах</li>
 <li>хувийн утга (eigenvalue) тодорхойлох</li>
 </ol>
-<p>Эхний ангилалд <em>Мюллерийн арга (Muller’s method)</em> хэмээх бодох аргыг зэрэг бууруулах аргатай хослуулдаг. <em>Мюллерийн арга</em> нь квадрат интерполяц дээр суурилдаг (урвуу биш) бөгөөд бараг глобал нийлэлтэд хүрч, бодит болон комплекс язгууруудын аль алиныг нь олдог. Нэг язгуур олдсоны дараа «зэрэг бууруулах» (deflation) техник ашиглан олон гишүүнтээс түүнийг үржигдэхүүн болгон ялгаж авдаг. Олон гишүүнтийн зэрэг гурав эсвэл дөрөв болоход үлдсэн язгууруудыг олоход битүү хэлбэрийн (closed-form) аргууд хэрэглэгдэх тул зэрэг бууруулахыг зогсооно. Олон алгоритмууд Мюллерийн аргаар язгууруудыг тодорхойлсны дараа тэдгээрийг «өнгөлөхийн» (polish) тулд Ньютон–Рафсоны арга (эсвэл өөрчилсөн огтлогчийн арга) ашигладаг. Python-д зориулсан «PyPol» хэмээх<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> маш сайн модуль байдаг бөгөөд энэ нь олон гишүүнтийн язгуурыг олох Мюллерийн аргын хэрэгжүүлэлтийг багтаасан байдаг.</p>
+<p>Эхний ангилалд <em>Мюллерийн арга (Muller’s method)</em> хэмээх бодох аргыг зэрэг бууруулах аргатай хослуулдаг. <em>Мюллерийн арга</em> нь квадрат интерполяц дээр суурилдаг (урвуу биш) бөгөөд бараг глобал нийлэлтэд хүрч, бодит болон комплекс язгууруудын аль алиныг нь олдог. Нэг язгуур олдсоны дараа «зэрэг бууруулах» (deflation) техник ашиглан олон гишүүнтээс түүнийг үржигдэхүүн болгон ялгаж авдаг. Олон гишүүнтийн зэрэг гурав эсвэл дөрөв болоход үлдсэн язгууруудыг олоход битүү хэлбэрийн (closed-form) аргууд хэрэглэгдэх тул зэрэг бууруулахыг зогсооно. Олон алгоритмууд Мюллерийн аргаар язгууруудыг тодорхойлсны дараа тэдгээрийг «өнгөлөхийн» (polish) тулд Ньютон–Рафсоны арга (эсвэл сайжруулсан огтлогчийн арга) ашигладаг. Python-д зориулсан «PyPol» хэмээх<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> маш сайн модуль байдаг бөгөөд энэ нь олон гишүүнтийн язгуурыг олох Мюллерийн аргын хэрэгжүүлэлтийг багтаасан байдаг.</p>
 <p>Хоёр дахь ангилал нь матрицын хувийн утгуудыг олох хэрэглээний шугаман алгебрын аргуудын давуу талыг ашигладаг. Олон гишүүнтийн язгуур олох бодлогыг хувийн утгын бодлого болгон хувиргах боломжтой. Бид хувийн утгын бодлогыг номын дараагийн хэсгүүдэд дэлгэрэнгүй тайлбарлах тул энд зөвхөн товч тойм өгье.</p>
 <p>Бидэнд дараах ерөнхий олон гишүүнт өгөгдсөн гэж үзье:</p>
 <p><span id="eq-6-13"><span class="math display">\[
@@ -2071,7 +2072,7 @@ x^5 = -\frac{a_2}{a_1} x^4 - \frac{a_3}{a_1} x^3 - \frac{a_4}{a_1} x^2 - \frac{a
 0 &amp; 0 &amp; 0 &amp; 1 &amp; 0
 \end{bmatrix}
 \tag{6.16}\]</span></span></p>
-<p><a href="#eq-6-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.16</span></a> -ийг олон гишүүнтийн <em>дагалдах матриц (companion matrix)</em> гэж нэрлэдэг. Энэ нь хувийн утгууд нь уг олон гишүүнтийн язгуурууд байдаг гэсэн ашигтай шинж чанартай. Доор харуулах NumPy модулийн <code>roots</code> функцийн үндэс болсон алгоритм нь дагалдах матрицын хувийн утгуудыг тодорхойлох тоон арга дээр суурилдаг. <code>roots</code> функц нь олон гишүүнтийн тооцоололд мөн адил хэрэгтэй хоёр дагалдах функцтэй:</p>
+<p><a href="#eq-6-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.16</span></a><span></span>-ийг олон гишүүнтийн <em>дагалдах матриц (companion matrix)</em> гэж нэрлэдэг. Энэ нь хувийн утгууд нь уг олон гишүүнтийн язгуурууд байдаг гэсэн ашигтай шинж чанартай. Доор харуулах NumPy модулийн <code>roots</code> функцийн үндэс болсон алгоритм нь дагалдах матрицын хувийн утгуудыг тодорхойлох тоон арга дээр суурилдаг. <code>roots</code> функц нь олон гишүүнтийн тооцоололд мөн адил хэрэгтэй хоёр дагалдах функцтэй:</p>
 <ul>
 <li><code>poly</code>: язгууруудын утгаас олон гишүүнтийн коэффициентүүдийг угсарна</li>
 <li><code>polyval</code>: өгөгдсөн <span class="math inline">\(x\)</span>-ийн утга дээр олон гишүүнтийн утгыг тооцоолно</li>
@@ -2173,7 +2174,7 @@ Remainder =
 <h2 data-number="6.8" class="anchored" data-anchor-id="sec-6-8"><span class="header-section-number">6.8</span> Тохиолдлын судалгаа: Хоолойн үрэлт</h2>
 <section id="ерөнхий-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="ерөнхий-мэдээлэл">Ерөнхий мэдээлэл</h3>
-<p>Хоолойгоор дамжих шингэний урсгалыг судлах нь ус дамжуулах зургаан фут диаметртэй том хоолойноос эхлээд цус урсах нарийхан хялгасан судас хүртэл инженерчлэл болон шинжлэх ухааны олон хэрэглээнд чухал ач холбогдолтой. Шингэнүүд нь шинж чанарынхаа хувьд хайлсан полимерээс хий хүртэл өргөн хүрээг хамардаг. Бүх урсгал сувгийн ханатай үрэлцэх замаар эсэргүүцэлтэй тулгардаг. Шингэнүүдийг ерөнхийд нь Ньютоны болон Ньютоны бус гэж ангилдаг<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> бол урсгалын горимыг ламинар эсвэл турбулент гэж ангилдаг. Хоолой, гуурс болон бусад сувгуудыг тэдгээрийн хэмжээ, хөндлөн огтлолын хэлбэр болон гадаргуугийн барзгаржилтаар нь тодорхойлдог.</p>
+<p>Хоолойгоор дамжих шингэний урсгалыг судлах нь ус дамжуулах зургаан фут диаметртэй том хоолойноос эхлээд цус урсах нарийхан хялгасан судас хүртэл инженерчлэл болон шинжлэх ухааны олон хэрэглээнд чухал ач холбогдолтой. Шингэнүүд нь шинж чанарынхаа хувьд хайлсан полимерээс хий хүртэл өргөн хүрээг хамардаг. Бүх урсгал сувгийн ханатай үрэлцэх замаар эсэргүүцэлтэй тулгардаг. Шингэнүүдийг ерөнхийд нь Ньютоны болон Ньютоны бус гэж ангилдаг<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a> бол урсгалын горимыг ламинар эсвэл турбулент гэж ангилдаг. Хоолой, гуурс болон бусад сувгуудыг тэдгээрийн хэмжээ, хөндлөн огтлолын хэлбэр болон гадаргуугийн барзгаржилтаар нь тодорхойлдог.</p>
 <p>Ийм суваг дахь урсгалын эсэргүүцлийг <em>үрэлтийн коэффициент (friction factor)</em> гэж нэрлэгддэг хэмжээсгүй хэмжигдэхүүнээр параметрчилдэг. Үрэлтийн коэффициентийн түгээмэл хэрэглэгддэг хоёр хэлбэр байдаг: Муди (Moody, мөн Дарси гэж нэрлэдэг) болон Фэннинг (Fanning). Эдгээр нь 4 дахин ялгаатай холбоотой байдаг:</p>
 <p><span class="math display">\[
 f_{\text{Moody}} = 4 f_{\text{Fanning}}
@@ -2183,7 +2184,7 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}}
 <p><span class="math display">\[
 \text{Re} = \frac{\rho v D}{\mu}
 \]</span></p>
-<p>энд жишээ нэгжүүдтэйгээр <span class="math inline">\(\rho =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>).<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Рейнольдсын тоонд үндэслэсэн Фэннингийн үрэлтийн коэффициентийн олон тайлбар байдаг. Ламинар урсгалын хувьд<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> онолын үндэслэлээр:</p>
+<p>энд жишээ нэгжүүдтэйгээр <span class="math inline">\(\rho =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>).<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> Рейнольдсын тоонд үндэслэсэн Фэннингийн үрэлтийн коэффициентийн олон тайлбар байдаг. Ламинар урсгалын хувьд<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a> онолын үндэслэлээр:</p>
 <p><span class="math display">\[
 f = \frac{16}{\text{Re}}
 \]</span></p>
@@ -2211,7 +2212,7 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}} = \frac{1}{\left\{-1.8\log_{10}\left[\le
 \text{Re} = \frac{\rho v D}{\mu} = \frac{(1.23)(40)(0.005)}{1.79 \times 10^{-5}} \cong 13,743
 \]</span></p>
 <p>Тэгэхээр урсгал нь гарцаагүй турбулент байна.</p>
-<p>Тоон аргаар язгуурыг тодорхойлохоос өмнө <span class="math inline">\(f\)</span>-ийн өөр өөр утгууд дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> -ийн шинж чанарыг ажиглах нь тустай. Энэ Python скрипт үүнийг бидний өмнөөс гүйцэтгэнэ:</p>
+<p>Тоон аргаар язгуурыг тодорхойлохоос өмнө <span class="math inline">\(f\)</span>-ийн өөр өөр утгууд дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a><span></span>-ийн төлөв байдлыг ажиглах нь тустай. Энэ Python скрипт үүнийг бидний өмнөөс гүйцэтгэнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
 <span id="cb44-3"><a href="#cb44-3" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># кг/м3</span></span>
@@ -2229,7 +2230,7 @@ f_{\text{Moody}} = 4 f_{\text{Fanning}} = \frac{1}{\left\{-1.8\log_{10}\left[\le
 <span id="cb44-15"><a href="#cb44-15" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'1/sqrt(f)'</span>)</span>
 <span id="cb44-16"><a href="#cb44-16" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'right-hand side'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><img src="image/fig-case-6-8.png" class="img-fluid"></p>
-<p>Үргэлжилсэн шугам нь тасархай <span class="math inline">\(45^\circ\)</span>-ийн шулууныг огтолж буй цэг дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> -ийн хоёр тал тэнцүү байна. Энэ нь ойролцоогоор <span class="math inline">\(12\)</span> гэсэн утга дээр тохиолдож байна. Энэ нь үрэлтийн коэффициент <span class="math inline">\(\cong 0.007\)</span> болохыг илтгэнэ. Мөн үргэлжилсэн шугамын налалтын абсолют утга <span class="math inline">\(|\text{налалт}|\)</span> нь нэгээс хамаагүй бага байгааг бид анзаарч байна. Энэ нь үл хөдлөх цэгийн давталт эсвэл Вегштейний арга зэрэг тойрог арга нийлнэ гэдгийг бидэнд хэлж өгч байна. Түүнчлэн налалт маш бага тул эдгээр арга хурдан нийлнэ гэдгийг илтгэнэ.</p>
+<p>Үргэлжилсэн шугам нь тасархай <span class="math inline">\(45^\circ\)</span>-ийн шулууныг огтолж буй цэг дээр <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a><span></span>-ийн хоёр тал тэнцүү байна. Энэ нь ойролцоогоор <span class="math inline">\(12\)</span> гэсэн утга дээр тохиолдож байна. Энэ нь үрэлтийн коэффициент <span class="math inline">\(\cong 0.007\)</span> болохыг илтгэнэ. Мөн үргэлжилсэн шугамын налууын абсолют утга <span class="math inline">\(|\text{налуу}|\)</span> нь нэгээс хамаагүй бага байгааг бид анзаарч байна. Энэ нь үл хөдлөх цэгийн давталт эсвэл Вегштейний арга зэрэг тойрог арга нийлнэ гэдгийг бидэнд хэлж өгч байна. Түүнчлэн налуу маш бага тул эдгээр арга хурдан нийлнэ гэдгийг илтгэнэ.</p>
 <p>Доор бид <span class="math inline">\(f\)</span>-ийн нарийн утгыг олохын тулд өөрсдийн <code>fixpt</code> функцийг ашиглая.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb45"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> <span class="fl">1.23</span> <span class="co"># кг/м3</span></span>
@@ -2260,16 +2261,16 @@ Number of iterations =  10</code></pre>
 <pre class="text"><code>Fanning friction factor =  0.0072489144060813564
 Relative error =  1.9428753830183448e-10
 Number of iterations =  7</code></pre>
-<p>Илүү цөөн давталт шаардагдсан бөгөөд эцсийн харьцангуй алдаа нь үл хөдлөх цэгийн давталтынхаас 100 дахин бага байгааг анхаарна уу. Бидний хүлээж байсанчлан Вегштейний арга нь үл хөдлөх цэгийн давталтаас давуу ажиллаж байна.</p>
-<p>Коулбрукийн тэгшитгэл нь тойрог аргад тохиромжтой хэлбэрээр өгөгддөг нь анхаарал татаж байна. Энэ шалтгааны улмаас бид эдгээр аргыг эхлээд ашигласан. Мөн бид <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> -ийг дараах байдлаар өөрчлөн бичиж:</p>
+<p>Илүү цөөн итераци шаардагдсан бөгөөд эцсийн харьцангуй алдаа нь үл хөдлөх цэгийн давталтынхаас 100 дахин бага байгааг анхаарна уу. Бидний хүлээж байсанчлан Вегштейний арга нь үл хөдлөх цэгийн давталтаас давуу ажиллаж байна.</p>
+<p>Коулбрукийн тэгшитгэл нь тойрог аргад тохиромжтой хэлбэрээр өгөгддөг нь анхаарал татаж байна. Энэ шалтгааны улмаас бид эдгээр аргыг эхлээд ашигласан. Мөн бид <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a><span></span>-ийг дараах байдлаар өөрчлөн бичиж:</p>
 <p><span id="eq-6-17"><span class="math display">\[
 g(f) = \frac{1}{\sqrt{f}} + 4\log_{10}\left(\frac{\varepsilon}{3.7D} + \frac{1.26}{\text{Re}\sqrt{f}}\right) = 0
 \tag{6.19}\]</span></span></p>
-<p><span class="math inline">\(f\)</span>-ийг олохын тулд таллан хуваах, хуурамч байрлалын, Ньютон–Рафсоны, өөрчилсөн огтлогчийн эсвэл Брентийн аргуудыг хэрэглэж болно. Ньютон–Рафсоны аргыг ашиглахын тулд бид <span class="math inline">\(g'(f)\)</span>-ийг гарган авах ёстой:</p>
+<p><span class="math inline">\(f\)</span>-ийг олохын тулд таллан хуваах, хуурамч байрлалын, Ньютон–Рафсоны, сайжруулсан огтлогчийн эсвэл Брентийн аргуудыг хэрэглэж болно. Ньютон–Рафсоны аргыг ашиглахын тулд бид <span class="math inline">\(g'(f)\)</span>-ийг гарган авах ёстой:</p>
 <p><span class="math display">\[
 g'(f) = -\frac{1}{f^{3/2}} \left[\frac{1}{2} + \frac{2.52}{\ln(10)\,\text{Re}\left(\dfrac{\varepsilon}{3.7D} + \dfrac{1.26}{\text{Re}\sqrt{f}}\right)}\right]
 \]</span></p>
-<p>Хэрэв бид энэ уламжлалыг бодохоос зайлсхийхийг хүсвэл огтлогчийн эсвэл өөрчилсөн огтлогчийн аргыг ашиглаж болно. Бидний <code>newtraph</code> функцийг ашигласан код нь:</p>
+<p>Хэрэв бид энэ уламжлалыг бодохоос зайлсхийхийг хүсвэл огтлогчийн эсвэл сайжруулсан огтлогчийн аргыг ашиглаж болно. Бидний <code>newtraph</code> функцийг ашигласан код нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb49"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> g(f):</span>
 <span id="cb49-2"><a href="#cb49-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">1</span><span class="op">/</span>np.sqrt(f)<span class="op">+</span><span class="dv">4</span><span class="op">*</span>np.log10(eps<span class="op">/</span><span class="fl">3.7</span><span class="op">/</span>D<span class="op">+</span><span class="fl">1.26</span><span class="op">/</span>Re<span class="op">/</span>np.sqrt(f))</span>
 <span id="cb49-3"><a href="#cb49-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2334,7 +2335,7 @@ Number of iterations =  7</code></pre>
 <p><span class="math display">\[
 f(x) = \sin(\sqrt{x}) - x
 \]</span></p>
-<p><span class="math inline">\(x_0 = 0.5\)</span> анхны таамаг ашиглаж, <span class="math inline">\(\varepsilon_a \le 0.01\%\)</span> болтол давталт хийнэ үү. <a href="#sec-6-1" class="quarto-xref"><span>Хэсэг 6.1</span></a> -ийн төгсгөлд тайлбарласны дагуу энэ үйл явц шугаман нийлэлттэй болохыг баталгаажуулна уу.</p>
+<p><span class="math inline">\(x_0 = 0.5\)</span> анхны таамаг ашиглаж, <span class="math inline">\(\varepsilon_a \le 0.01\%\)</span> болтол итераци хийнэ үү. <a href="#sec-6-1" class="quarto-xref"><span>Хэсэг 6.1</span></a><span></span>-ийн төгсгөлд тайлбарласны дагуу энэ үйл явц шугаман нийлэлттэй болохыг баталгаажуулна уу.</p>
 <p><strong>6.2</strong> (a) Үл хөдлөх цэгийн давталт болон (b) Ньютон–Рафсоны аргыг ашиглан <span class="math inline">\(x_0 = 5\)</span> үед дараах функцийн язгуурыг тодорхойлно уу:</p>
 <p><span class="math display">\[
 f(x) = -0.9x^2 + 1.7x + 2.5
@@ -2345,25 +2346,25 @@ f(x) = -0.9x^2 + 1.7x + 2.5
 f(x) = x^3 - 6x^2 + 11x - 6.1
 \]</span></p>
 <ol type="a">
-<li>график аргаар, (b) <span class="math inline">\(x_0 = 3.5\)</span> үед Ньютон–Рафсоны аргаар гурван давталт хийж, (c) <span class="math inline">\(x_{-1} = 2.5\)</span> ба <span class="math inline">\(x_0 = 3.5\)</span> үед огтлогчийн аргаар гурван давталт хийж, (d) <span class="math inline">\(x_0 = 3.5\)</span> ба <span class="math inline">\(\delta = 0.01\)</span> үед өөрчилсөн огтлогчийн аргаар таван давталт хийж, мөн (e) Python ашиглан бүх язгуурыг олно уу. Үр дүнгийнхээ талаар тайлбар бичнэ үү.</li>
+<li>график аргаар, (b) <span class="math inline">\(x_0 = 3.5\)</span> үед Ньютон–Рафсоны аргаар гурван итераци хийж, (c) <span class="math inline">\(x_{-1} = 2.5\)</span> ба <span class="math inline">\(x_0 = 3.5\)</span> үед огтлогчийн аргаар гурван итераци хийж, (d) <span class="math inline">\(x_0 = 3.5\)</span> ба <span class="math inline">\(\delta = 0.01\)</span> үед сайжруулсан огтлогчийн аргаар таван итераци хийж, мөн (e) Python ашиглан бүх язгуурыг олно уу. Үр дүнгийнхээ талаар тайлбар бичнэ үү.</li>
 </ol>
 <p><strong>6.4</strong> Дараах функцийн хамгийн бага эерэг язгуурыг тодорхойлно уу:</p>
 <p><span class="math display">\[
 f(x) = 7\sin(x)e^{-x} - 1
 \]</span></p>
 <ol type="a">
-<li>график аргаар, (b) Вегштейний аргаар, (c) <span class="math inline">\(x_0 = 0.3\)</span> үед Ньютон–Рафсоны аргаар дөрвөн давталт хийж, мөн (d) <span class="math inline">\(x_0 = 0.3\)</span> ба <span class="math inline">\(\delta = 0.001\)</span> үед өөрчилсөн огтлогчийн аргаар дөрвөн давталт хийж олно уу. Үр дүнгүүдээ харьцуулна уу.</li>
+<li>график аргаар, (b) Вегштейний аргаар, (c) <span class="math inline">\(x_0 = 0.3\)</span> үед Ньютон–Рафсоны аргаар дөрвөн итераци хийж, мөн (d) <span class="math inline">\(x_0 = 0.3\)</span> ба <span class="math inline">\(\delta = 0.001\)</span> үед сайжруулсан огтлогчийн аргаар дөрвөн итераци хийж олно уу. Үр дүнгүүдээ харьцуулна уу.</li>
 </ol>
-<p><strong>6.5</strong> (a) Ньютон–Рафсоны арга болон (b) өөрчилсөн огтлогчийн аргыг ашиглан <span class="math inline">\(x_0 = 0.5825\)</span> анхны таамагтайгаар, <span class="math inline">\(\varepsilon_a \le 0.01\%\)</span> шаардлагыг ханган дараах функцийн язгуурыг тодорхойлно уу:</p>
+<p><strong>6.5</strong> (a) Ньютон–Рафсоны арга болон (b) сайжруулсан огтлогчийн аргыг ашиглан <span class="math inline">\(x_0 = 0.5825\)</span> анхны таамагтайгаар, <span class="math inline">\(\varepsilon_a \le 0.01\%\)</span> шаардлагыг ханган дараах функцийн язгуурыг тодорхойлно уу:</p>
 <p><span class="math display">\[
 f(x) = x^5 - 16.05x^4 + 88.75x^3 - 192.0375x^2 + 116.35x + 31.6875
 \]</span></p>
 <ol start="3" type="a">
 <li>Дараа нь Python-ийн NumPy-ийн <code>roots</code> функцийг ашиглан бүх язгуурыг олно уу. (a) болон (b) яагаад тухайн язгуурыг олсон болохыг шинжилнэ үү. График байгуулах нь тус болж магадгүй.</li>
 </ol>
-<p><strong>6.6</strong> Огтлогчийн аргын Python функцийг боловсруулна уу. Бодох функцийн нэрийн хамт хоёр анхны таамаг, харьцангуй алдааны шалгуур (анхдагч: <span class="math inline">\(1 \times 10^{-7}\)</span>) болон хамгийн их давталтын хязгаар (анхдагч: 30)-ыг аргумент болгон оруулна уу. Бодлого 6.3 дахь функцийг бодож үүнийгээ шалгана уу.</p>
-<p><strong>6.7</strong> Өөрчилсөн огтлогчийн аргын Python функцийг боловсруулна уу. Бодох функцийн нэрийн хамт анхны таамаг, гажуудлын хувь <span class="math inline">\(\delta\)</span>, харьцангуй алдааны шалгуур (анхдагч: <span class="math inline">\(1 \times 10^{-7}\)</span>) болон хамгийн их давталтын хязгаар (анхдагч: 30)-ыг аргумент болгон оруулна уу. Бодлого 6.3 дахь функцийг бодож үүнийгээ шалгана уу.</p>
-<p><strong>6.8</strong> <a href="#eq-e6-6-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.8</span></a> -ээс уламжлал авч <a href="#eq-e6-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.9</span></a> -ийг гарган авна уу. Нарийвчилсан алхмуудаа харуулна уу.</p>
+<p><strong>6.6</strong> Огтлогчийн аргын Python функцийг боловсруулна уу. Бодох функцийн нэрийн хамт хоёр анхны таамаг, харьцангуй алдааны шалгуур (анхдагч: <span class="math inline">\(1 \times 10^{-7}\)</span>) болон хамгийн их итерацийн хязгаар (анхдагч: 30)-ыг аргумент болгон оруулна уу. Бодлого 6.3 дахь функцийг бодож үүнийгээ шалгана уу.</p>
+<p><strong>6.7</strong> Сайжруулсан огтлогчийн аргын Python функцийг боловсруулна уу. Бодох функцийн нэрийн хамт анхны таамаг, гажуудлын хувь <span class="math inline">\(\delta\)</span>, харьцангуй алдааны шалгуур (анхдагч: <span class="math inline">\(1 \times 10^{-7}\)</span>) болон хамгийн их итерацийн хязгаар (анхдагч: 30)-ыг аргумент болгон оруулна уу. Бодлого 6.3 дахь функцийг бодож үүнийгээ шалгана уу.</p>
+<p><strong>6.8</strong> <a href="#eq-e6-6-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.8</span></a><span></span>-ээс уламжлал авч <a href="#eq-e6-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.9</span></a><span></span>-ийг гарган авна уу. Нарийвчилсан алхмуудаа харуулна уу.</p>
 <p><strong>6.9</strong> Ньютон–Рафсоны аргыг ашиглан (a) <span class="math inline">\(4.5\)</span> болон (b) <span class="math inline">\(4.43\)</span> анхны таамгуудаар дараах функцийн бодит язгуурыг тодорхойлно уу:</p>
 <p><span class="math display">\[
 f(x) = -2 + 6x - 4x^2 + 0.5x^3
@@ -2378,7 +2379,7 @@ x_{i+1} = \frac{x_i + a/x_i}{2}
 <p><span class="math display">\[
 f(x) = \tanh(x^2 - 9)
 \]</span></p>
-<p><span class="math inline">\(x_0 = 3.2\)</span> анхны таамаг ашиглаж, дор хаяж гурван давталт хийнэ үү. (b) Арга нь бодит язгуур руу нийлсэн үү? Давталт бүрийн үр дүнг тэмдэглэсэн график зурна уу.</p>
+<p><span class="math inline">\(x_0 = 3.2\)</span> анхны таамаг ашиглаж, дор хаяж гурван итераци хийнэ үү. (b) Арга нь бодит язгуур руу нийлсэн үү? Итераци бүрийн үр дүнг тэмдэглэсэн график зурна уу.</p>
 <p><strong>6.12</strong> Дараах олон гишүүнт нь 15-аас 20-ийн хооронд бодит язгууртай:</p>
 <p><span class="math display">\[
 f(x) = 0.0074x^4 - 0.284x^3 + 3.355x^2 - 12.183x + 5
@@ -2392,7 +2393,7 @@ c_p = 0.99403 + 0.1671\left(\frac{T}{1000}\right) + 0.097215\left(\frac{T}{1000}
 <li><span class="math inline">\(0\)</span>-ээс <span class="math inline">\(1200\text{ К}\)</span> мужид <span class="math inline">\(c_p\)</span>-ийн <span class="math inline">\(T\)</span>-ээс хамаарах графикийг байгуулах Python скрипт бичнэ үү.</li>
 <li>NumPy-ийн олон гишүүнтийн <code>roots</code> функцийг ашиглан <span class="math inline">\(1.1\text{ кДж}/(\text{кг}\cdot\text{К})\)</span> дулаан багтаамжид харгалзах температурыг тодорхойлно уу.</li>
 </ol>
-<p><strong>6.14</strong> Аж үйлдвэрийн нэгэн чухал химийн урвал бол нүүрстөрөгчийн дутуу исэл (<span class="math inline">\(\text{CO}\)</span>) болон устөрөгчийн (<span class="math inline">\(\text{H}_2\)</span>) холимог болох «синтез хий» (syngas)-ээс метанол (<span class="math inline">\(\text{CH}_3\text{OH}\)</span>, мөн <span class="math inline">\(\text{MeOH}\)</span> гэж бичдэг) үйлдвэрлэх<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> явдал юм:</p>
+<p><strong>6.14</strong> Аж үйлдвэрийн нэгэн чухал химийн урвал бол нүүрстөрөгчийн дутуу исэл (<span class="math inline">\(\text{CO}\)</span>) болон устөрөгчийн (<span class="math inline">\(\text{H}_2\)</span>) холимог болох «синтез хий» (syngas)-ээс метанол (<span class="math inline">\(\text{CH}_3\text{OH}\)</span>, мөн <span class="math inline">\(\text{MeOH}\)</span> гэж бичдэг) үйлдвэрлэх<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a> явдал юм:</p>
 <p><span class="math display">\[
 \text{CO} + 2\text{H}_2 \rightleftarrows \text{CH}_3\text{OH}
 \]</span></p>
@@ -2416,12 +2417,12 @@ x + 100 - x + 200 - 2x = 300 - 2x
 <p><span class="math display">\[
 \frac{\dfrac{x}{300 - 2x}}{\left(\dfrac{100 - x}{300 - 2x}\right)\left(\dfrac{200 - 2x}{300 - 2x}\right)^2} \frac{1}{P^2} = K_{\text{eq}}(T)
 \]</span></p>
-<p><span class="math inline">\(450\text{ К}\)</span> температур болон хоёр атмосфер даралтын хувьд Брентийн аргыг ашиглан <span class="math inline">\(x\)</span>-ийг тодорхойлно уу. Та <code>brentsimp</code> функц эсвэл SciPy-ийн <code>brentq</code> функцийг ашиглаж болно. <span class="math inline">\(x\)</span> нь 100-аас их байж болохгүй гэдгийг анхаарна уу.</p>
-<p><strong>6.15</strong> <em>Соаве–Редлих–Квонгийн (Soave-Redlich-Kwong, SRK) төлөвийн тэгшитгэлийг</em> өндөр, идеал бус даралт ба температур дахь хийн шинж чанарыг дүрслэхэд ашигладаг. Энэ нь идеал хийн хуулийн өөрчилсөн хувилбар бөгөөд дараах томьёогоор өгөгдөнө:</p>
+<p>Энд<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a> <span class="math inline">\(450\text{ К}\)</span> температур болон хоёр атмосфер даралтын хувьд Брентийн аргыг ашиглан <span class="math inline">\(x\)</span>-ийг тодорхойлно уу. Та <code>brentsimp</code> функц эсвэл SciPy-ийн <code>brentq</code> функцийг ашиглаж болно. <span class="math inline">\(x\)</span> нь 100-аас их байж болохгүй гэдгийг анхаарна уу.</p>
+<p><strong>6.15</strong> <em>Соаве–Редлих–Квонгийн (Soave-Redlich-Kwong, SRK) төлөвийн тэгшитгэлийг</em><a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a> өндөр, идеал бус даралт ба температур дахь хийн төлөв байдлыг дүрслэхэд ашигладаг. Энэ нь идеал хийн хуулийн сайжруулсан хувилбар бөгөөд дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 P = \frac{RT}{\hat{V} - b} - \frac{\alpha a}{\hat{V}(\hat{V} + b)}
 \]</span></p>
-<p>энд <span class="math inline">\(P =\)</span> даралт (<span class="math inline">\(\text{атм}\)</span>), <span class="math inline">\(R =\)</span> хийн тогтмол (<span class="math inline">\(0.082057\text{ л}\cdot\text{атм}/(\text{моль}\cdot\text{К})\)</span>), <span class="math inline">\(T =\)</span> температур (<span class="math inline">\(\text{К}\)</span>), <span class="math inline">\(\hat{V} =\)</span> хувийн эзлэхүүн (<span class="math inline">\(\text{л/моль}\)</span>), харин <span class="math inline">\(a\)</span>, <span class="math inline">\(\alpha\)</span> болон <span class="math inline">\(b\)</span> нь авч үзэж буй хийн эмпирик тогтмолууд бөгөөд дараах байдлаар өгөгдөнө:</p>
+<p>энд <span class="math inline">\(P =\)</span> даралт (<span class="math inline">\(\text{атм}\)</span>), <span class="math inline">\(R =\)</span> хийн тогтмол (<span class="math inline">\(0.082057\text{ л}\cdot\text{атм}/(\text{моль}\cdot\text{К})\)</span>), <span class="math inline">\(T =\)</span> температур (<span class="math inline">\(\text{К}\)</span>), <span class="math inline">\(\hat{V} =\)</span> хувийн эзэлхүүн (<span class="math inline">\(\text{л/моль}\)</span>), харин <span class="math inline">\(a\)</span>, <span class="math inline">\(\alpha\)</span> болон <span class="math inline">\(b\)</span> нь авч үзэж буй хийн эмпирик тогтмолууд бөгөөд дараах байдлаар өгөгдөнө:</p>
 <p><span class="math display">\[
 a = 0.42747 \frac{(RT_c)^2}{P_c}, \qquad b = 0.08664 \frac{RT_c}{P_c}, \qquad \alpha = \left[1 + m\left(1 - \sqrt{\frac{T}{T_c}}\right)\right]^2
 \]</span></p>
@@ -2433,8 +2434,8 @@ m = 0.48508 + 1.5517\omega - 0.1561\omega^2
 <p><span class="math display">\[
 P = \frac{RT}{\hat{V}}
 \]</span></p>
-<p><span class="math inline">\(T_c = 190.7\text{ К}\)</span>, <span class="math inline">\(P_c = 45.8\text{ атм}\)</span> болон <span class="math inline">\(\omega = 0.008\)</span> бүхий метан хийг авч үзье. Метан (<span class="math inline">\(\text{CH}_4\)</span>) нь <span class="math inline">\(16.04\text{ г/моль}\)</span> молекул жинтэй. <span class="math inline">\(-40\ ^\circ\text{C}\)</span> температур ба <span class="math inline">\(50\text{ атм}\)</span> даралттай үед <span class="math inline">\(3\text{ м}^3\)</span> эзлэхүүнтэй саванд хадгалж болох метаны массыг кг-аар тодорхойлно уу. <span class="math inline">\(\hat{V}\)</span>-ийг олохдоо өөрийн сонгосон язгуур олох аргыг ашиглана уу. <span class="math inline">\(\hat{V}\)</span>-ээс та метаны молийн тоог, улмаар молекул жинг ашиглан массыг нь тодорхойлж болно.</p>
-<p><strong>6.16</strong> <span class="math inline">\(R\)</span> радиустай, <span class="math inline">\(L\)</span> урттай хэвтээ цилиндр сав дахь шингэний эзлэхүүн <span class="math inline">\(V\)</span> нь дараах томьёогоор өгөгдөнө:</p>
+<p><span class="math inline">\(T_c = 190.7\text{ К}\)</span>, <span class="math inline">\(P_c = 45.8\text{ атм}\)</span> болон <span class="math inline">\(\omega = 0.008\)</span> бүхий метан хийг авч үзье. Метан (<span class="math inline">\(\text{CH}_4\)</span>) нь <span class="math inline">\(16.04\text{ г/моль}\)</span> молекул жинтэй. <span class="math inline">\(-40\ ^\circ\text{C}\)</span> температур ба <span class="math inline">\(50\text{ атм}\)</span> даралттай үед <span class="math inline">\(3\text{ м}^3\)</span> эзэлхүүнтэй саванд хадгалж болох метаны массыг кг-аар тодорхойлно уу. <span class="math inline">\(\hat{V}\)</span>-ийг олохдоо өөрийн сонгосон язгуур олох аргыг ашиглана уу. <span class="math inline">\(\hat{V}\)</span>-ээс та метаны молийн тоог, улмаар молекул жинг ашиглан массыг нь тодорхойлж болно.</p>
+<p><strong>6.16</strong> <span class="math inline">\(R\)</span> радиустай, <span class="math inline">\(L\)</span> урттай хэвтээ цилиндр сав дахь шингэний эзэлхүүн <span class="math inline">\(V\)</span> нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 V = \left[R^2 \cos^{-1}\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right] L
 \]</span></p>
@@ -2445,7 +2446,7 @@ V = \left[R^2 \cos^{-1}\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\ri
 <li>дээрх бодолтын аргаа ашиглан <span class="math inline">\(1\text{ м}^3\)</span>-ээс эхлэн сав яг дүүрэхийн өмнөх хүртэл <span class="math inline">\(1\text{ м}^3\)</span> алхмаар <span class="math inline">\(V\)</span>-ээс хамаарсан <span class="math inline">\(h\)</span>-ийн хүснэгт байгуулна уу.</li>
 </ol></li>
 </ol>
-<p><strong>6.17</strong> Гинжин муруй кабель (catenary cable) нь нэг босоо шулуун дээр оршдоггүй хоёр цэгийн хооронд дүүжлэгдсэн кабель юм. <a href="#fig-p6-17" class="quarto-xref">Зураг&nbsp;<span>6.15</span></a> (а)-д дүрсэлсэнчлэн энэ нь өөрийн жингээс өөр ямар ч ачаалалд өртдөггүй. Иймд түүний жин нь кабелийн дагуу нэгж уртад ногдох жигд ачаалал <span class="math inline">\(w\ (\text{Н/м})\)</span> байдлаар үйлчилнэ. <span class="math inline">\(AB\)</span> хэсгийн чөлөөт биеийн диаграммыг <a href="#fig-p6-17" class="quarto-xref">Зураг&nbsp;<span>6.15</span></a> (б)-д харуулсан бөгөөд <span class="math inline">\(T_A\)</span> ба <span class="math inline">\(T_B\)</span> нь үзүүрүүд дэх татах хүчнүүд юм. Хэвтээ болон босоо хүчний тэнцвэрт үндэслэн кабелийн дараах дифференциал тэгшитгэлийн загварыг гарган авч болно:</p>
+<p><strong>6.17</strong> Гинжин муруй кабель (catenary cable) нь нэг босоо шулуун дээр оршдоггүй хоёр цэгийн хооронд дүүжлэгдсэн кабель юм. <a href="#fig-p6-17" class="quarto-xref">Зураг&nbsp;<span>6.15</span></a> (a)-д дүрсэлсэнчлэн энэ нь өөрийн жингээс өөр ямар ч ачаалалд өртдөггүй. Иймд түүний жин нь кабелийн дагуу нэгж уртад ногдох жигд ачаалал <span class="math inline">\(w\ (\text{Н/м})\)</span><a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a> байдлаар үйлчилнэ. <span class="math inline">\(AB\)</span> хэсгийн чөлөөт биеийн диаграммыг <a href="#fig-p6-17" class="quarto-xref">Зураг&nbsp;<span>6.15</span></a> (b)-д харуулсан бөгөөд <span class="math inline">\(T_A\)</span> ба <span class="math inline">\(T_B\)</span> нь үзүүрүүд дэх татах хүчнүүд юм. Хэвтээ болон босоо хүчний тэнцвэрт үндэслэн кабелийн дараах дифференциал тэгшитгэлийн загварыг гарган авч болно:</p>
 <p><span class="math display">\[
 \frac{d^2 y}{dx^2} = \frac{w}{T_A}\sqrt{1 + \left(\frac{dy}{dx}\right)^2}
 \]</span></p>
@@ -2463,7 +2464,7 @@ y = \frac{T_A}{w}\cosh\left(\frac{w}{T_A} x\right) + y_0 - \frac{T_A}{w}
 <img src="image/fig-p6-17.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p6-17-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.15: Гинжин муруй кабель (а) болон <span class="math inline">\(AB\)</span> хэсгийн чөлөөт биеийн диаграмм (б).
+Зураг&nbsp;6.15: Гинжин муруй кабель (a) болон <span class="math inline">\(AB\)</span> хэсгийн чөлөөт биеийн диаграмм (b).
 </figcaption>
 </figure>
 </div>
@@ -2472,11 +2473,11 @@ y = \frac{T_A}{w}\cosh\left(\frac{w}{T_A} x\right) + y_0 - \frac{T_A}{w}
 I = 9 e^{-t} \sin(2\pi t)
 \]</span></p>
 <p>энд <span class="math inline">\(t\)</span> нь секундээр илэрхийлэгдэнэ. <span class="math inline">\(I = 3.5\)</span> байх <span class="math inline">\(t\)</span>-ийн бүх утгыг тодорхойлно уу.</p>
-<p><strong>6.19</strong> Сонгодог L-R-C цахилгаан хэлхээг <a href="#fig-p6-19" class="quarto-xref">Зураг&nbsp;<span>6.16</span></a> -д харуулав. Бүрэлдэхүүн хэсгүүд нь резистор, индукцлэл (ороомог) болон конденсатор юм. Кирхгофын дүрмүүдийг ашиглан хэлхээний бүрэн эсэргүүцлийг (impedance) дараах тэгшитгэлээр илэрхийлж болно:</p>
+<p><strong>6.19</strong> Сонгодог L-R-C цахилгаан хэлхээг <a href="#fig-p6-19" class="quarto-xref">Зураг&nbsp;<span>6.16</span></a><span></span>-д харуулав. Бүрэлдэхүүн хэсгүүд нь резистор, индукцлэл (ороомог) болон конденсатор юм. Кирхгофын дүрмүүдийг ашиглан хэлхээний бүрэн эсэргүүцлийг (impedance) дараах тэгшитгэлээр илэрхийлж болно:</p>
 <p><span class="math display">\[
 \frac{1}{Z} = \sqrt{\frac{1}{R^2} + \left(\omega C - \frac{1}{\omega L}\right)^2}
 \]</span></p>
-<p>энд <span class="math inline">\(Z =\)</span> бүрэн эсэргүүцэл (<span class="math inline">\(\Omega\)</span>)<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>, <span class="math inline">\(\omega\)</span> нь өнцөг давтамж (<span class="math inline">\(1/\text{с}\)</span>). <span class="math inline">\(R = 225\ \Omega\)</span>, <span class="math inline">\(C = 0.6 \times 10^{-6}\text{ Ф}\)</span> болон <span class="math inline">\(L = 0.5\text{ Гн}\)</span> параметрийн утгуудын хувьд <span class="math inline">\(1\)</span> ба <span class="math inline">\(1000\)</span> анхны таамгуудтайгаар <code>brentq</code> функцийг ашиглан <span class="math inline">\(100\ \Omega\)</span> бүрэн эсэргүүцэл үүсгэх <span class="math inline">\(\omega\)</span>-ийг олно уу.</p>
+<p>энд <span class="math inline">\(Z =\)</span> бүрэн эсэргүүцэл (<span class="math inline">\(\Omega\)</span>)<a href="#fn18" class="footnote-ref" id="fnref18" role="doc-noteref"><sup>18</sup></a>, <span class="math inline">\(\omega\)</span> нь өнцөг давтамж (<span class="math inline">\(1/\text{с}\)</span>). <span class="math inline">\(R = 225\ \Omega\)</span>, <span class="math inline">\(C = 0.6 \times 10^{-6}\text{ Ф}\)</span> болон <span class="math inline">\(L = 0.5\text{ Гн}\)</span> параметрийн утгуудын хувьд <span class="math inline">\(1\)</span> ба <span class="math inline">\(1000\)</span> анхны таамгуудтайгаар <code>brentq</code> функцийг ашиглан <span class="math inline">\(100\ \Omega\)</span> бүрэн эсэргүүцэл үүсгэх <span class="math inline">\(\omega\)</span>-ийг олно уу.</p>
 <div id="fig-p6-19" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p6-19-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2487,7 +2488,7 @@ I = 9 e^{-t} \sin(2\pi t)
 </figcaption>
 </figure>
 </div>
-<p><strong>6.20</strong> Бодит механик системүүд нь шугаман бус пүршний хэв гажилтыг агуулж болдог. <a href="#fig-p6-20" class="quarto-xref">Зураг&nbsp;<span>6.17</span></a> -д <span class="math inline">\(m\)</span> масстай биетийг шугаман бус пүршнээс <span class="math inline">\(h\)</span> өндрөөс сул тавьж байна. Пүршний эсэргүүцлийн хүч нь дараах томьёогоор өгөгдөнө:</p>
+<p><strong>6.20</strong> Бодит механик системүүд нь шугаман бус пүршний хэв гажилтыг агуулж болдог. <a href="#fig-p6-20" class="quarto-xref">Зураг&nbsp;<span>6.17</span></a><span></span>-д <span class="math inline">\(m\)</span> масстай биетийг шугаман бус пүршнээс <span class="math inline">\(h\)</span> өндрөөс сул тавьж байна. Пүршний эсэргүүцлийн хүч нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 F = -\left(k_1 d + k_2 d^{3/2}\right)
 \]</span></p>
@@ -2506,7 +2507,7 @@ F = -\left(k_1 d + k_2 d^{3/2}\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>6.21</strong> Агаарын хөлөг, сансрын инженерүүд пуужин зэрэг шидэгдсэн биетийн траекторыг тооцоолдог. Үүнтэй төстэй нэг бодлого бол гольфийн бөмбөгийг 100 ярд орчим зайд байрлах талбай (green) руу цохих үеийн траектор юм. Энэ траектор нь <a href="#fig-p6-21" class="quarto-xref">Зураг&nbsp;<span>6.18</span></a> -д дүрсэлсэнчлэн <span class="math inline">\(\{x, y\}\)</span> координатаар тодорхойлогдоно. Хэрэв бид агаарын эсэргүүцэл зэрэг хүчин зүйлсийг тооцохгүй бол<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> траекторыг энгийн кинематикт үндэслэн дараах тэгшитгэлээр загварчилж болно:</p>
+<p><strong>6.21</strong> Агаарын хөлөг, сансрын инженерүүд пуужин зэрэг шидэгдсэн биетийн траекторыг тооцоолдог. Үүнтэй төстэй нэг бодлого бол гольфийн бөмбөгийг 100 ярд орчим зайд байрлах талбай (green) руу цохих үеийн траектор юм. Энэ траектор нь <a href="#fig-p6-21" class="quarto-xref">Зураг&nbsp;<span>6.18</span></a><span></span>-д дүрсэлсэнчлэн <span class="math inline">\(\{x, y\}\)</span> координатаар тодорхойлогдоно. Хэрэв бид агаарын эсэргүүцэл зэрэг хүчин зүйлсийг тооцохгүй бол<a href="#fn19" class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a> траекторыг энгийн кинематикт үндэслэн дараах тэгшитгэлээр загварчилж болно:</p>
 <p><span class="math display">\[
 y = \tan(\theta_0)x - \frac{g}{2 v_0^2 \cos^2(\theta_0)} x^2 + y_0
 \]</span></p>
@@ -2521,11 +2522,11 @@ y = \tan(\theta_0)x - \frac{g}{2 v_0^2 \cos^2(\theta_0)} x^2 + y_0
 </figcaption>
 </figure>
 </div>
-<p><strong>6.22</strong> Та хөгжиж буй орны жижиг тосгонд зориулан ус хадгалах бөмбөрцөг сав (<a href="#fig-p6-22" class="quarto-xref">Зураг&nbsp;<span>6.19</span></a>) зохион бүтээж байна. Өгөгдсөн гүн <span class="math inline">\(h\)</span>-ийн хувьд шингэний эзлэхүүн <span class="math inline">\(V\)</span> нь дараах томьёогоор өгөгдөнө:</p>
+<p><strong>6.22</strong> Та хөгжиж буй орны жижиг тосгонд зориулан ус хадгалах бөмбөрцөг сав (<a href="#fig-p6-22" class="quarto-xref">Зураг&nbsp;<span>6.19</span></a>) зохион бүтээж байна. Өгөгдсөн гүн <span class="math inline">\(h\)</span>-ийн хувьд шингэний эзэлхүүн <span class="math inline">\(V\)</span> нь дараах томьёогоор өгөгдөнө:</p>
 <p><span class="math display">\[
 V = \pi h^2 \frac{(3R - h)}{3}
 \]</span></p>
-<p>энд <span class="math inline">\(R =\)</span> савны радиус. <span class="math inline">\(R = 3\text{ м}\)</span> радиустай сав бэлэн байна. Уг саванд <span class="math inline">\(30\text{ м}^3\)</span> ус багтах уу? Энэ эзлэхүүнтэй үед гүн <span class="math inline">\(h\)</span> ямар байх вэ? (a) Хаших арга болон (b) нээлттэй аргын гүйцэтгэлийг гурван давталтын турш харьцуулна уу. Харьцуулах шалгуураар харьцангуй болон абсолют алдааг ашиглана уу. Хаших аргуудын хувьд <span class="math inline">\(0\)</span> болон дүүрэн сав (<span class="math inline">\(h = 2R\)</span>) гэсэн анхны таамгууд язгуурыг үргэлж хашна. Нээлттэй аргуудын хувьд <span class="math inline">\(h = R\)</span> анхны таамаг язгуур руу үргэлж нийлнэ.</p>
+<p>энд <span class="math inline">\(R =\)</span> савны радиус. <span class="math inline">\(R = 3\text{ м}\)</span> радиустай сав бэлэн байна. Уг саванд <span class="math inline">\(30\text{ м}^3\)</span> ус багтах уу? Энэ эзэлхүүнтэй үед гүн <span class="math inline">\(h\)</span> ямар байх вэ? (a) Хаших арга болон (b) нээлттэй аргын гүйцэтгэлийг гурван итерацийн турш харьцуулна уу. Харьцуулах шалгуураар харьцангуй болон абсолют алдааг ашиглана уу. Хаших аргуудын хувьд <span class="math inline">\(0\)</span> болон дүүрэн сав (<span class="math inline">\(h = 2R\)</span>) гэсэн анхны таамгууд язгуурыг үргэлж хашна. Нээлттэй аргуудын хувьд <span class="math inline">\(h = R\)</span> анхны таамаг язгуур руу үргэлж нийлнэ.</p>
 <div id="fig-p6-22" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p6-22-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2553,8 +2554,8 @@ G(s) = \frac{(s + a_1)(s + a_2)(s + a_3)}{(s + b_1)(s + b_2)(s + b_3)(s + b_4)}
 <p><span class="math display">\[
 Q = \frac{\sqrt{S}(BH)^{5/3}}{n(B + 2H)^{2/3}}
 \]</span></p>
-<p>энд <span class="math inline">\(Q =\)</span> урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>), <span class="math inline">\(S =\)</span> сувгийн налуу (<span class="math inline">\(\text{м/м}\)</span>), <span class="math inline">\(B =\)</span> сувгийн өргөн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> урсгалын гүн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(n\)</span> нь Мэннингийн барзгаржилтын коэффициент. <span class="math inline">\(Q = 5\)</span>, <span class="math inline">\(S = 0.0002\)</span>, <span class="math inline">\(B = 20\)</span> болон <span class="math inline">\(n = 0.03\)</span> өгөгдсөн үед энэ тэгшитгэлийг <span class="math inline">\(H\)</span>-ийн хувьд бодох үл хөдлөх цэгийн давталтын схем боловсруулна уу. Тооцооллыг <span class="math inline">\(\varepsilon_a &lt; 0.05\%\)</span> болтол гүйцэтгэнэ үү. Таны схем тэгээс их буюу тэнцүү бүх анхны таамгийн хувьд нийлдгийг батална уу.</p>
-<p><strong>6.26</strong> <a href="#sec-6-8" class="quarto-xref"><span>Хэсэг 6.8</span></a> -д тайлбарласан <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> дахь Коулбрукийн тэгшитгэл дээр үндэслэн Фэннингийн үрэлтийн коэффициент <span class="math inline">\(f\)</span>-ийг тооцоолох алдаагүй (foolproof) функц боловсруулж чадах эсэхээ шалгана уу. Таны функц нь Рейнольдсын тоо <span class="math inline">\(\text{Re}\)</span>, хоолойн дотоод диаметр <span class="math inline">\(D\)</span> болон хоолойн барзгаржилт <span class="math inline">\(\varepsilon\)</span>-ийг аргумент болгон авах ёстой. Энэ нь 2100-аас дээш Рейнольдсын тоо, 10 мм (1/2 инчийн хоолой)-ээс 575 мм (24 инчийн хоолой) хүртэлх хоолойн диаметр, мөн 0 (шил, хуванцар)-ээс <span class="math inline">\(260\ \mu\text{м}\)</span> (ширэм) хүртэлх хоолойн барзгаржилтын мужид үрэлтийн коэффициентийн нарийн утгыг буцаах ёстой. Үүнийгээ эдгээр муж дээр шалгана уу. Нэгжүүдийг нийцтэй ашиглахад анхаарна уу.</p>
+<p>энд <span class="math inline">\(Q =\)</span> урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>), <span class="math inline">\(S =\)</span> сувгийн налуу (<span class="math inline">\(\text{м/м}\)</span>), <span class="math inline">\(B =\)</span> сувгийн өргөн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> урсгалын гүн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(n\)</span> нь Мэннингийн барзгаржилтын коэффициент. <span class="math inline">\(Q = 5\)</span>, <span class="math inline">\(S = 0.0002\)</span>, <span class="math inline">\(B = 20\)</span> болон <span class="math inline">\(n = 0.03\)</span> өгөгдсөн үед энэ тэгшитгэлийг <span class="math inline">\(H\)</span>-ийн хувьд бодох үл хөдлөх цэгийн итерацийн схем боловсруулна уу. Тооцооллыг <span class="math inline">\(\varepsilon_a &lt; 0.05\%\)</span> болтол гүйцэтгэнэ үү. Таны схем тэгээс их буюу тэнцүү бүх анхны таамгийн хувьд нийлдгийг батална уу.</p>
+<p><strong>6.26</strong> <a href="#sec-6-8" class="quarto-xref"><span>Хэсэг 6.8</span></a><span></span>-д тайлбарласан <a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a> дахь Коулбрукийн тэгшитгэл дээр үндэслэн Фэннингийн үрэлтийн коэффициент <span class="math inline">\(f\)</span>-ийг тооцоолох алдаагүй (foolproof) функц боловсруулж чадах эсэхээ шалгана уу. Таны функц нь Рейнольдсын тоо <span class="math inline">\(\text{Re}\)</span>, хоолойн дотоод диаметр <span class="math inline">\(D\)</span> болон хоолойн барзгаржилт <span class="math inline">\(\varepsilon\)</span>-ийг аргумент болгон авах ёстой. Энэ нь 2100-аас дээш Рейнольдсын тоо, 10 мм (1/2 инчийн хоолой)-ээс 575 мм (24 инчийн хоолой) хүртэлх хоолойн диаметр, мөн 0 (шил, хуванцар)-ээс <span class="math inline">\(260\ \mu\text{м}\)</span> (ширэм) хүртэлх хоолойн барзгаржилтын мужид үрэлтийн коэффициентийн нарийн утгыг буцаах ёстой. Үүнийгээ эдгээр муж дээр шалгана уу. Нэгжүүдийг нийцтэй ашиглахад анхаарна уу.</p>
 <p><strong>6.27</strong> Ньютон–Рафсоны аргыг ашиглан дараах функцийн язгуурыг олно уу:</p>
 <p><span class="math display">\[
 f(x) = e^{-0.5x}(4 - x) - 2
@@ -2564,14 +2565,14 @@ f(x) = e^{-0.5x}(4 - x) - 2
 <p><span class="math display">\[
 f(x) = -2x^6 - 1.5x^4 + 10x + 2
 \]</span></p>
-<p>Өөрийн сонгосон язгуур олох аргыг ашиглан энэ функцийн максимумыг тодорхойлно уу. Абсолют харьцангуй алдаа <span class="math inline">\(1\%\)</span>-аас доош ортол давталт хийнэ үү. Хэрэв та таллан хуваах эсвэл хуурамч байрлалын арга зэрэг хаших арга ашиглавал <span class="math inline">\(x\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2\)</span>-ыг авна уу. Хэрэв та Ньютон–Рафсоны эсвэл өөрчилсөн огтлогчийн арга ашиглавал анхны таамгаар <span class="math inline">\(1\)</span>-ийг авна уу. Огтлогчийн аргын хувьд <span class="math inline">\(0\)</span> ба <span class="math inline">\(1\)</span> анхны таамгуудыг ашиглана уу. Нийлэлт асуудал биш гэж үзээд энэ бодлогод хамгийн тохиромжтой аргыг сонгоно уу. Сонголтоо үндэслэнэ үү.</p>
+<p>Өөрийн сонгосон язгуур олох аргыг ашиглан энэ функцийн максимумыг тодорхойлно уу. Абсолют харьцангуй алдаа <span class="math inline">\(1\%\)</span>-аас доош ортол итераци хийнэ үү. Хэрэв та таллан хуваах эсвэл хуурамч байрлалын арга зэрэг хаших арга ашиглавал <span class="math inline">\(x\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2\)</span>-ыг авна уу. Хэрэв та Ньютон–Рафсоны эсвэл сайжруулсан огтлогчийн арга ашиглавал анхны таамгаар <span class="math inline">\(1\)</span>-ийг авна уу. Огтлогчийн аргын хувьд <span class="math inline">\(0\)</span> ба <span class="math inline">\(1\)</span> анхны таамгуудыг ашиглана уу. Нийлэлт асуудал биш гэж үзээд энэ бодлогод хамгийн тохиромжтой аргыг сонгоно уу. Сонголтоо үндэслэнэ үү.</p>
 <p><strong>6.29</strong> Та дараах хялбархан уламжлал авагддаг функцийн язгуурыг тодорхойлох ёстой:</p>
 <p><span class="math display">\[
 e^{0.5x} = 5 - 5x
 \]</span></p>
-<p>Хамгийн сайн тоон аргыг сонгоно уу. Сонголтоо үндэслэнэ үү. Уг аргыг ашиглан язгуурыг тодорхойлно уу. Бүх эерэг анхны таамгийн хувьд үл хөдлөх цэгийн давталтаас бусад бүх арга эцэстээ нийлдэг болохыг мэдэж байгаа. Абсолют харьцангуй алдаа <span class="math inline">\(2\%\)</span>-аас доош ортол давталт хийнэ үү. Хэрэв та хаших арга ашиглавал <span class="math inline">\(x\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2\)</span>-ыг авна уу. Ньютон–Рафсоны эсвэл өөрчилсөн огтлогчийн аргын хувьд <span class="math inline">\(0.7\)</span> анхны таамгийг авна уу. Хэрэв та огтлогчийн арга ашиглавал <span class="math inline">\(0\)</span> ба <span class="math inline">\(1\)</span>-ийг анхны таамаг болгон ашиглана уу.</p>
-<p><strong>6.30</strong> (a) <a href="#sec-6-5-2" class="quarto-xref"><span>Хэсэг 6.5.2</span></a> дахь <code>brentsimp</code> функцийг аргументууддаа абсолют харьцангуй алдааны шаардлага (анхдагч утга <span class="math inline">\(1 \times 10^{-7}\)</span>) болон давталтын хязгаар (анхдагч утга <span class="math inline">\(30\)</span>) агуулахаар өөрчилнө үү. Машины эпсилон <code>eps</code>-д суурилсан нарийвчлалыг алдааны аргументаар орлуулах, мөн харгалзах аргументын дагуу давталтын тоог тоолж хязгаарлах байдлаар кодыг өөрчилнө үү. Түүнчлэн анхны таамгууд шийдийг хашихгүй байх үед алдааг барьж авч, алдааны мэдэгдэл буцаадаг код нэмнэ үү. (b) Жишээ 5.6 дахь функцийн язгуурыг харьцангуй алдаа <span class="math inline">\(1 \times 10^{-5}\)</span>, давталтын хязгаар <span class="math inline">\(20\)</span> гэж зааж өгөн өөрийн функцээрээ бодож шалгана уу.</p>
-<p><strong>6.31</strong> <a href="#fig-p6-31" class="quarto-xref">Зураг&nbsp;<span>6.20</span></a> -д урсаж буй суваг дахь өргөн хяртай далангийн (broad-crested weir) хажуугийн харагдацыг дүрслэв. Зурагт харуулсан тэмдэглэгээнүүд нь <span class="math inline">\(H_w =\)</span> далангийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H_h =\)</span> усны түвшин буурах нөлөөллийн дээд талд далангаас дээш орших усны түрэлтийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> далангийн дээд талын голын гүн (<span class="math inline">\(\text{м}\)</span>) болон <span class="math inline">\(Q_w =\)</span> далан дээгүүр давах сувгийн урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>) гэж тодорхойлогдоно. Урсгалын зарцуулалтыг дараах томьёогоор тооцоолж болно <span class="citation" data-cites="munson2013">(<a href="references.html#ref-munson2013" role="doc-biblioref">Munson et al. 2013</a>)</span>:</p>
+<p>Хамгийн сайн тоон аргыг сонгоно уу. Сонголтоо үндэслэнэ үү. Уг аргыг ашиглан язгуурыг тодорхойлно уу. Бүх эерэг анхны таамгийн хувьд үл хөдлөх цэгийн давталтаас бусад бүх арга эцэстээ нийлдэг болохыг мэдэж байгаа. Абсолют харьцангуй алдаа <span class="math inline">\(2\%\)</span>-аас доош ортол итераци хийнэ үү. Хэрэв та хаших арга ашиглавал <span class="math inline">\(x\)</span>-ийн анхны таамгуудаар <span class="math inline">\(0\)</span> ба <span class="math inline">\(2\)</span>-ыг авна уу. Ньютон–Рафсоны эсвэл сайжруулсан огтлогчийн аргын хувьд <span class="math inline">\(0.7\)</span> анхны таамгийг авна уу. Хэрэв та огтлогчийн арга ашиглавал <span class="math inline">\(0\)</span> ба <span class="math inline">\(1\)</span>-ийг анхны таамаг болгон ашиглана уу.</p>
+<p><strong>6.30</strong> (a) <a href="#sec-6-5-2" class="quarto-xref"><span>Хэсэг 6.5.2</span></a> дахь <code>brentsimp</code> функцийг аргументууддаа абсолют харьцангуй алдааны шаардлага (анхдагч утга <span class="math inline">\(1 \times 10^{-7}\)</span>) болон итерацийн хязгаар (анхдагч утга <span class="math inline">\(30\)</span>) агуулахаар өөрчилнө үү. Машины эпсилон <code>eps</code>-д суурилсан нарийвчлалыг алдааны аргументаар орлуулах, мөн харгалзах аргументын дагуу итерацийн тоог тоолж хязгаарлах байдлаар кодыг өөрчилнө үү. Түүнчлэн анхны таамгууд шийдийг хашихгүй байх үед алдааг барьж авч, алдааны мэдэгдэл буцаадаг код нэмнэ үү. (b) Жишээ 5.6 дахь функцийн язгуурыг харьцангуй алдаа <span class="math inline">\(1 \times 10^{-5}\)</span>, итерацийн хязгаар <span class="math inline">\(20\)</span> гэж зааж өгөн өөрийн функцээрээ бодож шалгана уу.</p>
+<p><strong>6.31</strong> <a href="#fig-p6-31" class="quarto-xref">Зураг&nbsp;<span>6.20</span></a><span></span>-д урсаж буй суваг дахь өргөн хяртай далангийн (broad-crested weir) хажуугийн харагдацыг дүрслэв. Зурагт харуулсан тэмдэглэгээнүүд нь <span class="math inline">\(H_w =\)</span> далангийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H_h =\)</span> усны түвшин буурах нөлөөллийн дээд талд далангаас дээш орших усны түрэлтийн өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H =\)</span> далангийн дээд талын голын гүн (<span class="math inline">\(\text{м}\)</span>) болон <span class="math inline">\(Q_w =\)</span> далан дээгүүр давах сувгийн урсгалын зарцуулалт (<span class="math inline">\(\text{м}^3/\text{с}\)</span>) гэж тодорхойлогдоно. Урсгалын зарцуулалтыг дараах томьёогоор тооцоолж болно <span class="citation" data-cites="munson2013">(<a href="references.html#ref-munson2013" role="doc-biblioref">Munson et al. 2013</a>)</span>:</p>
 <p><span class="math display">\[
 Q_w = C_w B_w \sqrt{g} \left(\frac{2}{3} H_h\right)^{3/2}
 \]</span></p>
@@ -2581,7 +2582,7 @@ C_w = 1.125 \sqrt{\frac{1 + H_h/H_w}{2 + H_h/H_w}}
 \]</span></p>
 <p><span class="math inline">\(H_w = 0.8\text{ м}\)</span>, <span class="math inline">\(B_w = 8\text{ м}\)</span> болон <span class="math inline">\(Q_w = 1.3\text{ м}^3/\text{с}\)</span> өгөгдсөн үед дээд талын сувгийн гүн <span class="math inline">\(H\)</span>-ийг дараах аргуудаар тодорхойлно уу:</p>
 <ol type="a">
-<li><span class="math inline">\(\delta = 10^{-5}\)</span> бүхий өөрчилсөн огтлогчийн аргаар,</li>
+<li><span class="math inline">\(\delta = 10^{-5}\)</span> бүхий сайжруулсан огтлогчийн аргаар,</li>
 <li>Вегштейний аргаар, болон</li>
 <li>Python-ийн SciPy модулийн <code>brentq</code> функцээр.</li>
 </ol>
@@ -2608,7 +2609,7 @@ C_w = 1.125 \sqrt{\frac{1 + H_h/H_w}{2 + H_h/H_w}}
 <p><span class="math display">\[
 \frac{\left(\dfrac{x}{V}\right)\left(\dfrac{4x}{V}\right)^4}{\left(\dfrac{M_{\text{CH}_4} - x}{V}\right)\left(\dfrac{M_{\text{H}_2\text{O}} - 2x}{V}\right)^2} = K_{\text{eq}}
 \]</span></p>
-<p>энд <span class="math inline">\(x =\)</span> <span class="math inline">\(V\)</span> эзлэхүүнтэй реакторт <span class="math inline">\(M_{\text{CH}_4}\)</span> болон <span class="math inline">\(M_{\text{H}_2\text{O}}\)</span> молийн хэмжээтэй бодисуудыг оруулахад үүсэх <span class="math inline">\(\text{CO}_2\)</span>-ийн молийн тоо. <span class="math inline">\(K_{\text{eq}} = 7 \times 10^{-3}\)</span>, <span class="math inline">\(V = 20\text{ л}\)</span>, <span class="math inline">\(M_{\text{CH}_4} = 1\text{ моль}\)</span> болон <span class="math inline">\(M_{\text{H}_2\text{O}} = 3\text{ моль}\)</span> утгуудын хувьд (a) Вегштейний арга болон (b) Брентийн аргыг ашиглан <span class="math inline">\(x\)</span>-ийн утгыг олно уу.</p>
+<p>энд <span class="math inline">\(x =\)</span> <span class="math inline">\(V\)</span> эзэлхүүнтэй реакторт <span class="math inline">\(M_{\text{CH}_4}\)</span> болон <span class="math inline">\(M_{\text{H}_2\text{O}}\)</span> молийн хэмжээтэй бодисуудыг оруулахад үүсэх <span class="math inline">\(\text{CO}_2\)</span>-ийн молийн тоо. <span class="math inline">\(K_{\text{eq}} = 7 \times 10^{-3}\)</span>, <span class="math inline">\(V = 20\text{ л}\)</span>, <span class="math inline">\(M_{\text{CH}_4} = 1\text{ моль}\)</span> болон <span class="math inline">\(M_{\text{H}_2\text{O}} = 3\text{ моль}\)</span> утгуудын хувьд (a) Вегштейний арга болон (b) Брентийн аргыг ашиглан <span class="math inline">\(x\)</span>-ийн утгыг олно уу.</p>
 <p><strong>6.33</strong> Нуур дахь бохирдуулагч бактерийн концентраци <span class="math inline">\(c\)</span> нь дараах хуулиар буурдаг:</p>
 <p><span class="math display">\[
 c = 77 e^{-1.5t} + 20 e^{-0.08t}
@@ -2618,12 +2619,12 @@ c = 77 e^{-1.5t} + 20 e^{-0.08t}
 <p><span class="math display">\[
 x^4 = 5x + 10
 \]</span></p>
-<p><span class="math inline">\(0 \le x \le 7\)</span> мужийн анхны таамгуудын хувьд нийлдэг бодолтын аргыг тодорхойлно уу. Өөрийн томьёолол өгөгдсөн мужид үргэлж нийлдгийг батлахын тулд график эсвэл аналитик аргын аль нэгийг ашиглана уу.</p>
-<p><strong>6.35</strong> <span class="math inline">\(Q = 0.3\text{ м}^3/\text{с}\)</span> эзлэхүүний зарцуулалттай ус дамжуулахад ширмэн хоолой ашиглаж байна. Урсгал нь тогтвортой бөгөөд бүрэн төлөвшсөн, ус нь мэдээж харьцангуй шахагдашгүй гэж үзье. Түрэлтийн алдагдал (өндрөөр илэрхийлэгдсэн даралтын алдагдал), үрэлт болон хоолойн диаметр нь <em>Дарси–Вейсбахын тэгшитгэлээр (Darcy-Weisbach equation)</em> холбогдоно:</p>
+<p><span class="math inline">\(0 \le x \le 7\)</span><a href="#fn20" class="footnote-ref" id="fnref20" role="doc-noteref"><sup>20</sup></a> мужийн анхны таамгуудын хувьд нийлдэг бодолтын аргыг тодорхойлно уу. Өөрийн томьёолол өгөгдсөн мужид үргэлж нийлдгийг батлахын тулд график эсвэл аналитик аргын аль нэгийг ашиглана уу.</p>
+<p><strong>6.35</strong> <span class="math inline">\(Q = 0.3\text{ м}^3/\text{с}\)</span> эзэлхүүний зарцуулалттай ус дамжуулахад ширмэн хоолой ашиглаж байна. Урсгал нь тогтвортой бөгөөд бүрэн төлөвшсөн, ус нь мэдээж харьцангуй шахагдашгүй гэж үзье. Түрэлтийн алдагдал (өндрөөр илэрхийлэгдсэн даралтын алдагдал), үрэлт болон хоолойн диаметр нь <em>Дарси–Вейсбахын тэгшитгэлээр (Darcy-Weisbach equation)</em> холбогдоно:</p>
 <p><span class="math display">\[
 h_L = f \frac{2Lv^2}{Dg}
 \]</span></p>
-<p>энд <span class="math inline">\(f =\)</span> Фэннингийн үрэлтийн коэффициент, <span class="math inline">\(L =\)</span> хоолойн урт (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>). Хурд нь эзлэхүүний зарцуулалттай дараах байдлаар холбогдоно:</p>
+<p>энд <span class="math inline">\(f =\)</span> Фэннингийн үрэлтийн коэффициент, <span class="math inline">\(L =\)</span> хоолойн урт (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(D =\)</span> хоолойн дотоод диаметр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(v =\)</span> шингэний дундаж хурд (<span class="math inline">\(\text{м/с}\)</span>). Хурд нь эзэлхүүний зарцуулалттай дараах байдлаар холбогдоно:</p>
 <p><span class="math display">\[
 Q = Av
 \]</span></p>
@@ -2636,21 +2637,21 @@ Q = Av
 \text{Re} = \frac{\rho v D}{\mu}
 \]</span></p>
 <p>ба ердийн температур буюу <span class="math inline">\(20\ ^\circ\text{C}\)</span> дахь усны зуурамтгай чанар <span class="math inline">\(\mu\)</span> нь <span class="math inline">\(1\text{ сП}\)</span> буюу СИ нэгжээр <span class="math inline">\(0.001\text{ Па}\cdot\text{с}\)</span> байна. Энэ температур дахь усны нягт <span class="math inline">\(998\text{ кг/м}^3\)</span>.</p>
-<p><strong>6.36</strong> <a href="#fig-p6-36" class="quarto-xref">Зураг&nbsp;<span>6.21</span></a> -д тэгш хэмт бус, ромбо хэлбэрийн дуунаас хурдан далавчны огтлолыг (supersonic airfoil) харуулав. Далавчны чиглэлийг хэд хэдэн өнцгөөр илэрхийлдэг: <span class="math inline">\(\alpha =\)</span> дайралтын өнцөг, <span class="math inline">\(\beta =\)</span> цохилтын долгионы өнцөг, <span class="math inline">\(\theta =\)</span> хазайлтын өнцөг бөгөөд «<span class="math inline">\(l\)</span>» ба «<span class="math inline">\(u\)</span>» индексүүд нь далавчны доод болон дээд гадаргууг тус тус заана. Дараах томьёо нь хазайлтын өнцгийг налуу цохилтын өнцөг болон хурдтай холбоно:</p>
+<p><strong>6.36</strong> <a href="#fig-p6-36" class="quarto-xref">Зураг&nbsp;<span>6.21</span></a><span></span>-д тэгш хэмт бус, ромбо хэлбэрийн дуунаас хурдан далавчны огтлолыг (supersonic airfoil) харуулав. Далавчны чиглэлийг хэд хэдэн өнцгөөр илэрхийлдэг: <span class="math inline">\(\alpha =\)</span> дайралтын өнцөг, <span class="math inline">\(\beta =\)</span> цохилтын долгионы өнцөг, <span class="math inline">\(\theta =\)</span> хазайлтын өнцөг бөгөөд «<span class="math inline">\(l\)</span>» ба «<span class="math inline">\(u\)</span>» индексүүд нь далавчны доод болон дээд гадаргууг тус тус заана. Дараах томьёо нь хазайлтын өнцгийг налуу цохилтын өнцөг болон хурдтай холбоно:<a href="#fn21" class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a></p>
 <p><span class="math display">\[
-\tan(\theta) = \frac{2\cot(\beta)\left(M^2\sin^2(\beta) - 1\right)}{M^2\left(k + \cos(2\beta) + 2\right)}
+\tan(\theta) = \frac{2\cot(\beta)\left(M^2\sin^2(\beta) - 1\right)}{M^2\left(k + \cos(2\beta)\right) + 2}
 \]</span></p>
 <p>энд <span class="math inline">\(M =\)</span> Махын тоо буюу далавчны хурд <span class="math inline">\(v\ (\text{м/с})\)</span>-ийг дууны хурд <span class="math inline">\(c\ (\text{м/с})\)</span>-д харьцуулсан харьцаа ба:</p>
 <p><span class="math display">\[
 c = \sqrt{k R' T}
 \]</span></p>
-<p>энд <span class="math inline">\(k =\)</span> агаарын тогтмол даралт дахь дулаан багтаамж <span class="math inline">\(c_p\)</span>-ийг тогтмол эзлэхүүн дэх дулаан багтаамж <span class="math inline">\(c_v\)</span>-д харьцуулсан харьцаа (агаарын хувьд <span class="math inline">\(k = 1.4\)</span>), <span class="math inline">\(T =\)</span> абсолют температур (<span class="math inline">\(\text{К}\)</span>). <span class="math inline">\(R'\)</span> нь агаарт зориулсан хийн хувийн тогтмол бөгөөд <span class="math inline">\(R/MW_{\text{air}}\)</span>-тэй тэнцүү, энд <span class="math inline">\(R\)</span> нь хийн универсал тогтмол, <span class="math inline">\(MW_{\text{air}}\)</span> нь агаарын дундаж молекул жин (<span class="math inline">\(28.97\text{ кг/кмоль}\)</span>). Иймд:</p>
+<p>энд <span class="math inline">\(k =\)</span> агаарын тогтмол даралт дахь дулаан багтаамж <span class="math inline">\(c_p\)</span>-ийг тогтмол эзэлхүүн дэх дулаан багтаамж <span class="math inline">\(c_v\)</span>-д харьцуулсан харьцаа (агаарын хувьд <span class="math inline">\(k = 1.4\)</span>), <span class="math inline">\(T =\)</span> абсолют температур (<span class="math inline">\(\text{К}\)</span>). <span class="math inline">\(R'\)</span> нь агаарт зориулсан хийн хувийн тогтмол бөгөөд <span class="math inline">\(R/MW_{\text{air}}\)</span>-тэй тэнцүү, энд <span class="math inline">\(R\)</span> нь хийн универсал тогтмол, <span class="math inline">\(MW_{\text{air}}\)</span> нь агаарын дундаж молекул жин (<span class="math inline">\(28.97\text{ кг/кмоль}\)</span>). Иймд:<a href="#fn22" class="footnote-ref" id="fnref22" role="doc-noteref"><sup>22</sup></a></p>
 <p><span class="math display">\[
-R' = \frac{8.3144\left[\dfrac{\text{кг}\cdot\text{м}^2}{\text{К}\cdot\text{моль}\cdot\text{с}^2}\right]}{29.87\left[\dfrac{\text{кг}}{\text{кмоль}}\right]} 1000\left[\frac{\text{моль}}{\text{кмоль}}\right] = 278.35\left[\frac{\text{м}^2}{\text{К}\cdot\text{с}^2}\right]
+R' = \frac{8.3144\left[\dfrac{\text{кг}\cdot\text{м}^2}{\text{К}\cdot\text{моль}\cdot\text{с}^2}\right]}{28.97\left[\dfrac{\text{кг}}{\text{кмоль}}\right]} 1000\left[\frac{\text{моль}}{\text{кмоль}}\right] = 287.0\left[\frac{\text{м}^2}{\text{К}\cdot\text{с}^2}\right]
 \]</span></p>
 <p><span class="math inline">\(M\)</span>, <span class="math inline">\(k\)</span> болон <span class="math inline">\(\theta\)</span>-ийн үнэлгээнүүд өгөгдсөн үед цохилтын өнцгийг дараах тэгшитгэлийн язгуур болгон тодорхойлж болно:</p>
 <p><span class="math display">\[
-f(\beta) = \tan(\theta) - \frac{2\cot(\beta)\left(M^2\sin^2(\beta) - 1\right)}{M^2\left(k + \cos(2\beta) + 2\right)}
+f(\beta) = \tan(\theta) - \frac{2\cot(\beta)\left(M^2\sin^2(\beta) - 1\right)}{M^2\left(k + \cos(2\beta)\right) + 2}
 \]</span></p>
 <p>Дараа нь далавчны гадаргуу дээрх даралт <span class="math inline">\(p_a\ (\text{кПа})\)</span>-ийг дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -2667,25 +2668,25 @@ p_a = p\left(\frac{2k}{k+1}\left(M\sin(\beta)\right)^2 - \frac{k-1}{k+1}\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>6.37</strong> 1.4-р дэд хэсэгт тайлбарласанчлан маш бага хурдтайгаар шингэн дотор унаж буй биетүүдийн хувьд биетийн эргэн тойрон дахь урсгалын горим ламинар байх бөгөөд эсэргүүцлийн хүч ба хурдны хамаарал шугаман байна. Нэмж дурдахад ийм тохиолдолд хөвүүлэх хүчийг (buoyancy force) мөн харгалзан үзэх шаардлагатай. Хүчний балансыг дараах байдлаар бичиж болно:</p>
+<p><strong>6.37</strong> <a href="1.html#sec-1-4" class="quarto-xref"><span>1.4</span></a>-р дэд хэсэгт тайлбарласанчлан маш бага хурдтайгаар шингэн дотор унаж буй биетүүдийн хувьд биетийн эргэн тойрон дахь урсгалын горим ламинар байх бөгөөд эсэргүүцлийн хүч ба хурдны хамаарал шугаман байна. Нэмж дурдахад ийм тохиолдолд хөвүүлэх хүчийг (buoyancy force) мөн харгалзан үзэх шаардлагатай. Хүчний балансыг дараах байдлаар бичиж болно:</p>
 <p><span id="eq-p6-37"><span class="math display">\[
 \frac{dv}{dt} = \underbrace{g}_{\text{татах хүч}} - \underbrace{\frac{\rho_f V}{m} g}_{\text{хөвүүлэх хүч}} - \underbrace{\frac{c_d}{m} v}_{\text{эсэргүүцэл}}
 \tag{6.20}\]</span></span></p>
-<p>энд <span class="math inline">\(v =\)</span> биетийн хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(t =\)</span> хугацаа (<span class="math inline">\(\text{с}\)</span>), <span class="math inline">\(m =\)</span> биетийн масс (<span class="math inline">\(\text{кг}\)</span>), <span class="math inline">\(\rho_f =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(V =\)</span> бөөмийн эзлэхүүн (<span class="math inline">\(\text{м}^3\)</span>), <span class="math inline">\(c_d =\)</span> шугаман эсэргүүцлийн коэффициент (<span class="math inline">\(\text{кг/с}\)</span>). Биетийн массыг түүний эзлэхүүн <span class="math inline">\(V\)</span> болон нягт <span class="math inline">\(\rho_s\ (\text{кг/м}^3)\)</span>-аас тооцоолж болно. Бөмбөрцгийн хувьд Стокс эсэргүүцлийн коэффициентийн дараах томьёог гаргажээ: <span class="math inline">\(c_d = 6\pi\mu r\)</span>, энд <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>), <span class="math inline">\(r =\)</span> бөмбөрцгийн радиус.</p>
+<p>энд <span class="math inline">\(v =\)</span> биетийн хурд (<span class="math inline">\(\text{м/с}\)</span>), <span class="math inline">\(t =\)</span> хугацаа (<span class="math inline">\(\text{с}\)</span>), <span class="math inline">\(m =\)</span> биетийн масс (<span class="math inline">\(\text{кг}\)</span>), <span class="math inline">\(\rho_f =\)</span> шингэний нягт (<span class="math inline">\(\text{кг/м}^3\)</span>), <span class="math inline">\(V =\)</span> бөөмийн эзэлхүүн (<span class="math inline">\(\text{м}^3\)</span>), <span class="math inline">\(c_d =\)</span> шугаман эсэргүүцлийн коэффициент (<span class="math inline">\(\text{кг/с}\)</span>)<a href="#fn23" class="footnote-ref" id="fnref23" role="doc-noteref"><sup>23</sup></a>. Биетийн массыг түүний эзэлхүүн <span class="math inline">\(V\)</span> болон нягт <span class="math inline">\(\rho_s\ (\text{кг/м}^3)\)</span>-аас тооцоолж болно. Бөмбөрцгийн хувьд Стокс эсэргүүцлийн коэффициентийн дараах томьёог гаргажээ: <span class="math inline">\(c_d = 6\pi\mu r\)</span>, энд <span class="math inline">\(\mu =\)</span> шингэний зуурамтгай чанар (<span class="math inline">\(\text{Па}\cdot\text{с}\)</span>), <span class="math inline">\(r =\)</span> бөмбөрцгийн радиус.</p>
 <p>Та зөгийн балаар дүүргэсэн савны гадаргуугаас (<span class="math inline">\(x = 0\)</span>) төмөр бөмбөрцөг сул тавьж (<a href="#fig-p6-37" class="quarto-xref">Зураг&nbsp;<span>6.22</span></a>), өгөгдсөн гүнд хүрэхэд хэр хугацаа зарцуулж байгааг хэмжиж байна. Зөгийн балны зуурамтгай чанарыг үнэлэхийн тулд дараах мэдээллийг ашиглана уу: <span class="math inline">\(\rho_f = 1420\text{ кг/м}^3\)</span>, <span class="math inline">\(\rho_s = 7850\text{ кг/м}^3\)</span>, <span class="math inline">\(r = 20\text{ мм}\)</span>, <span class="math inline">\(L = 0.5\text{ м}\)</span>, мөн <span class="math inline">\(x = 0.5\text{ м}\)</span> үед <span class="math inline">\(t = 3.6\text{ с}\)</span>. Дараах томьёогоор өгөгдөх урсгалын Рейнольдсын тоог шалгана уу:</p>
 <p><span class="math display">\[
 \text{Re} = \frac{\rho_f v d}{\mu}
 \]</span></p>
 <p>энд <span class="math inline">\(d =\)</span> бөмбөрцгийн диаметр (<span class="math inline">\(\text{м}\)</span>). Туршилтад ламинар нөхцөл оршин байгааг баталгаажуулахын тулд Рейнольдсын тоо 2,000-аас хамаагүй бага байх ёстой.</p>
-<p><em>Санамж:</em> Энэ бодлогыг эхлээд нэгдүгээр эрэмбийн дифференциал тэгшитгэл болох <a href="#eq-p6-37" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.20</span></a> -г бодож <span class="math inline">\(v\)</span>-г <span class="math inline">\(t\)</span>-ийн функцээр гарган авч, дараа нь <span class="math inline">\(v = dx/dt\)</span> гэдгийг ашиглан үр дүнг нь интегралчилж <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(t\)</span>-ийн функцээр илэрхийлсэн тэгшитгэл гарган авах замаар бодож болно. Дараах тэгшитгэлийн хувьд:</p>
+<p><em>Санамж:</em> Энэ бодлогыг эхлээд нэгдүгээр эрэмбийн дифференциал тэгшитгэл болох <a href="#eq-p6-37" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.20</span></a><span></span>-г бодож <span class="math inline">\(v\)</span>-г <span class="math inline">\(t\)</span>-ийн функцээр гарган авч, дараа нь <span class="math inline">\(v = dx/dt\)</span> гэдгийг ашиглан үр дүнг нь интегралчилж <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(t\)</span>-ийн функцээр илэрхийлсэн тэгшитгэл гарган авах замаар бодож болно. Дараах тэгшитгэлийн хувьд:</p>
 <p><span class="math display">\[
 a\frac{dy}{dt} + y = b \qquad \text{ба} \qquad y(0) = y_0
 \]</span></p>
 <p>шийд нь:</p>
 <p><span class="math display">\[
-y(t) = y_0 + b\left(1 - e^{-t/a}\right)
+y(t) = y_0 e^{-t/a} + b\left(1 - e^{-t/a}\right)
 \]</span></p>
-<p>болдгийг эргэн санана уу.</p>
+<p>болдгийг<a href="#fn24" class="footnote-ref" id="fnref24" role="doc-noteref"><sup>24</sup></a> эргэн санана уу.</p>
 <div id="fig-p6-37" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p6-37-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2696,7 +2697,7 @@ y(t) = y_0 + b\left(1 - e^{-t/a}\right)
 </figcaption>
 </figure>
 </div>
-<p><strong>6.38</strong> <a href="#fig-p6-38" class="quarto-xref">Зураг&nbsp;<span>6.23</span></a> (а)-д дүрсэлсэнчлэн спортын ордны дээр онооны самбарыг <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> болон <span class="math inline">\(C\)</span> цэгүүдэд нугасаар бэхэлсэн хоёр кабелиар дүүжилсэн байна. Кабелиуд эхэндээ хэвтээ бөгөөд <span class="math inline">\(L\)</span> урттай байсан. Онооны самбарыг өлгөсний дараа <a href="#fig-p6-38" class="quarto-xref">Зураг&nbsp;<span>6.23</span></a> (б)-д харуулсанчлан <span class="math inline">\(B\)</span> зангилаа дээрх чөлөөт биеийн диаграммыг байгуулж болно. Кабель тус бүрийн жинг онооны самбарын жинтэй харьцуулахад тооцохгүй орхиж болно гэж үзээд, хэрэв онооны самбар <span class="math inline">\(W = 9,000\text{ Н}\)</span> (ойролцоогоор <span class="math inline">\(2,000\text{ фунт}\)</span>) жинтэй бол үүсэх хотойлт <span class="math inline">\(d\ (\text{м})\)</span>-ийг тодорхойлно уу. Мөн кабель бүр хэр их сунасныг тооцоолно уу. Кабель бүр Гукийн хуульд захирагддаг тул тэнхлэгийн суналт нь дараах байдлаар илэрхийлэгдэнэ гэдгийг анхаарна уу:</p>
+<p><strong>6.38</strong> <a href="#fig-p6-38" class="quarto-xref">Зураг&nbsp;<span>6.23</span></a> (a)-д дүрсэлсэнчлэн спортын ордны дээр онооны самбарыг <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> болон <span class="math inline">\(C\)</span> цэгүүдэд нугасаар бэхэлсэн хоёр кабелиар дүүжилсэн байна. Кабелиуд эхэндээ хэвтээ бөгөөд <span class="math inline">\(L\)</span> урттай байсан. Онооны самбарыг өлгөсний дараа <a href="#fig-p6-38" class="quarto-xref">Зураг&nbsp;<span>6.23</span></a> (b)-д харуулсанчлан <span class="math inline">\(B\)</span> зангилаа дээрх чөлөөт биеийн диаграммыг байгуулж болно. Кабель тус бүрийн жинг онооны самбарын жинтэй харьцуулахад тооцохгүй орхиж болно гэж үзээд, хэрэв онооны самбар <span class="math inline">\(W = 9,000\text{ Н}\)</span> (ойролцоогоор <span class="math inline">\(2,000\text{ фунт}\)</span>) жинтэй бол үүсэх хотойлт <span class="math inline">\(d\ (\text{м})\)</span>-ийг тодорхойлно уу. Мөн кабель бүр хэр их сунасныг тооцоолно уу. Кабель бүр Гукийн хуульд захирагддаг тул тэнхлэгийн суналт нь дараах байдлаар илэрхийлэгдэнэ гэдгийг анхаарна уу:</p>
 <p><span class="math display">\[
 L' - L = \frac{FL}{A_c E}
 \]</span></p>
@@ -2707,11 +2708,11 @@ L' - L = \frac{FL}{A_c E}
 <img src="image/fig-p6-38.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p6-38-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;6.23: (а) <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> цэгүүдэд бэхэлсэн, <span class="math inline">\(B\)</span> цэгээс онооны самбар дүүжилсэн хоёр нарийхан кабель. (б) Онооны самбарыг өлгөсний дараах <span class="math inline">\(B\)</span> зангилааны чөлөөт биеийн диаграмм.
+Зураг&nbsp;6.23: (a) <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> цэгүүдэд бэхэлсэн, <span class="math inline">\(B\)</span> цэгээс онооны самбар дүүжилсэн хоёр нарийхан кабель. (b) Онооны самбарыг өлгөсний дараах <span class="math inline">\(B\)</span> зангилааны чөлөөт биеийн диаграмм.
 </figcaption>
 </figure>
 </div>
-<p><strong>6.39</strong> <a href="#fig-p6-39" class="quarto-xref">Зураг&nbsp;<span>6.24</span></a> -д харуулсанчлан усны цамхаг нь үзүүртээ хаалттай ган хоолойд холбогдсон байна. Хэд хэдэн хялбаршуулах таамаглал, жишээлбэл бага хэмжээний үрэлтийн алдагдлыг тооцохгүй байх нөхцөлийг ашигласнаар дараах механик энергийн балансыг бичиж болно:</p>
+<p><strong>6.39</strong> <a href="#fig-p6-39" class="quarto-xref">Зураг&nbsp;<span>6.24</span></a><span></span>-д харуулсанчлан усны цамхаг нь үзүүртээ хаалттай ган хоолойд холбогдсон байна. Хэд хэдэн хялбаршуулах таамаглал, жишээлбэл бага хэмжээний үрэлтийн алдагдлыг тооцохгүй байх нөхцөлийг ашигласнаар дараах механик энергийн балансыг бичиж болно:</p>
 <p><span class="math display">\[
 gh - \frac{v^2}{2} = f_M \left(\frac{L + h}{d} + \frac{L_e}{d} + \frac{L_v}{d}\right)\frac{v^2}{2} + K\frac{v^2}{2}
 \]</span></p>
@@ -2894,14 +2895,29 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
 <hr>
 <ol>
 <li id="fn1"><p>Энэ аргыг Ж. Х. Вегштейн боловсруулсан. <em>Communications of the ACM</em>, 1: 9–13, 1958.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p>Ричард Пирс Брент (Richard Peirce Brent, 1946 онд Мельбурнд төрсөн) нь Австралийн математикч, компьютерийн эрдэмтэн юм.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn3"><p>https://pythonhosted.org/pypol_/<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn4"><p>Ньютоны шингэний хувьд нэгж талбайд үйлчлэх зүсэх хүч нь хурдны градиентийн сөргийн утгад пропорционал бөгөөд пропорциональ коэффициент нь зуурамтгай чанар байдаг. Молекулын жин нь 5,000-аас бага хий болон шингэнүүд ерөнхийдөө Ньютоны шинжтэй. Полимер шингэн, хатуу тоосонцортой суспенз, зуурмаг, шавар зэрэг холимог нарийн төвөгтэй шингэнүүдэд энэ пропорциональ байдал биелэхгүй бөгөөд тэдгээрийг Ньютоны бус гэнэ. Bird нар <span class="citation" data-cites="bird2007">(<a href="references.html#ref-bird2007" role="doc-biblioref">2007</a>)</span>-ийг үзнэ үү.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p>Тэмдэглэл: Паскаль (Па) нь даралтын SI нэгж бөгөөд Н/м²-тэй тэнцүү. Ньютон хүч нь кг·м/с²-тэй тэнцүү тул зуурамтгай чанарын нэгжийг кг/(м·с) гэж бас бичиж болно. Англи системд зуурамтгай чанарыг пуаз (poise) эсвэл сантипуаз (сП)-оор түгээмэл хэмждэг. 1 сП нь <span class="math inline">\(0.001\text{ Па}\cdot\text{с}\)</span>-тэй тэнцүү. Усны зуурамтгай чанар ойролцоогоор 1 сП байдаг.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn6"><p>Ламинар урсгалын үед сувгийн шингэний хурд нэг байрлалаас нөгөөд жигд өөрчлөгддөг. Турбулент урсгалын үед цэг дэх хурд эмх замбараагүй хэлбэлздэг. Ерөнхийдөө Рейнольдсын тоо нь ойролцоогоор 2,100-аас бага Ньютоны урсгал ламинар байдаг. Үүнээс дээш бол турбулент урсгал руу хурдан шилждэг.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn7"><p>Дэлхий даяар жилд ойролцоогоор 80 сая метрийн тонн метанол үйлдвэрлэдэг. Энэ нь өдөр бүр 6,600 цистерн ачааны машиныг дүүргэхэд хүрэлцэх хэмжээ бөгөөд тэднийг бампер бампертаа хүртэл эгнүүлбэл 81 км үргэлжилнэ. Тийм ээ, өдөр бүр!<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn8"><p>Импеданс нь хувьсах гүйдэлд өртсөн хэлхээний үр дүнтэй эсэргүүцэл юм.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn9"><p>Агаарын эсэргүүцэл, бөмбөгийн эргэлт, бөмбөгийн гадаргуугийн жижиг нүхнүүд чухал боловч эдгээр нөлөөг агуулсан загвар илүү төвөгтэй тул номын дараагийн хэсэгт авч үзнэ.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 147-р хуудсанд дээрх тэгшитгэлийн баруун талын хүртвэрийг <span class="math inline">\(x - x_{i-1}\)</span> гэж хэвлэжээ. Шулууны налуугийн томьёо тул <span class="math inline">\(x_i - x_{i-1}\)</span> болгож зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын энэ бүлэгт хэд хэдэн лавлагаа буруу дугаартай хэвлэгдсэн тул зассан: 147-р хуудас (6.3)→<a href="#eq-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.2</span></a>, 152, 160-р хуудас Жишээ 6.3→Жишээ 6.5, 167-р хуудас (6.16)→<a href="#eq-6-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.17</span></a>, Бодлого 6.8 (E6.4.1), (E6.4.2)→<a href="#eq-e6-6-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.8</span></a>, <a href="#eq-e6-6-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>6.9</span></a>, Бодлого 6.26 6.7-р хэсэг→<a href="#sec-6-8" class="quarto-xref"><span>Хэсэг 6.8</span></a>, Бодлого 6.30 6.4.2-р хэсэг→<a href="#sec-6-5-2" class="quarto-xref"><span>Хэсэг 6.5.2</span></a>.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 147-р хуудсанд <span class="math inline">\(0.7780\)</span> гэж хэвлэжээ. <span class="math inline">\(e^{-0.25} = 0.7788\)</span> бөгөөд доорх хүснэгтэд ч <span class="math inline">\(0.77880\)</span> гэж өгсөн тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 148-р хуудсанд <span class="math inline">\(x_0 = 0.4\)</span>, <span class="math inline">\(x_1 = 0.45\)</span> гэж хэвлэжээ. Энэ утгаар код 5 итерацид нийлж, харьцангуй алдаа <span class="math inline">\(9.398 \times 10^{-8}\)</span> гарна. Номд өгсөн үр дүн (6 итераци, <span class="math inline">\(1.038 \times 10^{-8}\)</span>) нь Жишээ 6.2-ын <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 0.25\)</span> таамагт харгалзах тул зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 154-р хуудасны кодод <code>g = 9.81</code> мөр орхигдсон тул нэмэв. Түүнгүйгээр <code>f</code>, <code>fp</code> функц ажиллахгүй.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Ричард Пирс Брент (Richard Peirce Brent, 1946 онд Мельбурнд төрсөн) нь Австралийн математикч, компьютерийн эрдэмтэн юм.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 160-р хуудсанд 300 гэж хэвлэжээ. SciPy-ийн баримт бичигт <code>maxiter</code>-ийн анхдагч утга 100, <code>xtol</code> нь <span class="math inline">\(2 \times 10^{-12}\)</span>, <code>rtol</code> нь <span class="math inline">\(8.88 \times 10^{-16}\)</span> байна.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын цахим хувилбарт энэ мөрийн төгсгөл тасарсан. Номд өгсөн гаралтыг (11 дуудлага, 10 итераци) яг давтуулдаг утгаар <code>xtol</code>, <code>rtol</code>-ийг нөхөв.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>https://pythonhosted.org/pypol_/<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>Ньютоны шингэний хувьд нэгж талбайд үйлчлэх зүсэх хүч нь хурдны градиентийн сөргийн утгад пропорционал бөгөөд пропорциональ коэффициент нь зуурамтгай чанар байдаг. Молекулын жин нь 5,000-аас бага хий болон шингэнүүд ерөнхийдөө Ньютоны шинжтэй. Полимер шингэн, хатуу тоосонцортой суспенз, зуурмаг, шавар зэрэг холимог нарийн төвөгтэй шингэнүүдэд энэ пропорциональ байдал биелэхгүй бөгөөд тэдгээрийг Ньютоны бус гэнэ. Bird нар <span class="citation" data-cites="bird2007">(<a href="references.html#ref-bird2007" role="doc-biblioref">2007</a>)</span>-ийг үзнэ үү.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>Тэмдэглэл: Паскаль (Па) нь даралтын SI нэгж бөгөөд Н/м²-тэй тэнцүү. Ньютон хүч нь кг·м/с²-тэй тэнцүү тул зуурамтгай чанарын нэгжийг кг/(м·с) гэж бас бичиж болно. Англи системд зуурамтгай чанарыг пуаз (poise) эсвэл сантипуаз (сП)-оор түгээмэл хэмждэг. 1 сП нь <span class="math inline">\(0.001\text{ Па}\cdot\text{с}\)</span>-тэй тэнцүү. Усны зуурамтгай чанар ойролцоогоор 1 сП байдаг.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p>Ламинар урсгалын үед сувгийн шингэний хурд нэг байрлалаас нөгөөд жигд өөрчлөгддөг. Турбулент урсгалын үед цэг дэх хурд эмх замбараагүй хэлбэлздэг. Ерөнхийдөө Рейнольдсын тоо нь ойролцоогоор 2,100-аас бага Ньютоны урсгал ламинар байдаг. Үүнээс дээш бол турбулент урсгал руу хурдан шилждэг.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>Дэлхий даяар жилд ойролцоогоор 80 сая метрийн тонн метанол үйлдвэрлэдэг. Энэ нь өдөр бүр 6,600 цистерн ачааны машиныг дүүргэхэд хүрэлцэх хэмжээ бөгөөд тэднийг бампер бампертаа хүртэл эгнүүлбэл 81 км үргэлжилнэ. Тийм ээ, өдөр бүр!<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn15"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 169-р хуудсанд дээрх тэгшитгэлийн <span class="math inline">\(\text{H}_2\)</span>-ын гишүүнийг квадрат зэрэггүй хэвлэжээ. Тэнцвэрийн илэрхийлэлд <span class="math inline">\(y_{\text{H}_2}^2\)</span> ордог тул зассан.<a href="#fnref15" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn16"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 169-р хуудсанд хоёр дахь гишүүний хуваарийг <span class="math inline">\(\hat{V}(\hat{V} - b)\)</span> гэж хэвлэжээ. Соаве–Редлих–Квонгийн тэгшитгэлд <span class="math inline">\(\hat{V}(\hat{V} + b)\)</span> байдаг тул зассан.<a href="#fnref16" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn17"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын зурагт <span class="math inline">\(w\)</span>-г <span class="math inline">\(v\)</span> үсгээр тэмдэглэсэн байна; <span class="math inline">\(W = vs\)</span> гэдэг нь <span class="math inline">\(W = ws\)</span>, энд <span class="math inline">\(s\)</span> нь <span class="math inline">\(AB\)</span> нумын урт.<a href="#fnref17" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn18"><p>Импеданс нь хувьсах гүйдэлд өртсөн хэлхээний үр дүнтэй эсэргүүцэл юм.<a href="#fnref18" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn19"><p>Агаарын эсэргүүцэл, бөмбөгийн эргэлт, бөмбөгийн гадаргуугийн жижиг нүхнүүд чухал боловч эдгээр нөлөөг агуулсан загвар илүү төвөгтэй тул номын дараагийн хэсэгт авч үзнэ.<a href="#fnref19" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn20"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 172-р хуудсанд <span class="math inline">\(0 \le t \le 7\)</span> гэж хэвлэжээ. Тэгшитгэлийн хувьсагч <span class="math inline">\(x\)</span> тул зассан.<a href="#fnref20" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn21"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 172–173-р хуудсанд хуваарийг <span class="math inline">\(M^2(k + \cos(2\beta) + 2)\)</span>, даралтын томьёонд <span class="math inline">\(M\sin^2(\beta)\)</span> гэж хэвлэжээ. Налуу цохилтын долгионы стандарт томьёоны дагуу <span class="math inline">\(M^2(k + \cos(2\beta)) + 2\)</span>, <span class="math inline">\((M\sin(\beta))^2\)</span> болгож зассан.<a href="#fnref21" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn22"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 173-р хуудсанд хуваарьт 29.87, үр дүнд 278.35 гэж хэвлэжээ. Агаарын молекул жин 28.97 тул <span class="math inline">\(R' = 287.0\)</span> болгож зассан.<a href="#fnref22" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn23"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 173-р хуудсанд нэгжийг кг/м гэж хэвлэжээ. <span class="math inline">\(c_d = 6\pi\mu r\)</span>-ийн нэгж кг/с тул зассан.<a href="#fnref23" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn24"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 173-р хуудсанд эхний гишүүнийг <span class="math inline">\(y_0\)</span> гэж хэвлэжээ. <span class="math inline">\(t \to \infty\)</span> үед <span class="math inline">\(y \to b\)</span> байх ёстой тул <span class="math inline">\(y_0 e^{-t/a}\)</span> болгож зассан. <span class="math inline">\(y_0 = 0\)</span> үед хоёр хэлбэр ижил.<a href="#fnref24" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

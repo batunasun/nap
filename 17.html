@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -467,7 +467,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -485,7 +485,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Итерацийн аргууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -578,7 +578,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./22.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны утгын бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -590,7 +590,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгатай бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
       </ul>
@@ -723,7 +723,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <p>Энэ бүлгийн үндсэн зорилго нь таныг олон гишүүнт интерполяцтай танилцуулах явдал юм. Тусгайлан дараах зорилго, сэдвүүдийг хамруулна:</p>
 <ul>
-<li>Олон гишүүнтийн коэффициентийг хамтарсан тэгшитгэлээр тодорхойлох нь зөрчилт нөхцөлтэй бодлого болохыг ойлгох.</li>
+<li>Олон гишүүнтийн коэффициентийг систем тэгшитгэлээр тодорхойлох нь зөрчилт нөхцөлтэй бодлого болохыг ойлгох.</li>
 <li>Python-ийн NumPy модулийн <code>polyfit</code>, <code>polyval</code> функцээр олон гишүүнтийн коэффициентийг тодорхойлж, интерполяц хийхийг мэдэх.</li>
 <li>Ньютоны олон гишүүнтээр интерполяц хийхийг мэдэх.</li>
 <li>Лагранжийн олон гишүүнтээр интерполяц хийж чадах.</li>
@@ -735,8 +735,8 @@ window.Quarto = {
 </div>
 <section id="танд-нэгэн-асуудал-тулгарлаа" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="танд-нэгэн-асуудал-тулгарлаа">Танд нэгэн асуудал тулгарлаа</h2>
-<p>Чөлөөт уналтын банжи үсрэгчийн хурдны таамаглалыг сайжруулахыг хүсвэл бид масс, эсэргүүцлийн коэффициентээс гадна бусад хүчин зүйлийг тооцохоор загвараа өргөтгөж болно. <a href="1.html#sec-1-4" class="quarto-xref"><span>Хэсэг 1.4</span></a> -т дурдсанчлан эсэргүүцлийн коэффициентийг өөрийг нь үсрэгчийн талбай, агаарын нягт, зунгааралт зэрэг бусад хүчин зүйлийн функцээр томьёолж болно.</p>
-<p>Агаарын нягт, зунгааралтыг ихэвчлэн температураас хамааруулсан хүснэгтэн хэлбэрээр өгдөг. Жишээлбэл, <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a> -ийг шингэний механикийн түгээмэл сурах бичгээс <span class="citation" data-cites="white2015">(<a href="references.html#ref-white2015" role="doc-biblioref">White 2015</a>)</span> дахин хэвлэв.</p>
+<p>Чөлөөт уналтын банжи үсрэгчийн хурдны таамаглалыг сайжруулахыг хүсвэл бид масс, эсэргүүцлийн коэффициентээс гадна бусад хүчин зүйлийг тооцохоор загвараа өргөтгөж болно. <a href="1.html#sec-1-4" class="quarto-xref"><span>Хэсэг 1.4</span></a><span></span>-т дурдсанчлан эсэргүүцлийн коэффициентийг өөрийг нь үсрэгчийн талбай, агаарын нягт, зунгааралт зэрэг бусад хүчин зүйлийн функцээр томьёолж болно.</p>
+<p>Агаарын нягт, зунгааралтыг ихэвчлэн температураас хамааруулсан хүснэгтэн хэлбэрээр өгдөг. Жишээлбэл, <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-ийг шингэний механикийн түгээмэл сурах бичгээс <span class="citation" data-cites="white2015">(<a href="references.html#ref-white2015" role="doc-biblioref">White 2015</a>)</span> дахин хэвлэв.</p>
 <div id="tbl-17-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -816,18 +816,18 @@ window.Quarto = {
 </section>
 <section id="sec-17-1" class="level2" data-number="17.1">
 <h2 data-number="17.1" class="anchored" data-anchor-id="sec-17-1"><span class="header-section-number">17.1</span> Интерполяцийн танилцуулга</h2>
-<p>Танд нарийвчлалтай өгөгдлийн цэгүүдийн хооронд ямар нэг шинж чанарын завсрын утгыг үнэлэх хэрэг байнга гарна. 14, 15-р бүлэгт бид нэг хандлага болох регрессийг, өөрөөр хэлбэл өгөгдөлд загвар тааруулж, тэр загвараар үнэлгээ хийхийг үзүүлсэн. Энэ зорилгоор хэрэглэдэг өөр нэг түгээмэл арга бол <em>олон гишүүнт интерполяц</em> (polynomial interpolation). <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнтийн ерөнхий томьёо:</p>
+<p>Танд нарийвчлалтай өгөгдлийн цэгүүдийн хооронд ямар нэг шинж чанарын завсрын утгыг үнэлэх хэрэг байнга гарна. <a href="14.html" class="quarto-xref"><span>14</span></a>, <a href="15.html" class="quarto-xref"><span>15</span></a>-р бүлэгт бид нэг хандлага болох регрессийг, өөрөөр хэлбэл өгөгдөлд загвар тааруулж, тэр загвараар үнэлгээ хийхийг үзүүлсэн. Энэ зорилгоор хэрэглэдэг өөр нэг түгээмэл арга бол <em>олон гишүүнт интерполяц</em> (polynomial interpolation). <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнтийн ерөнхий томьёо:</p>
 <p><span id="eq-17-1"><span class="math display">\[
 f(x) = a_0 + a_1 x + a_2 x^2 + \cdots + a_{n-1} x^{n-1}
 \tag{17.1}\]</span></span></p>
-<p><span class="math inline">\(n\)</span> өгөгдлийн цэгт бүх цэгийг дайрах <span class="math inline">\((n-1)\)</span>-р эрэмбийн ганцхан олон гишүүнт байна. Жишээлбэл, хоёр цэгийг холбох ганцхан шулуун, өөрөөр хэлбэл нэгдүгээр эрэмбийн олон гишүүнт бий (<a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> а). Үүнтэй адил гурван цэгийг ганцхан парабол холбоно (<a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> б). Олон гишүүнт интерполяц нь <span class="math inline">\(n\)</span> өгөгдлийн цэгт таарах цорын ганц <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнтийг тодорхойлох явдал. Энэ олон гишүүнт дараа нь завсрын утгыг тооцоолох томьёо болно.</p>
+<p><span class="math inline">\(n\)</span> өгөгдлийн цэгт бүх цэгийг дайрах <span class="math inline">\((n-1)\)</span>-р эрэмбийн ганцхан олон гишүүнт байна. Жишээлбэл, хоёр цэгийг холбох ганцхан шулуун, өөрөөр хэлбэл нэгдүгээр эрэмбийн олон гишүүнт бий (<a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (a)). Үүнтэй адил гурван цэгийг ганцхан парабол холбоно (<a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (b)). Олон гишүүнт интерполяц нь <span class="math inline">\(n\)</span> өгөгдлийн цэгт таарах цорын ганц <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнтийг тодорхойлох явдал. Энэ олон гишүүнт дараа нь завсрын утгыг тооцоолох томьёо болно.</p>
 <div id="fig-17-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-17-1.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;17.1: Интерполяцийн олон гишүүнтийн жишээ: (а) хоёр цэгийг холбосон нэгдүгээр эрэмбийн (шугаман), (б) гурван цэгийг холбосон хоёрдугаар эрэмбийн (квадрат буюу параболын), (в) дөрвөн цэгийг холбосон гуравдугаар эрэмбийн (куб).
+Зураг&nbsp;17.1: Интерполяцийн олон гишүүнтийн жишээ: (a) хоёр цэгийг холбосон нэгдүгээр эрэмбийн (шугаман), (b) гурван цэгийг холбосон хоёрдугаар эрэмбийн (квадрат буюу параболын), (c) дөрвөн цэгийг холбосон гуравдугаар эрэмбийн (куб).
 </figcaption>
 </figure>
 </div>
@@ -835,22 +835,22 @@ f(x) = a_0 + a_1 x + a_2 x^2 + \cdots + a_{n-1} x^{n-1}
 <p><span id="eq-17-2"><span class="math display">\[
 f(x) = p_0 x^{n-1} + p_1 x^{n-2} + \cdots + p_{n-2} x + p_{n-1}
 \tag{17.2}\]</span></span></p>
-<p>Python-той нийцүүлэхийн тулд дараагийн хэсэгт <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a> -ын бичиглэлийг хэрэглэнэ.</p>
+<p>Python-той нийцүүлэхийн тулд дараагийн хэсэгт <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a><span></span>-ын бичиглэлийг хэрэглэнэ.</p>
 <section id="sec-17-1-1" class="level3" data-number="17.1.1">
 <h3 data-number="17.1.1" class="anchored" data-anchor-id="sec-17-1-1"><span class="header-section-number">17.1.1</span> Олон гишүүнтийн коэффициентийг тодорхойлох</h3>
-<p><a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a> -ын коэффициентийг тооцоолох шууд арга нь <span class="math inline">\(n\)</span> коэффициентийг тодорхойлоход <span class="math inline">\(n\)</span> өгөгдлийн цэг шаардлагатай гэсэн баримтад үндэслэнэ. Дараах жишээнд үзүүлсэнчлэн үүгээр <span class="math inline">\(n\)</span> шугаман алгебрын тэгшитгэл үүсгэж, коэффициентийн хувьд хамтад нь бодож болно.</p>
+<p><a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a><span></span>-ын коэффициентийг тооцоолох шууд арга нь <span class="math inline">\(n\)</span> коэффициентийг тодорхойлоход <span class="math inline">\(n\)</span> өгөгдлийн цэг шаардлагатай гэсэн баримтад үндэслэнэ. Дараах жишээнд үзүүлсэнчлэн үүгээр <span class="math inline">\(n\)</span> шугаман алгебрын тэгшитгэл үүсгэж, коэффициентийн хувьд хамтад нь бодож болно.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Жишээ 17.1: Олон гишүүнтийн коэффициентийг хамтарсан тэгшитгэлээр тодорхойлох
+<span class="screen-reader-only">Tip</span>Жишээ 17.1: Олон гишүүнтийн коэффициентийг систем тэгшитгэлээр тодорхойлох
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p><a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a> -ийн сүүлийн гурван нягтын утгыг дайрах <span class="math inline">\(f(x) = p_0 x^2 + p_1 x + p_2\)</span> параболын коэффициентийг тодорхойлохыг хүсэв гэе:</p>
+<p><a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-ийн сүүлийн гурван нягтын утгыг дайрах <span class="math inline">\(f(x) = p_0 x^2 + p_1 x + p_2\)</span> параболын коэффициентийг тодорхойлохыг хүсэв гэе:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x_1 &amp;= 300 &amp; \quad f(x_1) &amp;= 0.616 \\
@@ -859,7 +859,7 @@ x_3 &amp;= 500 &amp; f(x_3) &amp;= 0.457
 \end{aligned}
 \]</span></p>
 <p><strong>Бодолт</strong></p>
-<p>Эдгээр хос бүрийг <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a> -т орлуулбал гурван тэгшитгэлийн систем гарна:</p>
+<p>Эдгээр хос бүрийг <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a><span></span>-т орлуулбал гурван тэгшитгэлийн систем гарна:</p>
 <p><span class="math display">\[
 \begin{aligned}
 0.616 &amp;= p_0\, 300^2 + p_1\, 300 + p_2 \\
@@ -898,10 +898,10 @@ f(350) = (1.150 \times 10^{-6})350^2 - (1.715 \times 10^{-3})350 + 1.027 \cong 0
 \begin{Bmatrix} p_0 \\ p_1 \\ p_2 \end{Bmatrix} =
 \begin{Bmatrix} f(x_1) \\ f(x_2) \\ f(x_3) \end{Bmatrix}
 \tag{17.3}\]</span></span></p>
-<p>Ийм хэлбэрийн коэффициентийн матрицыг <em>Вандермондын матриц</em> (Vandermonde matrix) гэнэ. Ийм матриц маш зөрчилт нөхцөлтэй байдаг. Өөрөөр хэлбэл, бодолт нь дугуйлалтын алдаанд эмзэг. Үүнийг Жишээ 17.1-ийн матрицын нөхцөлийн тоог Python-оор тооцож харуулж болно:</p>
+<p>Ийм хэлбэрийн коэффициентийн матрицыг <em>Вандермондын матриц</em> (Vandermonde matrix) гэнэ. Ийм матриц маш зөрчилт нөхцөлтэй байдаг. Өөрөөр хэлбэл, бодолт нь тоймлолтын алдаанд эмзэг. Үүнийг Жишээ 17.1-ийн матрицын нөхцөлийн тоог Python-оор тооцож харуулж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:7.5g}</span><span class="st">'</span>.<span class="bu">format</span>(np.linalg.cond(A)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>5.8932e+06</code></pre>
-<p><a href="11.html#sec-11-2-2" class="quarto-xref"><span>Хэсэг 11.2.2</span></a> -т хэлэлцсэнчлэн <span class="math inline">\(3 \times 3\)</span> матрицын хувьд их байгаа энэ нөхцөлийн тоо бодолтын дугуйлалтын алдаа <span class="math inline">\(10^{6-t}\)</span> дараалалтай байж болохыг илтгэнэ, энд <span class="math inline">\(t\)</span> нь коэффициентийн нарийвчлал. 15-р бүлэгт олон гишүүнт регрессийн хүрээнд бид энэ асуудалтай тулгарч, түүнтэй тэмцэх масштаблах арга өгсөн. Тэнд мөн регрессийн тооцоон дахь коллинеар чанарын асуудлыг авч үзсэн. Масштаблах аргаар бид шинэ хувьсагч тодорхойлно, жишээлбэл</p>
+<p><a href="11.html#sec-11-2-2" class="quarto-xref"><span>Хэсэг 11.2.2</span></a><span></span>-т хэлэлцсэнчлэн <span class="math inline">\(3 \times 3\)</span> матрицын хувьд их байгаа энэ нөхцөлийн тоо бодолтын тоймлолтын алдаа <span class="math inline">\(10^{6-t}\)</span> эрэмбийн байж болохыг илтгэнэ, энд <span class="math inline">\(t\)</span> нь коэффициентийн нарийвчлал. <a href="15.html" class="quarto-xref"><span>15</span></a>-р бүлэгт олон гишүүнт регрессийн хүрээнд бид энэ асуудалтай тулгарч, түүнтэй тэмцэх масштаблах арга өгсөн. Тэнд мөн регрессийн тооцоон дахь коллинеар чанарын асуудлыг авч үзсэн. Масштаблах аргаар бид шинэ хувьсагч тодорхойлно, жишээлбэл</p>
 <p><span class="math display">\[
 z \equiv \frac{x - 400}{100}
 \]</span></p>
@@ -915,8 +915,8 @@ z \equiv \frac{x - 400}{100}
 </section>
 <section id="sec-17-1-2" class="level3" data-number="17.1.2">
 <h3 data-number="17.1.2" class="anchored" data-anchor-id="sec-17-1-2"><span class="header-section-number">17.1.2</span> Python NumPy функцүүд: <code>polyfit</code> ба <code>polyval</code></h3>
-<p><a href="14.html#sec-14-5-2" class="quarto-xref"><span>Хэсэг 14.5.2</span></a> -т үзсэнчлэн <code>polyfit</code> функцийг олон гишүүнт регрессэд хэрэглэж болно. Ийм хэрэглээнд өгөгдлийн цэгийн тоо үнэлж буй коэффициентийн тооноос их байдаг. Иймээс хамгийн бага квадратын шугам цэгүүдийн алийг нь ч заавал дайрахгүй, харин өгөгдлийн ерөнхий чиг хандлагыг дагана.</p>
-<p>Өгөгдлийн цэгийн тоо коэффициентийн тоотой тэнцүү үед <code>polyfit</code> интерполяцийн олон гишүүнт, өөрөөр хэлбэл өгөгдлийн цэгүүдийг шууд дайрах олон гишүүнтийн коэффициентийг тодорхойлно. Жишээлбэл, <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a> -ийн сүүлийн гурван нягтын утгыг дайрах параболын коэффициентийг <code>polyfit</code>-ээр тодорхойлж болно:</p>
+<p><a href="14.html#sec-14-5-2" class="quarto-xref"><span>Хэсэг 14.5.2</span></a><span></span>-т үзсэнчлэн <code>polyfit</code> функцийг олон гишүүнт регрессэд хэрэглэж болно. Ийм хэрэглээнд өгөгдлийн цэгийн тоо үнэлж буй коэффициентийн тооноос их байдаг. Иймээс хамгийн бага квадратын шугам цэгүүдийн алийг нь ч заавал дайрахгүй, харин өгөгдлийн ерөнхий чиг хандлагыг дагана.</p>
+<p>Өгөгдлийн цэгийн тоо коэффициентийн тоотой тэнцүү үед <code>polyfit</code> интерполяцийн олон гишүүнт, өөрөөр хэлбэл өгөгдлийн цэгүүдийг шууд дайрах олон гишүүнтийн коэффициентийг тодорхойлно. Жишээлбэл, <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-ийн сүүлийн гурван нягтын утгыг дайрах параболын коэффициентийг <code>polyfit</code>-ээр тодорхойлж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> np.array([<span class="fl">300.</span>, <span class="fl">400.</span>, <span class="fl">500.</span>])</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> np.array([<span class="fl">0.616</span>, <span class="fl">0.525</span>, <span class="fl">0.457</span>])</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>coef <span class="op">=</span> np.polyfit(T,rho,<span class="dv">2</span>)</span>
@@ -926,7 +926,7 @@ z \equiv \frac{x - 400}{100}
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>dens <span class="op">=</span> np.polyval(coef,<span class="fl">350.</span>)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'</span><span class="sc">{0:7.5g}</span><span class="st">'</span>.<span class="bu">format</span>(dens))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <pre class="text"><code>0.56762</code></pre>
-<p>Эдгээр үр дүн Жишээ 17.1-д хамтарсан шугаман тэгшитгэлээр гаргасантай таарна.</p>
+<p>Эдгээр үр дүн Жишээ 17.1-д шугаман систем тэгшитгэлээр гаргасантай таарна.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -944,10 +944,10 @@ z \equiv \frac{x - 400}{100}
 </section>
 <section id="sec-17-2" class="level2" data-number="17.2">
 <h2 data-number="17.2" class="anchored" data-anchor-id="sec-17-2"><span class="header-section-number">17.2</span> Ньютоны интерполяцийн олон гишүүнт</h2>
-<p>Интерполяцийн олон гишүүнтийг <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a> -ын танил хэлбэрээс гадна олон янзаар илэрхийлж болно. Ньютоны интерполяцийн олон гишүүнт бол хамгийн түгээмэл, хэрэгтэй хэлбэрүүдийн нэг. Ерөнхий тэгшитгэлийг танилцуулахын өмнө энгийн дүрслэн тайлбарлах боломжтой тул нэг ба хоёрдугаар эрэмбийн хувилбарыг танилцуулъя.</p>
+<p>Интерполяцийн олон гишүүнтийг <a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a><span></span>-ын танил хэлбэрээс гадна олон янзаар илэрхийлж болно. Ньютоны интерполяцийн олон гишүүнт бол хамгийн түгээмэл, хэрэгтэй хэлбэрүүдийн нэг. Ерөнхий тэгшитгэлийг танилцуулахын өмнө энгийн дүрслэн тайлбарлах боломжтой тул нэг ба хоёрдугаар эрэмбийн хувилбарыг танилцуулъя.</p>
 <section id="sec-17-2-1" class="level3" data-number="17.2.1">
 <h3 data-number="17.2.1" class="anchored" data-anchor-id="sec-17-2-1"><span class="header-section-number">17.2.1</span> Шугаман интерполяц</h3>
-<p>Интерполяцийн хамгийн энгийн хэлбэр бол хоёр өгөгдлийн цэгийг шулуун шугамаар холбох явдал. <em>Шугаман интерполяц</em> (linear interpolation) гэдэг энэ аргыг <a href="#fig-17-2" class="quarto-xref">Зураг&nbsp;<span>17.2</span></a> -т дүрслэв. Төсөөтэй гурвалжнуудаас</p>
+<p>Интерполяцийн хамгийн энгийн хэлбэр бол хоёр өгөгдлийн цэгийг шулуун шугамаар холбох явдал. <em>Шугаман интерполяц</em> (linear interpolation) гэдэг энэ аргыг <a href="#fig-17-2" class="quarto-xref">Зураг&nbsp;<span>17.2</span></a><span></span>-т дүрслэв. Төсөөтэй гурвалжнуудаас</p>
 <p><span id="eq-17-4"><span class="math display">\[
 \frac{f_1(x) - f(x_1)}{x - x_1} = \frac{f(x_2) - f(x_1)}{x_2 - x_1}
 \tag{17.4}\]</span></span></p>
@@ -955,14 +955,14 @@ z \equiv \frac{x - 400}{100}
 <p><span id="eq-17-5"><span class="math display">\[
 f_1(x) = f(x_1) + \frac{f(x_2) - f(x_1)}{x_2 - x_1}(x - x_1)
 \tag{17.5}\]</span></span></p>
-<p>гэж гаргана. Энэ бол <em>Ньютоны шугаман интерполяцийн томьёо</em>. <span class="math inline">\(f_1(x)\)</span> тэмдэглэгээ нь нэгдүгээр эрэмбийн интерполяцийн олон гишүүнт болохыг заана. <span class="math inline">\([f(x_2) - f(x_1)]/(x_2 - x_1)\)</span> гишүүн цэгүүдийг холбосон шугамын налууг илэрхийлэхээс гадна нэгдүгээр уламжлалын төгсгөлөг ялгаварт ойролцоолол болохыг анзаар <a href="4.html#eq-4-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a>. Ерөнхийдөө өгөгдлийн цэгүүдийн хоорондох завсар бага байх тусам ойролцоолол сайн болно. Учир нь завсар багасахад тасралтгүй функц шулуун шугамаар улам сайн ойролцоологдоно. Энэ шинжийг дараах жишээнд үзүүлэв.</p>
+<p>гэж гаргана. Энэ бол <em>Ньютоны шугаман интерполяцийн томьёо</em>. <span class="math inline">\(f_1(x)\)</span> тэмдэглэгээ нь нэгдүгээр эрэмбийн интерполяцийн олон гишүүнт болохыг заана. <span class="math inline">\([f(x_2) - f(x_1)]/(x_2 - x_1)\)</span> гишүүн цэгүүдийг холбосон шугамын налууг илэрхийлэхээс гадна нэгдүгээр уламжлалын төгсгөлөг ялгаварт ойролцоолол болохыг анзаар (<a href="4.html#eq-4-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a><span></span>-г сана). Ерөнхийдөө өгөгдлийн цэгүүдийн хоорондох завсар бага байх тусам ойролцоолол сайн болно. Учир нь завсар багасахад тасралтгүй функц шулуун шугамаар улам сайн ойролцоологдоно. Энэ шинжийг дараах жишээнд үзүүлэв.</p>
 <div id="fig-17-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-17-2.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;17.2: Шугаман интерполяцийн график дүрслэл. Будсан талбай нь Ньютоны шугаман интерполяцийн томьёог <a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a> гаргахад хэрэглэсэн төсөөтэй гурвалжнуудыг заана.
+Зураг&nbsp;17.2: Шугаман интерполяцийн график дүрслэл. Будсан талбай нь Ньютоны шугаман интерполяцийн томьёог (<a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a>) гаргахад хэрэглэсэн төсөөтэй гурвалжнуудыг заана.
 </figcaption>
 </figure>
 </div>
@@ -979,7 +979,7 @@ f_1(x) = f(x_1) + \frac{f(x_2) - f(x_1)}{x_2 - x_1}(x - x_1)
 <p><strong>Бодлогын өгөгдөл</strong></p>
 <p>Шугаман интерполяцаар <span class="math inline">\(2\)</span>-ын натурал логарифмыг үнэлнэ үү. Эхлээд <span class="math inline">\(\ln 1 = 0\)</span> ба <span class="math inline">\(\ln 6 = 1.791759\)</span>-ийн хооронд интерполяц хийнэ. Дараа нь <span class="math inline">\(\ln 1\)</span>-ээс <span class="math inline">\(\ln 4\)</span> <span class="math inline">\((1.386294)\)</span> хүртэлх жижиг завсраар үйлдлийг давтана. <span class="math inline">\(\ln 2\)</span>-ын жинхэнэ утга <span class="math inline">\(0.6931472\)</span>.</p>
 <p><strong>Бодолт</strong></p>
-<p><a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a> -ыг <span class="math inline">\(x_1 = 1\)</span>-ээс <span class="math inline">\(x_2 = 6\)</span> хүртэл хэрэглэвэл:</p>
+<p><a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a><span></span>-ыг <span class="math inline">\(x_1 = 1\)</span>-ээс <span class="math inline">\(x_2 = 6\)</span> хүртэл хэрэглэвэл:</p>
 <p><span class="math display">\[
 f_1(2) = 0 + \frac{1.791759 - 0}{6 - 1}(2 - 1) = 0.3583519
 \]</span></p>
@@ -987,7 +987,7 @@ f_1(2) = 0 + \frac{1.791759 - 0}{6 - 1}(2 - 1) = 0.3583519
 <p><span class="math display">\[
 f_1(2) = 0 + \frac{1.386294 - 0}{4 - 1}(2 - 1) = 0.4620981
 \]</span></p>
-<p>Иймд богино завсар харьцангуй алдааг <span class="math inline">\(\varepsilon_t = 33.3\%\)</span> болгож бууруулна. Хоёр интерполяцийг жинхэнэ функцийн хамт <a href="#fig-17-3" class="quarto-xref">Зураг&nbsp;<span>17.3</span></a> -т үзүүлэв.</p>
+<p>Иймд богино завсар харьцангуй алдааг <span class="math inline">\(\varepsilon_t = 33.3\%\)</span> болгож бууруулна. Хоёр интерполяцийг жинхэнэ функцийн хамт <a href="#fig-17-3" class="quarto-xref">Зураг&nbsp;<span>17.3</span></a><span></span>-т үзүүлэв.</p>
 <div id="fig-17-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1007,20 +1007,20 @@ f_1(2) = 0 + \frac{1.386294 - 0}{4 - 1}(2 - 1) = 0.4620981
 <p><span id="eq-17-6"><span class="math display">\[
 f_2(x) = b_1 + b_2(x - x_1) + b_3(x - x_1)(x - x_2)
 \tag{17.6}\]</span></span></p>
-<p>Коэффициентийн утгыг энгийн аргаар тодорхойлж болно. <span class="math inline">\(b_1\)</span>-ийг олохын тулд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -д <span class="math inline">\(x = x_1\)</span> гэж тавина:</p>
+<p>Коэффициентийн утгыг энгийн аргаар тодорхойлж болно. <span class="math inline">\(b_1\)</span>-ийг олохын тулд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-д <span class="math inline">\(x = x_1\)</span> гэж тавина:</p>
 <p><span id="eq-17-7"><span class="math display">\[
 b_1 = f(x_1)
 \tag{17.7}\]</span></span></p>
-<p><a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a> -г <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -д орлуулж, <span class="math inline">\(x = x_2\)</span> дээр үнэлбэл:</p>
+<p><a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a><span></span>-г <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-д орлуулж, <span class="math inline">\(x = x_2\)</span> дээр үнэлбэл:</p>
 <p><span id="eq-17-8"><span class="math display">\[
 b_2 = \frac{f(x_2) - f(x_1)}{x_2 - x_1}
 \tag{17.8}\]</span></span></p>
-<p>Эцэст нь <a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a>, <a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a> -ыг <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -д орлуулж, <span class="math inline">\(x = x_3\)</span> дээр үнэлж, (алгебрын зарим хувиргалтын дараа) бодвол:</p>
+<p>Эцэст нь <a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a>, <a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a><span></span>-ыг <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-д орлуулж, <span class="math inline">\(x = x_3\)</span> дээр үнэлж, (алгебрын зарим хувиргалтын дараа) бодвол:</p>
 <p><span id="eq-17-9"><span class="math display">\[
 b_3 = \frac{\dfrac{f(x_3) - f(x_2)}{x_3 - x_2} - \dfrac{f(x_2) - f(x_1)}{x_2 - x_1}}{x_3 - x_1}
 \tag{17.9}\]</span></span></p>
-<p>Шугаман интерполяцийн адил <span class="math inline">\(b_2\)</span> нь <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> цэгийг холбосон шугамын налуу хэвээр байгааг анзаар. Иймд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -ийн эхний хоёр гишүүн <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span>-ын хоорондох шугаман интерполяцтай <a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a> ижил. Сүүлийн гишүүн <span class="math inline">\(b_3(x - x_1)(x - x_2)\)</span> томьёонд хоёрдугаар эрэмбийн муруйлт оруулна.</p>
-<p><a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -г хэрхэн хэрэглэхийг үзүүлэхийн өмнө <span class="math inline">\(b_3\)</span> коэффициентийн хэлбэрийг шинжлэх хэрэгтэй. Энэ нь хоёрдугаар уламжлалын төгсгөлөг ялгаварт ойролцоололтой <a href="4.html#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.29</span></a> маш төстэй. Иймд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> нь Тейлорын цуваан задаргаатай маш төстэй бүтцийг үзүүлж эхэлж байна. Өөрөөр хэлбэл, улам өндөр эрэмбийн муруйлтыг барихын тулд гишүүдийг дараалан нэмнэ.</p>
+<p>Шугаман интерполяцийн адил <span class="math inline">\(b_2\)</span> нь <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> цэгийг холбосон шугамын налуу хэвээр байгааг анзаар. Иймд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-ийн эхний хоёр гишүүн <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span>-ын хоорондох шугаман интерполяцтай (<a href="#eq-17-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.5</span></a>) ижил. Сүүлийн гишүүн <span class="math inline">\(b_3(x - x_1)(x - x_2)\)</span> томьёонд хоёрдугаар эрэмбийн муруйлт оруулна.</p>
+<p><a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-г хэрхэн хэрэглэхийг үзүүлэхийн өмнө <span class="math inline">\(b_3\)</span> коэффициентийн хэлбэрийг шинжлэх хэрэгтэй. Энэ нь хоёрдугаар уламжлалын төгсгөлөг ялгаварт ойролцоололтой (<a href="4.html#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.29</span></a>) маш төстэй. Иймд <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> нь Тейлорын цуваан задаргаатай маш төстэй бүтцийг үзүүлж эхэлж байна. Өөрөөр хэлбэл, улам өндөр эрэмбийн муруйлтыг барихын тулд гишүүдийг дараалан нэмнэ.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1041,19 +1041,19 @@ x_3 &amp;= 6 &amp; f(x_3) &amp;= 1.791759
 \end{aligned}
 \]</span></p>
 <p><strong>Бодолт</strong></p>
-<p><a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a> -г хэрэглэвэл:</p>
+<p><a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a><span></span>-г хэрэглэвэл:</p>
 <p><span class="math display">\[
 b_1 = 0
 \]</span></p>
-<p><a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a> -аас:</p>
+<p><a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a><span></span>-аас:</p>
 <p><span class="math display">\[
 b_2 = \frac{1.386294 - 0}{4 - 1} = 0.4620981
 \]</span></p>
-<p><a href="#eq-17-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.9</span></a> -өөс:</p>
+<p><a href="#eq-17-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.9</span></a><span></span>-өөс:</p>
 <p><span class="math display">\[
 b_3 = \frac{\dfrac{1.791759 - 1.386294}{6 - 4} - 0.4620981}{6 - 1} = -0.0518731
 \]</span></p>
-<p>Эдгээр утгыг <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a> -д орлуулбал квадрат томьёо гарна:</p>
+<p>Эдгээр утгыг <a href="#eq-17-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.6</span></a><span></span>-д орлуулбал квадрат томьёо гарна:</p>
 <p><span class="math display">\[
 f_2(x) = 0 + 0.4620981(x - 1) - 0.0518731(x - 1)(x - 4)
 \]</span></p>
@@ -1093,33 +1093,33 @@ b_3 = f[x_3, x_2, x_1]
 <p><span id="eq-17-14"><span class="math display">\[
 b_n = f[x_n, x_{n-1}, \ldots, x_2, x_1]
 \tag{17.14}\]</span></span></p>
-<p>энд хаалттай функцийн утгууд нь <em>төгсгөлөг хуваасан ялгавар</em> (finite divided difference). Жишээлбэл, нэгдүгээр төгсгөлөг хуваасан ялгаврыг ерөнхий байдлаар:</p>
+<p>энд хаалттай функцийн утгууд нь <em>төгсгөлөг хуваагдсан ялгавар</em> (finite divided difference). Жишээлбэл, нэгдүгээр төгсгөлөг хуваагдсан ялгаврыг ерөнхий байдлаар:</p>
 <p><span id="eq-17-15"><span class="math display">\[
 f[x_i, x_j] = \frac{f(x_i) - f(x_j)}{x_i - x_j}
 \tag{17.15}\]</span></span></p>
-<p>Хоёр нэгдүгээр хуваасан ялгаврын ялгаврыг илэрхийлэх хоёрдугаар төгсгөлөг хуваасан ялгаврыг:</p>
+<p>Хоёр нэгдүгээр хуваагдсан ялгаврын ялгаврыг илэрхийлэх хоёрдугаар төгсгөлөг хуваагдсан ялгаврыг:</p>
 <p><span id="eq-17-16"><span class="math display">\[
 f[x_i, x_j, x_k] = \frac{f[x_i, x_j] - f[x_j, x_k]}{x_i - x_k}
 \tag{17.16}\]</span></span></p>
-<p>Үүнтэй адил <span class="math inline">\(n\)</span>-р төгсгөлөг хуваасан ялгавар:</p>
+<p>Үүнтэй адил <span class="math inline">\(n\)</span>-р төгсгөлөг хуваагдсан ялгавар:</p>
 <p><span id="eq-17-17"><span class="math display">\[
 f[x_n, x_{n-1}, \ldots, x_2, x_1] = \frac{f[x_n, x_{n-1}, \ldots, x_2] - f[x_{n-1}, x_{n-2}, \ldots, x_1]}{x_n - x_1}
 \tag{17.17}\]</span></span></p>
-<p>Эдгээр ялгавраар <a href="#eq-17-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.11</span></a> -ээс <a href="#eq-17-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.14</span></a> хүртэлх коэффициентийг үнэлж, <a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a> -д орлуулбал Ньютоны интерполяцийн олон гишүүнтийн ерөнхий хэлбэр гарна:</p>
+<p>Эдгээр ялгавраар <a href="#eq-17-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.11</span></a><span></span>-ээс <a href="#eq-17-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.14</span></a> хүртэлх коэффициентийг үнэлж, <a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a><span></span>-д орлуулбал Ньютоны интерполяцийн олон гишүүнтийн ерөнхий хэлбэр гарна:</p>
 <p><span id="eq-17-18"><span class="math display">\[
 \begin{aligned}
 f_{n-1}(x) = f(x_1) &amp;+ (x - x_1)f[x_2, x_1] + (x - x_1)(x - x_2)f[x_3, x_2, x_1] \\
 &amp;+ \cdots + (x - x_1)(x - x_2)\cdots(x - x_{n-1})f[x_n, x_{n-1}, \ldots, x_2, x_1]
 \end{aligned}
 \tag{17.18}\]</span></span></p>
-<p><a href="#eq-17-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.18</span></a> -д хэрэглэх өгөгдлийн цэгүүд ижил зайтай байх, эсвэл абсциссын утгууд заавал өсөх дарааллаар байх шаардлагагүйг дараах жишээ үзүүлнэ. Гэхдээ цэгүүдийг үл мэдэгдэх утгын эргэн тойронд төвлөрсөн, аль болох ойр байхаар эрэмбэлэх хэрэгтэй. Мөн <a href="#eq-17-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.15</span></a> -аас <a href="#eq-17-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.17</span></a> хүртэлх тэгшитгэл рекурсив, өөрөөр хэлбэл өндөр эрэмбийн ялгаврыг доод эрэмбийн ялгавруудын ялгавар авч тооцоолдгийг анзаар (<a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a>). Аргыг хэрэгжүүлэх үр ашигтай Python скрипт боловсруулахдаа энэ шинжийг ашиглана.</p>
+<p><a href="#eq-17-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.18</span></a><span></span>-д хэрэглэх өгөгдлийн цэгүүд ижил зайтай байх, эсвэл абсциссын утгууд заавал өсөх дарааллаар байх шаардлагагүйг дараах жишээ үзүүлнэ. Гэхдээ цэгүүдийг үл мэдэгдэх утгын эргэн тойронд төвлөрсөн, аль болох ойр байхаар эрэмбэлэх хэрэгтэй. Мөн <a href="#eq-17-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.15</span></a><span></span>-аас <a href="#eq-17-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.17</span></a> хүртэлх тэгшитгэл рекурсив, өөрөөр хэлбэл өндөр эрэмбийн ялгаврыг доод эрэмбийн ялгавруудын ялгавар авч тооцоолдгийг анзаар (<a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a>). Аргыг хэрэгжүүлэх үр ашигтай Python скрипт боловсруулахдаа энэ шинжийг ашиглана.</p>
 <div id="fig-17-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-17-5.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;17.5: Төгсгөлөг хуваасан ялгаврын рекурсив шинжийн график дүрслэл. Ийм дүрслэлийг хуваасан ялгаврын хүснэгт гэнэ.
+Зураг&nbsp;17.5: Төгсгөлөг хуваагдсан ялгаврын рекурсив шинжийн график дүрслэл. Ийм дүрслэлийг хуваагдсан ялгаврын хүснэгт гэнэ.
 </figcaption>
 </figure>
 </div>
@@ -1136,11 +1136,11 @@ f_{n-1}(x) = f(x_1) &amp;+ (x - x_1)f[x_2, x_1] + (x - x_1)(x - x_2)f[x_3, x_2, 
 <p><strong>Бодлогын өгөгдөл</strong></p>
 <p>Жишээ 17.3-т <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 4\)</span>, <span class="math inline">\(x_3 = 6\)</span> дахь өгөгдлийн цэгүүдээр <span class="math inline">\(\ln 2\)</span>-ыг параболаар үнэлсэн. Одоо дөрөв дэх цэг <span class="math inline">\([x_4 = 5;\ f(x_4) = 1.609438]\)</span> нэмж, гуравдугаар эрэмбийн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(\ln 2\)</span>-ыг үнэлнэ үү.</p>
 <p><strong>Бодолт</strong></p>
-<p><span class="math inline">\(n = 4\)</span> үеийн <a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a> гуравдугаар эрэмбийн олон гишүүнт:</p>
+<p><span class="math inline">\(n = 4\)</span> үеийн (<a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a>) гуравдугаар эрэмбийн олон гишүүнт:</p>
 <p><span class="math display">\[
 f_3(x) = b_1 + b_2(x - x_1) + b_3(x - x_1)(x - x_2) + b_4(x - x_1)(x - x_2)(x - x_3)
 \]</span></p>
-<p>Бодлогын нэгдүгээр хуваасан ялгаврууд <a href="#eq-17-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.15</span></a>:</p>
+<p>Бодлогын нэгдүгээр хуваагдсан ялгаврууд (<a href="#eq-17-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.15</span></a>):</p>
 <p><span class="math display">\[
 \begin{aligned}
 f[x_2, x_1] &amp;= \frac{1.386294 - 0}{4 - 1} = 0.4620981 \\
@@ -1148,18 +1148,18 @@ f[x_3, x_2] &amp;= \frac{1.791759 - 1.386294}{6 - 4} = 0.2027326 \\
 f[x_4, x_3] &amp;= \frac{1.609438 - 1.791759}{5 - 6} = 0.1823216
 \end{aligned}
 \]</span></p>
-<p>Хоёрдугаар хуваасан ялгаврууд <a href="#eq-17-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.16</span></a>:</p>
+<p>Хоёрдугаар хуваагдсан ялгаврууд (<a href="#eq-17-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.16</span></a>):</p>
 <p><span class="math display">\[
 \begin{aligned}
 f[x_3, x_2, x_1] &amp;= \frac{0.2027326 - 0.4620981}{6 - 1} = -0.05187311 \\
 f[x_4, x_3, x_2] &amp;= \frac{0.1823216 - 0.2027326}{5 - 4} = -0.02041100
 \end{aligned}
 \]</span></p>
-<p>Гуравдугаар хуваасан ялгавар <a href="#eq-17-17" class="quarto-xref"><span class="math inline">\(n = 4\)</span> үеийн&nbsp;<span>17.17</span></a>:</p>
+<p>Гуравдугаар хуваагдсан ялгавар (<span class="math inline">\(n = 4\)</span> үеийн <a href="#eq-17-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.17</span></a>):</p>
 <p><span class="math display">\[
 f[x_4, x_3, x_2, x_1] = \frac{-0.02041100 - (-0.05187311)}{5 - 1} = 0.007865529
 \]</span></p>
-<p>Иймд хуваасан ялгаврын хүснэгт:</p>
+<p>Иймд хуваагдсан ялгаврын хүснэгт:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1201,14 +1201,14 @@ f[x_4, x_3, x_2, x_1] = \frac{-0.02041100 - (-0.05187311)}{5 - 1} = 0.007865529
 </tr>
 </tbody>
 </table>
-<p><span class="math inline">\(f(x_1)\)</span>, <span class="math inline">\(f[x_2, x_1]\)</span>, <span class="math inline">\(f[x_3, x_2, x_1]\)</span>, <span class="math inline">\(f[x_4, x_3, x_2, x_1]\)</span> нь харгалзан <a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a> -ийн <span class="math inline">\(b_1\)</span>, <span class="math inline">\(b_2\)</span>, <span class="math inline">\(b_3\)</span>, <span class="math inline">\(b_4\)</span> коэффициентүүд. Иймд интерполяцийн куб олон гишүүнт:</p>
+<p><span class="math inline">\(f(x_1)\)</span>, <span class="math inline">\(f[x_2, x_1]\)</span>, <span class="math inline">\(f[x_3, x_2, x_1]\)</span>, <span class="math inline">\(f[x_4, x_3, x_2, x_1]\)</span> нь харгалзан <a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a><span></span>-ийн <span class="math inline">\(b_1\)</span>, <span class="math inline">\(b_2\)</span>, <span class="math inline">\(b_3\)</span>, <span class="math inline">\(b_4\)</span> коэффициентүүд. Иймд интерполяцийн куб олон гишүүнт:</p>
 <p><span class="math display">\[
 \begin{aligned}
 f_3(x) = 0 &amp;+ 0.4620981(x - 1) - 0.05187311(x - 1)(x - 4) \\
 &amp;+ 0.007865529(x - 1)(x - 4)(x - 6)
 \end{aligned}
 \]</span></p>
-<p>Үүгээр <span class="math inline">\(f_3(2) = 0.6287686\)</span> гэж үнэлэх бөгөөд харьцангуй алдаа <span class="math inline">\(\varepsilon_t = 9.3\%\)</span>. Бүтэн куб олон гишүүнтийг <a href="#fig-17-6" class="quarto-xref">Зураг&nbsp;<span>17.6</span></a> -д үзүүлэв.</p>
+<p>Үүгээр <span class="math inline">\(f_3(2) = 0.6287686\)</span> гэж үнэлэх бөгөөд харьцангуй алдаа <span class="math inline">\(\varepsilon_t = 9.3\%\)</span>. Бүтэн куб олон гишүүнтийг <a href="#fig-17-6" class="quarto-xref">Зураг&nbsp;<span>17.6</span></a><span></span>-д үзүүлэв.</p>
 <div id="fig-17-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1224,7 +1224,7 @@ f_3(x) = 0 &amp;+ 0.4620981(x - 1) - 0.05187311(x - 1)(x - 4) \\
 </section>
 <section id="sec-17-2-4" class="level3" data-number="17.2.4">
 <h3 data-number="17.2.4" class="anchored" data-anchor-id="sec-17-2-4"><span class="header-section-number">17.2.4</span> Python функц: <code>Newtint</code></h3>
-<p>Ньютоны интерполяцийг хэрэгжүүлэх Python функц боловсруулахад амархан. <a href="#fig-17-7" class="quarto-xref">Зураг&nbsp;<span>17.7</span></a> -д үзүүлсэнчлэн эхний алхам нь хуваасан ялгавруудыг тооцоолж массивт хадгалах. Дараа нь эдгээр ялгаврыг <a href="#eq-17-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.18</span></a> -тай хамт интерполяц хийхэд хэрэглэнэ.</p>
+<p>Ньютоны интерполяцийг хэрэгжүүлэх Python функц боловсруулахад амархан. <a href="#fig-17-7" class="quarto-xref">Зураг&nbsp;<span>17.7</span></a><span></span>-д үзүүлсэнчлэн эхний алхам нь хуваагдсан ялгавруудыг тооцоолж массивт хадгалах. Дараа нь эдгээр ялгаврыг <a href="#eq-17-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.18</span></a><span></span>-тай хамт интерполяц хийхэд хэрэглэнэ.</p>
 <div id="fig-17-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1235,7 +1235,7 @@ f_3(x) = 0 &amp;+ 0.4620981(x - 1) - 0.05187311(x - 1)(x - 4) \\
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Newtint: Ньютоны интерполяцийн олон гишүүнт</span></span>
 <span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="co">    n хос өгөгдөлд үндэслэсэн (n-1)-р эрэмбийн Ньютоны</span></span>
 <span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="co">    интерполяцийн олон гишүүнт ашиглан үл хамаарах</span></span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн өгсөн xx утга дахь хамаарах</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн өгсөн xx утга дахь хамаарагч</span></span>
 <span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн утга yint-ийг буцаана.</span></span>
 <span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
 <span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="co">        x = үл хамаарах хувьсагчийн утгуудын массив</span></span>
@@ -1245,7 +1245,7 @@ f_3(x) = 0 &amp;+ 0.4620981(x - 1) - 0.05187311(x - 1)(x - 4) \\
 <span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт:</span></span>
 <span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a><span class="co">        yint = хамаарагч хувьсагчийн интерполяцилсан утга</span></span>
 <span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># төгсгөлөг хуваасан ялгавруудыг</span></span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>    <span class="co"># төгсгөлөг хуваагдсан ялгавруудыг</span></span>
 <span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>    <span class="co"># ялгаврын хүснэгт хэлбэрээр тооцоолох</span></span>
 <span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(x)</span>
 <span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(y) <span class="op">!=</span> n:</span>
@@ -1256,7 +1256,7 @@ f_3(x) = 0 &amp;+ 0.4620981(x - 1) - 0.05187311(x - 1)(x - 4) \\
 <span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>,n):</span>
 <span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span>j):</span>
 <span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a>            b[i,j] <span class="op">=</span> (b[i<span class="op">+</span><span class="dv">1</span>,j<span class="op">-</span><span class="dv">1</span>]<span class="op">-</span>b[i,j<span class="op">-</span><span class="dv">1</span>])<span class="op">/</span>(x[i<span class="op">+</span>j]<span class="op">-</span>x[i])</span>
-<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a>    <span class="co"># төгсгөлөг хуваасан ялгавруудыг ашиглан интерполяцлах</span></span>
+<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a>    <span class="co"># төгсгөлөг хуваагдсан ялгавруудыг ашиглан интерполяцлах</span></span>
 <span id="cb9-30"><a href="#cb9-30" aria-hidden="true" tabindex="-1"></a>    xt <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb9-31"><a href="#cb9-31" aria-hidden="true" tabindex="-1"></a>    yint <span class="op">=</span> b[<span class="dv">0</span>,<span class="dv">0</span>]</span>
 <span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(n<span class="op">-</span><span class="dv">1</span>):</span>
@@ -1291,18 +1291,18 @@ L_1 = \frac{x - x_2}{x_1 - x_2}
 <p><span class="math display">\[
 L_2 = \frac{x - x_1}{x_2 - x_1}
 \]</span></p>
-<p>Эдгээр коэффициентийг <a href="#eq-17-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.19</span></a> -д орлуулбал цэгүүдийг холбосон шулуун гарна (<a href="#fig-17-8" class="quarto-xref">Зураг&nbsp;<span>17.8</span></a>):</p>
+<p>Эдгээр коэффициентийг <a href="#eq-17-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.19</span></a><span></span>-д орлуулбал цэгүүдийг холбосон шулуун гарна (<a href="#fig-17-8" class="quarto-xref">Зураг&nbsp;<span>17.8</span></a>):</p>
 <p><span id="eq-17-20"><span class="math display">\[
 f_1(x) = \frac{x - x_2}{x_1 - x_2}f(x_1) + \frac{x - x_1}{x_2 - x_1}f(x_2)
 \tag{17.20}\]</span></span></p>
-<p>энд <span class="math inline">\(f_1(x)\)</span> тэмдэглэгээ нь нэгдүгээр эрэмбийн олон гишүүнт болохыг заана. <a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a> -ыг <em>Лагранжийн шугаман интерполяцийн олон гишүүнт</em> гэнэ.</p>
+<p>энд <span class="math inline">\(f_1(x)\)</span> тэмдэглэгээ нь нэгдүгээр эрэмбийн олон гишүүнт болохыг заана. <a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a><span></span>-ыг <em>Лагранжийн шугаман интерполяцийн олон гишүүнт</em> гэнэ.</p>
 <div id="fig-17-8" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-17-8.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;17.8: Лагранжийн интерполяцийн олон гишүүнтийн үндэслэлийн дүрслэл (нэгдүгээр эрэмбийн тохиолдол). <a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a> -ийн хоёр гишүүн тус бүр нэг цэгийг дайрч, нөгөө дээр нь тэг байна. Иймд хоёр гишүүний нийлбэр хоёр цэгийг холбох цорын ганц шулуун байх ёстой.
+Зураг&nbsp;17.8: Лагранжийн интерполяцийн олон гишүүнтийн үндэслэлийн дүрслэл (нэгдүгээр эрэмбийн тохиолдол). <a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a><span></span>-ийн хоёр гишүүн тус бүр нэг цэгийг дайрч, нөгөө дээр нь тэг байна. Иймд хоёр гишүүний нийлбэр хоёр цэгийг холбох цорын ганц шулуун байх ёстой.
 </figcaption>
 </figure>
 </div>
@@ -1340,11 +1340,11 @@ x_3 &amp;= 40 &amp; f(x_3) &amp;= 0.212
 \end{aligned}
 \]</span></p>
 <p><strong>Бодолт</strong></p>
-<p><span class="math inline">\(x = 15\)</span> дээрх үнэлгээг нэгдүгээр эрэмбийн олон гишүүнтээр <a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a> гаргана:</p>
+<p><span class="math inline">\(x = 15\)</span> дээрх үнэлгээг нэгдүгээр эрэмбийн олон гишүүнтээр (<a href="#eq-17-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.20</span></a>) гаргана:</p>
 <p><span class="math display">\[
 f_1(x) = \frac{15 - 20}{0 - 20}3.85 + \frac{15 - 0}{20 - 0}0.800 = 1.5625
 \]</span></p>
-<p>Үүнтэй адил хоёрдугаар эрэмбийн олон гишүүнт <a href="#eq-17-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.21</span></a>:</p>
+<p>Үүнтэй адил хоёрдугаар эрэмбийн олон гишүүнт (<a href="#eq-17-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.21</span></a>):</p>
 <p><span class="math display">\[
 \begin{aligned}
 f_2(x) &amp;= \frac{(15 - 20)(15 - 40)}{(0 - 20)(0 - 40)}3.85 + \frac{(15 - 0)(15 - 40)}{(20 - 0)(20 - 40)}0.800 \\
@@ -1355,7 +1355,7 @@ f_2(x) &amp;= \frac{(15 - 20)(15 - 40)}{(0 - 20)(0 - 40)}3.85 + \frac{(15 - 0)(1
 </div>
 <section id="sec-17-3-1" class="level3" data-number="17.3.1">
 <h3 data-number="17.3.1" class="anchored" data-anchor-id="sec-17-3-1"><span class="header-section-number">17.3.1</span> Python функц: <code>Lagrange</code></h3>
-<p><a href="#eq-17-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.22</span></a>, <a href="#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a> -т үндэслэн Python функц үүсгэж болно. <a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> -д үзүүлсэнчлэн функц өмнөх <code>Newtint</code> функцийнхтэй ижил гурван аргументтай: үл хамаарах хувьсагчийн утгуудын массив <span class="math inline">\(x\)</span>, харгалзах хамаарагч хувьсагчийн массив <span class="math inline">\(y\)</span>, интерполяцад хэрэглэх үл хамаарах хувьсагчийн утга <span class="math inline">\(xx\)</span>. Олон гишүүнтийн эрэмбэ <span class="math inline">\(x\)</span> массивын уртаас хамаарна. <span class="math inline">\(n\)</span> утга байвал <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнт тааруулна.</p>
+<p><a href="#eq-17-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.22</span></a>, <a href="#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a><span></span>-т үндэслэн Python функц үүсгэж болно. <a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a><span></span>-д үзүүлсэнчлэн функц өмнөх <code>Newtint</code> функцийнхтэй ижил гурван аргументтай: үл хамаарах хувьсагчийн утгуудын массив <span class="math inline">\(x\)</span>, харгалзах хамаарагч хувьсагчийн массив <span class="math inline">\(y\)</span>, интерполяцад хэрэглэх үл хамаарах хувьсагчийн утга <span class="math inline">\(xx\)</span>. Олон гишүүнтийн эрэмбэ <span class="math inline">\(x\)</span> массивын уртаас хамаарна. <span class="math inline">\(n\)</span> утга байвал <span class="math inline">\((n-1)\)</span>-р эрэмбийн олон гишүүнт тааруулна.</p>
 <div id="fig-17-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1364,7 +1364,7 @@ f_2(x) &amp;= \frac{(15 - 20)(15 - 40)}{(0 - 20)(0 - 40)}3.85 + \frac{(15 - 0)(1
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Лагранжийн интерполяцийн олон гишүүнт</span></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="co">    n хос өгөгдөлд үндэслэсэн (n-1)-р эрэмбийн Лагранжийн</span></span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="co">    интерполяцийн олон гишүүнт ашиглан үл хамаарах</span></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн өгсөн xx утга дахь хамаарах</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн өгсөн xx утга дахь хамаарагч</span></span>
 <span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="co">    хувьсагчийн утга yint-ийг буцаана.</span></span>
 <span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт:</span></span>
 <span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a><span class="co">        x = үл хамаарах хувьсагчийн утгуудын массив</span></span>
@@ -1392,7 +1392,7 @@ f_2(x) &amp;= \frac{(15 - 20)(15 - 40)}{(0 - 20)(0 - 40)}3.85 + \frac{(15 - 0)(1
 </figcaption>
 </figure>
 </div>
-<p>Энэ функцийн хэрэглээ нь <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a> -ийн эхний дөрвөн утгад үндэслэн атмосферийн даралт дахь агаарын нягтыг 15 °C температурт таамаглах явдал байж болно. Үл хамаарах ба хамаарагч хувьсагчийн массивт дөрвөн утга хэрэглэх тул гуравдугаар эрэмбийн олон гишүүнтийг <code>Lagrange</code> функцээр дараах скриптээр хэрэгжүүлнэ:</p>
+<p>Энэ функцийн хэрэглээ нь <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-ийн эхний дөрвөн утгад үндэслэн атмосферийн даралт дахь агаарын нягтыг 15 °C температурт таамаглах явдал байж болно. Үл хамаарах ба хамаарагч хувьсагчийн массивт дөрвөн утга хэрэглэх тул гуравдугаар эрэмбийн олон гишүүнтийг <code>Lagrange</code> функцээр дараах скриптээр хэрэгжүүлнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> np.array([<span class="op">-</span><span class="fl">40.</span>, <span class="fl">0.</span>, <span class="fl">20.</span>, <span class="fl">50.</span>])</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>rho <span class="op">=</span> np.array([<span class="fl">1.52</span>, <span class="fl">1.29</span>, <span class="fl">1.2</span>, <span class="fl">1.09</span>])</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>rhoint <span class="op">=</span> Lagrange(T,rho,<span class="fl">15.</span>)</span>
@@ -1402,7 +1402,7 @@ f_2(x) &amp;= \frac{(15 - 20)(15 - 40)}{(0 - 20)(0 - 40)}3.85 + \frac{(15 - 0)(1
 </section>
 <section id="sec-17-4" class="level2" data-number="17.4">
 <h2 data-number="17.4" class="anchored" data-anchor-id="sec-17-4"><span class="header-section-number">17.4</span> Урвуу интерполяц</h2>
-<p>Нэршлээс харагдахчлан ихэнх интерполяцийн нөхцөлд <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(x\)</span> нь харгалзан хамаарах ба үл хамаарах хувьсагч. Иймээс <span class="math inline">\(x\)</span>-ийн утгууд ихэвчлэн жигд зайтай байдаг. Энгийн жишээ нь <span class="math inline">\(f(x) = 1/x\)</span> функцээс гаргасан утгын хүснэгт:</p>
+<p>Нэршлээс харагдахчлан ихэнх интерполяцийн нөхцөлд <span class="math inline">\(f(x)\)</span> ба <span class="math inline">\(x\)</span> нь харгалзан хамаарагч ба үл хамаарах хувьсагч. Иймээс <span class="math inline">\(x\)</span>-ийн утгууд ихэвчлэн жигд зайтай байдаг. Энгийн жишээ нь <span class="math inline">\(f(x) = 1/x\)</span> функцээс гаргасан утгын хүснэгт:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1470,14 +1470,14 @@ f_2(x) = 0.041667x^2 - 0.375x + 1.08333
 <p><span class="math display">\[
 x = \frac{0.375 \pm \sqrt{(-0.375)^2 - 4(0.041667)0.78333}}{2(0.041667)} = \begin{cases} 5.704158 \\ 3.295842 \end{cases}
 \]</span></p>
-<p>Иймд хоёр дахь язгуур <span class="math inline">\(3.296\)</span> нь жинхэнэ утга <span class="math inline">\(3.333\)</span>-ын сайн ойролцоолол. Илүү нарийвчлал хэрэгтэй бол гурав эсвэл дөрөвдүгээр эрэмбийн олон гишүүнтийг 5, 6-р бүлгийн язгуур олох аргын нэгтэй хамт хэрэглэж болно.</p>
+<p>Иймд хоёр дахь язгуур <span class="math inline">\(3.296\)</span> нь жинхэнэ утга <span class="math inline">\(3.333\)</span>-ын сайн ойролцоолол. Илүү үнэн зөв хариу хэрэгтэй бол гурав эсвэл дөрөвдүгээр эрэмбийн олон гишүүнтийг <a href="5.html" class="quarto-xref"><span>5</span></a>, <a href="6.html" class="quarto-xref"><span>6</span></a>-р бүлгийн язгуур олох аргын нэгтэй хамт хэрэглэж болно.</p>
 </section>
 <section id="sec-17-5" class="level2" data-number="17.5">
 <h2 data-number="17.5" class="anchored" data-anchor-id="sec-17-5"><span class="header-section-number">17.5</span> Экстраполяц ба хэлбэлзэл</h2>
 <p>Энэ бүлгийг орхихын өмнө олон гишүүнт интерполяцтай холбоотой хоёр асуудлыг заавал авч үзэх ёстой. Энэ нь экстраполяц ба хэлбэлзэл.</p>
 <section id="sec-17-5-1" class="level3" data-number="17.5.1">
 <h3 data-number="17.5.1" class="anchored" data-anchor-id="sec-17-5-1"><span class="header-section-number">17.5.1</span> Экстраполяц</h3>
-<p><em>Экстраполяц</em> (extrapolation) гэдэг нь мэдэгдэж буй суурь цэгүүд <span class="math inline">\(x_1, x_2, \ldots, x_n\)</span>-ийн мужаас гадна орших <span class="math inline">\(f(x)\)</span>-ийн утгыг үнэлэх үйл явц. <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a> -т дүрсэлсэнчлэн экстраполяцийн нээлттэй төгсгөлтэй шинж нь муруйг мэдэгдэж буй мужаас цааш үргэлжлүүлдэг тул үл мэдэгдэх рүү хийсэн алхам юм. Тиймээс жинхэнэ муруй таамаглалаас амархан зөрж болно. Иймд экстраполяц хийх шаардлага гарсан үед туйлын болгоомжтой байх хэрэгтэй.</p>
+<p><em>Экстраполяц</em> (extrapolation) гэдэг нь мэдэгдэж буй суурь цэгүүд <span class="math inline">\(x_1, x_2, \ldots, x_n\)</span>-ийн мужаас гадна орших <span class="math inline">\(f(x)\)</span>-ийн утгыг үнэлэх үйл явц. <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a><span></span>-т дүрсэлсэнчлэн экстраполяцийн нээлттэй төгсгөлтэй шинж нь муруйг мэдэгдэж буй мужаас цааш үргэлжлүүлдэг тул үл мэдэгдэх рүү хийсэн алхам юм. Тиймээс жинхэнэ муруй таамаглалаас амархан зөрж болно. Иймд экстраполяц хийх шаардлага гарсан үед туйлын болгоомжтой байх хэрэгтэй.</p>
 <div id="fig-17-10" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1499,7 +1499,7 @@ x = \frac{0.375 \pm \sqrt{(-0.375)^2 - 4(0.041667)0.78333}}{2(0.041667)} = \begi
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p>Энэ жишээг Forsythe, Malcolm, Moler <span class="citation" data-cites="forsythe1977">(<a href="references.html#ref-forsythe1977" role="doc-biblioref">1977</a>)</span> нарын боловсруулсан жишээний загвараар хийв. АНУ-ын 1920–2020 оны хүн амыг саяар дараах байдлаар хүснэгтэлжээ:</p>
+<p>Энэ жишээг Forsythe, Malcolm, Moler <span class="citation" data-cites="forsythe1977">(<a href="references.html#ref-forsythe1977" role="doc-biblioref">1977</a>)</span> нарын боловсруулсан жишээний загвараар хийв. АНУ-ын 1920–2020 оны хүн амыг<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> саяар дараах байдлаар хүснэгтэлжээ:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 6%">
@@ -1563,7 +1563,7 @@ x = \frac{0.375 \pm \sqrt{(-0.375)^2 - 4(0.041667)0.78333}}{2(0.041667)} = \begi
 <pre class="text"><code>[-2.62750e-19  1.89237e-15 -3.36857e-12 -4.03934e-09  1.04524e-05
   2.07940e-02 -3.03478e+01 -1.00419e+05  2.16510e+08 -1.15968e+11]
 RankWarning: Polyfit may be poorly conditioned</code></pre>
-<p>Олон гишүүнт он тоог өндөр зэрэгт дэвшүүлдэг тул энэ анхааруулга гардаг. Бид үүнтэй өмнө тулгарсан бөгөөд санал болгох арга нь үл хамаарах хувьсагчийг масштаблах явдал. 15-р бүлэгт бид дараах масштабын хувиргалтыг хэрэглэсэн:</p>
+<p>Олон гишүүнт он тоог өндөр зэрэгт дэвшүүлдэг тул энэ анхааруулга гардаг. Бид үүнтэй өмнө тулгарсан бөгөөд санал болгох арга нь үл хамаарах хувьсагчийг масштаблах явдал. <a href="15.html" class="quarto-xref"><span>15</span></a>-р бүлэгт бид дараах масштабын хувиргалтыг хэрэглэсэн:</p>
 <p><span class="math display">\[
 z = \frac{x - \bar{x}}{s_x}
 \]</span></p>
@@ -1633,11 +1633,11 @@ z = \frac{x - \bar{x}}{s_x}
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Бодлогын өгөгдөл</strong></p>
-<p>1901 онд Карл Рунге (Carl Runge) өндөр эрэмбийн олон гишүүнт интерполяцийн аюулын талаар судалгаа хэвлүүлсэн. Тэрээр дараах энгийн мэт санагдах функцийг судалсан:</p>
+<p>1901 онд Карл Рунге (Carl Runge)<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> өндөр эрэмбийн олон гишүүнт интерполяцийн аюулын талаар судалгаа хэвлүүлсэн. Тэрээр дараах энгийн мэт санагдах функцийг судалсан:</p>
 <p><span id="eq-17-24"><span class="math display">\[
 f(x) = \frac{1}{1 + 25x^2}
 \tag{17.24}\]</span></span></p>
-<p>Үүнийг одоо <em>Рунгегийн функц</em> гэдэг. Рунге <span class="math inline">\([-1, 1]\)</span> завсарт ижил зайтай <span class="math inline">\(x\)</span>-ийн утгуудыг авсан. Дараа нь улам өндөр эрэмбийн интерполяцийн олон гишүүнт хэрэглэж, цэгийн тоог нэмэх тусам олон гишүүнт болон анхны муруй ихээхэн зөрж байгааг олсон. Түүнчлэн эрэмбэ өсөхөд байдал эрс дорддог. Энэ төлөвийг <em>Рунгегийн үзэгдэл</em> (Runge’s phenomenon) гэнэ. <a href="#eq-17-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.24</span></a> -өөр үүсгэсэн харгалзан таван ба арван нэгэн ижил зайтай цэгт дөрөв ба аравдугаар эрэмбийн олон гишүүнтийг Python NumPy-ийн <code>polyfit</code>, <code>polyval</code> функцээр тааруулж Рунгегийн үр дүнг давтана уу. Үр дүнгээ түүврийн утга, Рунгегийн функцийн муруйн хамт байгуулна уу.</p>
+<p>Үүнийг одоо <em>Рунгегийн функц</em> гэдэг. Рунге <span class="math inline">\([-1, 1]\)</span> завсарт ижил зайтай <span class="math inline">\(x\)</span>-ийн утгуудыг авсан. Дараа нь улам өндөр эрэмбийн интерполяцийн олон гишүүнт хэрэглэж, цэгийн тоог нэмэх тусам олон гишүүнт болон анхны муруй ихээхэн зөрж байгааг олсон. Түүнчлэн эрэмбэ өсөхөд байдал эрс дорддог. Энэ төлөв байдлыг <em>Рунгегийн үзэгдэл</em> (Runge’s phenomenon) гэнэ. <a href="#eq-17-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.24</span></a><span></span>-өөр үүсгэсэн харгалзан таван ба арван нэгэн ижил зайтай цэгт дөрөв ба аравдугаар эрэмбийн олон гишүүнтийг Python NumPy-ийн <code>polyfit</code>, <code>polyval</code> функцээр тааруулж Рунгегийн үр дүнг давтана уу. Үр дүнгээ түүврийн утга, Рунгегийн функцийн муруйн хамт байгуулна уу.</p>
 <p><strong>Бодолт</strong></p>
 <p>Эхний тохиолдолд дараах Python код таван <span class="math inline">\(x\)</span>-ийн утга, харгалзах <span class="math inline">\(f(x)\)</span>-ийг үүсгэж, дөрөвдүгээр эрэмбийн олон гишүүнтэд үндэслэн <span class="math inline">\(x\)</span>-ийн 50 утгын мужид интерполяц хийж, Рунгегийн функцийн муруйг оруулсан график үүсгэнэ.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -1661,7 +1661,7 @@ f(x) = \frac{1}{1 + 25x^2}
 <span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>pylab.xlabel(<span class="st">'x'</span>)</span>
 <span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'y'</span>)</span>
 <span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>pylab.legend()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Графикийг <a href="#fig-17-12" class="quarto-xref">Зураг&nbsp;<span>17.12</span></a> -т үзүүлэв. Олон гишүүнт Рунгегийн функцийг дүрслэх, интерполяц хийх ажлыг муу гүйцэтгэж байгааг харж болно.</p>
+<p>Графикийг <a href="#fig-17-12" class="quarto-xref">Зураг&nbsp;<span>17.12</span></a><span></span>-т үзүүлэв. Олон гишүүнт Рунгегийн функцийг дүрслэх, интерполяц хийх ажлыг муу гүйцэтгэж байгааг харж болно.</p>
 <div id="fig-17-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1672,7 +1672,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </figcaption>
 </figure>
 </div>
-<p>Хоёр дахь тохиолдлын графикийг гаргахаар Python кодыг амархан өөрчилж болно. Үр дүнг <a href="#fig-17-13" class="quarto-xref">Зураг&nbsp;<span>17.13</span></a> -т үзүүлэв.</p>
+<p>Хоёр дахь тохиолдлын графикийг гаргахаар Python кодыг амархан өөрчилж болно. Үр дүнг <a href="#fig-17-13" class="quarto-xref">Зураг&nbsp;<span>17.13</span></a><span></span>-т үзүүлэв.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pylab</span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="co"># ижил зайтай 11 цэг ба функцийн утгуудыг үүсгэх</span></span>
@@ -1708,7 +1708,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </div>
 </div>
 <p>Өндөр эрэмбийн олон гишүүнт зөвтгөгдөх тодорхой нөхцөл байж болох ч ерөнхийдөө тэдгээрээс зайлсхийх хэрэгтэй. Инженерчлэл, шинжлэх ухааны ихэнх тохиолдолд энэ бүлэгт тайлбарласан төрлийн доод эрэмбийн олон гишүүнтийг хэлбэлзлээс зовохгүйгээр өгөгдлийн муруй хандлагыг барихад үр дүнтэй хэрэглэж болно.</p>
-<p>Үүний нэг жишээ бол Рунгегийн функцийг <span class="math inline">\([0.25, 1.0]\)</span> завсарт таван ижил зайтай цэг, дөрөвдүгээр эрэмбийн интерполяцийн олон гишүүнтээр авч үзэх явдал. Эрс сайжирсан үр дүнг <a href="#fig-17-14" class="quarto-xref">Зураг&nbsp;<span>17.14</span></a> -т үзүүлэв. Энд бид <span class="math inline">\(-1\)</span>-ээс <span class="math inline">\(1\)</span> хүртэл олон гишүүнт тааруулахыг оролдохын оронд анхны завсрын нэг хэсгийг авч үзсэнийг анзаарна уу. Дэд завсар буюу хэсэгчилсэн интерполяцийн ойлголтыг дараагийн бүлэгт авч үзнэ.</p>
+<p>Үүний нэг жишээ бол Рунгегийн функцийг <span class="math inline">\([0.25, 1.0]\)</span> завсарт таван ижил зайтай цэг, дөрөвдүгээр эрэмбийн интерполяцийн олон гишүүнтээр авч үзэх явдал. Эрс сайжирсан үр дүнг <a href="#fig-17-14" class="quarto-xref">Зураг&nbsp;<span>17.14</span></a><span></span>-т үзүүлэв. Энд бид <span class="math inline">\(-1\)</span>-ээс <span class="math inline">\(1\)</span> хүртэл олон гишүүнт тааруулахыг оролдохын оронд анхны завсрын нэг хэсгийг авч үзсэнийг анзаарна уу. Дэд завсар буюу хэсэгчилсэн интерполяцийн ойлголтыг дараагийн бүлэгт авч үзнэ.</p>
 <div id="fig-17-14" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-17-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1750,7 +1750,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p><strong>17.2</strong> Хүснэгтийн өгөгдөлд үндэслэн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 3.5\)</span> дээрх <span class="math inline">\(y\)</span>-ийг боломжит хамгийн сайн нарийвчлалтайгаар тодорхойлно уу. Төгсгөлөг хуваасан ялгавруудыг <a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a> -ын адил тооцоолж, оновчтой нарийвчлал, нийлэлтэд хүрэхээр цэгүүдээ эрэмбэлнэ үү. Өөрөөр хэлбэл, цэгүүд үл мэдэгдэх утгын эргэн тойронд төвлөрсөн, аль болох ойр байх ёстой.</p>
+<p><strong>17.2</strong> Хүснэгтийн өгөгдөлд үндэслэн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 3.5\)</span> дээрх <span class="math inline">\(y\)</span>-ийг боломжит хамгийн үнэн зөвөөр тодорхойлно уу. Төгсгөлөг хуваагдсан ялгавруудыг <a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a><span></span>-ын адил тооцоолж, оновчтой үнэн зөв байдал, нийлэлтэд хүрэхээр цэгүүдээ эрэмбэлнэ үү. Өөрөөр хэлбэл, цэгүүд үл мэдэгдэх утгын эргэн тойронд төвлөрсөн, аль болох ойр байх ёстой.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1777,7 +1777,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p><strong>17.3</strong> Доорх хүснэгтийн өгөгдлөөс Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 8\)</span> дээрх <span class="math inline">\(y\)</span>-ийг үнэлнэ үү. Төгсгөлөг хуваасан ялгавруудыг <a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a> -ын адил тооцоолж, оновчтой нарийвчлал, нийлэлтэд хүрэхээр цэгүүдээ эрэмбэлнэ үү. Дараа нь хүснэгт дэх өгөгдлийн дарааллаар үйлдлийг давтана уу. Үр дүнгийн ялгааны талаар тайлбар бичнэ үү.</p>
+<p><strong>17.3</strong> Доорх хүснэгтийн өгөгдлөөс Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 8\)</span> дээрх <span class="math inline">\(y\)</span>-ийг үнэлнэ үү. Төгсгөлөг хуваагдсан ялгавруудыг <a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a><span></span>-ын адил тооцоолж, оновчтой үнэн зөв байдал, нийлэлтэд хүрэхээр цэгүүдээ эрэмбэлнэ үү. Дараа нь хүснэгт дэх өгөгдлийн дарааллаар үйлдлийг давтана уу. Үр дүнгийн ялгааны талаар тайлбар бичнэ үү.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1831,7 +1831,9 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p>(а) Өгөгдлийг байгуулж, графикаас <span class="math inline">\(f(3.4)\)</span>-ийг үнэлнэ үү. (б) Нэгээс тавдугаар эрэмбийн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(f(3.4)\)</span>-ийг тооцоолно уу. (в) Ямар эрэмбийн олон гишүүнт боломжийн нарийвчлалтай интерполяц өгөхийг тодорхойлохын тулд үр дүнгээ шинжилнэ үү.</p>
+<ol type="a">
+<li>Өгөгдлийг байгуулж, графикаас <span class="math inline">\(f(3.4)\)</span>-ийг үнэлнэ үү. (b) Нэгээс тавдугаар эрэмбийн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(f(3.4)\)</span>-ийг тооцоолно уу. (c) Ямар эрэмбийн олон гишүүнт боломжийн үнэн зөв интерполяц өгөхийг тодорхойлохын тулд үр дүнгээ шинжилнэ үү.</li>
+</ol>
 <p><strong>17.5</strong> Доорх хүснэгтийн өгөгдлөөс нэгээс дөрөвдүгээр эрэмбийн Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(f(4)\)</span>-ийг үнэлнэ үү. Суурь цэгүүдээ үл мэдэгдэх утгын эргэн тойронд төвлөрсөн, аль болох ойр байхаар сонгоно уу. Хүснэгтийн өгөгдлийг үүсгэхэд хэрэглэсэн олон гишүүнтийн эрэмбийн талаар үр дүн юу илтгэж байна?</p>
 <table class="caption-top table">
 <thead>
@@ -1856,8 +1858,8 @@ f(x) = \frac{1}{1 + 25x^2}
 </tbody>
 </table>
 <p><strong>17.6</strong> 17.5-р бодлогыг нэгээс гуравдугаар эрэмбийн Лагранжийн олон гишүүнтээр дахин бодно уу.</p>
-<p><strong>17.7</strong> <a href="15.html#tbl-p15-5" class="quarto-xref">Хүснэгт&nbsp;<span>15.6</span></a> -д усанд ууссан хүчилтөрөгчийн концентрацийг температур, хлоридын концентрациас хамааруулан жагсаасан. (а) <span class="math inline">\(T = 12\)</span> °C, <span class="math inline">\(c = 10\)</span> г/л үеийн хүчилтөрөгчийн концентрацийг квадрат ба куб интерполяцаар тодорхойлно уу. (б) <span class="math inline">\(T = 12\)</span> °C, <span class="math inline">\(c = 15\)</span> г/л үеийнхийг шугаман интерполяцаар тодорхойлно уу. (в) (б)-г квадрат интерполяцаар давтана уу.</p>
-<p><strong>17.8</strong> Дараах хүснэгтэн өгөгдөлд <span class="math inline">\(f(x) = 1.7\)</span>-д харгалзах <span class="math inline">\(x\)</span>-ийн утгыг куб олон гишүүнт, бисекцийн аргаар урвуу интерполяц хийж тодорхойлно уу:</p>
+<p><strong>17.7</strong> <a href="15.html#tbl-p15-5" class="quarto-xref">Хүснэгт&nbsp;<span>15.6</span></a><span></span>-д усанд ууссан хүчилтөрөгчийн концентрацийг температур, хлоридын концентрациас хамааруулан жагсаасан. (a) <span class="math inline">\(T = 12\)</span> °C, <span class="math inline">\(c = 10\)</span> г/л үеийн хүчилтөрөгчийн концентрацийг квадрат ба куб интерполяцаар тодорхойлно уу. (b) <span class="math inline">\(T = 12\)</span> °C, <span class="math inline">\(c = 15\)</span> г/л үеийнхийг шугаман интерполяцаар тодорхойлно уу. (c) (b)-г квадрат интерполяцаар давтана уу.</p>
+<p><strong>17.8</strong> Дараах хүснэгтэн өгөгдөлд <span class="math inline">\(f(x) = 1.7\)</span>-д харгалзах <span class="math inline">\(x\)</span>-ийн утгыг куб олон гишүүнт, таллан хуваах аргаар урвуу интерполяц хийж тодорхойлно уу:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1879,7 +1881,7 @@ f(x) = \frac{1}{1 + 25x^2}
 <td style="text-align: center;">1.2</td>
 <td style="text-align: center;">0.9</td>
 <td style="text-align: center;">0.72</td>
-<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">0.6<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></td>
 <td style="text-align: center;">0.51429</td>
 </tr>
 </tbody>
@@ -1909,8 +1911,8 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p>Хүснэгтийн утгуудыг <span class="math inline">\(f(x) = x^2/(1 + x^2)\)</span> функцээр үүсгэснийг анхаарна уу. (а) Зөв утгыг аналитикаар тодорхойлно уу. (б) Квадрат урвуу интерполяц ба квадрат тэгшитгэлийн томьёогоор утгыг тоон байдлаар тодорхойлно уу. (в) Куб урвуу интерполяц ба бисекцийн аргаар утгыг тоон байдлаар тодорхойлно уу.</p>
-<p><strong>17.10</strong> 200 МПа даралт дахь уурын хүснэгтийн хувийн эзэлхүүн <span class="math inline">\(v\)</span> (м³/кг), энтропи <span class="math inline">\(s\)</span> (кЖ/[кг·К])-ийн хэсгийг доорх хүснэгтэд үзүүлэв.</p>
+<p>Хүснэгтийн утгуудыг <span class="math inline">\(f(x) = x^2/(1 + x^2)\)</span> функцээр үүсгэснийг анхаарна уу. (a) Зөв утгыг аналитикаар тодорхойлно уу. (b) Квадрат урвуу интерполяц ба квадрат тэгшитгэлийн томьёогоор утгыг тоон байдлаар тодорхойлно уу. (c) Куб урвуу интерполяц ба таллан хуваах аргаар утгыг тоон байдлаар тодорхойлно уу.</p>
+<p><strong>17.10</strong> 2 МПа даралт<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> дахь уурын хүснэгтийн хувийн эзэлхүүн <span class="math inline">\(v\)</span> (м³/кг), энтропи <span class="math inline">\(s\)</span> (кЖ/[кг·К])-ийн хэсгийг доорх хүснэгтэд үзүүлэв.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1929,7 +1931,9 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p>(а) <span class="math inline">\(v = 0.118\)</span> үеийн энтропийг шугаман интерполяцаар үнэлнэ үү. (б) (а)-тай ижлийг квадрат интерполяцаар үнэлнэ үү. (в) <span class="math inline">\(6.45\)</span> энтропид харгалзах хувийн эзэлхүүнийг квадрат урвуу интерполяцаар үнэлнэ үү.</p>
+<ol type="a">
+<li><span class="math inline">\(v = 0.118\)</span> үеийн энтропийг шугаман интерполяцаар үнэлнэ үү. (b) (a)-тай ижлийг квадрат интерполяцаар үнэлнэ үү. (c) <span class="math inline">\(6.45\)</span> энтропид харгалзах хувийн эзэлхүүнийг квадрат урвуу интерполяцаар үнэлнэ үү.</li>
+</ol>
 <p><strong>17.11</strong> Азотын хийн нягтын температураас хамаарах дараах өгөгдлийг өндөр нарийвчлалтай хэмжсэн утгын хүснэгтээс авсан. Нэгээс тавдугаар эрэмбийн олон гишүүнтээр 330 K температур дахь нягтыг үнэлнэ үү. Таны хамгийн сайн үнэлгээ юу вэ? Сонгосон хувилбараа урвуу интерполяцтай хамт хэрэглэж харгалзах температурыг тодорхойлно уу.</p>
 <table class="caption-top table">
 <thead>
@@ -1955,7 +1959,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p><strong>17.12</strong> Температур хэмжих хамгийн нарийвчлалтай хэрэгслийн нэг бол цагаан алтны эсэргүүцлийн термометр буюу RTD. Энэ хэрэгсэлд урт, нарийн цагаан алтан утсыг ороомгийн гол дээр ороож, зэвэрдэггүй ган бүрхүүлд суулгасан байдаг. Утасны эсэргүүцэл температураас маш шугаман хамааран өөрчлөгдөнө. Ердийн урттай утас 0 °C-д <span class="math inline">\(100\ \Omega\)</span> орчим эсэргүүцэлтэй, ойролцоогоор <span class="math inline">\(0.39\ \Omega\)</span>/°C-аар өөрчлөгддөг. Иймд температурыг нарийн хэмжихийн тулд эсэргүүцлийн өөрчлөлтийг өндөр нарийвчлалтай хэмжиж чадах ёстой. Уламжлалт байдлаар тэнцвэргүй гүүрэн хэлхээг үүнд хэрэглэдэг. Үүнийг <a href="#fig-p17-12" class="quarto-xref">Зураг&nbsp;<span>17.15</span></a> -т дүрслэв. Энэ нь мэдрэгчийн эсэргүүцэлтэй пропорциональ (гэхдээ шугаман бус) жижиг хүчдэлийн гаралт өгнө.</p>
+<p><strong>17.12</strong> Температур хэмжих хамгийн үнэн зөв хэрэгслийн нэг бол цагаан алтны эсэргүүцлийн термометр буюу RTD. Энэ хэрэгсэлд урт, нарийн цагаан алтан утсыг ороомгийн гол дээр ороож, зэвэрдэггүй ган бүрхүүлд суулгасан байдаг. Утасны эсэргүүцэл температураас маш шугаман хамааран өөрчлөгдөнө. Ердийн урттай утас 0 °C-д <span class="math inline">\(100\ \Omega\)</span> орчим эсэргүүцэлтэй, ойролцоогоор <span class="math inline">\(0.39\ \Omega\)</span>/°C-аар өөрчлөгддөг. Иймд температурыг нарийн хэмжихийн тулд эсэргүүцлийн өөрчлөлтийг өндөр нарийвчлалтай хэмжиж чадах ёстой. Уламжлалт байдлаар тэнцвэргүй гүүрэн хэлхээг үүнд хэрэглэдэг. Үүнийг <a href="#fig-p17-12" class="quarto-xref">Зураг&nbsp;<span>17.15</span></a><span></span>-т дүрслэв. Энэ нь мэдрэгчийн эсэргүүцэлтэй пропорциональ (гэхдээ шугаман бус) жижиг хүчдэлийн гаралт өгнө.</p>
 <div id="fig-p17-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p17-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2071,7 +2075,7 @@ f(x) = \frac{1}{1 + 25x^2}
 <p><span class="math display">\[
 \sigma_z = q f_z(m, n)
 \]</span></p>
-<p>энд <span class="math inline">\(f_z(m,n)\)</span>-ийг нөлөөллийн утга гэх бөгөөд <span class="math inline">\(m\)</span>, <span class="math inline">\(n\)</span> нь хэмжээсгүй харьцаа: <span class="math inline">\(m = a/z\)</span>, <span class="math inline">\(n = b/z\)</span>, <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-г <a href="#fig-p17-16" class="quarto-xref">Зураг&nbsp;<span>17.16</span></a> -д тодорхойлов. Нөлөөллийн утгыг хүснэгтэлсэн бөгөөд хэсгийг нь <a href="#tbl-p17-16" class="quarto-xref">Хүснэгт&nbsp;<span>17.2</span></a> -д өгөв. Хэрэв <span class="math inline">\(a = 4.6\)</span> м, <span class="math inline">\(b = 14\)</span> м бол нийт <span class="math inline">\(100\)</span> тонн (метрийн тонн) ачаалалтай тэгш өнцөгт суурийн булангаас доош 10 м гүн дэх <span class="math inline">\(\sigma_z\)</span>-г гуравдугаар эрэмбийн интерполяцийн олон гишүүнтээр тооцоолно уу. Хариуг тонн/м²-ээр илэрхийлнэ. <span class="math inline">\(q\)</span> нь нэгж талбайд ногдох ачаалалтай тэнцүү болохыг анхаарна уу.</p>
+<p>энд <span class="math inline">\(f_z(m,n)\)</span>-ийг нөлөөллийн утга гэх бөгөөд <span class="math inline">\(m\)</span>, <span class="math inline">\(n\)</span> нь хэмжээсгүй харьцаа: <span class="math inline">\(m = a/z\)</span>, <span class="math inline">\(n = b/z\)</span>, <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-г <a href="#fig-p17-16" class="quarto-xref">Зураг&nbsp;<span>17.16</span></a><span></span>-д тодорхойлов. Нөлөөллийн утгыг хүснэгтэлсэн бөгөөд хэсгийг нь <a href="#tbl-p17-16" class="quarto-xref">Хүснэгт&nbsp;<span>17.2</span></a><span></span>-д өгөв. Хэрэв <span class="math inline">\(a = 4.6\)</span> м, <span class="math inline">\(b = 14\)</span> м бол нийт <span class="math inline">\(100\)</span> тонн (метрийн тонн) ачаалалтай тэгш өнцөгт суурийн булангаас доош 10 м гүн дэх <span class="math inline">\(\sigma_z\)</span>-г гуравдугаар эрэмбийн интерполяцийн олон гишүүнтээр тооцоолно уу. Хариуг тонн/м²-ээр илэрхийлнэ. <span class="math inline">\(q\)</span> нь нэгж талбайд ногдох ачаалалтай тэнцүү болохыг анхаарна уу.</p>
 <div id="tbl-p17-16" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-p17-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2179,18 +2183,18 @@ f(x) = \frac{1}{1 + 25x^2}
 </tbody>
 </table>
 <p>Ус 0–10 °C-ийн хооронд нягт нь максимумд хүрдэг сонирхолтой шинжтэй. Үүний үр дагавар нь хөлдөхөд хувийн эзэлхүүн нь нэмэгддэг бөгөөд энэ нь ахуйн усны хоолой хагарах түгээмэл шалтгаан. Гуравдугаар эрэмбийн интерполяцийн олон гишүүнтээр максимумын байрлал, утгыг үнэлнэ үү. Дашрамд хэлэхэд энэ утга <span class="math inline">\(1000\)</span> кг/м³ гэдгээрээ сайн мэдэгддэг.</p>
-<p><strong>17.18</strong> Термопар бол үйлдвэрлэлийн хэрэглээнд температур хэмжих хамгийн түгээмэл хэрэгсэл. Энэ нь хоёр өөр металл буюу хайлшийн холбоост үүсэх жижиг «цахилгаан хөдөлгөгч хүч» (ц.х.х.)-ний ойлголтод үндэслэнэ. Энэ холбоосыг ижил температуртай өөр холбоосоор тэнцвэржүүлбэл ц.х.х.-үүд бие биеэ устгана. Харин холбоосууд <a href="#fig-p17-18" class="quarto-xref">Зураг&nbsp;<span>17.17</span></a> а-д үзүүлсэн шиг өөр температур <span class="math inline">\(T_h\)</span>, <span class="math inline">\(T_c\)</span>-тэй бол температурын зөрүүтэй пропорциональ бага гүйдэл үүснэ.</p>
+<p><strong>17.18</strong> Термопар бол үйлдвэрлэлийн хэрэглээнд температур хэмжих хамгийн түгээмэл хэрэгсэл. Энэ нь хоёр өөр металл буюу хайлшийн холбоост үүсэх жижиг «цахилгаан хөдөлгөгч хүч» (ц.х.х.)-ний ойлголтод үндэслэнэ. Энэ холбоосыг ижил температуртай өөр холбоосоор тэнцвэржүүлбэл ц.х.х.-үүд бие биеэ устгана. Харин холбоосууд <a href="#fig-p17-18" class="quarto-xref">Зураг&nbsp;<span>17.17</span></a> (a)-д үзүүлсэн шиг өөр температур <span class="math inline">\(T_h\)</span>, <span class="math inline">\(T_c\)</span>-тэй бол температурын зөрүүтэй пропорциональ бага гүйдэл үүснэ.</p>
 <div id="fig-p17-18" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-p17-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="image/fig-p17-18.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p17-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;17.17: Термопарын хос хэлхээ: (а) идеал, (б) практик.
+Зураг&nbsp;17.17: Термопарын хос хэлхээ: (a) идеал, (b) практик.
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-p17-18" class="quarto-xref">Зураг&nbsp;<span>17.17</span></a> б-д үзүүлсэнчлэн жишиг холбоосын температур гэдэг <span class="math inline">\(T_c\)</span>-г хянаж, цэвэр ц.х.х.-г хэмжихийн тулд хэлхээг тасалснаар термопарын хэлхээг практик болгож болно. Түгээмэл термопарын материалд хэмжсэн ц.х.х. милливольт (мВ)-оор байдаг бөгөөд градусын аравны нэгийг хэмжихийн тулд микровольт (мкВ)-ын нарийвчлалтай хэмжиж чадах ёстой.</p>
+<p><a href="#fig-p17-18" class="quarto-xref">Зураг&nbsp;<span>17.17</span></a> (b)-д үзүүлсэнчлэн жишиг холбоосын температур гэдэг <span class="math inline">\(T_c\)</span>-г хянаж, цэвэр ц.х.х.-г хэмжихийн тулд хэлхээг тасалснаар термопарын хэлхээг практик болгож болно. Түгээмэл термопарын материалд хэмжсэн ц.х.х. милливольт (мВ)-оор байдаг бөгөөд градусын аравны нэгийг хэмжихийн тулд микровольт (мкВ)-ын нарийвчлалтай хэмжиж чадах ёстой.</p>
 <p>Түгээмэл материалын хосын цэвэр ц.х.х. ба температурын хамаарлыг лабораторид нарийн хэмжсэн бөгөөд жишээлбэл NIST-ийн хүснэгтээс авч болно. Энэ нь зарим талаараа шугаман боловч бүрэн биш. K төрлийн түгээмэл термопар хромель–алюмель (хромель ≈ 90% никель/10% хром хайлш, алюмель ≈ 95% никель/2% хөнгөн цагаан/2% марганец/1% цахиур хайлш)-ийн 0 °C жишиг холбоосын температурт үндэслэсэн зарим хүснэгтэн утга:</p>
 <table class="caption-top table">
 <thead>
@@ -2240,7 +2244,7 @@ f(x) = \frac{1}{1 + 25x^2}
 </tr>
 </tbody>
 </table>
-<p><strong>17.20</strong> Халаасан ялтас дээрх янз бүрийн цэгүүдэд температурыг нарийн хэмжсэн (<a href="#tbl-p17-20" class="quarto-xref">Хүснэгт&nbsp;<span>17.3</span></a>). (а) <span class="math inline">\(x = 4\)</span>, <span class="math inline">\(y = 3.2\)</span>; (б) <span class="math inline">\(x = 4.3\)</span>, <span class="math inline">\(y = 2.7\)</span> дэх температурыг үнэлнэ үү.</p>
+<p><strong>17.20</strong> Халаасан ялтас дээрх янз бүрийн цэгүүдэд температурыг нарийн хэмжсэн (<a href="#tbl-p17-20" class="quarto-xref">Хүснэгт&nbsp;<span>17.3</span></a>). (a) <span class="math inline">\(x = 4\)</span>, <span class="math inline">\(y = 3.2\)</span>; (b) <span class="math inline">\(x = 4.3\)</span>, <span class="math inline">\(y = 2.7\)</span> дэх температурыг үнэлнэ үү.</p>
 <div id="tbl-p17-20" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-p17-20-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2357,8 +2361,8 @@ f(x) = \frac{1}{1 + 25x^2}
 <p><span class="math display">\[
 y = 10e^{-x/5}
 \]</span></p>
-<p>-аас тооцоолсон <span class="math inline">\(y\)</span> утгуудаар туршиж, <span class="math inline">\(x = 3\)</span> дэх <span class="math inline">\(y\)</span>-ийг интерполяцилна уу. Интерполяцийнхаа хувийн алдааг тооцоолж харуулна уу.</p>
-<p><strong>17.23</strong> Дараах өгөгдөл өндөр нарийвчлалтай хэмжсэн хүснэгтээс авсан. Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 3.5\)</span> дээрх <span class="math inline">\(y\)</span>-ийг үнэлнэ үү. Бүх цэгийг зөв эрэмбэлж, төгсгөлөг хуваасан ялгаврын хүснэгт байгуулна уу. Олон гишүүнт яг утга гаргана гэдгийг анхаарна уу. Таны бодолт үр дүн яг болохыг батлах ёстой.</p>
+<p>томьёогоор тооцоолсон <span class="math inline">\(y\)</span> утгуудаар туршиж, <span class="math inline">\(x = 3\)</span> дэх <span class="math inline">\(y\)</span>-ийг интерполяцилна уу. Интерполяцийнхаа хувийн алдааг тооцоолж харуулна уу.</p>
+<p><strong>17.23</strong> Дараах өгөгдөл өндөр нарийвчлалтай хэмжсэн хүснэгтээс авсан. Ньютоны интерполяцийн олон гишүүнтээр <span class="math inline">\(x = 3.5\)</span> дээрх <span class="math inline">\(y\)</span>-ийг үнэлнэ үү. Бүх цэгийг зөв эрэмбэлж, төгсгөлөг хуваагдсан ялгаврын хүснэгт байгуулна уу. Олон гишүүнт яг утга гаргана гэдгийг анхаарна уу. Таны бодолт үр дүн яг болохыг батлах ёстой.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2553,6 +2557,15 @@ White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
 Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
 </div>
 </div>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>2020 оны утга нь АНУ-ын Хүн амын тооллогын товчооны төсөөлөл.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Карл Давид Толме Рунге (Carl David Tolmé Runge, 1856–1927) — Германы математикч, физикч, спектроскопич.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 414-р хуудсанд <span class="math inline">\(f(6) = 1.5\)</span> гэж хэвлэжээ. Хүснэгтийн бусад бүх утга <span class="math inline">\(f(x) = 3.6/x\)</span>-тэй таарах тул <span class="math inline">\(3.6/6 = 0.6\)</span> болгож зассан.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 414-р хуудсанд <span class="math inline">\(200\)</span> МПа гэж хэвлэжээ. Хүснэгтийн эзэлхүүн, энтропийн утгууд нь <span class="math inline">\(2\)</span> МПа даралт дахь хэт халсан уурынх (<span class="math inline">\(225\)</span>, <span class="math inline">\(250\)</span>, <span class="math inline">\(300\)</span> °C) тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->

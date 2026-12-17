@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -467,7 +467,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -485,7 +485,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Давталтын аргууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Итерацийн аргууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -578,7 +578,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./22.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны утгын бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -590,7 +590,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын утгатай бодлого</span></span></a>
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй бодлого</span></span></a>
   </div>
 </li>
       </ul>
@@ -688,7 +688,7 @@ window.Quarto = {
   <li><a href="#sec-3-5-2" id="toc-sec-3-5-2" class="nav-link" data-scroll-target="#sec-3-5-2"><span class="header-section-number">3.5.2</span> Функц хүлээн авдаг функцүүд (Function Functions)</a></li>
   <li><a href="#sec-3-5-3" id="toc-sec-3-5-3" class="nav-link" data-scroll-target="#sec-3-5-3"><span class="header-section-number">3.5.3</span> Параметр дамжуулах (<code>*args</code> ба <code>**kwargs</code>)</a></li>
   </ul></li>
-  <li><a href="#sec-3-6" id="toc-sec-3-6" class="nav-link" data-scroll-target="#sec-3-6"><span class="header-section-number">3.6</span> Жишээ судалгаа: Банжи үсрэгчийн хурд</a></li>
+  <li><a href="#sec-3-6" id="toc-sec-3-6" class="nav-link" data-scroll-target="#sec-3-6"><span class="header-section-number">3.6</span> Тохиолдлын судалгаа: Банжи үсрэгчийн хурд</a></li>
   <li><a href="#sec-ch3-problems" id="toc-sec-ch3-problems" class="nav-link" data-scroll-target="#sec-ch3-problems"><span class="header-section-number">3.7</span> Бодлогууд</a></li>
   </ul>
 </nav>
@@ -750,13 +750,13 @@ window.Quarto = {
 <p><span class="math display">\[
 v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 \]</span></p>
-<p>Энэ томьёог давтан ашиглан хурдыг хугацааны функцээр тооцоолж болно. Гэхдээ сайн нарийвчлал авахын тулд маш олон жижиг <span class="math inline">\(\Delta t\)</span> алхам хийх хэрэгтэй. Үүнийг гараар хийх нь маш их ажил, цаг хугацаа шаардана. Харин Python-ийн тусламжтайгаар ийм тооцоог амархан гүйцэтгэж болно.</p>
+<p>Энэ томьёог давтан ашиглан хурдыг хугацааны функцээр тооцоолж болно. Гэхдээ сайн үнэн зөв үр дүн авахын тулд маш олон жижиг <span class="math inline">\(\Delta t\)</span> алхам хийх хэрэгтэй. Үүнийг гараар хийх нь маш их ажил, цаг хугацаа шаардана. Харин Python-ийн тусламжтайгаар ийм тооцоог амархан гүйцэтгэж болно.</p>
 <p>Иймд бидний одоогийн асуудал бол үүнийг хэрхэн хийхээ олох явдал юм. Энэ бүлэгт Python скрипт файлыг ашиглан ийм шийд гаргах аргыг дэлгэрэнгүй танилцуулна.</p>
 <hr>
 </section>
 <section id="sec-3-1" class="level2" data-number="3.1">
 <h2 data-number="3.1" class="anchored" data-anchor-id="sec-3-1"><span class="header-section-number">3.1</span> Python скрипт файлууд</h2>
-<p>2-р бүлэгт үзсэнчлэн Spyder/IPython-ийн хөгжүүлэлтийн нэгдсэн орчинд (IDE) ажиллах нийтлэг арга бол IPython Console-д командыг нэг бүрчлэн бичих явдал юм. Харин Editor цонхонд Python скрипт бичих нь өөр, давуу талтай арга бөгөөд Python-ийн бодлого бодох боломжийг ихээр тэлдэг. Python скрипт нь нэг командаар ажиллуулж болох командуудын цуваа юм. Python скриптийг <code>.py</code> өргөтгөлтэй файл болгон хадгална. Скрипт нь ихэвчлэн командуудаас болон функц гэж нэрлэгддэг, командуудыг багцалсан программын бүтцээс бүрдэнэ.</p>
+<p><a href="2.html" class="quarto-xref"><span>2</span></a>-р бүлэгт үзсэнчлэн Spyder/IPython-ийн хөгжүүлэлтийн нэгдсэн орчинд (IDE) ажиллах нийтлэг арга бол IPython Console-д командыг нэг бүрчлэн бичих явдал юм. Харин Editor цонхонд Python скрипт бичих нь өөр, давуу талтай арга бөгөөд Python-ийн бодлого бодох боломжийг ихээр тэлдэг. Python скрипт нь нэг командаар ажиллуулж болох командуудын цуваа юм. Python скриптийг <code>.py</code> өргөтгөлтэй файл болгон хадгална. Скрипт нь ихэвчлэн командуудаас болон функц гэж нэрлэгддэг, командуудыг багцалсан программын бүтцээс бүрдэнэ.</p>
 <section id="sec-3-1-1" class="level3" data-number="3.1.1">
 <h3 data-number="3.1.1" class="anchored" data-anchor-id="sec-3-1-1"><span class="header-section-number">3.1.1</span> Python скриптүүд</h3>
 <p><strong>Скрипт</strong> гэдэг нь файлд хадгалсан Python командуудын цуглуулга юм. Тэдгээр командыг нэгээс олон удаа гүйцэтгэх хэрэгтэй үед скрипт ашигтай. Мөн алдаа гаргасан үед Console-д бүх командыг дахин бичихийн оронд скриптийг засаж, хадгалаад дахин ажиллуулахад хялбар. Скриптийг Editor цонхны дээд хэсэгт байгаа Run товчийг дарж, <code>F5</code> товч дарж, эсвэл цэснээс Run → Run гэж сонгон ажиллуулна.</p>
@@ -806,7 +806,7 @@ v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 </section>
 <section id="sec-3-1-2" class="level3" data-number="3.1.2">
 <h3 data-number="3.1.2" class="anchored" data-anchor-id="sec-3-1-2"><span class="header-section-number">3.1.2</span> Python функцүүд</h3>
-<p><strong>Функц</strong> нь оролтын аргумент хүлээн авч үр дүн буцаадаг Python скрипт юм. Функцийг Python-ийн өөр командаас, өөрөөр хэлбэл функцийн тодорхойлолтын гаднаас дуудаж (invoke, “call”) ажиллуулна. Функцийн кодыг бусад скрипт командын хооронд оруулж болно, эсвэл тусдаа <code>.py</code> файлд хадгалж болно. Функцийг таних ёстой бол түүнийг эхлээд ажиллуулсан байх хэрэгтэй. Python-ийн функц нь MATLAB, C/C++, Visual Basic, VBA,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Fortran зэрэг хэлний хэрэглэгчийн функцтэй төстэй. Python функцийн ерөнхий бичиглэл:</p>
+<p><strong>Функц</strong> нь оролтын аргумент хүлээн авч үр дүн буцаадаг Python скрипт юм. Функцийг Python-ийн өөр командаас, өөрөөр хэлбэл функцийн тодорхойлолтын гаднаас дуудаж (invoke, «call») ажиллуулна. Функцийн кодыг бусад скрипт командын хооронд оруулж болно, эсвэл тусдаа <code>.py</code> файлд хадгалж болно. Функцийг таних ёстой бол түүнийг эхлээд ажиллуулсан байх хэрэгтэй. Python-ийн функц нь MATLAB, C/C++, Visual Basic, VBA,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Fortran зэрэг хэлний хэрэглэгчийн функцтэй төстэй. Python функцийн ерөнхий бичиглэл:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> function_name(arguments):</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">""" docstring: функцийн тайлбар """</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># тооцооллын командууд (4 зайгаар догол мөр авна)</span></span>
@@ -845,12 +845,12 @@ v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>freefall(<span class="dv">12</span>, <span class="fl">68.1</span>, <span class="fl">0.25</span>)   <span class="co"># 50.608007473466444</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><code>freefall</code>-тэй төстэй хэрэглэгчийн функцийн давуу тал нь аргументын өөр утгаар олон дахин дуудаж болох явдал юм. Жишээлбэл, 100 кг-ын үсрэгчийн 8 секундийн дараах хурдыг ижил эсэргүүцлийн коэффициентээр олъё:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co">'velocity = {0:g} m/s'</span>.<span class="bu">format</span>(freefall(<span class="dv">8</span>, <span class="dv">100</span>, <span class="fl">0.25</span>))  <span class="co"># 'velocity = 53.1749 m/s'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Энд <code>g</code> формат ашигласан. Энэ нь анхдагчаар 6 мэдэгдэхүйц цифртэй ерөнхий формат бөгөөд <span class="math inline">\(10^{-4}\)</span>-өөс <span class="math inline">\(10^6\)</span> хүртэл завсарт <code>f</code> форматыг, түүнээс гадна <code>e</code> форматыг ашигладаг. Docstring-ийн тайлбарыг харахын тулд:</p>
+<p>Энд <code>g</code> формат ашигласан. Энэ нь анхдагчаар 6 утгатай цифртэй ерөнхий формат бөгөөд <span class="math inline">\(10^{-4}\)</span>-өөс <span class="math inline">\(10^6\)</span> хүртэл завсарт <code>f</code> форматыг, түүнээс гадна <code>e</code> форматыг ашигладаг. Docstring-ийн тайлбарыг харахын тулд:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(freefall.__doc__)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Дараах бичвэр гарна:</p>
-<pre class="text"><code>function freefall: computes bungee jumper velocity with second-order drag
-input arguments:
-t = time (s), m = mass (kg), cd = drag coefficient (kg/m) returns velocity</code></pre>
+<pre class="text"><code>    Банжи үсрэгчийн хурдыг хоёрдугаар эрэмбийн эсэргүүцэлтэйгээр бодно.
+    Оролт: t - хугацаа (с), m - масс (кг), cd - эсэргүүцлийн коэф. (кг/м)
+    Гаралт: хурд (м/с)</code></pre>
 <p>Энэ жишээний төгсгөлд Console-д <code>g</code> гэж бичвэл нэмэлт алдааны текстийн хамт <code>NameError: name 'g' is not defined</code> гэсэн алдааны мэдээлэл гарна. Функцийн дотор <code>g</code> нь SciPy-ийн утгыг (9.80665) авсан ч Console-ийн ажлын талбарт утгагүй. Энэ нь Жишээ 3.1-ийн төгсгөлд тэмдэглэснээр функц ба ерөнхий скрипт кодын хоорондох чухал ялгаа юм. Функц доторх хувьсагчид <em>локал</em> (local) байх ба функц ажиллаж дууссаны дараа устдаг. Харин скриптийн хувьсагчид скрипт ажиллаж дууссаны дараа ч оршин тогтнодог.</p>
 </div>
 </div>
@@ -869,7 +869,7 @@ t = time (s), m = mass (kg), cd = drag coefficient (kg/m) returns velocity</code
 </section>
 <section id="sec-3-1-3" class="level3" data-number="3.1.3">
 <h3 data-number="3.1.3" class="anchored" data-anchor-id="sec-3-1-3"><span class="header-section-number">3.1.3</span> Хувьсагчийн үйлчлэх хүрээ (Variable Scope)</h3>
-<p>Python хувьсагч нь <strong>үйлчлэх хүрээ (scope)</strong> гэсэн шинж чанартай. Энэ нь хувьсагч өвөрмөц нэр, утгатайгаар оршдог тооцооллын орчныг заана. Ихэвчлэн хувьсагчийн үйлчлэх хүрээ нь Python скрипт/IPython Console-той холбоотой ажлын талбар, эсвэл функцийн дотор хязгаарлагдана. Энэ нь программист өөр өөр орчинд санамсаргүй нэг нэр өгснөөс үүдэх төөрөгдөл, алдаанаас сэргийлнэ. IPython Console-д шууд команд өгч тодорхойлсон хувьсагчид ерөнхий Python ажлын талбарт орно. Хувьсагчийн нэрийг Console-д бичиж утгыг нь харж болно. Мөн Console-ийн дээд талд байх Variable Explorer цонхноос мэдээллийг харж болно. Жишээлбэл, дээрх <code>stats</code> функцийн жишээнд <code>y</code> нь Console-д тодорхойлогдсон тул Variable Explorer-т харагдана:</p>
+<p>Python хувьсагч нь <strong>үйлчлэх хүрээ (scope)</strong> гэсэн шинж чанартай. Энэ нь хувьсагч цор ганц нэр, утгатайгаар оршдог тооцооллын орчныг заана. Ихэвчлэн хувьсагчийн үйлчлэх хүрээ нь Python скрипт/IPython Console-той холбоотой ажлын талбар, эсвэл функцийн дотор хязгаарлагдана. Энэ нь программист өөр өөр орчинд санамсаргүй нэг нэр өгснөөс үүдэх төөрөгдөл, алдаанаас сэргийлнэ. IPython Console-д шууд команд өгч тодорхойлсон хувьсагчид ерөнхий Python ажлын талбарт орно. Хувьсагчийн нэрийг Console-д бичиж утгыг нь харж болно. Мөн Console-ийн дээд талд байх Variable Explorer цонхноос мэдээллийг харж болно. Жишээлбэл, дээрх <code>stats</code> функцийн жишээнд <code>y</code> нь Console-д тодорхойлогдсон тул Variable Explorer-т харагдана:</p>
 <p><img src="image/fig-3-11.png" class="img-fluid"></p>
 <p>Локал ба ажлын талбарын хувьсагчдын харилцааг илүү сайн ойлгох хэрэгтэй. Эхлээд хоёр тоог нэмэх энгийн функц ба скриптийг авч үзье:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> adder(a, b):</span>
@@ -882,12 +882,12 @@ t = time (s), m = mass (kg), cd = drag coefficient (kg/m) returns velocity</code
 <span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> <span class="dv">5</span></span>
 <span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'sum = '</span>, adder(c, d))</span>
 <span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'s = '</span>, s)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Editor сүүлийн мөрийг “undefined name s” гэсэн алдааны мэдээлэлтэй анхааруулах тэмдгээр шууд тэмдэглэнэ. <code>s</code> хувьсагч нь <code>adder</code> функцэд локал бөгөөд ерөнхий скриптээс харагдахгүй. Тэр мөрийг устгаад скриптийг ажиллуулбал Console-д дараах үр дүн гарна:</p>
+<p>Editor сүүлийн мөрийг «undefined name s» гэсэн алдааны мэдээлэлтэй анхааруулах тэмдгээр шууд тэмдэглэнэ. <code>s</code> хувьсагч нь <code>adder</code> функцэд локал бөгөөд ерөнхий скриптээс харагдахгүй. Тэр мөрийг устгаад скриптийг ажиллуулбал Console-д дараах үр дүн гарна:</p>
 <pre class="text"><code>x = 88
 sum = 6</code></pre>
 <p>Эндээс функц дотроос ажлын талбарын <code>x</code> хувьсагчийг харж болохыг мэдэж болно. Өөрөөр хэлбэл функцээс ажлын талбар руу дээш харж болох боловч ажлын талбараас функц руу доош харж болохгүй. Олон функцтэй өөр нэг жишээг үзье.</p>
 <ul>
-<li><strong>Орон нутгийн хувьсагч (Local):</strong> Функц дотор үүссэн хувьсагчид (жишээ нь <code>freefall</code> доторх <code>g</code>, эсвэл <code>adder</code> доторх <code>s</code>) зөвхөн тухайн функц дотроо л оршин тогтнох бөгөөд функц ажиллаж дуусахад устана. Гаднаас эсвэл өөр функцээс хандахыг оролдвол <code>NameError</code> алдаа гарна.</li>
+<li><strong>Локал хувьсагч (Local):</strong> Функц дотор үүссэн хувьсагчид (жишээ нь <code>freefall</code> доторх <code>g</code>, эсвэл <code>adder</code> доторх <code>s</code>) зөвхөн тухайн функц дотроо л оршин тогтнох бөгөөд функц ажиллаж дуусахад устана. Гаднаас эсвэл өөр функцээс хандахыг оролдвол <code>NameError</code> алдаа гарна.</li>
 <li><strong>Глобал хувьсагч (Global / Workspace):</strong> Скриптийн үндсэн хэсэг эсвэл Console дээр тодорхойлсон хувьсагчийг функц дотроос уншиж харж болно (дээшээ харж болно, доошоо харж болохгүй). Python-ийн ажлын талбарын хувьсагчид <em>глобал</em> үйлчлэх хүрээтэй гэж дүгнэнэ.</li>
 <li><strong><code>global</code> түлхүүр үг:</strong> Функц дотор үүсгэсэн хувьсагчийн үйлчлэх хүрээг локалаас глобал болгох шаардлагатай бол <code>global x</code> гэж зарлаж болно. Дээрх <code>adder</code> функцийг өөрчилсөн дараах жишээг үз: <code>x</code>-ийн утга функц дотор оноогдсон ч функцийн дараах скриптэд хүртээмжтэй болно.</li>
 <li><strong>Давхарлагдсан функц (Nested functions):</strong> Нэг функц (<code>fun1</code>) дотор өөр функц (<code>fun2</code>) тодорхойлсон бол доторх <code>fun2</code> функц нь зөвхөн <code>fun1</code> дотроо л дуудагдах боломжтой. Эдгээр жишээ нь бодит биш байж болох ч үйлчлэх хүрээний гол ойлголтыг харуулна. Хамгийн энгийн программаас бусад бүхнийг Python-д бичихдээ үйлчлэх хүрээг үргэлж санаж байх ёстой.</li>
@@ -901,7 +901,7 @@ sum = 6</code></pre>
 <span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'sum ='</span>, adder(<span class="dv">1</span>, <span class="dv">5</span>))  <span class="co"># sum = 6</span></span>
 <span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'x ='</span>, x)              <span class="co"># x = 88 (global зарласан тул гадна харагдана)</span></span>
 <span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Олон функцийн орон нутгийн хувьсагчид бие биедээ харагдахгүй:</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Олон функцийн локал хувьсагчид бие биедээ харагдахгүй:</span></span>
 <span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> sgnsqr(x):</span>
@@ -1123,8 +1123,8 @@ Temperature in degF is   98.6</code></pre>
 <p>Python нь нэгээс олон логик нөхцлийг шалгахын тулд логик оператор ашиглахыг ч зөвшөөрдөг. Бид дараах гурвыг онцлоно:</p>
 <ul>
 <li><strong><code>not</code></strong>: Илэрхийллийн логик үгүйсгэл хийнэ. <code>not expression</code> нь илэрхийлэл үнэн бол худал, худал бол үнэн утга өгнө.</li>
-<li><strong><code>and</code></strong>: Хоёр илэрхийллийн логик нийлбэр (conjunction). <code>expression1 and expression2</code> нь хоёр илэрхийлэл хоёулаа үнэн бол үнэн, аль нэг буюу хоёулаа худал бол худал болно.</li>
-<li><strong><code>or</code></strong>: Хоёр илэрхийллийн логик сонголт (disjunction). <code>expression1 or expression2</code> нь аль нэг буюу хоёулаа үнэн бол үнэн, хоёулаа худал бол худал болно.</li>
+<li><strong><code>and</code></strong>: Хоёр илэрхийллийн логик үржвэр (conjunction). <code>expression1 and expression2</code> нь хоёр илэрхийлэл хоёулаа үнэн бол үнэн, аль нэг буюу хоёулаа худал бол худал болно.</li>
+<li><strong><code>or</code></strong>: Хоёр илэрхийллийн логик нийлбэр (disjunction). <code>expression1 or expression2</code> нь аль нэг буюу хоёулаа үнэн бол үнэн, хоёулаа худал бол худал болно.</li>
 </ul>
 <p><a href="#tbl-3-2" class="quarto-xref"><span>3.2</span></a>-р хүснэгтэд оператор бүрийн бүх боломжит үр дүнг нэгтгэн үзүүлэв. Арифметик үйлдлийн адил логик үйлдэл ч гүйцэтгэх эрэмбэтэй. Өндрөөс нам руу: <code>not</code>, <code>and</code>, <code>or</code>. Ижил эрэмбийн операторуудын хувьд Python зүүнээс баруун тийш гүйцэтгэнэ. Арифметик операторын адил хаалт ашиглан эрэмбийг өөрчилж болно.</p>
 <div id="tbl-3-2" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1298,7 +1298,7 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> <span class="dv">0</span></span>
 <span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
 <span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>        s <span class="op">=</span> s <span class="op">+</span> (i <span class="op">+</span> <span class="dv">1</span>)</span>
-<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Давталт дуусахад i ='</span>, i)</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'i at end of for loop = '</span>, i)</span>
 <span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> s</span>
 <span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(sumint(<span class="dv">10</span>))  <span class="co"># давталтын төгсгөлд i = 9, нийлбэр = 55</span></span>
@@ -1356,10 +1356,10 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a>    y[i] <span class="op">=</span> np.cos(t)</span>
 <span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Векторчилсон илүү үр ашигтай хэлбэр</span></span>
-<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.arange(<span class="fl">0.0</span>, <span class="fl">50.02</span>, <span class="fl">0.02</span>)</span>
+<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.arange(<span class="fl">0.0</span>, <span class="fl">5.02</span>, <span class="fl">0.02</span>)</span>
 <span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.cos(t)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><code>for</code> давталт нь хоосон <code>y</code> массивыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(50\)</span> хүртэл жигд зайтай <span class="math inline">\(\cos(t)\)</span>-ийн 251 утгаар дүүргэнэ. Үүнийг векторчилсон кодоор мөн хийж болно. Илүү төвөгтэй кодын хувьд векторчлах арга нь тодорхой биш байж болно. Гэхдээ массив, матрицтай <code>for</code> давталт хэрэглэх бүрдээ векторчлалыг үргэлж авч үзэх хэрэгтэй.</p>
-<p><strong>Санах ойг урьдчилан хуваарилах.</strong> Python массивын шинэ элемент үүссэн үед хэмжээг автоматаар өөрчилдөггүй. Жишээлбэл, өмнөх кодын <code>y = np.zeros(251)</code> мөрийг хасвал код ажиллахгүй бөгөөд Editor-т “undefined variable y” гэсэн алдаа харуулна. Өмнөх кодод бид <code>y</code> массивыг <code>np.zeros</code> функцээр урьдчилан үүсгэсэн. Энэ массивын шаардлагатай хэмжээг урьдчилан тодорхойлох ёстой байсан.</p>
+<p><code>for</code> давталт нь хоосон <code>y</code> массивыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(5\)</span> хүртэл жигд зайтай <span class="math inline">\(\cos(t)\)</span>-ийн 251 утгаар дүүргэнэ.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Үүнийг векторчилсон кодоор мөн хийж болно. Илүү төвөгтэй кодын хувьд векторчлах арга нь тодорхой биш байж болно. Гэхдээ массив, матрицтай <code>for</code> давталт хэрэглэх бүрдээ векторчлалыг үргэлж авч үзэх хэрэгтэй.</p>
+<p><strong>Санах ойг урьдчилан хуваарилах.</strong> Python массивын шинэ элемент үүссэн үед хэмжээг автоматаар өөрчилдөггүй. Жишээлбэл, өмнөх кодын <code>y = np.zeros(251)</code> мөрийг хасвал код ажиллахгүй бөгөөд Editor-т «undefined variable y» гэсэн алдаа харуулна. Өмнөх кодод бид <code>y</code> массивыг <code>np.zeros</code> функцээр урьдчилан үүсгэсэн. Энэ массивын шаардлагатай хэмжээг урьдчилан тодорхойлох ёстой байсан.</p>
 <p>Өөр нэг арга нь <code>np.append</code> функцээр <code>y</code>-ийн хэмжээг элемент бүрээр нэмэгдүүлэх явдал:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> np.array(<span class="dv">0</span>)</span>
@@ -1376,7 +1376,7 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> x <span class="op">-</span> <span class="dv">3</span></span>
 <span id="cb43-4"><a href="#cb43-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(x)</span>
 <span id="cb43-5"><a href="#cb43-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Гаралт: 5, 2, -1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Дараагийн <code>while</code> шалгалт худал болж давталтаас гарахаас өмнө <span class="math inline">\(-1\)</span> харагдсаныг анхаарна уу.</p>
+<p>Дараагийн <code>while</code> шалгалт худал болж давталтаас гарахаас өмнө <span class="math inline">\(-1\)</span> харагдсаныг анхаарна уу.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
 <p><strong>Давталтын нэмэлт боломжууд.</strong> <code>for</code> ба <code>while</code> давталтыг уян хатан болгох хэд хэдэн өөрчлөлт бий. Хамгийн чухал нь <code>break</code> команд юм. Fortran, Visual Basic зэрэг бусад хэл давталтын кодын аль ч хэсгээс давталтаас гарахыг зөвшөөрдөг. Python-д ийм суурилагдсан боломж байхгүй ч <code>if</code> команд, <code>break</code>-ийг нэмэх замаар үүнтэй адил үйлдлийг хийж болно. Үүнийг <code>while...break</code> бүтэц гэж нэрлэж болно. <code>break</code> командыг <code>for</code> давталтаас эрт гарахад ашиглаж болно. Ерөнхий бичиглэл:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb44"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="va">True</span>:</span>
 <span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a>    statements</span>
@@ -1417,8 +1417,8 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb45-25"><a href="#cb45-25" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> x <span class="op">-</span> <span class="dv">5</span></span>
 <span id="cb45-26"><a href="#cb45-26" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> x <span class="op">&lt;</span> <span class="dv">0</span>: <span class="cf">break</span></span>
 <span id="cb45-27"><a href="#cb45-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)  <span class="co"># -5</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Давталт нь <code>x</code> -ийг өөрчилж,<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> <code>if</code> шалгалт эцэст нь үнэн болохыг анхаарна уу. Энэ скриптийг ажиллуулахад Console-д <code>-5</code> гарна. Хоёр дахь жишээ нь <code>if</code> шалгалтыг давталтын төгсгөлд оруулсан posttest давталт. Үр дүн нь өмнөхтэй ижил боловч энэ давталт өмнөхөөсөө нэг удаа цөөн давтагдана. Хоёр жишээнд <code>print</code> команд догол мөргүй тул давталтаас гадна оршино. Хэрэв <code>print(x)</code>-ийг давталтын дотор (догол мөртэй) бичсэн бол Console-д <code>100, 95, 90, …, 5, 0, -5</code> гарна.</p>
-<p>Pretest, midtest, posttest гурван давталтын бүтэц үнэндээ ижил. Өөрөөр хэлбэл <code>if...break</code> командыг хаана тавихаас хамаарч pretest, midtest эсвэл posttest давталт болно. Fortran, Visual Basic зэрэг хэлний зохиогчид <code>while</code> бүтэц гэх мэт ерөнхий давталтын бусад хэлбэрээс энэ бүтцийг илүүд үзсэн нь ийм энгийн байдалтай холбоотой.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>Давталт нь <code>x</code>-ийг өөрчилж,<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> <code>if</code> шалгалт эцэст нь үнэн болохыг анхаарна уу. Энэ скриптийг ажиллуулахад Console-д <code>-5</code> гарна. Хоёр дахь жишээ нь <code>if</code> шалгалтыг давталтын төгсгөлд оруулсан posttest давталт. Үр дүн нь өмнөхтэй ижил боловч энэ давталт өмнөхөөсөө нэг удаа цөөн давтагдана. Хоёр жишээнд <code>print</code> команд догол мөргүй тул давталтаас гадна оршино. Хэрэв <code>print(x)</code>-ийг давталтын дотор (догол мөртэй) бичсэн бол Console-д <code>95, 90, …, 5, 0, -5</code> гарна.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p>Pretest, midtest, posttest гурван давталтын бүтэц үнэндээ ижил. Өөрөөр хэлбэл <code>if...break</code> командыг хаана тавихаас хамаарч pretest, midtest эсвэл posttest давталт болно. Fortran, Visual Basic зэрэг хэлний зохиогчид <code>while</code> бүтэц гэх мэт ерөнхий давталтын бусад хэлбэрээс энэ бүтцийг илүүд үзсэн нь ийм энгийн байдалтай холбоотой.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
 <p><code>continue</code> командын жишээ доор байна. <code>random.normalvariate(100, 20)</code> функц нь дундаж нь 100, стандарт хазайлт нь 20 бүхий хэвийн тархалтаас санамсаргүй тоо гаргана. Үүсгэсэн тоо 100-аас бага бол <code>continue</code> команд дараагийн тооцоог алгасаж давталтыг шинэчлэн эхлүүлнэ. Хэрэв <code>x</code> нь 100-тай тэнцүү эсвэл их (<span class="math inline">\(&gt;=\)</span>) бол <code>i</code> нэмэгдэж, <code>s</code> нийлбэр нь <code>x</code>-ийг нэмж хуримтлуулна. Арван удаа нэмсний дараа давталт дуусч, арван тооны дундажийг тооцоолж Console-д харуулна. Нэг удаагийн гүйцэтгэлийн үр дүн нь жишээлбэл <code>111.92167734130621</code> байж болно.</p>
 <p><code>for</code> болон <code>while</code> давталт хоёулаа <code>else</code> хэсэгтэй байж болно. Бид номонд үүнийг ховор хэрэглэх ч бүрэн байх үүднээс дурдав. Давталт бүрийн <code>else</code>-тэй ерөнхий бичиглэл:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb46"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> item <span class="kw">in</span> iterable_object:</span>
@@ -1453,7 +1453,7 @@ Temperature in degF is   98.6</code></pre>
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Зорилго.</strong> <span class="math inline">\(f(x) = ax^2 + bx + c = 0\)</span> квадрат тэгшитгэлийн бодит болон комплекс язгуурыг <span class="math inline">\(x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)</span> томьёогоор (мөн <span class="math inline">\(a=0\)</span> тусгай тохиолдлыг оролцуулан) олох функц бичих.</p>
-<p><strong>Бодолт.</strong> Дээрээс доош загварчлах (top-down design) арга нь язгуурыг бодох алгоритмын алдааг засахад тохиромжтой. Энэ нь эхлээд нарийвчлалгүй ерөнхий бүтцийг боловсруулж, дараа нь алгоритмыг нарийвчилдаг арга юм. Эхлээд <span class="math inline">\(a\)</span> параметр тэг байвал “тусгай” тохиолдол, жишээ нь ганц язгуур эсвэл тривиаль утга гарна. Үгүй бол квадрат тэгшитгэлийн ердийн томьёог хэрэглэнэ гэдгийг ойлгоно. “Ерөнхий дүр зураг”-ыг дараах байдлаар программчилж болно:</p>
+<p><strong>Бодолт.</strong> Дээрээс доош загварчлах (top-down design) арга нь язгуурыг бодох алгоритмын алдааг засахад тохиромжтой. Энэ нь эхлээд нарийн ширийнийг орхиж ерөнхий бүтцийг боловсруулж, дараа нь алгоритмыг нарийвчилдаг арга юм. Эхлээд <span class="math inline">\(a\)</span> параметр тэг байвал «тусгай» тохиолдол, жишээ нь ганц язгуур эсвэл тривиаль утга гарна. Үгүй бол квадрат тэгшитгэлийн ердийн томьёог хэрэглэнэ гэдгийг ойлгоно. «Ерөнхий дүр зураг»-ыг дараах байдлаар программчилж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb47"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> quadroots(a, b, c):</span>
 <span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a><span class="co">    quadroots: квадрат тэгшитгэлийн язгуурууд</span></span>
@@ -1462,9 +1462,9 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb47-6"><a href="#cb47-6" aria-hidden="true" tabindex="-1"></a><span class="co">    b = нэгдүгээр эрэмбийн коэффициент</span></span>
 <span id="cb47-7"><a href="#cb47-7" aria-hidden="true" tabindex="-1"></a><span class="co">    c = тэг эрэмбийн коэффициент</span></span>
 <span id="cb47-8"><a href="#cb47-8" aria-hidden="true" tabindex="-1"></a><span class="co">    r1: нэгдүгээр язгуурын бодит хэсэг</span></span>
-<span id="cb47-9"><a href="#cb47-9" aria-hidden="true" tabindex="-1"></a><span class="co">    i1: нэгдүгээр язгуурын хуурмаг хэсэг</span></span>
+<span id="cb47-9"><a href="#cb47-9" aria-hidden="true" tabindex="-1"></a><span class="co">    i1: нэгдүгээр язгуурын төсөөллийн хэсэг</span></span>
 <span id="cb47-10"><a href="#cb47-10" aria-hidden="true" tabindex="-1"></a><span class="co">    r2: хоёрдугаар язгуурын бодит хэсэг</span></span>
-<span id="cb47-11"><a href="#cb47-11" aria-hidden="true" tabindex="-1"></a><span class="co">    i2: хоёрдугаар язгуурын хуурмаг хэсэг</span></span>
+<span id="cb47-11"><a href="#cb47-11" aria-hidden="true" tabindex="-1"></a><span class="co">    i2: хоёрдугаар язгуурын төсөөллийн хэсэг</span></span>
 <span id="cb47-12"><a href="#cb47-12" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb47-13"><a href="#cb47-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> a <span class="op">==</span> <span class="dv">0</span>:</span>
 <span id="cb47-14"><a href="#cb47-14" aria-hidden="true" tabindex="-1"></a>        <span class="co"># тусгай тохиолдлууд</span></span>
@@ -1496,12 +1496,12 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb49-13"><a href="#cb49-13" aria-hidden="true" tabindex="-1"></a>    r2 <span class="op">=</span> r1</span>
 <span id="cb49-14"><a href="#cb49-14" aria-hidden="true" tabindex="-1"></a>    i2 <span class="op">=</span> <span class="op">-</span>i1</span>
 <span id="cb49-15"><a href="#cb49-15" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> r1, i1, r2, i2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Эдгээр блокыг энгийн “ерөнхий дүр зураг”-ын бүтцэд буцаан орлуулбал эцсийн үр дүн гарна:</p>
+<p>Эдгээр блокыг энгийн «ерөнхий дүр зураг»-ын бүтцэд буцаан орлуулбал эцсийн үр дүн гарна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb50"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> quadroots(a, b, c):</span>
 <span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb50-3"><a href="#cb50-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Квадрат тэгшитгэлийн бодит болон комплекс язгуурыг олно.</span></span>
 <span id="cb50-4"><a href="#cb50-4" aria-hidden="true" tabindex="-1"></a><span class="co">    Оролт: a, b, c коэффициентүүд</span></span>
-<span id="cb50-5"><a href="#cb50-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт: r1, i1, r2, i2 (1 ба 2-р язгуурын бодит ба хуурмаг хэсэг)</span></span>
+<span id="cb50-5"><a href="#cb50-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Гаралт: r1, i1, r2, i2 (1 ба 2-р язгуурын бодит ба төсөөллийн хэсэг)</span></span>
 <span id="cb50-6"><a href="#cb50-6" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
 <span id="cb50-7"><a href="#cb50-7" aria-hidden="true" tabindex="-1"></a>    <span class="im">import</span> math</span>
 <span id="cb50-8"><a href="#cb50-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> a <span class="op">==</span> <span class="dv">0</span>:</span>
@@ -1510,7 +1510,7 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb50-11"><a href="#cb50-11" aria-hidden="true" tabindex="-1"></a>            r1 <span class="op">=</span> <span class="op">-</span>c <span class="op">/</span> b</span>
 <span id="cb50-12"><a href="#cb50-12" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> r1</span>
 <span id="cb50-13"><a href="#cb50-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>:</span>
-<span id="cb50-14"><a href="#cb50-14" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">'Тривиаль шийд. Дахин оролдоно уу.'</span>)</span>
+<span id="cb50-14"><a href="#cb50-14" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">'Trivial solution. Try again.'</span>)</span>
 <span id="cb50-15"><a href="#cb50-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
 <span id="cb50-16"><a href="#cb50-16" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Квадрат тэгшитгэлийн томьёо</span></span>
 <span id="cb50-17"><a href="#cb50-17" aria-hidden="true" tabindex="-1"></a>        d <span class="op">=</span> b<span class="op">**</span><span class="dv">2</span> <span class="op">-</span> <span class="dv">4</span> <span class="op">*</span> a <span class="op">*</span> c</span>
@@ -1532,7 +1532,7 @@ Temperature in degF is   98.6</code></pre>
 <span id="cb50-33"><a href="#cb50-33" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">1</span>)  <span class="co"># (-0.5, 0.8660254037844386, -0.5, -0.8660254037844386)</span></span>
 <span id="cb50-34"><a href="#cb50-34" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">1</span>)  <span class="co"># (-0.20871215252208009, 0, -4.7912878474779195, 0)</span></span>
 <span id="cb50-35"><a href="#cb50-35" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">0</span>, <span class="dv">5</span>, <span class="dv">1</span>)  <span class="co"># -0.2</span></span>
-<span id="cb50-36"><a href="#cb50-36" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)  <span class="co"># Тривиаль шийд. Дахин оролдоно уу.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb50-36"><a href="#cb50-36" aria-hidden="true" tabindex="-1"></a>quadroots(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)  <span class="co"># Trivial solution. Try again.</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Тохиолдол бүрт тохирох үр дүнг өгөхийн тулд <code>return</code> командуудыг хэрхэн байрлуулснаас анхаарна уу. Догол мөр нь үндсэн логик бүтцийг тодорхой болгож байгаа нь харагдана. Мэдээж Python энэ догол мөрийг заавал шаарддаг.</p>
 </div>
 </div>
@@ -1688,9 +1688,9 @@ v(t) = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)
 </section>
 <section id="sec-3-5-3" class="level3" data-number="3.5.3">
 <h3 data-number="3.5.3" class="anchored" data-anchor-id="sec-3-5-3"><span class="header-section-number">3.5.3</span> Параметр дамжуулах (<code>*args</code> ба <code>**kwargs</code>)</h3>
-<p>1-р бүлгийг санавал математик загварын гишүүдийг хамаарагч ба үл хамаарах хувьсагч, параметр, албадагч функц гэсэн ангилалд хуваадаг. Банжи үсрэгчийн загварт хурд (<span class="math inline">\(v\)</span>) нь хамаарагч хувьсагч, хугацаа (<span class="math inline">\(t\)</span>) нь үл хамаарах хувьсагч, масс (<span class="math inline">\(m\)</span>) ба чирэлтийн коэффициент (<span class="math inline">\(c_d\)</span>) нь параметр, чөлөөт уналтын хурдатгал (<span class="math inline">\(g\)</span>) нь албадагч функц юм. Ийм загварын биеийг параметр ба албадагч функцийг өөрчлөх үед хамаарагч хувьсагч хэрхэн өөрчлөгдөхийг ажиглах мэдрэмжийн шинжилгээ (sensitivity analysis) буюу тохиолдлын судалгаагаар (case study) судлах нь түгээмэл.</p>
-<p>3.6-р жишээнд бид <code>funcavg</code> функц хүлээн авдаг функц боловсруулж, параметрийг <span class="math inline">\(m = 68.1\text{ кг}\)</span>, <span class="math inline">\(c_d = 0.25\text{ кг/м}\)</span> гэж тогтоосон тохиолдолд банжи үсрэгчийн дундаж хурдыг тодорхойлсон. Одоо ижил функцийг өөр параметрээр шинжлэх хэрэгтэй гэж үзье. Мэдээж тохиолдол бүрт функцийг шинэ утгаар дахин бичиж болох ч зүгээр л параметрийг өөрчлөх нь дээр.</p>
-<p>3.5.1-д үзсэнээр функцэд параметрийг аргумент болгон оруулж болно. Функцийн <code>def</code> мөрөнд анхдагч утга өгвөл тэдгээрийг нэрээр нь, мөн заагаагүй аргументын дараа дурын дарааллаар зааж өгч болно. Үүнийг түлхүүр үгийн (keyword) аргумент гэнэ. Жишээлбэл, өмнөх хэсгийн <code>func</code> функцэд параметрийг функцийн дотор тодорхойлох оронд дараах байдлаар бичиж болно:</p>
+<p><a href="1.html" class="quarto-xref"><span>1</span></a>-р бүлгийг санавал математик загварын гишүүдийг хамаарагч ба үл хамаарах хувьсагч, параметр, албадах функц гэсэн ангилалд хуваадаг. Банжи үсрэгчийн загварт хурд (<span class="math inline">\(v\)</span>) нь хамаарагч хувьсагч, хугацаа (<span class="math inline">\(t\)</span>) нь үл хамаарах хувьсагч, масс (<span class="math inline">\(m\)</span>) ба эсэргүүцлийн коэффициент (<span class="math inline">\(c_d\)</span>) нь параметр, чөлөөт уналтын хурдатгал (<span class="math inline">\(g\)</span>) нь албадах функц юм. Ийм загварын төлөв байдлыг параметр ба албадах функцийг өөрчлөх үед хамаарагч хувьсагч хэрхэн өөрчлөгдөхийг ажиглах мэдрэмжийн шинжилгээ (sensitivity analysis) буюу тохиолдлын судалгаагаар (case study) судлах нь түгээмэл.</p>
+<p>3.6-р жишээнд бид <code>funcavg</code> функц хүлээн авдаг функц боловсруулж, параметрийг <span class="math inline">\(m = 68.1\text{ кг}\)</span>, <span class="math inline">\(c_d = 0.25\text{ кг/м}\)</span><a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a> гэж тогтоосон тохиолдолд банжи үсрэгчийн дундаж хурдыг тодорхойлсон. Одоо ижил функцийг өөр параметрээр шинжлэх хэрэгтэй гэж үзье. Мэдээж тохиолдол бүрт функцийг шинэ утгаар дахин бичиж болох ч зүгээр л параметрийг өөрчлөх нь дээр.</p>
+<p><a href="#sec-3-5-1" class="quarto-xref"><span>3.5.1</span></a>-р хэсэгт үзсэнээр функцэд параметрийг аргумент болгон оруулж болно. Функцийн <code>def</code> мөрөнд анхдагч утга өгвөл тэдгээрийг нэрээр нь, мөн заагаагүй аргументын дараа дурын дарааллаар зааж өгч болно. Үүнийг түлхүүр үгийн (keyword) аргумент гэнэ. Жишээлбэл, өмнөх хэсгийн <code>func</code> функцэд параметрийг функцийн дотор тодорхойлох оронд дараах байдлаар бичиж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb67"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb67-1"><a href="#cb67-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb67-2"><a href="#cb67-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> func(t, m<span class="op">=</span><span class="dv">70</span>, cd<span class="op">=</span><span class="fl">0.25</span>):</span>
 <span id="cb67-3"><a href="#cb67-3" aria-hidden="true" tabindex="-1"></a>    g <span class="op">=</span> <span class="fl">9.81</span></span>
@@ -1735,7 +1735,7 @@ v(t) = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)
 </section>
 </section>
 <section id="sec-3-6" class="level2" data-number="3.6">
-<h2 data-number="3.6" class="anchored" data-anchor-id="sec-3-6"><span class="header-section-number">3.6</span> Жишээ судалгаа: Банжи үсрэгчийн хурд</h2>
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-3-6"><span class="header-section-number">3.6</span> Тохиолдлын судалгаа: Банжи үсрэгчийн хурд</h2>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1754,7 +1754,7 @@ v(t) = \sqrt{\frac{mg}{c_d}}\tanh\left(\sqrt{\frac{c_d g}{m}}\,t\right)
 <p><span class="math display">\[
 v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 \]</span></p>
-<p>Сайн нарийвчлалд хүрэхийн тулд жижиг алхам ашигладаг гэдгийг санаарай. Иймд анхны хугацаанаас эцсийн хугацаа хүртэл томьёог давтан хэрэглэх хэрэгтэй болно. Тэгэхээр бодлогыг бодох алгоритм давталт дээр суурилна.</p>
+<p>Сайн үнэн зөв байдалд хүрэхийн тулд жижиг алхам ашигладаг гэдгийг санаарай. Иймд анхны хугацаанаас эцсийн хугацаа хүртэл томьёог давтан хэрэглэх хэрэгтэй болно. Тэгэхээр бодлогыг бодох алгоритм давталт дээр суурилна.</p>
 <p><strong>Бодолт.</strong> Тооцоог <span class="math inline">\(t = 0\)</span>-ээс эхлүүлж <span class="math inline">\(\Delta t = 0.5\text{ с}\)</span> хугацааны алхмаар <span class="math inline">\(t = 12\text{ с}\)</span>-ийн хурдыг таамаглая. Тэгвэл давтах тэгшитгэлийг 24 удаа хэрэглэх хэрэгтэй:</p>
 <p><span class="math display">\[
 n = \frac{12}{0.5} = 24
@@ -1776,7 +1776,7 @@ n = \frac{12}{0.5} = 24
 <span id="cb71-13"><a href="#cb71-13" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-14"><a href="#cb71-14" aria-hidden="true" tabindex="-1"></a>velocity1(<span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)    <span class="co"># 50.92590783030664</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Дээрх кодод <code>n</code>-д олгохоос өмнө <code>int</code> функцээр тооцоог таслан бүхэл тоо болгосныг анхаараарай. Учир нь дараагийн командын <code>range</code> төрөл нь бүхэл тоон аргумент шаарддаг.</p>
-<p>Аналитик шийдийн жинхэнэ утга нь ойролцоогоор 50.6175 (3.1-р жишээг үз). Илүү нарийвчлалтай тоон үр дүн авахын тулд <code>dt</code>-ийн утгыг хавьгүй бага авч үзье:</p>
+<p>Аналитик шийдийн жинхэнэ утга нь ойролцоогоор 50.6175 (3.1-р жишээг үз). Илүү үнэн зөв тоон үр дүн авахын тулд <code>dt</code>-ийн утгыг хавьгүй бага авч үзье:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb72"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>velocity1(<span class="fl">0.001</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)  <span class="co"># 50.61812389135902</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Энэ функцийг программчлах нь энгийн ч алдаанаас бүрэн хамгаалсан биш. <span class="math inline">\((t_f - t_i)/dt\)</span> харьцаа бүхэл тоотой ойролцоо биш байж болно. Иймд <code>for</code> давталтыг <code>while</code> давталтаар сольж эцсийн алхмыг яг төгсгөлийн хугацаанд таарахаар тохируулж болно.</p>
 <p><strong>2-р алхам (<code>while</code> давталттай <code>velocity2</code>):</strong> <span class="math inline">\((t_f - t_i)/\Delta t\)</span> бүхэл тоонд хуваагдахгүй үед (жишээ нь <span class="math inline">\(\Delta t = 0.35\)</span>) сүүлийн алхмыг автоматаар богиносгож <span class="math inline">\(t_f\)</span> цэгт яг хүргэнэ. Үүний тулд дараах кодыг:</p>
@@ -1810,7 +1810,7 @@ n = \frac{12}{0.5} = 24
 <span id="cb75-13"><a href="#cb75-13" aria-hidden="true" tabindex="-1"></a>velocity2(<span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)   <span class="co"># 50.92590783030664</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Шинэ хувилбарын үр дүн ижил туршилтанд <code>for</code> давталттай хувилбартай адил байх ёстой бөгөөд бодит байдал дээр тийм байна. Мөн <span class="math inline">\(t_f - t_i\)</span>-д бүхлээрээ хуваагдахгүй алхам хэрэглэж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb76"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb76-1"><a href="#cb76-1" aria-hidden="true" tabindex="-1"></a>velocity2(<span class="fl">0.35</span>, <span class="dv">0</span>, <span class="dv">12</span>, <span class="dv">0</span>)  <span class="co"># 50.83478844076012</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Үр дүн бага зэрэг өөр. Учир нь алхмын хэмжээ өөрчлөгдөхөд шийдийн ойролцоо утга өөрчлөгддөг. Гэхдээ алгоритм бүрэн хамгаалагдаагүй хэвээр гэдгийг анхаараарай. Жишээлбэл, хэрэглэгч алхмын хэмжээг тооцооны завсараас илүү, жишээ нь <span class="math inline">\(t_f - t_i = 5\)</span> үед <span class="math inline">\(dt = 20\)</span> гэж андуурч оруулж болно. Иймд ийм алдааг “барьж” хэрэглэгчид засах боломж олгох алдаа шалгалтыг кодод оруулах нь зүйтэй.</p>
+<p>Үр дүн бага зэрэг өөр. Учир нь алхмын хэмжээ өөрчлөгдөхөд шийдийн ойролцоо утга өөрчлөгддөг. Гэхдээ алгоритм бүрэн хамгаалагдаагүй хэвээр гэдгийг анхаараарай. Жишээлбэл, хэрэглэгч алхмын хэмжээг тооцооны завсараас илүү, жишээ нь <span class="math inline">\(t_f - t_i = 5\)</span> үед <span class="math inline">\(dt = 20\)</span> гэж андуурч оруулж болно. Иймд ийм алдааг «барьж» хэрэглэгчид засах боломж олгох алдаа шалгалтыг кодод оруулах нь зүйтэй.</p>
 <p><strong>3-р алхам (Ерөнхий <code>odesimp</code>):</strong> Эцэст нь дээрх код ерөнхий биш гэдгийг ойлгох хэрэгтэй. Өөрөөр хэлбэл банжи үсрэгчийн хурд гэсэн тодорхой бодлогыг бодохоор бичигдсэн. Зөвхөн банжи үсрэгчид бус, дурын нэгдүгээр эрэмбийн дифференциал тэгшитгэл бодож чадах ерөнхий функц болгоё. Банжи үсрэгчийн жишээнд хамаарах хэсгүүдийг (дифференциал тэгшитгэлийг тодорхойлсон дэд функцийг оролцуулан) хасч, шийдийн аргын үндсэн шинжийг хадгална. Дараа нь дифференциал тэгшитгэлийг функц, жишээ нь lambda функцээр тодорхойлж, нэрийг нь <code>odesimp</code>-ийн эхний аргумент болгон дамжуулж банжи үсрэгчийн жишээг бодож болно. Жишээлбэл, <span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(y = 10\)</span> байх <span class="math inline">\(\frac{dy}{dt} = -0.1y\)</span> тэгшитгэлийн аналитик шийд нь <span class="math inline">\(y = 10e^{-0.1t}\)</span> тул <span class="math inline">\(t = 5\)</span> үед <span class="math inline">\(y(5) = 10e^{-0.1(5)} = 6.0653\)</span> байна. Үүнийг <code>odesimp</code>-ээр тоон аргаар олж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb77"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb77-1"><a href="#cb77-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> odesimp(dydt, dt, ti, tf, yi):</span>
 <span id="cb77-2"><a href="#cb77-2" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> y <span class="op">=</span> yi<span class="op">;</span> h <span class="op">=</span> dt</span>
@@ -1832,7 +1832,7 @@ n = \frac{12}{0.5} = 24
 <p>Эндээс <code>odesimp</code> функцийг өөрчлөхгүйгээр өөр функцийг шинжилж болохыг харж болно.</p>
 <p><strong>4-р алхам (Параметр дамжуулдаг <code>odesimp2</code>):</strong> Эцэст нь <code>*args</code>-ийг ашиглан параметр дамжуулах боломжийг олгож, эцсийн бөгөөд илүү сайн хувилбарыг боловсруулж болно. Үүний тулд <code>odesimp</code> функцээс <code>odesimp2</code> функцийг доор үзүүлсэн байдлаар үүсгэнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb78"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb78-1"><a href="#cb78-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> odesimp2(dydt, dt, ti, tf, yi, <span class="op">*</span>args):</span>
-<span id="cb78-2"><a href="#cb78-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Эйлерийн аргаар дурын нэгдүгээр эрэмбийн ОДТ бодох ерөнхий функц."""</span></span>
+<span id="cb78-2"><a href="#cb78-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Эйлерийн аргаар дурын нэгдүгээр эрэмбийн ЕДТ бодох ерөнхий функц."""</span></span>
 <span id="cb78-3"><a href="#cb78-3" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> ti<span class="op">;</span> y <span class="op">=</span> yi<span class="op">;</span> h <span class="op">=</span> dt</span>
 <span id="cb78-4"><a href="#cb78-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
 <span id="cb78-5"><a href="#cb78-5" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> t <span class="op">+</span> dt <span class="op">&gt;</span> tf:</span>
@@ -1855,7 +1855,7 @@ n = \frac{12}{0.5} = 24
 </section>
 <section id="sec-ch3-problems" class="level2" data-number="3.7">
 <h2 data-number="3.7" class="anchored" data-anchor-id="sec-ch3-problems"><span class="header-section-number">3.7</span> Бодлогууд</h2>
-<p><strong>3.1</strong> <a href="#fig-p3-1" class="quarto-xref"><span>3.4</span></a>-р зураг конус ёроолтой цилиндр савыг харуулж байна. Шингэний түвшин маш бага, конус хэсэгт байвал эзлэхүүн нь зөвхөн конус хэлбэртэй шингэний эзлэхүүн болно. Түвшин дунд зэрэг, цилиндр хэсэгт байвал нийт эзлэхүүн нь дүүрсэн конус хэсэг ба хэсэгчлэн дүүрсэн цилиндр хэсгийн нийлбэр юм. Савны радиус <span class="math inline">\(R\)</span> болон шингэний гүн <span class="math inline">\(d\)</span> өгөгдсөн үед савны шингэний эзлэхүүнийг бодох Python функцийг шийдвэр гаргах бүтэц ашиглан бич. Сав нь конус хэсгийн өндөр <span class="math inline">\(R\)</span>, цилиндр хэсгийн өндөр <span class="math inline">\(2R\)</span> байхаар зохиогдсон. Гүн <span class="math inline">\(3R\)</span>-ээс бага бүх тохиолдолд функц шингэний эзлэхүүнийг буцаахаар зохио. Хэрэв <span class="math inline">\(d &gt; 3R\)</span> бол <code>"Overtop"</code> гэсэн алдааны мэдээлэл буцаа. Функцээ дараах оролтын өгөгдлөөр шалга:</p>
+<p><strong>3.1</strong> <a href="#fig-p3-1" class="quarto-xref"><span>3.4</span></a>-р зураг конус ёроолтой цилиндр савыг харуулж байна. Шингэний түвшин маш бага, конус хэсэгт байвал эзэлхүүн нь зөвхөн конус хэлбэртэй шингэний эзэлхүүн болно. Түвшин дунд зэрэг, цилиндр хэсэгт байвал нийт эзэлхүүн нь дүүрсэн конус хэсэг ба хэсэгчлэн дүүрсэн цилиндр хэсгийн нийлбэр юм. Савны радиус <span class="math inline">\(R\)</span> болон шингэний гүн <span class="math inline">\(d\)</span> өгөгдсөн үед савны шингэний эзэлхүүнийг бодох Python функцийг шийдвэр гаргах бүтэц ашиглан бич. Сав нь конус хэсгийн өндөр <span class="math inline">\(R\)</span>, цилиндр хэсгийн өндөр <span class="math inline">\(2R\)</span> байхаар зохиогдсон. Гүн <span class="math inline">\(3R\)</span>-ээс бага бүх тохиолдолд функц шингэний эзэлхүүнийг буцаахаар зохио. Хэрэв <span class="math inline">\(d &gt; 3R\)</span> бол <code>"Overtop"</code> гэсэн алдааны мэдээлэл буцаа. Функцээ дараах оролтын өгөгдлөөр шалга:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2166,16 +2166,16 @@ u_y(x) = -\frac{5}{6}\left[\langle x - 0\rangle^4 - \langle x - 5\rangle^4\right
 </figcaption>
 </figure>
 </div>
-<p><strong>3.11</strong> Хэвтээ цилиндр савны (<span class="math inline">\(r\)</span> радиустай, <span class="math inline">\(L\)</span> урттай) шингэний эзлэхүүн нь <span class="math inline">\(h\)</span> гүнээс:</p>
+<p><strong>3.11</strong> Хэвтээ цилиндр савны (<span class="math inline">\(r\)</span> радиустай, <span class="math inline">\(L\)</span> урттай) шингэний эзэлхүүн нь <span class="math inline">\(h\)</span> гүнээс:</p>
 <p><span class="math display">\[
 V = \left[r^2\cos^{-1}\left(\frac{r - h}{r}\right) - (r - h)\sqrt{2rh - h^2}\right]L
 \]</span></p>
-<p>томьёогоор хамаарна. Эзлэхүүн ба гүнийн графикийг байгуулах Python функц боловсруул. Функцийн эхний мөрүүд дараах байдалтай:</p>
+<p>томьёогоор хамаарна. Эзэлхүүн ба гүнийн графикийг байгуулах Python функц боловсруул. Функцийн эхний мөрүүд дараах байдалтай:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb81"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb81-1"><a href="#cb81-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb81-2"><a href="#cb81-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> cyltank(r, L, plot_title):</span>
 <span id="cb81-3"><a href="#cb81-3" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
 <span id="cb81-4"><a href="#cb81-4" aria-hidden="true" tabindex="-1"></a><span class="co">    хэвтээ цилиндр сав хоосноос дүүрэн болох</span></span>
-<span id="cb81-5"><a href="#cb81-5" aria-hidden="true" tabindex="-1"></a><span class="co">    хүртэлх шингэний эзлэхүүний</span></span>
+<span id="cb81-5"><a href="#cb81-5" aria-hidden="true" tabindex="-1"></a><span class="co">    хүртэлх шингэний эзэлхүүний</span></span>
 <span id="cb81-6"><a href="#cb81-6" aria-hidden="true" tabindex="-1"></a><span class="co">    графикийг байгуулна</span></span>
 <span id="cb81-7"><a href="#cb81-7" aria-hidden="true" tabindex="-1"></a><span class="co">    оролт:</span></span>
 <span id="cb81-8"><a href="#cb81-8" aria-hidden="true" tabindex="-1"></a><span class="co">    r = савны дотоод радиус</span></span>
@@ -2193,16 +2193,16 @@ V = \left[r^2\cos^{-1}\left(\frac{r - h}{r}\right) - (r - h)\sqrt{2rh - h^2}\rig
 <span id="cb83-6"><a href="#cb83-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, ni <span class="op">+</span> <span class="dv">1</span>):</span>
 <span id="cb83-7"><a href="#cb83-7" aria-hidden="true" tabindex="-1"></a>    t[i] <span class="op">=</span> t[i <span class="op">-</span> <span class="dv">1</span>] <span class="op">+</span> (tend <span class="op">-</span> tstart) <span class="op">/</span> ni</span>
 <span id="cb83-8"><a href="#cb83-8" aria-hidden="true" tabindex="-1"></a>    y[i] <span class="op">=</span> <span class="dv">12</span> <span class="op">+</span> <span class="dv">6</span> <span class="op">*</span> np.cos(<span class="dv">2</span> <span class="op">*</span> np.pi <span class="op">*</span> t[i] <span class="op">/</span> (tend <span class="op">-</span> tstart))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>3.13</strong> “Хувааж дундажлах” арга<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> нь дурын эерэг тооны квадрат язгуурыг ойролцоолох эртний давтамжит арга бөгөөд <span class="math inline">\(a\)</span> тооны хувьд дараах байдлаар томьёолно:</p>
+<p><strong>3.13</strong> «Хувааж дундажлах» арга<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a> нь дурын эерэг тооны квадрат язгуурыг ойролцоолох эртний итерацийн арга бөгөөд <span class="math inline">\(a\)</span> тооны хувьд дараах байдлаар томьёолно:</p>
 <p><span class="math display">\[
 x_{i+1} = \frac{x_i + a/x_i}{2}
 \]</span></p>
-<p>үүнд дэд тэмдэг нь <span class="math inline">\(i\)</span>-ээс <span class="math inline">\(i+1\)</span> давталтыг заана. Давталт бүрийн харьцангуй өөрчлөлтийг дараах байдлаар тодорхойлно:</p>
+<p>үүнд дэд тэмдэг нь <span class="math inline">\(i\)</span>-ээс <span class="math inline">\(i+1\)</span> дэх итерацийг заана. Итераци бүрийн харьцангуй өөрчлөлтийг дараах байдлаар тодорхойлно:</p>
 <p><span class="math display">\[
 \varepsilon_{i+1} = \left|\frac{x_{i+1} - x_i}{x_{i+1}}\right| \times 100\%
 \]</span></p>
-<p><code>while...break</code> давталт дээр суурилсан сайн бүтэцлэгдсэн Python функц бич. Харьцангуй өөрчлөлт заасан хүлцэлээс бага болтол давталтыг үргэлжлүүл. Хүлцлийг <span class="math inline">\(0.0001\%\)</span>, <span class="math inline">\(a\)</span>-г 2, 10, <span class="math inline">\(-3\)</span> утгаар шалга. <span class="math inline">\(a\)</span> сөрөг үед функц хуурмаг үр дүн буцаах ёстой. Жишээлбэл, <span class="math inline">\(-4\)</span> нь <span class="math inline">\(2j\)</span>-д ойролцоо утга буцаана.</p>
-<p><em>Зөвлөмж:</em> бодит утгыг <span class="math inline">\(1j\)</span>-ээр үржүүлснээр хуурмаг утга үүсгэж болно.</p>
+<p><code>while...break</code> давталт дээр суурилсан сайн бүтэцлэгдсэн Python функц бич. Харьцангуй өөрчлөлт заасан хүлцэлээс бага болтол давталтыг үргэлжлүүл. Хүлцлийг <span class="math inline">\(0.0001\%\)</span>, <span class="math inline">\(a\)</span>-г 2, 10, <span class="math inline">\(-3\)</span> утгаар шалга. <span class="math inline">\(a\)</span> сөрөг үед функц төсөөллийн үр дүн буцаах ёстой. Жишээлбэл, <span class="math inline">\(-4\)</span> нь <span class="math inline">\(2j\)</span>-д ойролцоо утга буцаана.</p>
+<p><em>Зөвлөмж:</em> бодит утгыг <span class="math inline">\(1j\)</span>-ээр үржүүлснээр төсөөллийн утга үүсгэж болно.</p>
 <p><strong>3.14</strong> Хамаарагч ба үл хамаарах хувьсагчийн хамаарлыг нэг тэгшитгэлээр хангалттай илэрхийлж чадахгүй үед хэсэгчилсэн функцийг заримдаа ашигладаг. Жишээлбэл, пуужингийн хурдыг дараах байдлаар тодорхойлж болно:</p>
 <p><span class="math display">\[
 v(t) = \begin{cases}
@@ -2218,7 +2218,7 @@ v(t) = \begin{cases}
 <p><strong>3.16</strong> Жилийн эхнээс өнгөрсөн хоногийн тоог тодорхойлох Python функц боловсруул. Функцийн тодорхойлолтын мөр нь дараах байдалтай байна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb84"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> days(mo, da, leap):</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>үүнд <code>mo</code> — сарын дугаар (1–12), <code>da</code> — өдрийн дугаар (1–31), <code>leap</code> — өндөр жил бол <code>True</code>, биш бол <code>False</code>.</p>
-<p><strong>3.17</strong> Барууны одоогийн тооллын өндөр жилийг тодорхойлох дүрэм сонирхолтой. Өндөр жил нь 4-т хуваагддаг жил бүр байх ч зууны зааг дээр (100-д хуваагддаг жил) зөвхөн 400-д хуваагдах жил өндөр жил болно. Тиймээс 1900 он өндөр жил биш, харин 2000 он өндөр жил байв. (Орчуулагчийн тэмдэглэл: англи эх номд эдгээр хоёр жилийн жишээ эсрэгээр бичигдсэн байдаг. Энд зөв бичлэгийг оруулав.) Оноо оролт болгон авч өндөр жил бол <code>True</code>, биш бол <code>False</code> буцаадаг Python функц боловсруул. Функцийн зөв ажиллагааг баталгаажуулахын тулд янз бүрийн оноор шалга.</p>
+<p><strong>3.17</strong> Барууны одоогийн тооллын өндөр жилийг тодорхойлох дүрэм сонирхолтой. Өндөр жил нь 4-т хуваагддаг жил бүр байх ч зууны зааг дээр (100-д хуваагддаг жил) зөвхөн 400-д хуваагдах жил өндөр жил болно. Тиймээс 1900 он өндөр жил биш, харин 2000 он өндөр жил байв.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a> Оноо оролт болгон авч өндөр жил бол <code>True</code>, биш бол <code>False</code> буцаадаг Python функц боловсруул. Функцийн зөв ажиллагааг баталгаажуулахын тулд янз бүрийн оноор шалга.</p>
 <p><strong>3.18</strong> Функцийн аргументтай, өөрөөр хэлбэл функц хүлээн авдаг (function-function) Python функц бич. Энэ функц дамжуулсан функцийн үл хамаарах хувьсагчийн хамгийн бага ба хамгийн их утга дээрх утгуудын зөрүүг буцаана. Мөн функц заасан мужид дамжуулсан функцийн графикийг байгуулах ёстой. Функцээ дараах тохиолдлуудаар шалга:</p>
 <ul>
 <li><strong>(a)</strong> <span class="math inline">\(f(t) = 8e^{-0.25t}, \quad 0 \le t \le 6\pi\)</span></li>
@@ -2252,15 +2252,15 @@ v(t) = \begin{cases}
 <span id="cb86-21"><a href="#cb86-21" aria-hidden="true" tabindex="-1"></a>dt <span class="op">=</span> <span class="fl">1.6</span>       <span class="co"># интегралчлалын алхам, с</span></span>
 <span id="cb86-22"><a href="#cb86-22" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb86-23"><a href="#cb86-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Урьдчилсан тооцооллууд</span></span>
-<span id="cb86-24"><a href="#cb86-24" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> r</span>
-<span id="cb86-25"><a href="#cb86-25" aria-hidden="true" tabindex="-1"></a>tgabs <span class="op">=</span> tg <span class="op">+</span> <span class="fl">273.15</span></span>
-<span id="cb86-26"><a href="#cb86-26" aria-hidden="true" tabindex="-1"></a>tambabs <span class="op">=</span> tamb <span class="op">+</span> <span class="fl">273.15</span></span>
-<span id="cb86-27"><a href="#cb86-27" aria-hidden="true" tabindex="-1"></a>ab <span class="op">=</span> np.pi <span class="op">*</span> d<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">4</span></span>
-<span id="cb86-28"><a href="#cb86-28" aria-hidden="true" tabindex="-1"></a>vb <span class="op">=</span> <span class="dv">4</span> <span class="op">/</span> <span class="dv">3</span> <span class="op">*</span> np.pi <span class="op">*</span> r<span class="op">**</span><span class="dv">3</span></span>
-<span id="cb86-29"><a href="#cb86-29" aria-hidden="true" tabindex="-1"></a>rhog <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tgabs</span>
-<span id="cb86-30"><a href="#cb86-30" aria-hidden="true" tabindex="-1"></a>rhoa <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tambabs</span>
-<span id="cb86-31"><a href="#cb86-31" aria-hidden="true" tabindex="-1"></a>mg <span class="op">=</span> rhog <span class="op">*</span> vb</span>
-<span id="cb86-32"><a href="#cb86-32" aria-hidden="true" tabindex="-1"></a>cdd <span class="op">=</span> rhoa <span class="op">*</span> ab <span class="op">*</span> cd <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb86-24"><a href="#cb86-24" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> r                 <span class="co"># бөмбөлгийн диаметр, м</span></span>
+<span id="cb86-25"><a href="#cb86-25" aria-hidden="true" tabindex="-1"></a>tgabs <span class="op">=</span> tg <span class="op">+</span> <span class="fl">273.15</span>       <span class="co"># хийн абсолют температур, К</span></span>
+<span id="cb86-26"><a href="#cb86-26" aria-hidden="true" tabindex="-1"></a>tambabs <span class="op">=</span> tamb <span class="op">+</span> <span class="fl">273.15</span>   <span class="co"># орчны агаарын абсолют температур, К</span></span>
+<span id="cb86-27"><a href="#cb86-27" aria-hidden="true" tabindex="-1"></a>ab <span class="op">=</span> np.pi <span class="op">*</span> d<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> <span class="dv">4</span>     <span class="co"># бөмбөлгийн хөндлөн огтлолын талбай, м**2</span></span>
+<span id="cb86-28"><a href="#cb86-28" aria-hidden="true" tabindex="-1"></a>vb <span class="op">=</span> <span class="dv">4</span> <span class="op">/</span> <span class="dv">3</span> <span class="op">*</span> np.pi <span class="op">*</span> r<span class="op">**</span><span class="dv">3</span> <span class="co"># бөмбөлгийн эзэлхүүн, м**3</span></span>
+<span id="cb86-29"><a href="#cb86-29" aria-hidden="true" tabindex="-1"></a>rhog <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tgabs   <span class="co"># хийн нягт, кг/м**3</span></span>
+<span id="cb86-30"><a href="#cb86-30" aria-hidden="true" tabindex="-1"></a>rhoa <span class="op">=</span> p <span class="op">/</span> rgas <span class="op">/</span> tambabs <span class="co"># орчны агаарын нягт, кг/м**3</span></span>
+<span id="cb86-31"><a href="#cb86-31" aria-hidden="true" tabindex="-1"></a>mg <span class="op">=</span> rhog <span class="op">*</span> vb            <span class="co"># бөмбөлөг доторх хийн масс, кг</span></span>
+<span id="cb86-32"><a href="#cb86-32" aria-hidden="true" tabindex="-1"></a>cdd <span class="op">=</span> rhoa <span class="op">*</span> ab <span class="op">*</span> cd <span class="op">/</span> <span class="dv">2</span>  <span class="co"># хэмжээстэй эсэргүүцлийн коэффициент, кг/м</span></span>
 <span id="cb86-33"><a href="#cb86-33" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb86-34"><a href="#cb86-34" aria-hidden="true" tabindex="-1"></a><span class="co"># Шаардлагатай интегралчлалын алхмын тоог бод</span></span>
 <span id="cb86-35"><a href="#cb86-35" aria-hidden="true" tabindex="-1"></a><span class="co"># Хугацаа, хурд, өндрийн векторуудыг үүсгэ</span></span>
@@ -2602,13 +2602,13 @@ p(h) = p_i + \frac{P_{i+1} - P_i}{h_{i+1} - h_i}(h - h_i)
 <tr class="even">
 <td style="text-align: center;">12</td>
 <td style="text-align: left;"><code>ksi</code></td>
-<td style="text-align: left;">АНУ-д барилгын инженерчлэл (<code>psi</code>-тэй ижил)</td>
-<td style="text-align: center;">6894.76</td>
+<td style="text-align: left;">АНУ-д барилгын инженерчлэл (<span class="math inline">\(1\text{ ksi} = 1000\text{ psi}\)</span>)<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></td>
+<td style="text-align: center;">6894760</td>
 </tr>
 </tbody>
 </table>
 <p>Хэмжсэн бодит даралтын хувьд өөр нэг ялгаа бий. Дээрх хүснэгт нэгжийг Па руу хөрвүүлэх аргыг тайлбарлаж байгаа боловч нэг нэгжээр хэмжсэн даралтыг Па руу хөрвүүлэхтэй заавал адил биш. Энд хэмжүүрийн даралт (gauge pressure) ба үнэмлэхүй даралт (absolute pressure)-ын ойлголт гарч ирнэ. Хэмжүүрийн даралт нь орчны даралтаас дээш (эсвэл доош) даралт юм. Үнэмлэхүй даралт нь хэмжүүрийн даралт дээр орчны даралтыг нэмсэн утга. Жишээлбэл, <code>psig</code> нь хэмжүүрийн даралтыг, харин <code>psia</code> нь үнэмлэхүй даралтыг заана. Далайн түвшний хэвийн нөхцөлд <span class="math inline">\(\text{psia} = \text{psig} + 14.696\)</span>. Энэ бодлогод бид хэмжүүрийн болон үнэмлэхүй даралтын ялгааг тооцохгүйгээр бүх даралтыг авч үзнэ.</p>
-<p>Дээрх хүснэгтийн мэдээллийг нэгж хөрвүүлэх тооцоонд ашиглаж болно. Үүнийг хийх нэг арга бол нэгжийн кодыг ба харгалзах паскалийн тоог<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> индекс нь таарсан тусдаа массивуудад хадгалах явдал юм. Жишээлбэл:</p>
+<p>Дээрх хүснэгтийн мэдээллийг нэгж хөрвүүлэх тооцоонд ашиглаж болно. Үүнийг хийх нэг арга бол нэгжийн кодыг ба харгалзах паскалийн тоог<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a> индекс нь таарсан тусдаа массивуудад хадгалах явдал юм. Жишээлбэл:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb90"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb90-1"><a href="#cb90-1" aria-hidden="true" tabindex="-1"></a>U[<span class="dv">1</span>] <span class="op">=</span> <span class="st">'psi'</span>     C[<span class="dv">1</span>] <span class="op">=</span> <span class="fl">6894.76</span></span>
 <span id="cb90-2"><a href="#cb90-2" aria-hidden="true" tabindex="-1"></a>U[<span class="dv">2</span>] <span class="op">=</span> <span class="st">'atm'</span>     C[<span class="dv">2</span>] <span class="op">=</span> <span class="dv">101325</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Хүснэгтээс нэг нэгжийг нөгөө рүү хөрвүүлэх нь Па руу хөрвүүлж, дараа нь хүссэн нэгж рүү буцаан хөрвүүлэх замаар хийгдэнэ. Үүний ерөнхий томьёо:</p>
@@ -2804,10 +2804,16 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
 <li id="fn2"><p>Тэмдэглэл: <code>True</code>-ийн оронд 1, <code>False</code>-ийн оронд 0 тоог бас ашиглаж болно. Гэхдээ <code>True</code>, <code>False</code> нь илүү тодорхой тул бид тэдгээрийг илүүд үзнэ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn3"><p>Math модульд яг энэ тооцоог гүйцэтгэдэг <code>factorial</code> функц аль хэдийн бий.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn4"><p>Энэ нь чухал зарчмыг харуулж байна. Python-д ямар нэг команд, төрөл эсвэл функц хэрхэн ажилладаг талаар асуулт, эргэлзээ төрвөл түүнийг судлах туршилт (тест) зохион байгуул.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn5"><p>Python-д хувьсагчийг нэмэгдүүлэх, багасгах эрлийз оператор бий. <code>i = i + 1</code>-ийн оронд <code>i += 1</code>, <code>y = y - 1</code>-ийн оронд <code>y -= 1</code> гэж бичиж болно. <code>*</code> ба <code>/</code> операторыг ч мөн ингэж хэрэглэж болно.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn6"><p>Visual Basic (VBA) нь ерөнхий <code>Do...Loop</code>-ээс гадна <code>Do While...Loop</code>, <code>Do...Loop Until</code> бүтэцтэй. Эдгээр нь программистуудыг төөрөгдүүлэх хандлагатай тул олон хүн давталтын дотор <code>If...Exit Do</code> командтай, энгийн <code>Do...Loop</code>-г хэрэглэхийг зөвлөдөг. Энэ нь Python-ийн <code>if...break</code>-тэй дүйцнэ. MATLAB-д Python-ийнхтэй төстэй <code>while</code> давталт бий.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn7"><p>Энэ томьёог <span class="math inline">\(f(x) = 0\)</span> тэгшитгэлийг бодохын тулд Ньютоны аргыг <span class="math inline">\(f(x) = x^2 - a\)</span> функцэд хэрэглэж гаргаж авч болно. Ньютоны аргыг 6-р бүлэгт танилцуулна.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn8"><p>Паскаль (Па) нь даралтын SI нэгж бөгөөд ньютон/м² (Н/м²)-өөр тодорхойлогдоно.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 64-р хуудсанд мужийг 50 хүртэл гэж, векторчилсон кодыг <code>np.arange(0.0,50.02,0.02)</code> гэж хэвлэжээ. Давталт <span class="math inline">\(250 \times 0.02 = 5\)</span> хүртэл явдаг тул хоёр код ижил 251 утга өгөхөөр зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 65-р хуудсанд дараагийн <code>while</code> шалгалтыг үнэн (true) болно гэж хэвлэжээ. <span class="math inline">\(x = -1\)</span> үед <code>x &gt; 0</code> нөхцөл худал болж давталт зогсдог тул зассан.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Python-д хувьсагчийг нэмэгдүүлэх, багасгах хосолмол оператор бий. <code>i = i + 1</code>-ийн оронд <code>i += 1</code>, <code>y = y - 1</code>-ийн оронд <code>y -= 1</code> гэж бичиж болно. <code>*</code> ба <code>/</code> операторыг ч мөн ингэж хэрэглэж болно.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 66-р хуудсанд гаралтыг 100-аас эхлүүлж хэвлэжээ. <code>print(x)</code> нь <code>x = x - 5</code>-ын дараа байрладаг тул эхний утга нь 95 болохоор зассан.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Visual Basic (VBA) нь ерөнхий <code>Do...Loop</code>-ээс гадна <code>Do While...Loop</code>, <code>Do...Loop Until</code> бүтэцтэй. Эдгээр нь программистуудыг төөрөгдүүлэх хандлагатай тул олон хүн давталтын дотор <code>If...Exit Do</code> командтай, энгийн <code>Do...Loop</code>-г хэрэглэхийг зөвлөдөг. Энэ нь Python-ийн <code>if...break</code>-тэй дүйцнэ. MATLAB-д Python-ийнхтэй төстэй <code>while</code> давталт бий.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 73-р хуудсанд нэгжийг m/kg гэж хэвлэжээ. <span class="math inline">\(c_d\)</span>-ийн нэгж кг/м тул зассан.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>Энэ томьёог <span class="math inline">\(f(x) = 0\)</span> тэгшитгэлийг бодохын тулд Ньютоны аргыг <span class="math inline">\(f(x) = x^2 - a\)</span> функцэд хэрэглэж гаргаж авч болно. Ньютоны аргыг <a href="6.html" class="quarto-xref"><span>6</span></a>-р бүлэгт танилцуулна.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 80-р хуудсанд 400-д хуваагддаг жил өндөр жил биш, тиймээс 1900 он өндөр жил, 2000 он өндөр жил биш гэж хэвлэжээ. Григорийн тооллын дүрэм үүний эсрэг тул зассан.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn13"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 83-р хуудсанд ksi-г psi-тэй ижил, 6894.76 Па гэж хэвлэжээ. 1 ksi = 1000 psi тул 6 894 760 Па болгож зассан.<a href="#fnref13" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn14"><p>Паскаль (Па) нь даралтын SI нэгж бөгөөд ньютон/м² (Н/м²)-өөр тодорхойлогдоно.<a href="#fnref14" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 
