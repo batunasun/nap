@@ -29,7 +29,7 @@
 | Материал | Байршил | Ашиглах |
 |---|---|---|
 | Хэсэг бүрийн Colab дэвтэр (6) ба гарааны дэвтэр | [`notebooks/`](notebooks/) | Номын хэсэг бүрийн эхэнд байгаа **Open in Colab** товчоор шууд нээнэ |
-| Хавсралт F-ийн жишиг хүснэгт | [`sheets/nap_appendix_f_sheets_template.xlsx`](sheets/nap_appendix_f_sheets_template.xlsx) | Excel-д нээх, эсвэл Google Drive-д байршуулж Google Sheets-ээр нээх. Дулааны ЗУБ-ын хуудсанд *Iterative calculation* идэвхтэй байх ёстой. |
+| Хавсралт F-ийн жишиг хүснэгт | [`sheets/nap_appendix_f_sheets_template.xlsx`](sheets/nap_appendix_f_sheets_template.xlsx) | Excel-д нээх, эсвэл Google Drive-д байршуулж Google Sheets-ээр нээх. Дулааны захын нөхцөлтэй бодлогын хуудсанд *Iterative calculation* идэвхтэй байх ёстой. |
 
 ## Репозиторийн бүтэц
 

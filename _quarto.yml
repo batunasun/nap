@@ -9,7 +9,7 @@ lang: mn
 book:
   title: "Хэрэглээний тоон аргууд"
   subtitle: "Инженер, судлаачдад зориулсан Python хэл дээрх гарын авлага"
-  author: "Steven C. Chapra,Raymond P. Canale"
+  author: "Steven C. Chapra, David E. Clough"
 
   cover-image: image/cover.png
   # favicon: image/must-logo.png
