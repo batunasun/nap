@@ -590,7 +590,7 @@ Google Sheets болон Microsoft Excel хоёулаа IEEE-754 давхар н
 ## Бэлэн жишиг хүснэгт нээх, хуулах ба Excel рүү татах
 Энэ хавсралтын F.1–F.7 бүх жишээг (Эйлерийн арга ба *Data Table*, язгуур олох, матриц ба Гаусс–Зейдель, `LINEST` регресс, Симпсоны дүрэм, 1D ба 2D дулаан дамжууллын ЗНБ, Хойн ба RK4) багтаасан бэлэн хүснэгтийг хөтөч дээрээ шууд нээж турших эсвэл Microsoft Excel рүү татаж авах боломжтой:
 
-* [Google Sheets дээр үзэх (Viewer)](https://docs.google.com/spreadsheets/d/1fjgO9c5fHgDaffwpaL6-NA6LeZQRb8vFyC3YbpcPNko/edit?usp=sharing){target="_blank"}
-* [Өөрийн Google Drive руу шууд хуулж авах (Make a copy)](https://docs.google.com/spreadsheets/d/1fjgO9c5fHgDaffwpaL6-NA6LeZQRb8vFyC3YbpcPNko/copy){target="_blank"}
+* [Google Sheets дээр үзэх (Viewer)](https://docs.google.com/spreadsheets/d/1FHxhQrlmkPRMn0LM7WY79G8QI3-ZNZuwfhyqPiE_XOI/edit?usp=sharing){target="_blank"}
+* [Өөрийн Google Drive руу шууд хуулж авах (Make a copy)](https://docs.google.com/spreadsheets/d/1FHxhQrlmkPRMn0LM7WY79G8QI3-ZNZuwfhyqPiE_XOI/copy){target="_blank"}
 * **Microsoft Excel дээр ашиглах:** [`.xlsx` файлыг GitHub-аас шууд татах](https://github.com/batunasun/nap/raw/main/sheets/nap_appendix_f_sheets_template.xlsx), эсвэл дээрх холбоосоор нээгээд **File → Download → Microsoft Excel (.xlsx)** сонголтоор татаж авч шууд ажиллуулна (нээхдээ *Enable Editing* болон *Iterative calculation* идэвхтэй байгааг шалгаарай).
 :::
