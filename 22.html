@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -686,7 +686,7 @@ window.Quarto = {
   <li><a href="#sec-22-5-2" id="toc-sec-22-5-2" class="nav-link" data-scroll-target="#sec-22-5-2"><span class="header-section-number">22.5.2</span> Рунге–Куттын аргууд</a></li>
   <li><a href="#sec-22-5-3" id="toc-sec-22-5-3" class="nav-link" data-scroll-target="#sec-22-5-3"><span class="header-section-number">22.5.3</span> Python функц: <code>rk4sys</code></a></li>
   </ul></li>
-  <li><a href="#sec-22-6" id="toc-sec-22-6" class="nav-link" data-scroll-target="#sec-22-6"><span class="header-section-number">22.6</span> Тохиолдлын судалгаа: Махчин–идшийн загвар ба эмх замбараагүй байдал</a>
+  <li><a href="#sec-22-6" id="toc-sec-22-6" class="nav-link" data-scroll-target="#sec-22-6"><span class="header-section-number">22.6</span> Тохиолдлын судалгаа: Махчин–идшийн загвар ба хаос</a>
   <ul class="collapse">
   <li><a href="#суурь-мэдээлэл" id="toc-суурь-мэдээлэл" class="nav-link" data-scroll-target="#суурь-мэдээлэл">Суурь мэдээлэл</a></li>
   <li><a href="#бодлогын-өгөгдөл" id="toc-бодлогын-өгөгдөл" class="nav-link" data-scroll-target="#бодлогын-өгөгдөл">Бодлогын өгөгдөл</a></li>
@@ -2027,7 +2027,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 </section>
 </section>
 <section id="sec-22-6" class="level2" data-number="22.6">
-<h2 data-number="22.6" class="anchored" data-anchor-id="sec-22-6"><span class="header-section-number">22.6</span> Тохиолдлын судалгаа: Махчин–идшийн загвар ба эмх замбараагүй байдал</h2>
+<h2 data-number="22.6" class="anchored" data-anchor-id="sec-22-6"><span class="header-section-number">22.6</span> Тохиолдлын судалгаа: Махчин–идшийн загвар ба хаос</h2>
 <section id="суурь-мэдээлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="суурь-мэдээлэл">Суурь мэдээлэл</h3>
 <p>Инженер, эрдэмтэд шугаман бус ердийн дифференциал тэгшитгэлийн системтэй холбоотой янз бүрийн бодлоготой харьцдаг. Энэ тохиолдлын судалгаа эдгээр хэрэглээний хоёрт төвлөрнө. Эхнийх нь зүйлүүдийн харилцан үйлчлэлийг судлахад хэрэглэдэг махчин–идшийн загвартай холбоотой. Хоёр дахь нь агаар мандлыг загварчлахад хэрэглэдэг, шингэний динамикаас гаргасан тэгшитгэлүүд.</p>
@@ -2132,9 +2132,9 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 </figcaption>
 </figure>
 </div>
-<p>Ийм шийдийн сонирхолтой шинжийг <span class="math inline">\(x\)</span>-ийн анхны нөхцөлийг <span class="math inline">\(5\)</span>-аас <span class="math inline">\(5.001\)</span> болгон бага зэрэг өөрчилж дүрсэлж болно. Үр дүнг <a href="#fig-22-11" class="quarto-xref">Зураг&nbsp;<span>22.11</span></a><span></span>-д тасархай шугамаар давхарлав. Шийдүүд хэсэг хугацаанд бие биеэ дагах боловч ойролцоогоор <span class="math inline">\(t = 15\)</span> үед эрс салана. Иймд Лоренцын тэгшитгэл анхны нөхцөлдөө нэлээд мэдрэг болохыг харж болно. Ийм шийдийг тодорхойлоход <em>эмх замбараагүй</em> (chaotic) гэсэн нэр томьёо хэрэглэдэг. Лоренц анхны судалгаандаа үүгээр урт хугацааны цаг агаарын урьдчилсан мэдээ боломжгүй биш юмаа гэхэд хэцүү гэсэн дүгнэлтэд хүрсэн!</p>
+<p>Ийм шийдийн сонирхолтой шинжийг <span class="math inline">\(x\)</span>-ийн анхны нөхцөлийг <span class="math inline">\(5\)</span>-аас <span class="math inline">\(5.001\)</span> болгон бага зэрэг өөрчилж дүрсэлж болно. Үр дүнг <a href="#fig-22-11" class="quarto-xref">Зураг&nbsp;<span>22.11</span></a><span></span>-д тасархай шугамаар давхарлав. Шийдүүд хэсэг хугацаанд бие биеэ дагах боловч ойролцоогоор <span class="math inline">\(t = 15\)</span> үед эрс салана. Иймд Лоренцын тэгшитгэл анхны нөхцөлдөө нэлээд мэдрэг болохыг харж болно. Ийм шийдийг тодорхойлоход <em>хаост</em> (chaotic) гэсэн нэр томьёо хэрэглэдэг. Лоренц анхны судалгаандаа үүгээр урт хугацааны цаг агаарын урьдчилсан мэдээ боломжгүй биш юмаа гэхэд хэцүү гэсэн дүгнэлтэд хүрсэн!</p>
 <p>Динамик системийн анхны нөхцөлийн бага хазайлтад мэдрэг чанарыг заримдаа <em>эрвээхэйн нөлөө</em> (butterfly effect) гэдэг. Санаа нь эрвээхэйн далавчны дэвэлт агаар мандалд өчүүхэн өөрчлөлт өдөөж, эцсийн дүндээ хар салхи, циклон зэрэг том хэмжээний цаг агаарын үзэгдэлд хүргэж болно гэсэн юм.</p>
-<p>Хугацааны цувааны график эмх замбараагүй боловч фазын хавтгайн график суурь бүтцийг илчилж чадна. Гурван хамаарагч хувьсагчтай тул проекцууд үүсгэж болно. <a href="#fig-22-12" class="quarto-xref">Зураг&nbsp;<span>22.12</span></a> <span class="math inline">\(xy\)</span>, <span class="math inline">\(xz\)</span>, <span class="math inline">\(yz\)</span> хавтгай дээрх проекцыг харуулна. Фазын хавтгайн өнцгөөс ажиглахад хэв маяг, бүтэц хэрхэн гарч ирдгийг анзаар. Шийд хоёр эгзэгтэй цэг мэт санагдах зүйлийн эргэн тойронд тойрог зам үүсгэнэ. Ийм шугаман бус системийг судалдаг математикчдын хэллэгээр эдгээр цэгийг <em>гайхалтай аттрактор</em> (strange attractor) гэнэ.</p>
+<p>Хугацааны цувааны график хаост шинжтэй боловч фазын хавтгайн график суурь бүтцийг илчилж чадна. Гурван хамаарагч хувьсагчтай тул проекцууд үүсгэж болно. <a href="#fig-22-12" class="quarto-xref">Зураг&nbsp;<span>22.12</span></a> <span class="math inline">\(xy\)</span>, <span class="math inline">\(xz\)</span>, <span class="math inline">\(yz\)</span> хавтгай дээрх проекцыг харуулна. Фазын хавтгайн өнцгөөс ажиглахад хэв маяг, бүтэц хэрхэн гарч ирдгийг анзаар. Шийд хоёр эгзэгтэй цэг мэт санагдах зүйлийн эргэн тойронд тойрог зам үүсгэнэ. Ийм шугаман бус системийг судалдаг математикчдын хэллэгээр эдгээр цэгийг <em>гайхалтай аттрактор</em> (strange attractor) гэнэ.</p>
 <div id="fig-22-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-22-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2165,7 +2165,7 @@ v(2) &amp;= 0 + \frac{1}{6}\left[9.8100 + 2(9.4567 + 9.4817) + 8.4898\right]2 = 
 </figcaption>
 </figure>
 </div>
-<p>Төгсгөлд нь тэмдэглэхэд эмх замбараагүй системийн анхны нөхцөлд мэдрэг чанар тоон тооцоололд ч нөлөөтэй. Анхны нөхцөлөөс гадна өөр өөр алхмын хэмжээ эсвэл өөр алгоритм шийдэд бага зөрүү оруулж болно. <a href="#fig-22-11" class="quarto-xref">Зураг&nbsp;<span>22.11</span></a><span></span>-тэй төстэйгөөр эдгээр зөрүү эцсийн дүндээ их хазайлтад хүргэж болно. Энэ бүлэг болон <a href="23.html" class="quarto-xref"><span>23</span></a>-р бүлгийн зарим бодлого энэ асуудлыг харуулахаар зохиогдсон.</p>
+<p>Төгсгөлд нь тэмдэглэхэд хаост системийн анхны нөхцөлд мэдрэг чанар тоон тооцоололд ч нөлөөтэй. Анхны нөхцөлөөс гадна өөр өөр алхмын хэмжээ эсвэл өөр алгоритм шийдэд бага зөрүү оруулж болно. <a href="#fig-22-11" class="quarto-xref">Зураг&nbsp;<span>22.11</span></a><span></span>-тэй төстэйгөөр эдгээр зөрүү эцсийн дүндээ их хазайлтад хүргэж болно. Энэ бүлэг болон <a href="23.html" class="quarto-xref"><span>23</span></a>-р бүлгийн зарим бодлого энэ асуудлыг харуулахаар зохиогдсон.</p>
 </section>
 </section>
 <section id="sec-22-problems" class="level2" data-number="22.7">
