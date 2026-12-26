@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл – Хэрэглээний тоон аргууд</title>
+<title>VI хэсэг. Ердийн дифференциал тэгшитгэл – Хэрэглээний тоон аргууд</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,26 +26,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -55,8 +36,8 @@ div.csl-indent {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./22.html" rel="next">
-<link href="./21.html" rel="prev">
+<link href="./22-0.html" rel="next">
+<link href="./21-ex.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -69,9 +50,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-286d76f00d1603fbd2c0a44e9aeb3bfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6e72ec287ee66efa3d50f1b0da24ac16.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-a4469af8cef488df92266e5ccc221e89.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-9e3577b38e1dc5c1691bd453209d2ee5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -86,20 +67,25 @@ div.csl-indent {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-no-results-text": "Олдсонгүй",
+    "search-matching-documents-text": "хуудас олдлоо",
+    "search-copy-link-title": "Хайлтын холбоосыг хуулах",
+    "search-hide-matches-text": "Нэмэлт илэрцийг нуух",
+    "search-more-match-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-more-matches-text": "илэрц энэ хуудсанд нэмж бий",
+    "search-clear-button-title": "Арилгах",
+    "search-text-placeholder": "Хайх",
+    "search-detached-cancel-button-title": "Болих",
+    "search-submit-button-title": "Хайх",
+    "search-label": "Хайх"
   }
 }</script>
 <meta name="robots" content="noindex, nofollow">
+<script>
+// Том хуудсыг хурдасгана: дэлгэц уншигчид томьёо бүрийн дуут тайлбарын оронд MathML хувилбарыг өгнө
+window.MathJax = { options: { enableSpeech: false, enableBraille: false, enableAssistiveMml: true,
+  menuOptions: { settings: { speech: false, braille: false, assistiveMml: true } } } };
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -134,7 +120,7 @@ window.Quarto = {
 <link rel="stylesheet" href="custom.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Үндсэн агуулга руу очих</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -308,15 +294,15 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+  <nav class="quarto-secondary-nav" aria-label="Хэрэгслийн мөр">
     <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Гарчгийг нээх, хаах" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-6.html">ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Байрлал"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./part-6.html">VI хэсэг. Ердийн дифференциал тэгшитгэл</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+      <button type="button" class="btn quarto-search-button" aria-label="Хайх" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
       </button>
     </div>
@@ -325,22 +311,22 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Номын гарчиг">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
-      <img src="./image/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="./image/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Хэрэглээний тоон аргууд</a> 
         <div class="sidebar-tools-main">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Харанхуй горим" aria-label="Харанхуй горим"><i class="bi"></i></button>
 </div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
+        <div id="quarto-search" class="" title="Хайх"></div>
         </div>
         </div>
     <div class="sidebar-menu-container"> 
@@ -351,272 +337,1382 @@ window.Quarto = {
  <span class="menu-text">Өмнөх үг</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг. Загварчлал, компьютер ба алдааны шинжилгээ</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-1-label">НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: НЭГДҮГЭЭР ХЭСЭГ. Загварчлал, компьютер ба алдааны шинжилгээ">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">1. Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></span></a>
+  <a href="./1-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Python хэлний үндэс</span></span></a>
+  <a href="./1-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Энгийн математик загвар</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Python хэл дээр программчлах</span></span></a>
+  <a href="./1-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Инженерчлэл ба шинжлэх ухаан дахь хадгалагдлын хуулиуд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Тоймлолтын ба таслалтын алдаанууд</span></span></a>
+  <a href="./1-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Энэ номд авч үзэх тоон аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Тохиолдлын судалгаа: Жинхэнэ эсэргүүцэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: ХОЁРДУГААР ХЭСЭГ. Язгуур ба оновчлол">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">2. Python хэлний үндэс</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуур олох: Хаших аргууд</span></span></a>
+  <a href="./2-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Язгуур олох: Нээлттэй аргууд</span></span></a>
+  <a href="./2-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Spyder ба IPython орчин</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./7.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Оновчлол</span></span></a>
+  <a href="./2-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Утга оноох (Assignment)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Математик үйлдлүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Суурилуулсан функцүүдийг ашиглах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 График байгуулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Бусад эх сурвалж ба тусламж</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Тохиолдлын судалгаа: Өгөгдлийн эрэл хайгуулын шинжилгээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-3-label">ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: ГУРАВДУГААР ХЭСЭГ. Шугаман системүүд">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">3. Python хэл дээр программчлах</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./8.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Шугаман алгебрын тэгшитгэл ба матрицууд</span></span></a>
+  <a href="./3-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
+  <a href="./3-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Python скрипт файлууд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title"><span class="math inline">\(LU\)</span> задаргаа</span></span></a>
+  <a href="./3-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Оролт ба гаралт (Input–Output)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Урвуу матриц ба нөхцөлдсөн байдал</span></span></a>
+  <a href="./3-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Бүтэцлэгдсэн программчлал</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Итерацийн аргууд</span></span></a>
+  <a href="./3-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.4 Давхарлагдсан бүтэц ба догол мөр (Nesting and Indentation)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Хувийн утгууд</span></span></a>
+  <a href="./3-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.5 Функцийн нэрийг аргумент болгон авдаг функцүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.6 Тохиолдлын судалгаа: Банжи үсрэгчийн хурд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-4-label">ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: ДӨРӨВДҮГЭЭР ХЭСЭГ. Муруй тааруулалт">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">4. Тоймлолтын ба таслалтын алдаанууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./14.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Шулуун шугамын шугаман регресс</span></span></a>
+  <a href="./4-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./15.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Ерөнхий шугаман ба шугаман бус регресс</span></span></a>
+  <a href="./4-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Алдаанууд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Фурьегийн шинжилгээ</span></span></a>
+  <a href="./4-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Тоймлолтын алдаанууд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Олон гишүүнт интерполяц</span></span></a>
+  <a href="./4-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Таслалтын алдаанууд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Сплайн ба хэсэгчилсэн интерполяц</span></span></a>
+  <a href="./4-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Нийт тоон алдаа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Бүдүүлэг алдаа, загварын алдаа ба өгөгдлийн тодорхойгүй байдал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг. Язгуур ба оновчлол</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">5. Язгуур олох: Хаших аргууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Инженерчлэл ба шинжлэх ухаан дахь язгуур</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 График ба туршиж шалгах аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Хаших аргууд ба анхны таамаг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Таллан хуваах арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Хуурамч байрлалын арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Тохиолдлын судалгаа: Хүлэмжийн хий ба борооны ус</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-5-label">ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: ТАВДУГААР ХЭСЭГ. Интегралчлал ба дифференциалчлал">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">6. Язгуур олох: Нээлттэй аргууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./19.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Тоон интегралчлалын томьёонууд</span></span></a>
+  <a href="./6-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./20.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Функцийн тоон интегралчлал</span></span></a>
+  <a href="./6-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Үл хөдлөх цэгийн давталт</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./21.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  <a href="./6-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Вегштейний арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Ньютон–Рафсоны арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.4 Огтлогчийн аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.5 Брентийн арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.6 Python SciPy функц: <code>brentq</code></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.7 Олон гишүүнтүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.8 Тохиолдлын судалгаа: Хоолойн үрэлт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./part-6.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text" id="quarto-sidebar-section-6-label">ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">7. Оновчлол</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./22.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны нөхцөлтэй бодлого</span></span></a>
+  <a href="./7-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./23.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Дасан зохицох аргууд ба хатуу систем</span></span></a>
+  <a href="./7-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.1 Удиртгал ба үндсэн ойлголт</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./24.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй бодлого</span></span></a>
+  <a href="./7-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.2 Нэг хэмжээст оновчлол</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.3 Олон хэмжээст оновчлол</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7.4 Тохиолдлын судалгаа: Тэнцвэр ба хамгийн бага потенциал энерги</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг. Шугаман системүүд</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">8. Шугаман алгебрын тэгшитгэл ба матрицууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.1 Матрицын алгебрын тойм</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.2 Python ашиглан шугаман алгебрын тэгшитгэл бодох нь</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8.3 Тохиолдлын судалгаа: Хэлхээний гүйдэл ба хүчдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8-р бүлгийн бодлого</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-7-label">Хавсралтууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">9. Гауссын зайлуулах арга</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-A.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Matplotlib</span></span></a>
+  <a href="./9-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-B.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Куб сплайн гөлгөршүүлэлт</span></span></a>
+  <a href="./9-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.1 Цөөн тооны тэгшитгэл бодох нь</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-C.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></span></a>
+  <a href="./9-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.2 Энгийн Гауссын зайлуулах арга</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-D.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Номд үзүүлсэн Python функц ба скриптүүд</span></span></a>
+  <a href="./9-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.3 Гол элемент сонголт</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-E.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Орчуулгын нэмэлт 1: Google Colab орчинд ажиллах гарын авлага</span></span></a>
+  <a href="./9-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.4 Гурван диагональ системүүд</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Appendix-F.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Орчуулгын нэмэлт 2: Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></span></a>
+  <a href="./9-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9.5 Тохиолдлын судалгаа: Халсан савааны загвар</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Ашигласан материал</span></a>
+  <a href="./9-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">10. <span class="math inline">\(LU\)</span> задаргаа</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.0 Оршил</span></a>
   </div>
 </li>
           <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.1 <span class="math inline">\(LU\)</span> задаргааны тойм</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.2 Гауссын зайлуулах аргыг <span class="math inline">\(LU\)</span> задаргаа болгон илэрхийлэх</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.3 Холескийн задаргаа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10.4 Python-ийн <code>np.linalg.solve</code> функц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-11-label">11. Урвуу матриц ба нөхцөлдсөн байдал</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.1 Урвуу матриц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.2 Алдааны шинжилгээ ба системийн нөхцөлдсөн байдал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11.3 Тохиолдлын судалгаа: Дотоод орчны агаарын бохирдол</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-12-label">12. Итерацийн аргууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.1 Шугаман системүүд: Гаусс–Зейдель</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.2 Шугаман бус системүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12.3 Тохиолдлын судалгаа: Химийн урвалууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-13-label">13. Хувийн утгууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.1 Хувийн утга ба хувийн векторууд — Үндсэн ойлголт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.2 Хувийн утга ба хувийн векторуудын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.3 Физик орчин — Масс-пүршний системүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.4 Зэргийн арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.5 Python NumPy функцүүд: <code>eig</code> ба <code>eigvals</code></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13.6 Тохиолдлын судалгаа: Хувийн утгууд ба газар хөдлөлт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг. Муруй тааруулалт</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-14-label">14. Шулуун шугамын шугаман регресс</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.1 Статистикийн тойм</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.2 Санамсаргүй тоо ба загварчлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.3 Шулуун шугамын хамгийн бага квадратын регресс</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.4 Шугаман бус хамаарлыг шугаманчлах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.5 Компьютерын хэрэглээ</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14.6 Тохиолдлын судалгаа: Ферментийн кинетик</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-15-label">15. Ерөнхий шугаман ба шугаман бус регресс</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.1 Олон гишүүнт регресс</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.2 Олон хувьсагчийн шугаман регресс</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.3 Ерөнхий шугаман хамгийн бага квадратын регресс</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.4 Регрессийн загвар байгуулах ба сонгох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.5 Шугаман бус регресс</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15.6 Тохиолдлын судалгаа: Туршилтын өгөгдөл тааруулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-16-label">16. Фурьегийн шинжилгээ</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.1 Синусоид функцээр муруй тааруулах</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.2 Фурьегийн тасралтгүй цуваа</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.3 Давтамж ба хугацааны мужууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.4 Фурьегийн интеграл ба хувиргалт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.5 Фурьегийн дискрет хувиргалт (DFT)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.6 Чадлын спектр</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16.7 Тохиолдлын судалгаа: Нарны толбо</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">16-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-17-label">17. Олон гишүүнт интерполяц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.1 Интерполяцийн танилцуулга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.2 Ньютоны интерполяцийн олон гишүүнт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.3 Лагранжийн интерполяцийн олон гишүүнт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.4 Урвуу интерполяц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17.5 Экстраполяц ба хэлбэлзэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">17-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-18-label">18. Сплайн ба хэсэгчилсэн интерполяц</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.1 Сплайны танилцуулга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.2 Шугаман сплайн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.3 Квадрат сплайн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.4 Куб сплайн</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.5 Python дахь хэсэгчилсэн интерполяц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.6 Олон хэмжээст интерполяц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.7 Өгөгдлийн цувааг гөлгөршүүлэх</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18.8 Тохиолдлын судалгаа: Нуурын дулаан дамжуулалт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">18-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг. Интегралчлал ба дифференциалчлал</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-19-label">19. Тоон интегралчлалын томьёонууд</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.1 Удиртгал ба үндсэн ойлголт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.2 Ньютон–Котесын томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.3 Трапецын дүрэм</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.4 Симпсоны дүрмүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.5 Өндөр эрэмбийн Ньютон–Котесын томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.6 Жигд бус хэрчимтэй интегралчлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.7 Нээлттэй аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.8 Давхар ба олон хэмжээст интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19.9 Тохиолдлын судалгаа: Тоон интегралчлалаар ажил тооцоолох</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">19-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-20-label">20. Функцийн тоон интегралчлал</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.1 Удиртгал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.2 Ромбергийн интегралчлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.3 Гауссын квадратур</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.4 Дасан зохицох квадратур</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20.5 Тохиолдлын судалгаа: Квадрат дундаж гүйдэл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">20-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-21" aria-controls="quarto-sidebar-section-21" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-21-label">21. Тоон дифференциалчлал</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-21" aria-labelledby="quarto-sidebar-section-21-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.1 Удиртгал ба суурь мэдлэг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.2 Өндөр үнэн зөв байдалтай дифференциалчлалын томьёонууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.3 Ричардсоны экстраполяц</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.4 Ижил бус зайтай өгөгдлийн уламжлал</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.5 Алдаатай өгөгдлийн уламжлал ба интеграл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.6 Тухайн уламжлалууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.7 Python-оор тоон дифференциалчлал хийх</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21.8 Тохиолдлын судалгаа: Орныг дүрслэх</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">21-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./part-6.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">VI хэсэг. Ердийн дифференциал тэгшитгэл</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" aria-controls="quarto-sidebar-section-22" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-22-label">22. Анхны нөхцөлтэй бодлого</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-22" aria-labelledby="quarto-sidebar-section-22-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.1 Тойм</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.2 Эйлерийн арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.3 Эйлерийн аргын сайжруулалт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.4 Рунге–Куттын аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.5 Тэгшитгэлийн систем</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22.6 Тохиолдлын судалгаа: Махчин–идшийн загвар ба хаос</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" aria-controls="quarto-sidebar-section-23" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-23-label">23. Дасан зохицох аргууд ба хатуу систем</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-23" aria-labelledby="quarto-sidebar-section-23-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.1 Дасан зохицох Рунге–Куттын аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.2 Олон алхмын аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.3 Хатуу чанар</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.4 Python-ийн хэрэглээ: Олстой банжи үсрэгч</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23.5 Тохиолдлын судалгаа: Плинийн тасалдмал оргилуур</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">23-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" aria-controls="quarto-sidebar-section-24" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-24-label">24. Захын нөхцөлтэй бодлого</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-24" aria-labelledby="quarto-sidebar-section-24-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-0.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24.0 Оршил</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24.1 Танилцуулга ба суурь мэдлэг</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24.2 Буудах арга</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24.3 Төгсгөлөг ялгаврын аргууд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24.4 Python функц: <code>solve_bvp</code></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-ex.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">24-р бүлгийн бодлого</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-25" aria-controls="quarto-sidebar-section-25" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-25-label">Хавсралт</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-25" aria-labelledby="quarto-sidebar-section-25-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт A. Matplotlib</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./B.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт B. Куб сплайн гөлгөршүүлэлт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./C.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт C. Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./D.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт D. Номд үзүүлсэн Python функц ба скриптүүд</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./E.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт E. Орчуулгын нэмэлт 1: Google Colab орчинд ажиллах гарын авлага</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./F.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Хавсралт F. Орчуулгын нэмэлт 2: Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ном зүй</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэр томьёоны толь</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./subject-index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Нэр томьёоны индекс</span></a>
   </div>
 </li>
-      </ul>
-  </li>
     </ul>
     </div>
 </nav>
@@ -638,7 +1734,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">ЗУРГААДУГААР ХЭСЭГ. Ердийн дифференциал тэгшитгэл</h1>
+<h1 class="title"><span id="sPT6" class="quarto-section-identifier">VI хэсэг. Ердийн дифференциал тэгшитгэл</span></h1>
 </div>
 
 
@@ -657,93 +1753,87 @@ window.Quarto = {
 
 <section id="тойм" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="тойм">Тойм</h2>
-<p>Физик, механик, цахилгаан, термодинамикийн суурь хуулиуд нь ихэвчлэн физик шинж чанар, системийн төлөвийн өөрчлөлтийг тайлбарласан эмпирик ажиглалтад үндэслэдэг. Эдгээр хууль физик системийн төлөвийг шууд тайлбарлахын оронд ихэвчлэн огторгуй ба хугацааны өөрчлөлтөөр томьёологддог. Эдгээр хууль өөрчлөлтийн механизмыг тодорхойлно. Тэдгээрийг энерги, масс, хөдөлгөөний тоо хэмжээний тасралтгүйн хуулиудтай нэгтгэхэд дифференциал тэгшитгэл гарна. Дараа нь эдгээр дифференциал тэгшитгэлийг интегралчлахад системийн огторгуй ба хугацааны төлөвийг энерги, масс, хурдны өөрчлөлтөөр тайлбарласан математик функц гарна. Зураг PT6.1-д үзүүлсэнчлэн интегралчлалыг математик анализаар аналитик байдлаар эсвэл компьютерээр тоон байдлаар хэрэгжүүлж болно.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="image/fig-pt6-1.png" class="img-fluid figure-img" style="width:70.0%"></p>
-<figcaption><strong>Зураг PT6.1.</strong> Инженерчлэл, шинжлэх ухаанд ердийн дифференциал тэгшитгэл боловсруулж бодох үйл явцын дараалал. Үзүүлсэн жишээ нь чөлөөт уналтын банжи үсрэгчийн хурдных.</figcaption>
-</figure>
+<p>Физик, механик, цахилгаан, термодинамикийн суурь хуулиуд нь ихэвчлэн физик шинж чанар, системийн төлөвийн өөрчлөлтийг тайлбарласан эмпирик ажиглалтад үндэслэдэг. Эдгээр хууль физик системийн төлөвийг шууд тайлбарлахын оронд ихэвчлэн огторгуй ба хугацааны өөрчлөлтөөр томьёологддог. Эдгээр хууль өөрчлөлтийн механизмыг тодорхойлно. Тэдгээрийг энерги, масс, хөдөлгөөний тоо хэмжээний тасралтгүйн хуулиудтай нэгтгэхэд дифференциал тэгшитгэл гарна. Дараа нь эдгээр дифференциал тэгшитгэлийг интегралчлахад системийн огторгуй ба хугацааны төлөвийг энерги, масс, хурдны өөрчлөлтөөр тайлбарласан математик функц гарна. <a href="#fPT6-1">Зураг PT6.1</a>-д үзүүлсэнчлэн интегралчлалыг математик анализаар аналитик байдлаар эсвэл компьютерээр тоон байдлаар хэрэгжүүлж болно.</p>
+<div id="fPT6-1" class="book-figure">
+<p><img src="images/fig-pt6-1.png" class="img-fluid" style="width:70.0%"></p>
+<p><strong>Зураг PT6.1.</strong> Инженерчлэл, шинжлэх ухаанд ердийн дифференциал тэгшитгэл боловсруулж бодох үйл явцын дараалал. Үзүүлсэн жишээ нь чөлөөт уналтын банжи үсрэгчийн хурдных.</p>
 </div>
-<p><a href="1.html" class="quarto-xref"><span>1&nbsp; Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></a>-р бүлэгт танилцуулсан чөлөөт уналтын банжи үсрэгчийн бодлого суурь хуулиас дифференциал тэгшитгэл гаргахын жишээ. Унаж буй банжи үсрэгчийн хурдны өөрчлөлтийн хурдыг тайлбарласан ердийн дифференциал тэгшитгэлийг боловсруулахад Ньютоны хоёрдугаар хуулийг хэрэглэснийг сана:</p>
-<p><span class="math display">\[
+<p><a href="./1-0.html">1</a>-р бүлэгт танилцуулсан чөлөөт уналтын банжи үсрэгчийн бодлого суурь хуулиас дифференциал тэгшитгэл гаргахын жишээ. Унаж буй банжи үсрэгчийн хурдны өөрчлөлтийн хурдыг тайлбарласан ердийн дифференциал тэгшитгэлийг боловсруулахад Ньютоны хоёрдугаар хуулийг хэрэглэснийг сана:</p>
+<p><span id="ePT6-1"><span class="math display">\[
 \frac{dv}{dt} = g - \frac{c_d}{m}v^2 \tag{PT6.1}
-\]</span></p>
+\]</span></span></p>
 <p>энд <span class="math inline">\(g\)</span> = хүндийн хүчний тогтмол, <span class="math inline">\(m\)</span> = масс, <span class="math inline">\(c_d\)</span> = эсэргүүцлийн коэффициент. Үл мэдэгдэх функц ба түүний уламжлалуудаас бүрдсэн ийм тэгшитгэлийг <em>дифференциал тэгшитгэл</em> гэнэ. Хувьсагчийн өөрчлөлтийн хурдыг хувьсагч, параметрийн функцээр илэрхийлдэг тул заримдаа тэдгээрийг <em>хурдны тэгшитгэл</em> (rate equations) гэж нэрлэдэг.</p>
-<p>Тэгшитгэл (PT6.1)-д дифференциалчлагдаж буй хэмжигдэхүүн <span class="math inline">\(v\)</span>-г <em>хамаарагч хувьсагч</em> гэнэ. <span class="math inline">\(v\)</span>-г дифференциалчлахад харгалзах хэмжигдэхүүн <span class="math inline">\(t\)</span>-г <em>үл хамаарах хувьсагч</em> гэнэ. Функц нэг үл хамаарах хувьсагчтай бол тэгшитгэлийг <em>ердийн дифференциал тэгшитгэл</em> (ordinary differential equation, ODE) гэнэ. Энэ нь хоёр ба түүнээс олон үл хамаарах хувьсагчтай <em>тухайн уламжлалт дифференциал тэгшитгэл</em> (partial differential equation, PDE)-ээс ялгаатай.</p>
-<p>Дифференциал тэгшитгэлийг мөн <em>эрэмбээр</em> нь ангилдаг. Жишээлбэл, тэгшитгэл (PT6.1) дахь хамгийн дээд уламжлал нь нэгдүгээр уламжлал тул түүнийг <em>нэгдүгээр эрэмбийн тэгшитгэл</em> гэнэ. <em>Хоёрдугаар эрэмбийн тэгшитгэл</em> хоёрдугаар уламжлал агуулна. Жишээлбэл, гадны хүчгүй, замхралтай масс–пүршний системийн байрлал <span class="math inline">\(x\)</span>-ийг тайлбарладаг тэгшитгэл хоёрдугаар эрэмбийнх:</p>
-<p><span class="math display">\[
+<p>Тэгшитгэл <a href="#ePT6-1">(PT6.1)</a>-д дифференциалчлагдаж буй хэмжигдэхүүн <span class="math inline">\(v\)</span>-г <em>хамаарагч хувьсагч</em> гэнэ. <span class="math inline">\(v\)</span>-г дифференциалчлахад харгалзах хэмжигдэхүүн <span class="math inline">\(t\)</span>-г <em>үл хамаарах хувьсагч</em> гэнэ. Функц нэг үл хамаарах хувьсагчтай бол тэгшитгэлийг <em>ердийн дифференциал тэгшитгэл</em> (ordinary differential equation, ODE) гэнэ. Энэ нь хоёр ба түүнээс олон үл хамаарах хувьсагчтай <em>тухайн уламжлалт дифференциал тэгшитгэл</em> (partial differential equation, PDE)-ээс ялгаатай.</p>
+<p>Дифференциал тэгшитгэлийг мөн <em>эрэмбээр</em> нь ангилдаг. Жишээлбэл, тэгшитгэл <a href="#ePT6-1">(PT6.1)</a> дахь хамгийн дээд уламжлал нь нэгдүгээр уламжлал тул түүнийг <em>нэгдүгээр эрэмбийн тэгшитгэл</em> гэнэ. <em>Хоёрдугаар эрэмбийн тэгшитгэл</em> хоёрдугаар уламжлал агуулна. Жишээлбэл, гадны хүчгүй, замхралтай масс–пүршний системийн байрлал <span class="math inline">\(x\)</span>-ийг тайлбарладаг тэгшитгэл хоёрдугаар эрэмбийнх:</p>
+<p><span id="ePT6-2"><span class="math display">\[
 m\frac{d^2x}{dt^2} + c\frac{dx}{dt} + kx = 0 \tag{PT6.2}
-\]</span></p>
+\]</span></span></p>
 <p>энд <span class="math inline">\(m\)</span> нь масс, <span class="math inline">\(c\)</span> нь замхралын коэффициент, <span class="math inline">\(k\)</span> нь пүршний тогтмол. Үүнтэй адил <span class="math inline">\(n\)</span>-р эрэмбийн тэгшитгэл <span class="math inline">\(n\)</span>-р уламжлал агуулна.</p>
-<p>Дээд эрэмбийн дифференциал тэгшитгэлийг нэгдүгээр эрэмбийн тэгшитгэлүүдийн систем болгон бууруулж болно. Үүний тулд хамаарагч хувьсагчийн нэгдүгээр уламжлалыг шинэ хувьсагч болгон тодорхойлно. Тэгшитгэл (PT6.2)-ын хувьд шилжилтийн нэгдүгээр уламжлал болох <span class="math inline">\(v\)</span> шинэ хувьсагчийг үүсгэнэ:</p>
-<p><span class="math display">\[
+<p>Дээд эрэмбийн дифференциал тэгшитгэлийг нэгдүгээр эрэмбийн тэгшитгэлүүдийн систем болгон бууруулж болно. Үүний тулд хамаарагч хувьсагчийн нэгдүгээр уламжлалыг шинэ хувьсагч болгон тодорхойлно. Тэгшитгэл <a href="#ePT6-2">(PT6.2)</a>-ын хувьд шилжилтийн нэгдүгээр уламжлал болох <span class="math inline">\(v\)</span> шинэ хувьсагчийг үүсгэнэ:</p>
+<p><span id="ePT6-3"><span class="math display">\[
 v = \frac{dx}{dt} \tag{PT6.3}
-\]</span></p>
+\]</span></span></p>
 <p>энд <span class="math inline">\(v\)</span> нь хурд. Энэ тэгшитгэлийг өөрийг нь дифференциалчилбал</p>
-<p><span class="math display">\[
+<p><span id="ePT6-4"><span class="math display">\[
 \frac{dv}{dt} = \frac{d^2x}{dt^2} \tag{PT6.4}
-\]</span></p>
-<p>Тэгшитгэл (PT6.3), (PT6.4)-ийг тэгшитгэл (PT6.2)-т орлуулж нэгдүгээр эрэмбийн тэгшитгэл болгоно:</p>
-<p><span class="math display">\[
+\]</span></span></p>
+<p>Тэгшитгэл <a href="#ePT6-3">(PT6.3)</a>, <a href="#ePT6-4">(PT6.4)</a>-ийг тэгшитгэл <a href="#ePT6-2">(PT6.2)</a>-т орлуулж нэгдүгээр эрэмбийн тэгшитгэл болгоно:</p>
+<p><span id="ePT6-5"><span class="math display">\[
 m\frac{dv}{dt} + cv + kx = 0 \tag{PT6.5}
-\]</span></p>
-<p>Эцсийн алхам болгон тэгшитгэл (PT6.3), (PT6.5)-ыг хурдны тэгшитгэл хэлбэрээр илэрхийлж болно:</p>
-<p><span class="math display">\[
+\]</span></span></p>
+<p>Эцсийн алхам болгон тэгшитгэл <a href="#ePT6-3">(PT6.3)</a>, <a href="#ePT6-5">(PT6.5)</a>-ыг хурдны тэгшитгэл хэлбэрээр илэрхийлж болно:</p>
+<p><span id="ePT6-6"><span class="math display">\[
 \frac{dx}{dt} = v \tag{PT6.6}
-\]</span></p>
-<p><span class="math display">\[
+\]</span></span></p>
+<p><span id="ePT6-7"><span class="math display">\[
 \frac{dv}{dt} = -\frac{c}{m}v - \frac{k}{m}x \tag{PT6.7}
-\]</span></p>
-<p>Ийнхүү тэгшитгэл (PT6.6), (PT6.7) нь анхны хоёрдугаар эрэмбийн тэгшитгэл [тэгшитгэл (PT6.2)]-тэй тэнцүү нэгдүгээр эрэмбийн хос тэгшитгэл. Бусад <span class="math inline">\(n\)</span>-р эрэмбийн дифференциал тэгшитгэлийг ч мөн адил бууруулж болох тул номын энэ хэсэг нэгдүгээр эрэмбийн тэгшитгэлийг бодоход төвлөрнө.</p>
+\]</span></span></p>
+<p>Ийнхүү тэгшитгэл <a href="#ePT6-6">(PT6.6)</a>, <a href="#ePT6-7">(PT6.7)</a> нь анхны хоёрдугаар эрэмбийн тэгшитгэл [тэгшитгэл <a href="#ePT6-2">(PT6.2)</a>]-тэй тэнцүү нэгдүгээр эрэмбийн хос тэгшитгэл. Бусад <span class="math inline">\(n\)</span>-р эрэмбийн дифференциал тэгшитгэлийг ч мөн адил бууруулж болох тул номын энэ хэсэг нэгдүгээр эрэмбийн тэгшитгэлийг бодоход төвлөрнө.</p>
 <p>Ердийн дифференциал тэгшитгэлийн шийд нь анхны дифференциал тэгшитгэлийг хангах үл хамаарах хувьсагч, параметрүүдийн тодорхой функц юм. Энэ ойлголтыг дүрслэхийн тулд энгийн дөрөвдүгээр эрэмбийн олон гишүүнтээс эхэлье:</p>
-<p><span class="math display">\[
+<p><span id="ePT6-8"><span class="math display">\[
 y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1 \tag{PT6.8}
-\]</span></p>
-<p>Одоо тэгшитгэл (PT6.8)-ыг дифференциалчилбал ердийн дифференциал тэгшитгэл гарна:</p>
-<p><span class="math display">\[
+\]</span></span></p>
+<p>Одоо тэгшитгэл <a href="#ePT6-8">(PT6.8)</a>-ыг дифференциалчилбал ердийн дифференциал тэгшитгэл гарна:</p>
+<p><span id="ePT6-9"><span class="math display">\[
 \frac{dy}{dx} = -2x^3 + 12x^2 - 20x + 8.5 \tag{PT6.9}
-\]</span></p>
-<p>Энэ тэгшитгэл мөн олон гишүүнтийн төлөв байдлыг тайлбарлах боловч тэгшитгэл (PT6.8)-аас өөр байдлаар тайлбарлана. Тэгшитгэл (PT6.9) нь <span class="math inline">\(x\)</span>-ийн утга бүрд харгалзах <span class="math inline">\(y\)</span>-ийн утгыг ил илэрхийлэхийн оронд <span class="math inline">\(x\)</span>-ийн утга бүр дэх <span class="math inline">\(y\)</span>-ийн <span class="math inline">\(x\)</span>-ээр өөрчлөгдөх хурд (өөрөөр хэлбэл налуу)-ыг өгнө. Зураг PT6.2 функц ба уламжлалыг хоёуланг нь <span class="math inline">\(x\)</span>-ээс хамааруулан харуулна. Уламжлалын тэг утга анхны функц хавтгай, өөрөөр хэлбэл налуу нь тэг болох цэгт харгалзаж байгааг анзаар. Мөн уламжлалын абсолют утга функцийн налуу хамгийн их байх завсрын захуудад хамгийн их байна.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="image/fig-pt6-2.png" class="img-fluid figure-img" style="width:60.0%"></p>
-<figcaption><strong>Зураг PT6.2.</strong> <span class="math inline">\(y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1\)</span> функцийн (a) <span class="math inline">\(y\)</span>–<span class="math inline">\(x\)</span> ба (b) <span class="math inline">\(dy/dx\)</span>–<span class="math inline">\(x\)</span> графикууд.</figcaption>
-</figure>
+\]</span></span></p>
+<p>Энэ тэгшитгэл мөн олон гишүүнтийн төлөв байдлыг тайлбарлах боловч тэгшитгэл <a href="#ePT6-8">(PT6.8)</a>-аас өөр байдлаар тайлбарлана. Тэгшитгэл <a href="#ePT6-9">(PT6.9)</a> нь <span class="math inline">\(x\)</span>-ийн утга бүрд харгалзах <span class="math inline">\(y\)</span>-ийн утгыг ил илэрхийлэхийн оронд <span class="math inline">\(x\)</span>-ийн утга бүр дэх <span class="math inline">\(y\)</span>-ийн <span class="math inline">\(x\)</span>-ээр өөрчлөгдөх хурд (өөрөөр хэлбэл налуу)-ыг өгнө. <a href="#fPT6-2">Зураг PT6.2</a> функц ба уламжлалыг хоёуланг нь <span class="math inline">\(x\)</span>-ээс хамааруулан харуулна. Уламжлалын тэг утга анхны функц хавтгай, өөрөөр хэлбэл налуу нь тэг болох цэгт харгалзаж байгааг анзаар. Мөн уламжлалын абсолют утга функцийн налуу хамгийн их байх завсрын захуудад хамгийн их байна.</p>
+<div id="fPT6-2" class="book-figure">
+<p><img src="images/fig-pt6-2.png" class="img-fluid" style="width:60.0%"></p>
+<p><strong>Зураг PT6.2.</strong> <span class="math inline">\(y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1\)</span> функцийн (a) <span class="math inline">\(y\)</span>–<span class="math inline">\(x\)</span> ба (b) <span class="math inline">\(dy/dx\)</span>–<span class="math inline">\(x\)</span> графикууд.</p>
 </div>
 <p>Дөнгөж үзүүлсэнчлэн анхны функц өгөгдсөн бол дифференциал тэгшитгэлийг тодорхойлж болох ч энд зорилго нь дифференциал тэгшитгэл өгөгдөхөд анхны функцийг тодорхойлох явдал. Тэгвэл анхны функц нь шийдийг илэрхийлнэ.</p>
-<p>Компьютергүйгээр ердийн дифференциал тэгшитгэлийг ихэвчлэн математик анализаар аналитик байдлаар боддог. Жишээлбэл, тэгшитгэл (PT6.9)-ийг <span class="math inline">\(dx\)</span>-ээр үржүүлж интегралчилбал</p>
-<p><span class="math display">\[
+<p>Компьютергүйгээр ердийн дифференциал тэгшитгэлийг ихэвчлэн математик анализаар аналитик байдлаар боддог. Жишээлбэл, тэгшитгэл <a href="#ePT6-9">(PT6.9)</a>-ийг <span class="math inline">\(dx\)</span>-ээр үржүүлж интегралчилбал</p>
+<p><span id="ePT6-10"><span class="math display">\[
 y = \int \left(-2x^3 + 12x^2 - 20x + 8.5\right) dx \tag{PT6.10}
-\]</span></p>
-<p>Интегралчлалын хязгаарыг заагаагүй тул энэ тэгшитгэлийн баруун талыг <em>тодорхой бус интеграл</em> гэнэ. Энэ нь тавдугаар хэсэгт хэлэлцсэн <em>тодорхой интегралаас</em> ялгаатай <a href="19.html#eq-19-5" class="quarto-xref">тэгшитгэл (PT6.10)-ыг&nbsp;<span>19.5</span></a>.</p>
-<p>Тодорхой бус интегралыг тэгшитгэл хэлбэрээр яг үнэлж чадвал тэгшитгэл (PT6.10)-ын аналитик шийд гарна. Энэ энгийн тохиолдолд үүнийг хийх боломжтой бөгөөд үр дүн нь:</p>
-<p><span class="math display">\[
+\]</span></span></p>
+<p>Интегралчлалын хязгаарыг заагаагүй тул энэ тэгшитгэлийн баруун талыг <em>тодорхой бус интеграл</em> гэнэ. Энэ нь тавдугаар хэсэгт хэлэлцсэн <em>тодорхой интегралаас</em> ялгаатай [тэгшитгэл <a href="#ePT6-10">(PT6.10)</a>-ыг <a href="./19-1.html#e19-5">Тэгшитгэл (19.5)</a>-тай харьцуулна уу].</p>
+<p>Тодорхой бус интегралыг тэгшитгэл хэлбэрээр яг үнэлж чадвал тэгшитгэл <a href="#ePT6-10">(PT6.10)</a>-ын аналитик шийд гарна. Энэ энгийн тохиолдолд үүнийг хийх боломжтой бөгөөд үр дүн нь:</p>
+<p><span id="ePT6-11"><span class="math display">\[
 y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + C \tag{PT6.11}
-\]</span></p>
-<p>нь нэг мэдэгдэхүйц ялгааг эс тооцвол анхны функцтэй адил. Дифференциалчлаад дараа нь интегралчлах явцад бид анхны тэгшитгэлийн <span class="math inline">\(1\)</span> тогтмол утгыг алдаж, <span class="math inline">\(C\)</span> утга олж авсан. Энэ <span class="math inline">\(C\)</span>-г <em>интегралчлалын тогтмол</em> гэнэ. Ийм дурын тогтмол гарч ирсэн нь шийд цорын ганц биш болохыг илтгэнэ. Үнэндээ энэ нь дифференциал тэгшитгэлийг хангах төгсгөлгүй олон боломжит функцийн (<span class="math inline">\(C\)</span>-ийн төгсгөлгүй олон боломжит утгад харгалзах) зөвхөн нэг нь. Жишээлбэл, Зураг PT6.3 тэгшитгэл (PT6.11)-ийг хангах зургаан боломжит функцийг харуулна.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="image/fig-pt6-3.png" class="img-fluid figure-img" style="width:60.0%"></p>
-<figcaption><strong>Зураг PT6.3.</strong> <span class="math inline">\(-2x^3 + 12x^2 - 20x + 8.5\)</span> функцийн интегралын зургаан боломжит шийд. Тус бүр интегралчлалын тогтмол <span class="math inline">\(C\)</span>-ийн өөр утгад харгалзана.</figcaption>
-</figure>
+\]</span></span></p>
+<p>нь нэг мэдэгдэхүйц ялгааг эс тооцвол анхны функцтэй адил. Дифференциалчлаад дараа нь интегралчлах явцад бид анхны тэгшитгэлийн <span class="math inline">\(1\)</span> тогтмол утгыг алдаж, <span class="math inline">\(C\)</span> утга олж авсан. Энэ <span class="math inline">\(C\)</span>-г <em>интегралчлалын тогтмол</em> гэнэ. Ийм дурын тогтмол гарч ирсэн нь шийд цорын ганц биш болохыг илтгэнэ. Үнэндээ энэ нь дифференциал тэгшитгэлийг хангах төгсгөлгүй олон боломжит функцийн (<span class="math inline">\(C\)</span>-ийн төгсгөлгүй олон боломжит утгад харгалзах) зөвхөн нэг нь. Жишээлбэл, <a href="#fPT6-3">Зураг PT6.3</a> тэгшитгэл <a href="#ePT6-11">(PT6.11)</a>-ийг хангах зургаан боломжит функцийг харуулна.</p>
+<div id="fPT6-3" class="book-figure">
+<p><img src="images/fig-pt6-3.png" class="img-fluid" style="width:60.0%"></p>
+<p><strong>Зураг PT6.3.</strong> <span class="math inline">\(-2x^3 + 12x^2 - 20x + 8.5\)</span> функцийн интегралын зургаан боломжит шийд. Тус бүр интегралчлалын тогтмол <span class="math inline">\(C\)</span>-ийн өөр утгад харгалзана.</p>
 </div>
-<p>Иймд шийдийг бүрэн тодорхойлохын тулд дифференциал тэгшитгэлийг ихэвчлэн туслах нөхцөлүүдийн хамт өгдөг. Нэгдүгээр эрэмбийн ердийн дифференциал тэгшитгэлийн хувьд тогтмолыг тодорхойлж цорын ганц шийд гаргахын тулд анхны утга гэж нэрлэдэг туслах нөхцөл шаардлагатай. Жишээлбэл, анхны дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span> үед <span class="math inline">\(y = 1\)</span> гэсэн анхны нөхцөлтэй өгч болно. Эдгээр утгыг тэгшитгэл (PT6.11)-д орлуулж <span class="math inline">\(C = 1\)</span> гэж тодорхойлно. Иймд дифференциал тэгшитгэл болон заасан анхны нөхцөл хоёуланг нь хангах цорын ганц шийд:</p>
+<p>Иймд шийдийг бүрэн тодорхойлохын тулд дифференциал тэгшитгэлийг ихэвчлэн туслах нөхцөлүүдийн хамт өгдөг. Нэгдүгээр эрэмбийн ердийн дифференциал тэгшитгэлийн хувьд тогтмолыг тодорхойлж цорын ганц шийд гаргахын тулд анхны утга гэж нэрлэдэг туслах нөхцөл шаардлагатай. Жишээлбэл, анхны дифференциал тэгшитгэлийг <span class="math inline">\(x = 0\)</span> үед <span class="math inline">\(y = 1\)</span> гэсэн анхны нөхцөлтэй өгч болно. Эдгээр утгыг тэгшитгэл <a href="#ePT6-11">(PT6.11)</a>-д орлуулж <span class="math inline">\(C = 1\)</span> гэж тодорхойлно. Иймд дифференциал тэгшитгэл болон заасан анхны нөхцөл хоёуланг нь хангах цорын ганц шийд:</p>
 <p><span class="math display">\[
 y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1
 \]</span></p>
-<p>Ийнхүү бид тэгшитгэл (PT6.11)-ийг анхны нөхцөлийг дайрахыг шаардаж «бэхэлсэн» бөгөөд ингэснээрээ ердийн дифференциал тэгшитгэлийн цорын ганц шийдийг боловсруулж, анхны функц [тэгшитгэл (PT6.8)] руу бүтэн тойрог хийн буцаж ирлээ.</p>
+<p>Ийнхүү бид тэгшитгэл <a href="#ePT6-11">(PT6.11)</a>-ийг анхны нөхцөлийг дайрахыг шаардаж «бэхэлсэн» бөгөөд ингэснээрээ ердийн дифференциал тэгшитгэлийн цорын ганц шийдийг боловсруулж, анхны функц [тэгшитгэл <a href="#ePT6-8">(PT6.8)</a>] руу бүтэн тойрог хийн буцаж ирлээ.</p>
 <p>Физик бодлогын орчноос гаргасан дифференциал тэгшитгэлд анхны нөхцөл ихэвчлэн маш бодит тайлбартай байдаг. Жишээлбэл, банжи үсрэгчийн бодлогод анхны нөхцөл тэг хугацаанд босоо хурд тэг байсан физик баримтыг тусгасан. Банжи үсрэгч тэг хугацаанд аль хэдийн босоо хөдөлгөөнтэй байсан бол шийдийг энэ анхны хурдыг тооцохоор өөрчлөх ёстой байсан.</p>
-<p><span class="math inline">\(n\)</span>-р эрэмбийн дифференциал тэгшитгэлтэй ажиллахад цорын ганц шийд гаргахад <span class="math inline">\(n\)</span> нөхцөл шаардлагатай. Бүх нөхцөл үл хамаарах хувьсагчийн ижил утга (жишээ нь <span class="math inline">\(x\)</span> эсвэл <span class="math inline">\(t = 0\)</span>) дээр өгөгдсөн бол бодлогыг <em>анхны нөхцөлтэй бодлого</em> (initial-value problem) гэнэ. Энэ нь нөхцөлүүд үл хамаарах хувьсагчийн өөр өөр утга дээр өгөгддөг <em>захын нөхцөлтэй бодлого</em> (boundary-value problem)-оос ялгаатай. <a href="./22.html">22-р</a>, <a href="./23.html">23-р бүлэг</a> анхны нөхцөлтэй бодлогод төвлөрнө. Захын нөхцөлтэй бодлогыг <a href="./24.html">24-р бүлэгт</a> авч үзнэ.</p>
+<p><span class="math inline">\(n\)</span>-р эрэмбийн дифференциал тэгшитгэлтэй ажиллахад цорын ганц шийд гаргахад <span class="math inline">\(n\)</span> нөхцөл шаардлагатай. Бүх нөхцөл үл хамаарах хувьсагчийн ижил утга (жишээ нь <span class="math inline">\(x\)</span> эсвэл <span class="math inline">\(t = 0\)</span>) дээр өгөгдсөн бол бодлогыг <em>анхны нөхцөлтэй бодлого</em> (initial-value problem) гэнэ. Энэ нь нөхцөлүүд үл хамаарах хувьсагчийн өөр өөр утга дээр өгөгддөг <em>захын нөхцөлтэй бодлого</em> (boundary-value problem)-оос ялгаатай. <a href="./22-0.html">22-р</a>, <a href="./23-0.html">23-р бүлэг</a> анхны нөхцөлтэй бодлогод төвлөрнө. Захын нөхцөлтэй бодлогыг <a href="./24-0.html">24-р бүлэгт</a> авч үзнэ.</p>
 </section>
 <section id="хэсгийн-бүтэц" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хэсгийн-бүтэц">Хэсгийн бүтэц</h2>
-<p><a href="./22.html">22-р бүлэг</a> анхны нөхцөлтэй ердийн дифференциал тэгшитгэл бодох нэг алхмын аргуудад зориулагдана. Нэрнээс нь харагдахчлан <em>нэг алхмын аргууд</em> өмнөх бусад мэдээлэлгүйгээр зөвхөн нэг <span class="math inline">\(y_i\)</span> цэг дэх мэдээлэлд үндэслэн ирээдүйн таамаглал <span class="math inline">\(y_{i+1}\)</span>-ийг тооцоолно. Энэ нь шинэ утга руу экстраполяц хийх үндэс болгон өмнөх хэд хэдэн цэгийн мэдээллийг хэрэглэдэг <em>олон алхмын хандлагаас</em> ялгаатай.</p>
-<p>Өчүүхэн нэг тохиолдлыг эс тооцвол <a href="22.html" class="quarto-xref"><span>22&nbsp; Анхны нөхцөлтэй бодлого</span></a>-р бүлэгт танилцуулсан нэг алхмын аргууд <em>Рунге–Куттын техник</em> гэгчид хамаарна. Бүлгийг энэ онолын ойлголтыг тойруулан зохион байгуулж болох байсан ч бид аргуудыг танилцуулахдаа илүү график, зөн совинд тулгуурласан хандлагыг сонгосон. Иймд бүлгийг маш шууд график тайлбартай <em>Эйлерийн аргаар</em> эхэлнэ. Мөн бид Эйлерийн аргыг <a href="1.html" class="quarto-xref"><span>1&nbsp; Математик загварчлал, тоон аргууд ба асуудал шийдвэрлэх</span></a>-р бүлэгт аль хэдийн танилцуулсан тул энд түүний таслалтын алдааг тоон хэмжээгээр тодорхойлж, тогтворжилтыг тайлбарлахад онцгойлон анхаарна.</p>
-<p>Дараа нь дүрслэлд чиглэсэн үндэслэлээр Эйлерийн аргын хоёр сайжруулсан хувилбар болох <em>Хойны</em> (Heun) ба <em>дунд цэгийн</em> (midpoint) техникийг боловсруулна. Энэ танилцуулгын дараа бид Рунге–Кутт (RK) хандлагын ойлголтыг албан ёсоор боловсруулж, дээрх техникүүд үнэндээ нэг ба хоёрдугаар эрэмбийн RK арга болохыг харуулна. Дараа нь инженерчлэл, шинжлэх ухааны бодлого бодоход байнга хэрэглэдэг дээд эрэмбийн RK томьёоллыг хэлэлцэнэ. Үүнээс гадна нэг алхмын аргыг <em>ердийн дифференциал тэгшитгэлийн системд</em> хэрэглэхийг хамруулна. <a href="22.html" class="quarto-xref"><span>22&nbsp; Анхны нөхцөлтэй бодлого</span></a>-р бүлгийн бүх хэрэглээ тогтмол алхамтай тохиолдлоор хязгаарлагдана гэдгийг анхаарна уу.</p>
-<p><a href="./23.html">23-р бүлэгт</a> анхны нөхцөлтэй бодлого бодох илүү дэвшилтэт хандлагуудыг авч үзнэ. Эхлээд тооцооны таслалтын алдаанд тохируулан алхмыг автоматаар өөрчилдөг <em>дасан зохицох RK аргуудыг</em> тайлбарлана. Python ердийн дифференциал тэгшитгэл бодоход эдгээр аргыг хэрэглэдэг тул тэдгээр онцгой хамааралтай.</p>
+<p><a href="./22-0.html">22-р бүлэг</a> анхны нөхцөлтэй ердийн дифференциал тэгшитгэл бодох нэг алхмын аргуудад зориулагдана. Нэрнээс нь харагдахчлан <em>нэг алхмын аргууд</em> өмнөх бусад мэдээлэлгүйгээр зөвхөн нэг <span class="math inline">\(y_i\)</span> цэг дэх мэдээлэлд үндэслэн ирээдүйн таамаглал <span class="math inline">\(y_{i+1}\)</span>-ийг тооцоолно. Энэ нь шинэ утга руу экстраполяц хийх үндэс болгон өмнөх хэд хэдэн цэгийн мэдээллийг хэрэглэдэг <em>олон алхмын хандлагаас</em> ялгаатай.</p>
+<p>Өчүүхэн нэг тохиолдлыг эс тооцвол <a href="./22-0.html">22</a>-р бүлэгт танилцуулсан нэг алхмын аргууд <em>Рунге–Куттын техник</em> гэгчид хамаарна. Бүлгийг энэ онолын ойлголтыг тойруулан зохион байгуулж болох байсан ч бид аргуудыг танилцуулахдаа илүү график, зөн совинд тулгуурласан хандлагыг сонгосон. Иймд бүлгийг маш шууд график тайлбартай <em>Эйлерийн аргаар</em> эхэлнэ. Мөн бид Эйлерийн аргыг <a href="./1-0.html">1</a>-р бүлэгт аль хэдийн танилцуулсан тул энд түүний таслалтын алдааг тоон хэмжээгээр тодорхойлж, тогтворжилтыг тайлбарлахад онцгойлон анхаарна.</p>
+<p>Дараа нь дүрслэлд чиглэсэн үндэслэлээр Эйлерийн аргын хоёр сайжруулсан хувилбар болох <em>Хойны</em> (Heun) ба <em>дунд цэгийн</em> (midpoint) техникийг боловсруулна. Энэ танилцуулгын дараа бид Рунге–Кутт (RK) хандлагын ойлголтыг албан ёсоор боловсруулж, дээрх техникүүд үнэндээ нэг ба хоёрдугаар эрэмбийн RK арга болохыг харуулна. Дараа нь инженерчлэл, шинжлэх ухааны бодлого бодоход байнга хэрэглэдэг дээд эрэмбийн RK томьёоллыг хэлэлцэнэ. Үүнээс гадна нэг алхмын аргыг <em>ердийн дифференциал тэгшитгэлийн системд</em> хэрэглэхийг хамруулна. <a href="./22-0.html">22</a>-р бүлгийн бүх хэрэглээ тогтмол алхамтай тохиолдлоор хязгаарлагдана гэдгийг анхаарна уу.</p>
+<p><a href="./23-0.html">23-р бүлэгт</a> анхны нөхцөлтэй бодлого бодох илүү дэвшилтэт хандлагуудыг авч үзнэ. Эхлээд тооцооны таслалтын алдаанд тохируулан алхмыг автоматаар өөрчилдөг <em>дасан зохицох RK аргуудыг</em> тайлбарлана. Python ердийн дифференциал тэгшитгэл бодоход эдгээр аргыг хэрэглэдэг тул тэдгээр онцгой хамааралтай.</p>
 <p>Дараа нь <em>олон алхмын аргуудыг</em> хэлэлцэнэ. Дээр дурдсанчлан эдгээр алгоритм шийдийн траекторыг илүү үр дүнтэй барихын тулд өмнөх алхмуудын мэдээллийг хадгалдаг. Тэдгээр алхмын хэмжээг хянахад хэрэглэж болох таслалтын алдааны үнэлгээг ч өгнө. Олон алхмын хандлагын гол шинжүүдийг танилцуулахын тулд энгийн арга болох <em>өөрөө эхэлдэггүй Хойны</em> (non-self-starting Heun) аргыг тайлбарлана.</p>
 <p>Эцэст нь бүлэг <em>хатуу</em> (stiff) ердийн дифференциал тэгшитгэлийн тайлбараар төгсөнө. Эдгээр нь шийд нь хурдан ба удаан бүрдүүлэгч хоёуланг агуулдаг дан тэгшитгэл болон тэгшитгэлийн систем. Үүний улмаас тэдгээр тусгай бодох хандлага шаарддаг. Бид түгээмэл хэрэглэдэг нэг засвар болох <em>далд шийдлийн</em> (implicit solution) техникийн санааг танилцуулна. Мөн хатуу дифференциал тэгшитгэл бодох Python-ийн суулгасан функцүүдийг тайлбарлана.</p>
-<p><a href="./24.html">24-р бүлэгт</a> бид захын нөхцөлтэй бодлогын шийд гаргах хоёр хандлагад төвлөрнө: <em>буудах</em> (shooting) ба <em>төгсгөлөг ялгаврын</em> (finite-difference) арга. Эдгээр техникийг хэрхэн хэрэгжүүлэхийг харуулахаас гадна тэдгээр <em>уламжлалт захын нөхцөл</em> болон <em>шугаман бус ердийн дифференциал тэгшитгэлтэй</em> хэрхэн ажилладгийг дүрслэн харуулна.</p>
+<p><a href="./24-0.html">24-р бүлэгт</a> бид захын нөхцөлтэй бодлогын шийд гаргах хоёр хандлагад төвлөрнө: <em>буудах</em> (shooting) ба <em>төгсгөлөг ялгаврын</em> (finite-difference) арга. Эдгээр техникийг хэрхэн хэрэгжүүлэхийг харуулахаас гадна тэдгээр <em>уламжлалт захын нөхцөл</em> болон <em>шугаман бус ердийн дифференциал тэгшитгэлтэй</em> хэрхэн ажилладгийг дүрслэн харуулна.</p>
 <div class="callout callout-style-simple callout-tip no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -751,168 +1841,196 @@ y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1
 </div>
 <div class="callout-body-container">
 <p><strong>Google Colab дадлага:</strong> Энэ бүлгийн кодуудыг хөтөч дээр шууд турших: <a href="https://colab.research.google.com/github/batunasun/nap/blob/main/notebooks/part06_odes.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid" alt="Open In Colab"></a></p>
-<p>Colab орчинтой анх удаа ажиллаж байгаа бол → <a href="./Appendix-E.html">Орчуулгын нэмэлт: Google Colab орчинд ажиллах гарын авлага</a><br>
-Excel / Google Sheets дээр алхам алхмаар турших бол → <a href="./Appendix-F.html">Орчуулгын нэмэлт: Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</a></p>
+<p>Colab орчинтой анх удаа ажиллаж байгаа бол → <a href="./E.html">Орчуулгын нэмэлт: Google Colab орчинд ажиллах гарын авлага</a><br>
+Excel / Google Sheets дээр алхам алхмаар турших бол → <a href="./F.html">Орчуулгын нэмэлт: Google Sheets ба Microsoft Excel орчинд ажиллах гарын авлага</a></p>
 </div>
 </div>
 </div>
 
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
-<div id="ref-anscombe1973" class="csl-entry" role="listitem">
-Anscombe, F. J. 1973. <span>«Graphs in Statistical Analysis»</span>. <em>Am. Stat.</em> 27 (1): 17–21.
-</div>
-<div id="ref-bird2007" class="csl-entry" role="listitem">
-Bird, R. B., W. E. Stewart, and E. N. Lightfoot. 2007. <em>Transport Phenomena</em>. 2-p ed. Wiley.
-</div>
-<div id="ref-bogacki1989" class="csl-entry" role="listitem">
-Bogacki, P., and L. F. Shampine. 1989. <span>«A 3(2) Pair of Runge-Kutta Formulas»</span>. <em>Appl. Math. Lett.</em> 2: 1–9.
-</div>
-<div id="ref-box2015" class="csl-entry" role="listitem">
-<span class="nocase">Box, G. E. P. et al.</span> 2015. <em>Time Series Analysis: Forecasting and Control</em>. 5-p ed. Wiley.
-</div>
-<div id="ref-brent1973" class="csl-entry" role="listitem">
-Brent, R. P. 1973. <em>Algorithms for Minimization Without Derivatives</em>. Prentice Hall.
-</div>
-<div id="ref-butcher1964" class="csl-entry" role="listitem">
-Butcher, J. C. 1964. <span>«On Runge-Kutta Processes of Higher Order»</span>. <em>J. Austral. Math. Soc.</em> 4: 179.
-</div>
-<div id="ref-carnahan1969" class="csl-entry" role="listitem">
-Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
-</div>
-<div id="ref-chapra2010" class="csl-entry" role="listitem">
-Chapra, S. C., and R. P. Canale. 2010. <em>Numerical Methods for Engineers</em>. 6-p ed. McGraw-Hill.
-</div>
-<div id="ref-chapra2021" class="csl-entry" role="listitem">
-Chapra, S. C., and R. P. Canale. 2021. <em>Numerical Methods for Engineers</em>. 8-p ed. McGraw-Hill.
-</div>
-<div id="ref-cooley1965" class="csl-entry" role="listitem">
-Cooley, J. W., and J. W. Tukey. 1965. <span>«An Algorithm for the Machine Calculation of Complex Fourier Series»</span>. <em>Math. Comput.</em> 19: 297–301.
-</div>
-<div id="ref-dekker1969" class="csl-entry" role="listitem">
-Dekker, T. J. 1969. <span>«Finding a Zero by Means of Successive Linear Interpolation»</span>. In <em>Constructive Aspects of the Fundamental Theorem of Algebra</em>, edited by B. Dejon and P. Henrici. Wiley-Interscience.
-</div>
-<div id="ref-devaney1990" class="csl-entry" role="listitem">
-Devaney, R. L. 1990. <em>Chaos, Fractals, and Dynamics: Computer Experiments in Mathematics</em>. Addison-Wesley.
-</div>
-<div id="ref-devert2014" class="csl-entry" role="listitem">
-Devert, A. 2014. <em>matplotlib Plotting Cookbook</em>. Packt Publishing.
-</div>
-<div id="ref-dormand1980" class="csl-entry" role="listitem">
-Dormand, J. R., and P. J. Prince. 1980. <span>«A Family of Embedded Runge-Kutta Formulae»</span>. <em>J. Comp. Appl. Math.</em> 6: 19–26.
-</div>
-<div id="ref-draper1981" class="csl-entry" role="listitem">
-Draper, N. R., and H. Smith. 1981. <em>Applied Regression Analysis</em>. 2-p ed. Wiley.
-</div>
-<div id="ref-fadeev1963" class="csl-entry" role="listitem">
-Fadeev, D. K., and V. N. Fadeeva. 1963. <em>Computational Methods of Linear Algebra</em>. Freeman.
-</div>
-<div id="ref-forsythe1977" class="csl-entry" role="listitem">
-Forsythe, G. E., M. A. Malcolm, and C. B. Moler. 1977. <em>Computer Methods for Mathematical Computation</em>. Prentice Hall.
-</div>
-<div id="ref-gabel1987" class="csl-entry" role="listitem">
-Gabel, R. A., and R. A. Roberts. 1987. <em>Signals and Linear Systems</em>. 3-p ed. Wiley.
-</div>
-<div id="ref-gander2000" class="csl-entry" role="listitem">
-Gander, W., and W. Gautschi. 2000. <span>«Adaptive Quadrature-Revisited»</span>. <em>BIT Num. Math.</em> 40: 84–101.
-</div>
-<div id="ref-gear1969" class="csl-entry" role="listitem">
-Gear, C. W. 1969. <span>«The Automatic Integration of Stiff Ordinary Differential Equations»</span>. In <em>Information Processing 68</em>, edited by A. J. H. Morell. North Holland.
-</div>
-<div id="ref-gerald1998" class="csl-entry" role="listitem">
-Gerald, C. F., and P. O. Wheatley. 1998. <em>Applied Numerical Analysis</em>. 6-p ed. Addison-Wesley.
-</div>
-<div id="ref-hayt1986" class="csl-entry" role="listitem">
-Hayt, W. H., and J. E. Kemmerly. 1986. <em>Engineering Circuit Analysis</em>. McGraw-Hill.
-</div>
-<div id="ref-heideman1984" class="csl-entry" role="listitem">
-Heideman, M. T., D. H. Johnson, and C. S. Burrus. 1984. <span>«Gauss and the History of the Fast Fourier Transform»</span>. <em>IEEE ASSP Mag.</em> 1 (4): 14–21.
-</div>
-<div id="ref-hill2015" class="csl-entry" role="listitem">
-Hill, C. 2015. <em>Learning Scientific Programming with <span>Python</span></em>. Cambridge University Press.
-</div>
-<div id="ref-himmelblau1970" class="csl-entry" role="listitem">
-Himmelblau, D. M. 1970. <em>Process Analysis by Statistical Methods</em>. Wiley.
-</div>
-<div id="ref-hornbeck1975" class="csl-entry" role="listitem">
-Hornbeck, R. W. 1975. <em>Numerical Methods</em>. Quantum.
-</div>
-<div id="ref-james1985" class="csl-entry" role="listitem">
-James, M. L., G. M. Smith, and J. C. Wolford. 1985. <em>Applied Numerical Methods for Digital Computations with <span>FORTRAN</span> and <span>CSMP</span></em>. 3-p ed. Harper &amp; Row.
-</div>
-<div id="ref-moler2004" class="csl-entry" role="listitem">
-Moler, C. B. 2004. <em>Numerical Computing with <span>MATLAB</span></em>. SIAM.
-</div>
-<div id="ref-montgomery2014" class="csl-entry" role="listitem">
-Montgomery, D. C., and G. C. Runger. 2014. <em>Applied Statistics and Probability for Engineers</em>. 6-p ed. Wiley.
-</div>
-<div id="ref-munson2013" class="csl-entry" role="listitem">
-Munson, B. R., D. F. Young, T. H. Okiishi, and W. D. Huebsch. 2013. <em>Fundamentals of Fluid Mechanics</em>. 7-p ed. Wiley.
-</div>
-<div id="ref-nagar2018" class="csl-entry" role="listitem">
-Nagar, S. 2018. <em>Introduction to <span>Python</span> for Engineers and Scientists</em>. Apress-Springer.
-</div>
-<div id="ref-ortega1972" class="csl-entry" role="listitem">
-Ortega, J. M. 1972. <em>Numerical Analysis-A Second Course</em>. Academic Press.
-</div>
-<div id="ref-pollock1993" class="csl-entry" role="listitem">
-Pollock, D. S. G. 1993. <em>Smoothing with Cubic Splines</em>. Queen Mary; Westfield College, University of London.
-</div>
-<div id="ref-pollock1994" class="csl-entry" role="listitem">
-Pollock, D. S. G. 1994. <em>Smoothing with Cubic Splines</em>. Paper No. 291. Dept. of Economics, Queen Mary; Westfield College, University of London.
-</div>
-<div id="ref-press1992" class="csl-entry" role="listitem">
-Press, W. H., S. A. Teukolsky, W. T. Vetterling, and B. P. Flannery. 1992. <em>Numerical Recipes in <span>Fortran</span>: The Art of Scientific Computing</em>. Cambridge University Press.
-</div>
-<div id="ref-ralston1962" class="csl-entry" role="listitem">
-Ralston, A. 1962. <span>«Runge-Kutta Methods with Minimum Error Bounds»</span>. <em>Math. Comp.</em> 16: 431.
-</div>
-<div id="ref-ralston1978" class="csl-entry" role="listitem">
-Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</em>. 2-p ed. McGraw-Hill.
-</div>
-<div id="ref-ramalho2015" class="csl-entry" role="listitem">
-Ramalho, L. 2015. <em>Fluent <span>Python</span></em>. O’Reilly.
-</div>
-<div id="ref-ramirez1985" class="csl-entry" role="listitem">
-Ramirez, R. W. 1985. <em>The <span>FFT</span>, Fundamentals and Concepts</em>. Prentice Hall.
-</div>
-<div id="ref-recktenwald2000" class="csl-entry" role="listitem">
-Recktenwald, G. 2000. <em>Numerical Methods with <span>MATLAB</span></em>. Prentice Hall.
-</div>
-<div id="ref-scarborough1966" class="csl-entry" role="listitem">
-Scarborough, J. B. 1966. <em>Numerical Mathematical Analysis</em>. 6-p ed. The Johns Hopkins University Press.
-</div>
-<div id="ref-shampine1994" class="csl-entry" role="listitem">
-Shampine, L. F. 1994. <em>Numerical Solution of Ordinary Differential Equations</em>. Chapman &amp; Hall.
-</div>
-<div id="ref-svirbely1961" class="csl-entry" role="listitem">
-Svirbely, W. J., and J. A. Blauer. 1961. <span>«The Kinetics of Three-step Competitive Consecutive Second-order Reactions. <span>II</span>»</span>. <em>J. Am. Chem. Soc.</em> 83 (20): 4115–18.
-</div>
-<div id="ref-tale2016" class="csl-entry" role="listitem">
-Tale, S. 2016. <em><span>Python</span> - The Ultimate Beginners Guide</em>. Create Space.
-</div>
-<div id="ref-tale2017" class="csl-entry" role="listitem">
-Tale, S. 2017. <em><span>Python</span> 3 - The Ultimate Beginners Guide for <span>Python</span> 3 Programming</em>. Create Space.
-</div>
-<div id="ref-tukey1971" class="csl-entry" role="listitem">
-Tukey, J. W. 1971. <em>Exploratory Data Analysis</em>. Addison-Wesley.
-</div>
-<div id="ref-vanvalkenburg1974" class="csl-entry" role="listitem">
-Van Valkenburg, M. E. 1974. <em>Network Analysis</em>. Prentice Hall.
-</div>
-<div id="ref-vanderplas2017" class="csl-entry" role="listitem">
-VanderPlas, J. 2017. <em><span>Python</span> Data Science Handbook</em>. O’Reilly.
-</div>
-<div id="ref-white2015" class="csl-entry" role="listitem">
-White, F. M. 2015. <em>Fluid Mechanics</em>. 8-p ed. McGraw-Hill.
-</div>
-<div id="ref-wood2015" class="csl-entry" role="listitem">
-Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials for Scientists and Engineers</em>. Morgan &amp; Claypool.
-</div>
-</div>
 </section>
 
 </main> <!-- /main -->
+<script>
+// Хуудасны доорх зүүлт тайлбарын дээр нэг гарчиг тавина («Зохиогчийн тайлбар.» гэж тэмдэглэснээс бусад нь орчуулагчийнх).
+document.addEventListener("DOMContentLoaded", function () {
+  const list = document.querySelector("section.footnotes > ol");
+  if (!list || !Array.from(list.children).some(function (li) {
+    return !li.textContent.trim().startsWith("Зохиогчийн тайлбар.");
+  })) return;
+  const title = document.createElement("p");
+  title.className = "footnotes-title";
+  title.textContent = "Орчуулагчийн тайлбар";
+  list.before(title);
+});
+
+// Томьёо, зураг, жишээ, теоремын холбоос дээр хулгана аваачихад агуулгыг нь цонхоор харуулна.
+// (Дугаарлалт гараар бичигдсэн тул Quarto-гийн өөрийн цонх эдгээр холбоост ажилладаггүй.)
+document.addEventListener("DOMContentLoaded", function () {
+  if (!window.tippy) return;
+  const isTarget = /^(?:ex|e|f|tab|b)(?:PT)?[A-F\d]/;
+  const pages = {};
+  const here = location.href.split("#")[0];
+
+  function page(url) {
+    if (url === here) return Promise.resolve(document);
+    if (!pages[url]) {
+      pages[url] = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+      pages[url].catch(function () { delete pages[url]; });
+    }
+    return pages[url];
+  }
+
+  let mathReady = null;
+  function loadMath(url) {
+    if (!mathReady) mathReady = page(url).then(function (doc) {
+      return new Promise(function (ok, no) {
+        const src = doc.querySelector('script[src*="mathjax" i]');
+        if (!src) { no(); return; }
+        const s = document.createElement("script");
+        s.src = src.getAttribute("src");
+        s.onload = function () { MathJax.startup.promise.then(ok, no); };
+        s.onerror = no;
+        document.head.appendChild(s);
+      });
+    });
+    return mathReady;
+  }
+
+  // Бодлого (b…), хариуны (h…) id нь зөвхөн дугаар дээрээ байдаг тул агуулгыг дараагийн бодлого, хариу, гарчиг хүртэл цуглуулна.
+  function answerOf(el) {
+    const parts = [el.closest("p")];
+    for (let n = parts[0] && parts[0].nextElementSibling; n; n = n.nextElementSibling) {
+      const group = n.tagName === "P" && n.children.length === 1 && n.firstElementChild.tagName === "EM" &&
+        n.textContent.trim() === n.firstElementChild.textContent.trim();
+      if (group || /^(H\d|SECTION|NAV|HR)$/.test(n.tagName) || n.id.startsWith(el.id[0]) || n.querySelector('[id^="' + el.id[0] + '"]') ||
+        n.matches(".to-ans, .book-def, .book-theorem")) break;
+      parts.push(n);
+    }
+    return parts[0] ? parts : [el];
+  }
+
+  function preview(doc, id) {
+    let el = doc.getElementById(id);
+    if (!el) return null;
+    if (id.startsWith("int-")) el = el.closest("p") || el;
+    const box = document.createElement("div");
+    box.className = "xref-preview";
+    (el.tagName === "SPAN" && /^[bh]/.test(id) ? answerOf(el) : [el]).forEach(function (n) {
+      box.appendChild(document.importNode(n, true));
+    });
+    // Цонхонд орсон зүүлтийн агуулгыг доор нь бичнэ
+    box.querySelectorAll("a.footnote-ref").forEach(function (r) {
+      const li = doc.getElementById(r.getAttribute("href").split("#")[1]);
+      if (!li) return;
+      const note = document.createElement("div");
+      note.className = "xref-note";
+      const mark = document.createElement("sup");
+      mark.textContent = r.textContent.trim();
+      note.append(mark, " ");
+      li.querySelectorAll(":scope > p").forEach(function (p) { note.append(...document.importNode(p, true).childNodes); });
+      note.querySelectorAll(".footnote-back").forEach(function (b) { b.remove(); });
+      box.appendChild(note);
+    });
+    box.querySelectorAll(".ans-btn").forEach(function (b) { b.remove(); });
+    box.querySelectorAll(".anchorjs-link").forEach(function (a) { a.remove(); });
+    box.querySelectorAll("[id]").forEach(function (n) {
+      if (!n.closest("svg")) n.removeAttribute("id");
+    });
+    return box;
+  }
+
+  document.querySelectorAll('main a[href*="#"]').forEach(function (a) {
+    const id = decodeURIComponent(a.hash.slice(1));
+    if (!isTarget.test(id) || a.origin !== location.origin) return;
+    const url = a.href.split("#")[0];
+    let ready = false, loading = false, tapped = false, open = false;
+    const answer = a.classList.contains("ans-btn");
+    const tip = window.tippy(a, {
+      theme: "quarto", arrow: false, delay: [answer ? 300 : 150, 100], maxWidth: "min(640px, 94vw)",
+      interactive: true, interactiveBorder: 10, placement: "bottom-start",
+      appendTo: function () { return document.body; },
+      touch: true,
+      onShow: function (tip) {
+        if (ready) return;
+        if (!loading) {
+          loading = true;
+          page(url).then(function (doc) {
+            const box = preview(doc, id);
+            if (!box) { if (tapped) location.href = a.href; return; }
+            tip.setContent(box);
+            ready = true;
+            if (tapped || a.matches(":hover") || document.activeElement === a) tip.show();
+          }).catch(function () { if (tapped) location.href = a.href; }).finally(function () { loading = false; });
+        }
+        return false;
+      },
+      onMount: function (tip) {
+        // Бусад хуудаснаас авсан томьёог зурна
+        const raw = Array.from(tip.popper.querySelectorAll("span.math")).some(function (m) {
+          return !m.querySelector("mjx-container");
+        });
+        const done = function () {
+          // Томьёо доод ирмэгээс хэдхэн цэгээр илүү гарвал гүйлгэх зурвас гаргахгүй, цонхыг сунгана
+          const box = tip.popper.querySelector(".xref-preview"), extra = box ? box.scrollHeight - box.clientHeight : 0;
+          if (extra > 0 && extra < 24) box.style.paddingBottom = 8 + extra + "px";
+          if (tip.popperInstance) tip.popperInstance.update();
+        };
+        if (raw && (!window.MathJax || !MathJax.typeset)) {
+          // Өөрөө томьёогүй хуудсанд MathJax ачаалагдаагүй байдаг: эх хуудсынх нь хаягаар ачаална
+          loadMath(url).then(function () { return MathJax.typesetPromise([tip.popper]); }).then(done).catch(done);
+          return;
+        }
+        if (!raw) { done(); return; }
+        try {
+          MathJax.typeset([tip.popper]);
+          done();
+        } catch (e) {
+          MathJax.typesetPromise([tip.popper]).then(done).catch(function () {});
+        }
+      }
+    });
+    if (answer) a.addEventListener("pointerenter", function () { page(url).catch(function () {}); }, { once: true });
+    // Утсанд: эхний хүрэлтээр цонх нээгдэнэ, цонх нээлттэй үед дахин хүрвэл тэр газар руу очно
+    a.addEventListener("pointerdown", function (e) { tapped = e.pointerType === "touch"; open = tip.state.isShown; });
+    a.addEventListener("click", function (e) {
+      if (!tapped || open) return;
+      e.preventDefault();
+      tip.show();
+    });
+  });
+});
+
+// Мөрөнд багтахгүй урт томьёог (утасны дэлгэцэд) дотор нь гүйлгэдэг болгоно.
+window.addEventListener("load", function () {
+  const main = document.querySelector("main");
+  if (!main || !window.MathJax || !MathJax.startup) return;
+  function mark() {
+    const all = Array.from(main.querySelectorAll("span.math.inline"));
+    all.forEach(function (m) { m.classList.remove("math-wide"); });
+    const wide = all.filter(function (m) {
+      const c = m.querySelector("mjx-container"), box = m.closest("p, li, td, th, div");
+      if (!c || !box || m.closest("table")) return false;
+      const edge = box.getBoundingClientRect().right + 2;
+      return Array.from(c.querySelectorAll("mjx-math, mjx-math > *")).concat(c).some(function (e) {
+        return e.getBoundingClientRect().right > edge;
+      });
+    });
+    wide.forEach(function (m) { m.classList.add("math-wide"); });
+  }
+  MathJax.startup.promise.then(mark);
+  let width = window.innerWidth, timer;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === width) return;
+    width = window.innerWidth;
+    clearTimeout(timer);
+    timer = setTimeout(mark, 300);
+  });
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -923,7 +2041,7 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
       toggle.setAttribute("aria-checked", "false");
       toggle.classList.add('top-right');
       toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.setAttribute("aria-label", "Харанхуй горим");
       toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
@@ -956,7 +2074,7 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
       const container = window.document.createElement(hasBanner ? "div" : "header");
       if (hasBanner) {
         container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Toggle dark mode");
+        container.setAttribute("aria-label", "Харанхуй горим");
       }
       container.classList.add('quarto-color-scheme-toggle-container');
       container.appendChild(toggle);
@@ -986,12 +2104,12 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Хууллаа!");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Хууллаа!");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -1035,6 +2153,24 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(шинэ tab-д нээгдэнэ)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1049,6 +2185,12 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
@@ -1435,17 +2577,17 @@ Wood, M. A. 2015. <em><span>Python</span> and <span>Matplotlib</span> Essentials
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  window.quartoScrollableRegionsLabels = {"code":"Гүйлгэж үзэх код","output":"Гүйлгэж үзэх үр дүн"};
   </script>
-<nav class="page-navigation" aria-label="Page">
+<nav class="page-navigation" aria-label="Өмнөх ба дараах хуудас">
   <div class="nav-page nav-page-previous">
-      <a href="./21.html" class="pagination-link" aria-label="Тоон дифференциалчлал">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span>
+      <a href="./21-ex.html" class="pagination-link" aria-label="21-р бүлгийн бодлого">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">21-р бүлгийн бодлого</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./22.html" class="pagination-link" aria-label="Анхны нөхцөлтэй бодлого">
-        <span class="nav-page-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Анхны нөхцөлтэй бодлого</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./22-0.html" class="pagination-link" aria-label="22.0 Оршил">
+        <span class="nav-page-text">22.0 Оршил</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

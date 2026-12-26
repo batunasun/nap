@@ -1,76 +1,198 @@
-/* =========================================
-   QUARTO BOOK TEMPLATE
-   Custom CSS
-   ========================================= */
-
-/* 1. Номын хавтас  */
-
+/* Номын хавтасны зурагт хэмжээ, сүүдэр, булангийн дугуйралт өгөх */
 .cover-img,
 .quarto-cover-image {
   float: right;
-  max-width: 210px;
+  max-width: 180px;
   height: auto;
   border-radius: 6px;
-
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
-
-  margin-left: 24px;
-  margin-bottom: 16px;
-
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+  margin: 20px 16px 16px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* 2. Hover эффект */
-
+/* Хулганаар очиход бага зэрэг товойх эффект */
 .cover-img:hover,
 .quarto-cover-image:hover {
   transform: translateY(-3px);
-
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
 }
 
-/* 3. Dark mode */
-
+/* Харанхуй горимд (Dark mode) сүүдрийг илүү зохистой болгох */
 body.quarto-dark .cover-img,
 body.quarto-dark .quarto-cover-image {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
 }
 
-/* 4. Гар утас */
-
+/* Гар утасны дэлгэц дээр хавтсыг голлуулах */
 @media (max-width: 768px) {
   .cover-img,
   .quarto-cover-image {
     display: block;
     float: none !important;
-
     margin: 0 auto 20px auto;
   }
 }
 
-/* 5. Sidebar лого */
-
+/* Зүүн цэсний ШУТИС-ийн логог багасгах */
 .sidebar-logo {
   max-height: 75px;
-  max-width: 100%;
   width: auto;
-  height: auto;
-
   margin-bottom: 10px;
 }
 
-/* 6. Хөдөлгөөнийг багасгах тохиргоо */
-
-@media (prefers-reduced-motion: reduce) {
-  .cover-img,
-  .quarto-cover-image {
-    transition: none;
-  }
-
-  .cover-img:hover,
-  .quarto-cover-image:hover {
-    transform: none;
-  }
+/* Урт математик томьёонууд гар утсан дээр хуудсыг хажуу тийш сунгахаас сэргийлэх */
+.math.display {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
 }
+
+/* Бодлого ба хэсгийн зургийн тайлбар (Зураг P1.9., Зураг PT1.1.) */
+.prob-figure, .part-figure { margin: 1.2em 0; text-align: center; }
+.prob-figure > p:last-child, .part-figure > p:last-child { font-size: 0.9em; color: #6c757d; }
+
+/* Эх номын дугаартай жишээ, зураг (Жишээ 3, Зураг 1.1.3) */
+.book-example { border-top: 1px solid #c9d3d1; margin: 1.6em 0; padding-top: 0.7em; }
+.book-example > p:first-child > strong:first-child { color: #237a70; }
+body.quarto-dark .book-example > p:first-child > strong:first-child { color: #5cc4b7; }
+.book-figure { margin: 1.4em 0; text-align: center; }
+.book-figure img { max-width: min(100%, 680px); background: #fff; }
+.book-figure img.wide { max-width: min(100%, 680px); }
+.book-figure > p:last-child { font-size: 0.9em; color: #6c757d; }
+
+/* Теорем */
+.book-theorem { border: 2px solid #237a70; border-radius: 4px; padding: 0.9em 1.1em 0.2em; margin: 1.6em 0; }
+.book-theorem > p:first-child > strong { color: #237a70; }
+body.quarto-dark .book-theorem > p:first-child > strong { color: #5cc4b7; }
+.book-figure pre { display: inline-block; text-align: left; }
+.book-figure table { width: auto; margin: 0 auto 0.8em; }
+
+/* Бодлогын хариу */
+.ans > p, .ans section > p { margin-bottom: 0.55em; }
+.ans img.ans-fig { background: #fff; max-width: calc(100% - 1.6em); height: auto; margin: 0.2em 0 0.6em 1.6em; padding: 4px; }
+.ans table { width: auto; margin-left: 1.6em; }
+.ans h2 { clear: both; }
+
+/* Интегралын хүснэгтийн мөрүүд: нарийн дэлгэцэд урт томьёог хажуу тийш гүйлгэнэ */
+.formula-list > p { overflow-x: auto; overflow-y: hidden; padding: 2px 0; margin-bottom: 0.6em; }
+
+/* Бодлогоос хариу руу очих холбоос */
+.to-ans { font-size: .9em; margin: -.25rem 0 .75rem; }
+.to-ans p { margin: 0; }
+
+/* Бүлгээс Python хавсралт руу очих холбоос */
+.to-py { border-left: 4px solid #237a70; padding: .4rem .9rem; margin: 1.5rem 0; }
+.to-py p { margin: 0; }
+body.quarto-dark .to-py { border-color: #5cc4b7; }
+
+/* Номын онлайн нэмэлт материалын холбоосын өмнөх дүрс (дэлгэц ба утас) */
+main a[href*="//bit.ly/"]::before,
+main a[href*="//media.pearsoncmg.com/"]::before {
+  content: ""; display: inline-block; width: 1.45em; height: 1.15em;
+  margin-right: .3em; vertical-align: -.2em; background-color: currentColor;
+  -webkit-mask: var(--online-icon) center / contain no-repeat;
+  mask: var(--online-icon) center / contain no-repeat;
+}
+:root {
+  --online-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 29 23' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 16H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h19a1 1 0 0 1 1 1v2M7 21h8M11 16v5'/%3E%3Crect x='19' y='8' width='8' height='13' rx='1.5'/%3E%3Cpath d='M23 18h.01'/%3E%3C/svg%3E");
+}
+
+/* Холбоосын агуулгыг харуулах цонх (xref-hover.html) */
+.xref-preview { max-height: 45vh; overflow: auto; padding: 2px 4px 8px 2px; }
+.xref-preview .book-figure img { max-width: min(100%, 320px); max-height: 32vh; width: auto; }
+.xref-preview > * { margin-top: 0; margin-bottom: 0; }
+.xref-preview > .book-example { border-top: 0; padding-top: 0; }
+.xref-preview mjx-container[display="true"] { margin: .5em 0; }
+.xref-preview p:last-child { margin-bottom: 0; }
+
+/* Мөрөнд багтахгүй урт томьёо (классыг xref-hover.html тавина) */
+.math.inline.math-wide { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding-bottom: 4px; }
+
+/* Утасны дэлгэцэд өргөн хүснэгтийг дотор нь гүйлгэнэ */
+@media (max-width: 767.98px) {
+  main table { display: block; max-width: 100%; overflow-x: auto; }
+}
+
+/* Урт мөртэй кодыг дотор нь гүйлгэнэ */
+main pre { max-width: 100%; overflow-x: auto; }
+
+/* Утсан дээр цонх дэлгэцээс хэтрэхгүй */
+@media (max-width: 767.98px) {
+  .tippy-box { max-width: calc(100vw - 48px) !important; }
+}
+
+/* Зүүн талын номын нэр */
+#quarto-sidebar .sidebar-title { font-size: .9rem; line-height: 1.35; font-weight: 500; }
+
+/* Зүүлт тайлбарын нийтлэг гарчиг (xref-hover.html тавина) */
+.footnotes-title { font-weight: 700; margin: 0 0 .6em; }
+
+/* Дэлгэц уншигчийн нуугдмал MathML хуудас, цонхны хэмжээг ихэсгэхгүй */
+mjx-container mjx-assistive-mml { width: 1px !important; height: 1px !important; overflow: hidden !important; }
+.xref-preview mjx-assistive-mml { display: none !important; }
+.xref-preview mjx-stretchy-v { overflow-x: visible; overflow-y: clip; }
+.xref-preview > p + p { margin-top: .45em; }
+
+/* Бодлогын төгсгөл дэх «Хариу» (хулгана очиход хариу нь цонхонд гарна) */
+.ans-btn { font-size: .78em; white-space: nowrap; margin-left: .35em; padding: 0 .45em; border: 1px solid #c9d3d1; border-radius: .7em; color: #5b6b68 !important; text-decoration: none !important; }
+.ans-btn:hover, .ans-btn:focus { border-color: #237a70; color: #237a70 !important; }
+body.quarto-dark .ans-btn { border-color: #4b5a57; color: #a5b5b2 !important; }
+body.quarto-dark .ans-btn:hover, body.quarto-dark .ans-btn:focus { border-color: #5cc4b7; color: #5cc4b7 !important; }
+.xref-note { font-size: .88em; opacity: .85; margin-top: .5em; padding-top: .35em; border-top: 1px solid rgba(128, 128, 128, .3); }
+@media print { .ans-btn { display: none; } }
+
+/* Тодорхойлолт */
+.book-def { border-left: 4px solid #237a70; background: rgba(35, 122, 112, .06); padding: .7em 1em .1em; margin: 1.3em 0; }
+body.quarto-dark .book-def { border-color: #5cc4b7; background: rgba(92, 196, 183, .08); }
+.book-def > p:first-child > strong:first-child { color: #237a70; }
+body.quarto-dark .book-def > p:first-child > strong:first-child { color: #5cc4b7; }
+
+/* Зүүн цэс: "Хавсралт", "Бодлогын хариу", "Толь"-ийг бүлгүүдээс ялгах */
+#quarto-sidebar .sidebar-item-section:has(a[href$="/A.html"]) { border-top: 1px solid #c9d3d1; margin-top: .8em; padding-top: .8em; }
+#quarto-sidebar .sidebar-item-section:has(a[href$="/A.html"]) > .sidebar-item-container .menu-text,
+#quarto-sidebar .sidebar-item:not(.sidebar-item-section) a:is([href$="/refs.html"], [href$="/subject-index.html"]) .menu-text,
+#quarto-sidebar .sidebar-item a[href$="glossary.html"] .menu-text { color: #237a70; font-weight: 600; }
+body.quarto-dark #quarto-sidebar .sidebar-item-section:has(a[href$="/A.html"]) { border-color: #4a5553; }
+body.quarto-dark #quarto-sidebar .sidebar-item-section:has(a[href$="/A.html"]) > .sidebar-item-container .menu-text,
+body.quarto-dark #quarto-sidebar .sidebar-item:not(.sidebar-item-section) a:is([href$="/refs.html"], [href$="/subject-index.html"]) .menu-text,
+body.quarto-dark #quarto-sidebar .sidebar-item a[href$="glossary.html"] .menu-text { color: #5cc4b7; }
+
+/* Өмнөх үг: эх номын мэдээллийг эвхэх */
+details.src-book { margin: .2em 0 .8em; }
+details.src-book > summary { cursor: pointer; font-weight: 600; color: #237a70; margin-bottom: .4em; }
+body.quarto-dark details.src-book > summary { color: #5cc4b7; }
+
+/* Дараалсан хоёр гарчгийн хоорондох зайг багасгах (## дараа шууд ###) */
+main section.level2 > h2 + section.level3 > h3 { margin-top: .6rem; }
+main h1 + section.level2 > h2 { margin-top: 1.2rem; }
+
+/* Зүүн цэс: хоёр мөр болсон урт нэрийн мөр хоорондын зай */
+#quarto-sidebar .sidebar-item .menu-text { line-height: 1.2; }
+
+/* Хүснэгт */
+.book-table { margin: 1.4em 0; }
+
+/* Зурагт орсон код: мөр нь урт бол дотроо гүйлгэнэ */
+.book-figure pre { max-width: 100%; }
+.book-figure figcaption { font-size: .9em; color: #6c757d; }
+
+/* Зүүн цэс: номын хэсгийн (I–VI) танилцуулга */
+#quarto-sidebar .sidebar-item:not(.sidebar-item-section) a[href*="/part-"] .menu-text { color: #237a70; font-weight: 600; }
+#quarto-sidebar .sidebar-item:has(> .sidebar-item-container > a[href*="/part-"]) { border-top: 1px solid #c9d3d1; margin-top: .7em; padding-top: .6em; }
+body.quarto-dark #quarto-sidebar .sidebar-item:not(.sidebar-item-section) a[href*="/part-"] .menu-text { color: #5cc4b7; }
+body.quarto-dark #quarto-sidebar .sidebar-item:has(> .sidebar-item-container > a[href*="/part-"]) { border-color: #4a5553; }
+
+/* Мөр доторх урт кодыг (Excel томьёо г.м.) дараагийн мөр рүү хуваана */
+main :not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }
+main a.uri { overflow-wrap: anywhere; }
+
+/* Утсанд: өмнөх/дараагийн хуудасны урт үгтэй гарчиг дэлгэцээс хальж гарахгүй */
+.page-navigation .nav-page { min-width: 0; }
+.page-navigation .nav-page .pagination-link, .page-navigation .nav-page-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* Гүйлгэдэг урт томьёоны нуугдмал MathML хуудсыг хажуу тийш тэлэхгүй */
+.math.display { position: relative; }
+
+/* Бичвэр доторх урт вэб хаягийг хуваана */
+main p, main li { overflow-wrap: break-word; }
