@@ -1,0 +1,167 @@
+---
+aliases:
+  - Appendix-C.html
+  - Appendix-C.html#sec-apx-c
+---
+
+# Хавсралт C. Python-ийн түлхүүр нэрс: функц, арга, оператор, төрөл {#sC .unnumbered}
+
+Энэ хавсралтад номд хэрэглэсэн Python-ийн түгээмэл нэрсийг (функц, арга, оператор, төрөл) харьяалагдах модультай нь цагаан толгойн дарааллаар жагсаав. «Бүлэг» баганад уг нэр энэ номын кодод анх гарсан бүлгийг заав; «—» нь номын бүлгийн кодод тусгайлан гараагүйг илтгэнэ.
+
+| Нэр | Модуль | Бүлэг |
+|---|---|:---:|
+| `abs` | Python | [3](3-0.qmd) |
+| `acos` | Math | [2](2-0.qmd) |
+| `add_subplot` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `and` | Python | [3](3-0.qmd) |
+| `append` | Python | [2](2-0.qmd) |
+| `arange` | NumPy | [2](2-0.qmd) |
+| `*args` | Python | [3](3-0.qmd) |
+| `array` | NumPy | [2](2-0.qmd) |
+| `asin` | Math | [2](2-0.qmd) |
+| `atan` | Math | [2](2-0.qmd) |
+| `atan2` | Math | [2](2-0.qmd) |
+| `average` | NumPy | [2](2-0.qmd) |
+| `Axes3D` | mpl_toolkits.mplot3d | [7](7-0.qmd) |
+| `bar` | Matplotlib.pyplot | [14](14-0.qmd) |
+| `break` | Python | [3](3-0.qmd) |
+| `brentq` | SciPy.optimize | [6](6-0.qmd) |
+| `cholesky` | SciPy.linalg | [10](10-0.qmd) |
+| `cond` | NumPy.linalg | [11](11-0.qmd) |
+| `contour` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `cos` | Math | [3](3-0.qmd) |
+| `cosh` | NumPy | [3](3-0.qmd) |
+| `cross` | NumPy | [2](2-0.qmd) |
+| `CubicSpline` | SciPy.interpolate | [18](18-0.qmd) |
+| `dblquad` | SciPy.integrate | [19](19-0.qmd) |
+| `degrees` | Math | [2](2-0.qmd) |
+| `delete` | NumPy | [2](2-0.qmd) |
+| `det` | NumPy.linalg | [8](8-0.qmd) |
+| `diff` | NumPy | [21](21-0.qmd) |
+| `docstring` | Python | [2](2-0.qmd) |
+| `dot` | NumPy | [2](2-0.qmd) |
+| `dstack` | NumPy | [8](8-0.qmd) |
+| `eig` | NumPy.linalg | [13](13-0.qmd) |
+| `eigvals` | NumPy.linalg | [13](13-0.qmd) |
+| `elif` | Python | [3](3-0.qmd) |
+| `else` | Python | [3](3-0.qmd) |
+| `exp` | Math | [2](2-0.qmd) |
+| `eye` | NumPy | [2](2-0.qmd) |
+| `factorial` | Math | [4](4-0.qmd) |
+| `fft` | SciPy.fft | [16](16-0.qmd) |
+| `figure` | Matplotlib.pyplot | [2](2-0.qmd) |
+| `finfo` | NumPy | [4](4-0.qmd) |
+| `float` | Python | [2](2-0.qmd) |
+| `for` | Python | [2](2-0.qmd) |
+| `format` | Python | [2](2-0.qmd) |
+| `gradient` | NumPy | [21](21-0.qmd) |
+| `grid` | pylab | [2](2-0.qmd) |
+| `help` | Python | [2](2-0.qmd) |
+| `hist` | pylab | [2](2-0.qmd) |
+| `histogram` | NumPy | [14](14-0.qmd) |
+| `hstack` | NumPy | [8](8-0.qmd) |
+| `if` | Python | [3](3-0.qmd) |
+| `index` | Python | [2](2-0.qmd) |
+| `inner` | NumPy | [8](8-0.qmd) |
+| `int` | Python | [3](3-0.qmd) |
+| `interp1d` | SciPy.interpolate | [18](18-0.qmd) |
+| `interp2d` | SciPy.interpolate | [18](18-0.qmd) |
+| `inv` | NumPy.linalg | [8](8-0.qmd) |
+| `isalpha` | Python | [2](2-0.qmd) |
+| `isdigit` | Python | [2](2-0.qmd) |
+| `**kwargs` | Python | [3](3-0.qmd) |
+| `lambda` | Python | [3](3-0.qmd) |
+| `legend` | pylab | [2](2-0.qmd) |
+| `len` | Python | [2](2-0.qmd) |
+| `linspace` | NumPy | [2](2-0.qmd) |
+| `load` | NumPy | [3](3-0.qmd) |
+| `loadtxt` | NumPy | [3](3-0.qmd) |
+| `log` | Math | [2](2-0.qmd) |
+| `log10` | Math | [2](2-0.qmd) |
+| `log10` | NumPy | [6](6-0.qmd) |
+| `log2` | NumPy | [5](5-0.qmd) |
+| `logspace` | NumPy | [2](2-0.qmd) |
+| `lower` | Python | [2](2-0.qmd) |
+| `lu` | SciPy.linalg | [10](10-0.qmd) |
+| `matrix` | NumPy | [2](2-0.qmd) |
+| `matrix_rank` | NumPy.linalg | [8](8-0.qmd) |
+| `max` | Python | [2](2-0.qmd) |
+| `mean` | NumPy | [14](14-0.qmd) |
+| `median` | NumPy | [14](14-0.qmd) |
+| `median_absolute_deviation` | SciPy.stats | [14](14-0.qmd) |
+| `meshgrid` | NumPy | [7](7-0.qmd) |
+| `min` | Python | [2](2-0.qmd) |
+| `minimize` | SciPy.optimize | [7](7-0.qmd) |
+| `minimize_scalar` | SciPy.optimize | [7](7-0.qmd) |
+| `mode` | SciPy.stats | [14](14-0.qmd) |
+| `norm` | NumPy.linalg | [8](8-0.qmd) |
+| `norm.pdf` | SciPy.stats | [14](14-0.qmd) |
+| `normal` | NumPy.random | [14](14-0.qmd) |
+| `normalvariate` | random | [2](2-0.qmd) |
+| `not` | Python | [3](3-0.qmd) |
+| `ones` | NumPy | [2](2-0.qmd) |
+| `or` | Python | [3](3-0.qmd) |
+| `outer` | NumPy | [8](8-0.qmd) |
+| `PChipInterpolator` | SciPy.interpolate | — |
+| `pi` | NumPy | [2](2-0.qmd) |
+| `plot` | pylab | [2](2-0.qmd) |
+| `plot_wireframe` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `poly` | NumPy | [6](6-0.qmd) |
+| `poly1d` | NumPy | [6](6-0.qmd) |
+| `polyfit` | NumPy | [14](14-0.qmd) |
+| `polyval` | NumPy | [6](6-0.qmd) |
+| `print` | Python | [2](2-0.qmd) |
+| `quad` | SciPy.integrate | [20](20-0.qmd) |
+| `quiver` | Matplotlib.pyplot | [21](21-0.qmd) |
+| `radians` | Math | [2](2-0.qmd) |
+| `range` | Python | [2](2-0.qmd) |
+| `romberg` | SciPy.integrate | [20](20-0.qmd) |
+| `root` | SciPy.optimize | [12](12-0.qmd) |
+| `roots` | NumPy | [6](6-0.qmd) |
+| `round` | Python | [2](2-0.qmd) |
+| `save` | NumPy | [3](3-0.qmd) |
+| `savetxt` | NumPy | [3](3-0.qmd) |
+| `scatter` | pylab | [14](14-0.qmd) |
+| `semilogx` | pylab | [6](6-0.qmd) |
+| `set_printoptions` | NumPy | [2](2-0.qmd) |
+| `set_title` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `set_xlabel` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `set_xticks` | Matplotlib.pyplot | [Хавсралт A](A.qmd#sA) |
+| `set_ylabel` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `set_yticks` | Matplotlib.pyplot | [Хавсралт A](A.qmd#sA) |
+| `show` | Matplotlib.pyplot | [7](7-0.qmd) |
+| `sign` | NumPy | [3](3-0.qmd) |
+| `sin` | Math | [2](2-0.qmd) |
+| `size` | NumPy | [18](18-0.qmd) |
+| `solve` | NumPy.linalg | [8](8-0.qmd) |
+| `solve_bvp` | SciPy.integrate | [24](24-0.qmd) |
+| `solve_ivp` | SciPy.integrate | [23](23-0.qmd) |
+| `sqrt` | Math | [2](2-0.qmd) |
+| `sqrt` | NumPy | [2](2-0.qmd) |
+| `startswith` | Python | [2](2-0.qmd) |
+| `std` | NumPy | [3](3-0.qmd) |
+| `stem` | Matplotlib.pyplot | [16](16-0.qmd) |
+| `str` | Python | [2](2-0.qmd) |
+| `subplot` | Matplotlib.pyplot | — |
+| `sum` | NumPy | [2](2-0.qmd) |
+| `tan` | Math | [2](2-0.qmd) |
+| `tanh` | NumPy | [2](2-0.qmd) |
+| `title` | pylab | [2](2-0.qmd) |
+| `trace` | NumPy | [8](8-0.qmd) |
+| `transpose` | NumPy | [2](2-0.qmd) |
+| `trapz` | NumPy | [19](19-0.qmd) |
+| `twinx` | pylab | [3](3-0.qmd) |
+| `type` | Python | [18](18-0.qmd) |
+| `uniform` | NumPy.random | [14](14-0.qmd) |
+| `upper` | Python | [2](2-0.qmd) |
+| `var` | NumPy | [14](14-0.qmd) |
+| `vstack` | NumPy | [8](8-0.qmd) |
+| `weibull` | NumPy.random | [2](2-0.qmd) |
+| `while` | Python | [3](3-0.qmd) |
+| `xlabel` | pylab | [2](2-0.qmd) |
+| `ylabel` | pylab | [2](2-0.qmd) |
+| `zeros` | NumPy | [2](2-0.qmd) |
+
+::: {.callout-note}
+Эх номын жагсаалтад `dot` функцийг Python, `weibull` функцийг `random` модульд хамааруулсан боловч энд хэрэглэдэг хувилбар нь тус тус `numpy.dot`, `numpy.random.weibull` юм. SciPy-ийн шинэ хувилбаруудад `interp2d`, `romberg` функцүүд болон `median_absolute_deviation` нэр хасагдсан (сүүлчийнхийг `median_abs_deviation` орлосон).
+:::

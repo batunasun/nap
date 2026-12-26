@@ -1,4 +1,0 @@
-# Ашигласан материал {#sec-references .unnumbered}
-
-::: {#refs}
-:::

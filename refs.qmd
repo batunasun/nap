@@ -1,0 +1,13 @@
+---
+aliases:
+  - references.html
+nocite: |
+  @*
+---
+
+# Ном зүй {#sec-refs .unnumbered}
+
+Ишлэлүүдийг эх номын дагуу англиар үлдээв.
+
+::: {#refs}
+:::
