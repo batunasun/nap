@@ -1814,7 +1814,7 @@ h(x, y) = \frac{1}{1 + x^2 + y^2 + xy + x}
 <p><a href="./7-3.html#ex7-4">Жишээ 7.4</a>-тэй төстэйгээр (a) функцийн контур болон торлог (mesh) графикуудыг байгуулах, болон (b) SciPy-ийн <code>optimize</code> модулийн <code>minimize</code> функцийг ашиглан энэ гадаргуугийн максимумыг<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> тодорхойлох ганц Python скрипт боловсруулна уу.</p>
 <p><span id="b7-15"><strong>7.15</strong></span> Сүүлийн үед тэмцээний болон амралтын дугуйн спорт сонирхогчид нэмэгдсэнээр инженерүүд уулын дугуйн (<a href="#f7-p15">Зураг P7.15</a> (a)) зохион бүтээлт, туршилтад ур чадвараа чиглүүлэх болсон. Танд хүчний оролтын хариуд дугуйн тулгуур системийн хэвтээ болон босоо шилжилтийг урьдчилан таамаглах даалгавар өгөгдлөө гэж үзье. Таны шинжлэх ёстой хүчнүүдийг <a href="#f7-p15">Зураг P7.15</a> (b)-д дүрсэлсэнчлэн хялбарчилж болно гэж үзье. Та <span class="math inline">\(\theta\)</span> өнцгөөр тодорхойлогдох янз бүрийн чиглэлд үйлчилж буй хүчинд тулгуурын үзүүлэх хариу үйлдлийг шалгахыг сонирхож байна. Энэ бодлогын параметрийн утгууд нь <span class="math inline">\(E =\)</span> Юнгийн модуль <span class="math inline">\(= 2 \times 10^{11}\text{ Па}\)</span>, <span class="math inline">\(A =\)</span> хөндлөн огтлолын талбай <span class="math inline">\(= 0.0001\text{ м}^2\)</span>, <span class="math inline">\(w =\)</span> өргөн <span class="math inline">\(= 0.44\text{ м}\)</span>, <span class="math inline">\(l =\)</span> урт <span class="math inline">\(= 0.56\text{ м}\)</span> болон <span class="math inline">\(h =\)</span> өндөр <span class="math inline">\(= 0.5\text{ м}\)</span>. Шилжилт <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийг потенциал энергийг хамгийн бага болгох утгуудыг тодорхойлох замаар бодож болно. <span class="math inline">\(10,000\text{ Н}\)</span> хүч болон <span class="math inline">\(\theta\)</span>-ийн <span class="math inline">\(0^\circ\)</span> (хэвтээ)-ээс <span class="math inline">\(90^\circ\)</span> (босоо) хүртэлх мужид шилжилтүүдийг тодорхойлно уу.</p>
 <div id="f7-p15" class="book-figure">
-<p><img src="images/fig-p7-15.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-15.png" loading="lazy" width="1234" height="536"></p>
 <p><strong>Зураг P7.15.</strong> (a) Уулын дугуй болон (b) их биеийн нэг хэсгийн чөлөөт биеийн диаграмм.</p>
 </div>
 <p><span id="b7-16"><strong>7.16</strong></span> Утас дундуур цахилгаан гүйдэл гүйхэд (<a href="#f7-p16">Зураг P7.16</a>) эсэргүүцлийн улмаас үүссэн дулаан нь тусгаарлагч давхаргаар дамжиж, улмаар хүрээлэн буй агаарт конвекцоор алдагддаг. Утасны тогтворжсон төлөвийн температурыг дараах байдлаар илэрхийлж болно:</p>
@@ -1822,7 +1822,7 @@ h(x, y) = \frac{1}{1 + x^2 + y^2 + xy + x}
 T = T_{\text{air}} + \frac{q}{2\pi}\left[\frac{1}{k}\ln\left(\frac{r_w + r_i}{r_w}\right) + \frac{1}{h}\frac{1}{r_w + r_i}\right]
 \]</span></p>
 <div id="f7-p16" class="book-figure">
-<p><img src="images/fig-p7-16.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-16.png" loading="lazy" width="638" height="641"></p>
 <p><strong>Зураг P7.16.</strong> Тусгаарлагчтай утасны хөндлөн огтлол.</p>
 </div>
 <p>Дараах параметрийн утгууд өгөгдсөн үед утасны температурыг хамгийн бага болгох тусгаарлагчийн зузаан <span class="math inline">\(r_i\ (\text{м})\)</span>-ийг тодорхойлно уу: <span class="math inline">\(q =\)</span> дулаан ялгаруулалтын хурд <span class="math inline">\(= 75\text{ Вт/м}\)</span>, <span class="math inline">\(r_w =\)</span> утасны радиус <span class="math inline">\(= 6\text{ мм}\)</span>, <span class="math inline">\(k =\)</span> тусгаарлагчийн дулаан дамжуулалтын коэффициент <span class="math inline">\(= 0.17\text{ Вт/(м}\cdot\text{К)}\)</span>, <span class="math inline">\(h =\)</span> конвекцийн дулаан шилжилтийн коэффициент <span class="math inline">\(= 12\text{ Вт/(м}^2\cdot\text{К)}\)</span> болон <span class="math inline">\(T_{\text{air}} =\)</span> орчны агаарын температур <span class="math inline">\(= 20\ ^\circ\text{C} \cong 293\text{ К}\)</span>.</p>
@@ -1879,7 +1879,7 @@ g = \frac{2c}{4 + 0.8c + c^2 + 0.2c^3}
 \]</span></p>
 <p><a href="#f7-p28">Зураг P7.28</a>-д дүрсэлсэнчлэн маш бага концентраци дээр шим тэжээлийн дутагдлаас болж өсөлт тэг рүү тэмүүлнэ. Мөн өндөр концентраци дээр хордлогын нөлөөнөөс болж тэг рүү тэмүүлнэ. Өсөлт хамгийн их байх <span class="math inline">\(c\)</span>-ийн утгыг олно уу.</p>
 <div id="f7-p28" class="book-figure">
-<p><img src="images/fig-p7-28.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-28.png" loading="lazy" width="1076" height="573"></p>
 <p><strong>Зураг P7.28.</strong> Антибиотик үйлдвэрлэдэг хөрөнгөний хувийн өсөлтийн хурдын шим тэжээлийн концентрациас хамаарах график.</p>
 </div>
 <p><span id="b7-29"><strong>7.29</strong></span> Хутгууртай сав реакторт А нэгдлийг В болгон хувиргана. В бүтээгдэхүүнийг урвалд ороогүй А-г ялгах замаар ялгагч төхөөрөмжид цэвэршүүлнэ. Урвалд ороогүй А-г реактор руу буцаан эргүүлнэ. Процессын инженер технологийн тоног төхөөрөмжийн хөрөнгө оруулалтын зардал нь А-ийн хувирлын зэрэг <span class="math inline">\(x_A\)</span>-аас хамаардаг болохыг тогтоожээ. Үүнийг доорх томьёогоор дүрсэлнэ. Хамгийн бага хөрөнгө оруулалтын зардал гарах хувирлын зэргийг олно уу. <span class="math inline">\(C\)</span> параметр нь пропорционалийн тогтмол юм.</p>
@@ -1891,7 +1891,7 @@ g = \frac{2c}{4 + 0.8c + c^2 + 0.2c^3}
 f(x, y) = 5x^2 - 5xy + 2.5y^2 - x - 1.5y
 \]</span></p>
 <div id="f7-p30" class="book-figure">
-<p><img src="images/fig-p7-30.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-30.png" loading="lazy" width="710" height="295"></p>
 <p><strong>Зураг P7.30.</strong> Хөшүүн бэхэлгээтэй дам нуруу.</p>
 </div>
 <p>энд <span class="math inline">\(x =\)</span> төгсгөлийн шилжилт, <span class="math inline">\(y =\)</span> төгсгөлийн момент. <span class="math inline">\(f(x, y)\)</span>-ийг минимумчлах <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн утгуудыг олно уу.</p>
@@ -1900,7 +1900,7 @@ f(x, y) = 5x^2 - 5xy + 2.5y^2 - x - 1.5y
 o = o_s - \frac{k_d L_o}{k_d + k_s - k_a}\left(e^{-k_a t} - e^{-(k_d + k_s)t}\right) - \frac{S_b}{k_a}\left(1 - e^{-k_a t}\right) \tag{P7.31}
 \]</span></span></p>
 <div id="f7-p31" class="book-figure">
-<p><img src="images/fig-p7-31.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-31.png" loading="lazy" width="1090" height="579"></p>
 <p><strong>Зураг P7.31.</strong> Голд бохир ус цутгах цэгийн доод талын ууссан хүчилтөрөгчийн «хонхорхой» (sag).</p>
 </div>
 <p>энд <span class="math inline">\(o =\)</span> ууссан хүчилтөрөгч (<span class="math inline">\(\text{мг/л}\)</span>), <span class="math inline">\(o_s =\)</span> хүчилтөрөгчийн ханалтын концентраци (<span class="math inline">\(\text{мг/л}\)</span>), <span class="math inline">\(t =\)</span> урсах хугацаа (<span class="math inline">\(\text{өдөр}\)</span>), <span class="math inline">\(L_o =\)</span> холилдох цэг дэх биохимийн хүчилтөрөгчийн хэрэгцээний (BOD) концентраци (<span class="math inline">\(\text{мг/л}\)</span>), <span class="math inline">\(k_d =\)</span> BOD-ийн задралын хурд (<span class="math inline">\(\text{өдөр}^{-1}\)</span>), <span class="math inline">\(k_s =\)</span> BOD-ийн тунадасжих хурд (<span class="math inline">\(\text{өдөр}^{-1}\)</span>), <span class="math inline">\(k_a =\)</span> агааржуулалтын хурд (<span class="math inline">\(\text{өдөр}^{-1}\)</span>) болон <span class="math inline">\(S_b =\)</span> тунадасны хүчилтөрөгчийн хэрэгцээ (<span class="math inline">\(\text{мг/(л}\cdot\text{өдөр)}\)</span>).</p>
@@ -1916,7 +1916,7 @@ c(x, y) = 7.9 + 0.13x + 0.21y - 0.05x^2 - 0.016y^2 - 0.007xy
 F = \frac{1}{4\pi e_0} \frac{qQx}{(x^2 + a^2)^{3/2}}
 \]</span></p>
 <div id="f7-p33" class="book-figure">
-<p><img src="images/fig-p7-33.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-33.png" loading="lazy" width="622" height="367"></p>
 <p><strong>Зураг P7.33.</strong> Цагариг цэнэг ба цэгэн цэнэг.</p>
 </div>
 <p>энд <span class="math inline">\(e_0 = 8.85 \times 10^{-12}\text{ Кл}^2/(\text{Н}\cdot\text{м}^2)\)</span>, <span class="math inline">\(q = Q = 2 \times 10^{-5}\text{ Кл}\)</span> болон <span class="math inline">\(a = 0.9\text{ м}\)</span>. Хүч хамгийн их байх зай <span class="math inline">\(x\)</span>-ийг тодорхойлно уу.</p>
@@ -1930,7 +1930,7 @@ T = \frac{15s}{4s^2 - 3s + 4}
 \]</span></p>
 <p><a href="#f7-p34">Зураг P7.34</a>-т энэ функцийг графикаар дүрсэлсэн байна. Хамгийн их эргүүлэх момент үүсэх гулсалтыг тоон аргаар тодорхойлно уу.</p>
 <div id="f7-p34" class="book-figure">
-<p><img src="images/fig-p7-34.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-34.png" loading="lazy" width="946" height="544"></p>
 <p><strong>Зураг P7.34.</strong> Индукцийн хөдөлгүүрт дамжуулагдах эргүүлэх моментийн гулсалтаас хамаарах график.</p>
 </div>
 <p><span id="b7-35"><strong>7.35</strong></span> Далавчинд үйлчлэх нийт эсэргүүцлийг дараах томьёогоор үнэлж болно:</p>
@@ -1939,7 +1939,7 @@ D = \underbrace{0.01\sigma v^2}_{\text{Үрэлт}} + \underbrace{\frac{0.95}{\s
 \]</span></p>
 <p>энд <span class="math inline">\(D =\)</span> эсэргүүцэл, <span class="math inline">\(\sigma =\)</span> нислэгийн өндөр болон далайн түвшин дэх агаарын нягтын харьцаа, <span class="math inline">\(W =\)</span> жин болон <span class="math inline">\(v =\)</span> хурд. <a href="#f7-p35">Зураг P7.35</a>-д үзүүлсэнчлэн хурд нэмэгдэх тусам эсэргүүцэлд нөлөөлөх хоёр хүчин зүйл өөр өөрөөр өөрчлөгддөг. Үрэлтийн эсэргүүцэл хурдны квадратаар өсөхөд өргөх хүчнээс үүдэлтэй эсэргүүцэл буурдаг. Эдгээр хоёр хүчин зүйлийн нийлбэр нь зурагт дүрсэлсэнчлэн хамгийн бага эсэргүүцлийн нөхцөл байдалд хүргэдэг.</p>
 <div id="f7-p35" class="book-figure">
-<p><img src="images/fig-p7-35.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-35.png" loading="lazy" width="998" height="572"></p>
 <p><strong>Зураг P7.35.</strong> Далавчны эсэргүүцлийн хурднаас хамаарах график.</p>
 </div>
 <ol type="a">
@@ -1951,7 +1951,7 @@ D = \underbrace{0.01\sigma v^2}_{\text{Үрэлт}} + \underbrace{\frac{0.95}{\s
 f(x) = \frac{0.4}{\sqrt{1 + x^2}} - \sqrt{1 + x^2}\left(1 - \frac{0.4}{1 + x^2}\right) + x
 \]</span></p>
 <div id="f7-p36" class="book-figure">
-<p><img src="images/fig-p7-36.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-36.png" loading="lazy" width="724" height="792"></p>
 <p><strong>Зураг P7.36.</strong> Өнхрүүшт холхивч.</p>
 </div>
 <p>үүнийг хялбарчилбал:</p>
@@ -1961,17 +1961,17 @@ f(x) = \frac{0.8}{\sqrt{1 + x^2}} - \sqrt{1 + x^2} + x
 <p><span class="math inline">\(f(x)\)</span>-ийг максимумчлах <span class="math inline">\(x\)</span>-ийн утгыг олно уу.</p>
 <p><span id="b7-37"><strong>7.37</strong></span> <a href="./7-4.html#s7-4">Хэсэг 7.4</a>-т тайлбарласан тохиолдлын судалгаатай ижил аргаар <a href="#f7-p37">Зураг P7.37</a>-д дүрсэлсэн системийн потенциал энергийн функцийг боловсруулна уу. Python-ийн Matplotlib модулиар контур болон гадаргуугийн графикуудыг байгуулна уу. Албадах функц <span class="math inline">\(F = 100\text{ Н}\)</span> болон параметрүүд <span class="math inline">\(k_a = 20\text{ Н/м}\)</span>, <span class="math inline">\(k_b = 15\text{ Н/м}\)</span> өгөгдсөн үед потенциал энергийн функцийг минимумчлан тэнцвэрийн шилжилтүүд <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span>-ыг тодорхойлно уу.</p>
 <div id="f7-p37" class="book-figure">
-<p><img src="images/fig-p7-37.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-37.png" loading="lazy" width="1048" height="482"></p>
 <p><strong>Зураг P7.37.</strong> Хос шугаман уян пүршээр хананд холбогдсон үрэлтгүй хоёр масс.</p>
 </div>
 <p><span id="b7-38"><strong>7.38</strong></span> Хөдөө аж ахуйн инженерийн хувьд та усалгааны ус дамжуулах трапец хэлбэрийн ил суваг зохион бүтээх ёстой (<a href="#f7-p38">Зураг P7.38</a>). <span class="math inline">\(50\text{ м}^2\)</span> хөндлөн огтлолын талбайн хувьд норсон периметрийг хамгийн бага байлгах оновчтой загварыг тодорхойлно уу. Харьцангуй хэмжээсүүд нь универсал (нийтлэг) шинжтэй юу?</p>
 <div id="f7-p38" class="book-figure">
-<p><img src="images/fig-p7-38.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-38.png" loading="lazy" width="1004" height="404"></p>
 <p><strong>Зураг P7.38.</strong> Трапец сувгийн хөндлөн огтлол.</p>
 </div>
 <p><span id="b7-39"><strong>7.39</strong></span> SciPy-ийн <code>optimize</code> модулийн <code>minimize_scalar</code> функцийг ашиглан газраас хашаа даван барилгын хананд хүрэх шатны уртыг хамгийн бага болгоно уу (<a href="#f7-p39">Зураг P7.39</a>). Үүнийгээ <span class="math inline">\(h = d = 4\text{ м}\)</span> тохиолдолд шалгана уу.</p>
 <div id="f7-p39" class="book-figure">
-<p><img src="images/fig-p7-39.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-39.png" loading="lazy" width="990" height="814"></p>
 <p><strong>Зураг P7.39.</strong> Хашаа даван хананд яг хүрч түшсэн шат.</p>
 </div>
 <p><span id="b7-40"><strong>7.40</strong></span> <a href="#f7-p40">Зураг P7.40</a>-д дүрсэлсэнчлэн доороос дөхөж баруун тийш эргэн булан тойрч чадах хамгийн урт шатны уртыг дараах функцийг <em>минимумчлах</em> <span class="math inline">\(\theta\)</span>-ийн утгыг тооцоолох замаар тодорхойлж болно:</p>
@@ -1979,7 +1979,7 @@ f(x) = \frac{0.8}{\sqrt{1 + x^2}} - \sqrt{1 + x^2} + x
 L(\theta) = \frac{w_1}{\sin(\theta)} + \frac{w_2}{\sin(\pi - \alpha - \theta)}
 \]</span></p>
 <div id="f7-p40" class="book-figure">
-<p><img src="images/fig-p7-40.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-40.png" loading="lazy" width="940" height="821"></p>
 <p><strong>Зураг P7.40.</strong> Огтлолцсон хоёр хонгилын үүсгэсэн буланг тойрч буй шат.</p>
 </div>
 <p><span class="math inline">\(w_1 = 2\text{ м}\)</span> ба <span class="math inline">\(w_2 = 3\text{ м}\)</span> тохиолдлын хувьд энэ бүлэгт тайлбарласан тоон арга болон Python-ийн суурилагдсан боломжуудыг ашиглан <span class="math inline">\(45^\circ \le \alpha \le 135^\circ\)</span> мужид хамгийн урт <span class="math inline">\(L\)</span>-ийн <span class="math inline">\(\alpha\)</span>-аас хамаарах графикийг байгуулна уу.</p>
@@ -1988,7 +1988,7 @@ L(\theta) = \frac{w_1}{\sin(\theta)} + \frac{w_2}{\sin(\pi - \alpha - \theta)}
 y = -\frac{w}{48EI}(2x^4 - 3Lx^3 + L^3 x)
 \]</span></p>
 <div id="f7-p41" class="book-figure">
-<p><img src="images/fig-p7-41.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-41.png" loading="lazy" width="1018" height="278"></p>
 <p><strong>Зураг P7.41.</strong> Жигд ачаалалтай нугасан-хөшүүн бэхэлгээтэй дам нуруу.</p>
 </div>
 <p>Дараах зүйлсийг хийх Python скриптүүд боловсруулна уу: (a) хотойлтын зайнаас хамаарах тайлбартай графикийг байгуулах; (b) хамгийн их хотойлтын байрлал болон хэмжээг тодорхойлох. SciPy-ийн <code>optimize</code> модулийн <code>minimize_scalar</code> функцийг ашиглана уу. Нэгжүүдээ нийцтэй байгаа эсэхийг шалган дараах параметрийн утгуудыг ашиглана уу: <span class="math inline">\(L = 400\text{ см}\)</span>, <span class="math inline">\(E = 52,000\text{ кН/см}^2\)</span>, <span class="math inline">\(I = 32,000\text{ см}^4\)</span> болон <span class="math inline">\(w = 4\text{ кН/см}\)</span>.</p>
@@ -1997,7 +1997,7 @@ y = -\frac{w}{48EI}(2x^4 - 3Lx^3 + L^3 x)
 C_D = C_{D0} + \frac{C_L^2}{\pi AR}
 \]</span></p>
 <div id="f7-p42" class="book-figure">
-<p><img src="images/fig-p7-42.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-42.png" loading="lazy" width="982" height="407"></p>
 <p><strong>Зураг P7.42.</strong> Тогтвортой, хэвтээ нислэг хийж буй онгоцонд үйлчлэх дөрвөн үндсэн хүч.</p>
 </div>
 <p>энд <span class="math inline">\(C_{D0} =\)</span> тэг өргөх хүч үеийн эсэргүүцлийн коэффициент, <span class="math inline">\(C_L =\)</span> өргөх хүчний коэффициент, <span class="math inline">\(AR =\)</span> далавчны харьцаа (aspect ratio). Тогтвортой, хэвтээ нислэгийн хувьд өргөх хүчний коэффициентийг дараах томьёогоор тооцоолж болно:</p>
@@ -2020,7 +2020,7 @@ g(h) = 9.8066\left(\frac{r_e}{r_e + h}\right)^2
 <p><a href="#b7-42">Бодлого 7.42</a>-ын бусад параметрийн утгуудыг ашиглаж, далайн түвшнээс дээш <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(12\text{ км}\)</span> хүртэлх өндрийн мужид графикийг байгуулна уу.</p>
 <p><span id="b7-44"><strong>7.44</strong></span> <a href="#f7-p44">Зураг P7.44</a>-д дүрсэлсэнчлэн хөдөлгөөнт галын хоолой барилгын дээвэр рүү ус цацаж байна. Дээврийн хамрах хүрээг хамгийн их байлгах, өөрөөр хэлбэл <span class="math inline">\(x_2 - x_1\)</span> зайг максимумчлахын тулд хоолойг ямар <span class="math inline">\(\theta\)</span> өнцгөөр, барилгаас ямар <span class="math inline">\(x_1\)</span> зайд бэхлэх ёстой вэ? Хоолойн хэмжээ болон өгөх даралтаас шалтгаалан ердийн галын хоолойн хошуунаас гарах усны хурд өнцгөөс үл хамааран <span class="math inline">\(15\text{ м/с}\)</span> тогтмол утгатай болохыг анхаарна уу. Бусад параметрийн утгууд нь <span class="math inline">\(h_1 = 0.6\text{ м}\)</span>, <span class="math inline">\(h_2 = 10\text{ м}\)</span> болон <span class="math inline">\(L = 0.4\text{ м}\)</span>. <em>Санамж:</em> Усны траектор дээврийн урд ирмэгийг яг шүргэн давах үед хамрах хүрээ хамгийн их байна. Өөрөөр хэлбэл, бид <span class="math inline">\(x_2 - x_1\)</span>-ийг максимумчлахын зэрэгцээ урд ирмэгийг давахуйц <span class="math inline">\(x_1\)</span> болон <span class="math inline">\(\theta\)</span>-г сонгохыг хүсэж байна.</p>
 <div id="f7-p44" class="book-figure">
-<p><img src="images/fig-p7-44.png" class="img-fluid"></p>
+<p><img src="images/fig-p7-44.png" loading="lazy" width="1034" height="511"></p>
 <p><strong>Зураг P7.44.</strong> Барилгын дээвэр рүү ус цацаж буй хөдөлгөөнт галын хоолой.</p>
 </div>
 

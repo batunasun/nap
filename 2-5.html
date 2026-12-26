@@ -1793,7 +1793,7 @@ window.Quarto = {
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>pylab.plot(tmmt, v)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <p>График Explorer цонхны Plots табд гарна:</p>
 <div class="book-figure">
-<p><img src="images/fig-2-code-plot.png" class="img-fluid"></p>
+<p><img src="images/fig-2-code-plot.png" loading="lazy" width="1000" height="720"></p>
 </div>
 <p>Editor цонхонд дараах командуудыг бичиж графикаа өөрийн хүссэнээр тохируулж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
@@ -1811,19 +1811,19 @@ window.Quarto = {
 <span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Программыг ажиллуулаад Console-ын дээрх Explorer цонхны Plots табыг сонгоход график харагдана:</p>
 <div class="book-figure">
-<p><img src="images/fig-2-code-title.png" class="img-fluid"></p>
+<p><img src="images/fig-2-code-title.png" loading="lazy" width="1000" height="720"></p>
 </div>
 <section id="s2-5-1" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="s2-5-1">2.5.1 Цэгэн график ба тэмдэглэгээ (Markers)</h3>
 <p>Энэ график анхдагчаар үргэлжилсэн хөх шугамаар зурагдана. Цэг бүрийг тэмдэглэгээгээр харуулахыг хүсвэл оронд нь <code>scatter</code> функцийг ашиглаж болно. Гэхдээ тэмдэглэгээг ихэвчлэн аналитик томьёоны үр дүнд биш, өгөгдөл харуулахад хэрэглэдэг.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>pylab.scatter(tm, v)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="book-figure">
-<p><img src="images/fig-2-code-scatter.png" class="img-fluid"></p>
+<p><img src="images/fig-2-code-scatter.png" loading="lazy" width="1000" height="720"></p>
 </div>
 <p><code>marker</code> аргумент нэмж шугамтай график дээр тэмдэглэгээг мөн харуулж болно:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v, marker<span class="op">=</span><span class="st">'o'</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="book-figure">
-<p><img src="images/fig-2-code-marker.png" class="img-fluid"></p>
+<p><img src="images/fig-2-code-marker.png" loading="lazy" width="1000" height="720"></p>
 </div>
 <p>Тэмдэглэгээний код (<code>marker</code>), шугам ба тэмдэглэгээний өнгө (<code>color</code>), шугамын хэв маяг (<code>linestyle</code>)-ийн сонголтуудыг <a href="#tab2-5">2.5</a>-р хүснэгтэд үзүүлэв.</p>
 <div id="tab2-5" class="book-table">
@@ -1910,7 +1910,7 @@ window.Quarto = {
 <p><code>pylab.plot</code> командыг дараах байдлаар өөрчилбөл <a href="#f2-2">Зураг 2.2</a>-т үзүүлсэн үр дүн гарна:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>pylab.plot(tm, v, ls<span class="op">=</span><span class="st">'--'</span>, c<span class="op">=</span><span class="st">'k'</span>, marker<span class="op">=</span><span class="st">'D'</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="f2-2" class="book-figure">
-<p><img src="images/fig-2-2.png" class="img-fluid"></p>
+<p><img src="images/fig-2-2.png" loading="lazy" width="378" height="273"></p>
 <p><strong>Зураг 2.2.</strong> Банжи үсрэгчийн хурд ба хугацааны тасархай шугам, ромбо тэмдэглэгээтэй график.</p>
 </div>
 <p>Дээр бид <code>linestyle</code> (<code>ls</code>), <code>color</code> (<code>c</code>)-ийн хүлээн зөвшөөрөгдсөн товчлолыг ашигласныг анзаар. Үүнээс гадна илүү ерөнхий Matplotlib модуль графикийн хэлбэржүүлэлтийг илүү нарийн удирдах боломжтой. Түүнийг дараа үзнэ.</p>
@@ -1932,7 +1932,7 @@ window.Quarto = {
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>pylab.legend(loc<span class="op">=</span><span class="st">'lower right'</span>)</span>
 <span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>pylab.grid()</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="f2-3" class="book-figure">
-<p><img src="images/fig-2-3.png" class="img-fluid"></p>
+<p><img src="images/fig-2-3.png" loading="lazy" width="374" height="273"></p>
 <p><strong>Зураг 2.3.</strong> Хоёр өөр эсэргүүцлийн коэффициенттэй үеийн хурдны муруйнуудын харьцуулалт.</p>
 </div>
 </section>
@@ -1949,7 +1949,7 @@ window.Quarto = {
 <span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>pylab.hist(testdata, bins<span class="op">=</span><span class="dv">20</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div id="f2-4" class="book-figure">
-<p><img src="images/fig-2-4.png" class="img-fluid"></p>
+<p><img src="images/fig-2-4.png" loading="lazy" width="275" height="184"></p>
 <p><strong>Зураг 2.4.</strong> Хэвийн тархалттай 1000 санамсаргүй утгын гистограмм.</p>
 </div>
 <p>Дээрх кодод <code>#</code> тэмдгээр эхэлсэн гурван тайлбар бий. Кодод тайлбар бичих нь сайн дадал бөгөөд кодыг ойлгоход тусалдаг. Мөн <code>range</code> төрлөөр тоолуур бүхий (count-controlled) <code>for</code> давталт ашигласан. Энд <code>range(1000)</code> нь 0-ээс 999 хүртэл 1000 бүхэл тоо өгнө. Давталтын бусад бүтцийг дараагийн бүлгүүдэд дэлгэрэнгүй үзнэ. Мөн хоосон жагсаалтаас эхлэн <code>append</code> аргаар төгсгөлд нь элемент нэмж жагсаалт байгуулах аргыг харуулсан. Эцэст нь <code>pylab.hist</code> функц нь гистограмм буюу баганан диаграмм зурна.</p>

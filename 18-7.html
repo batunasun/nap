@@ -1954,7 +1954,7 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>pylab.ylabel(<span class="st">'concentration'</span>)</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Скрипт <span class="math inline">\(x = 100.5\)</span> утгад интерполяц хийж, дараа нь өгөгдлийн утгуудад харгалзах гөлгөршүүлсэн утгуудыг байгуулна. Стандарт хазайлтын үнэлгээг өгөгдлөөс тооцоолсон бөгөөд мэдэгдэхүйц гөлгөршүүлэлт өгөхийн тулд лямбда жингийн коэффициентийг маш бага буюу <span class="math inline">\(0.001\)</span>-ээр тавьсан. Хүссэн гөлгөршүүлэлтийн хэмжээг гаргахаар лямбда коэффициентийг тохируулж болно. Энэ жишээнд эх номд <span class="math inline">\(x = 100.5\)</span> дэх интерполяцилсан утга <span class="math inline">\(16.710944281895063\)</span> гэж өгсөн бөгөөд өгөгдлийг гөлгөршүүлэх сплайны хамт байгуулсан график:</p>
 <div class="book-figure">
-<p><img src="images/fig-18-code-smooth.png" class="img-fluid"></p>
+<p><img src="images/fig-18-code-smooth.png" loading="lazy" width="882" height="590"></p>
 </div>
 <p>Python дахь олон тоон аргын адил куб сплайн гөлгөршүүлэлт хийх бэлэн эх сурвалж бий. Үүний нэг нь <a href="https://pypi.org/project/csaps/" class="uri">https://pypi.org/project/csaps/</a> хаягаас авах <code>csaps</code> функц.</p>
 </section>
@@ -1962,7 +1962,7 @@ s_i(x) = a_i + b_i(x - x_i) + c_i(x - x_i)^2 + d_i(x - x_i)^3 \qquad i = 0, \ldo
 <h3 class="unnumbered anchored" data-anchor-id="s18-7-2">18.7.2 LOESS гөлгөршүүлэлт</h3>
 <p><em>LOESS аргын</em> үндэс нь зөн совинд ойр, сонирхол татам гөлгөршүүлэх техник.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Өгөгдөлд доод эрэмбийн, ихэвчлэн квадрат олон гишүүнт тааруулах боловч зөвхөн интерполяцийн орчимд тааруулна. Энэ ойлголтыг <a href="#f18-13">Зураг 18.13</a>-т дүрслэв.</p>
 <div id="f18-13" class="book-figure">
-<p><img src="images/fig-18-13.png" class="img-fluid"></p>
+<p><img src="images/fig-18-13.png" loading="lazy" width="1449" height="1001"></p>
 <p><strong>Зураг 18.13.</strong> LOESS аргын ойлголт.</p>
 </div>
 <p>Нэмэлт онцлог нь жинлэсэн хамгийн бага квадрат хэрэглэх явдал бөгөөд интерполяцийн байрлал <span class="math inline">\(x_0\)</span>-д ойр цэгүүд хол цэгүүдээс илүү нөлөөтэй. Орчмын өргөнийг тааруулалтад хэрэглэх нийт өгөгдлийн хувь болох <span class="math inline">\(\alpha\)</span> параметр тохируулна. <span class="math inline">\(\alpha\)</span> нэгт ойр байх тусам гөлгөршүүлэлт их. Олон гишүүнтийн эрэмбээс гадна энэ нь цорын ганц тохируулах параметр.</p>
@@ -1983,7 +1983,7 @@ w_i(x_0) = W\left(\frac{|x_i - x_0|}{\Delta_k(x_0)}\right)
 \]</span></p>
 <p>энд <span class="math inline">\(\Delta_k(x_0)\)</span> нь <span class="math inline">\(x_0\)</span>-ээс <span class="math inline">\(k\)</span> дахь хамгийн ойрын хөрш хүртэлх зай.</p>
 <div id="f18-14" class="book-figure">
-<p><img src="images/fig-18-14.png" class="img-fluid"></p>
+<p><img src="images/fig-18-14.png" loading="lazy" width="1450" height="1216"></p>
 <p><strong>Зураг 18.14.</strong> LOESS аргын хамгийн бага квадратын тааруулалтад хэрэглэх гурвалсан куб жингийн функц.</p>
 </div>
 <p>Жинлэсэн хамгийн бага квадратын шийдийг вектор-матрицын хэлбэрт:</p>
@@ -2105,7 +2105,7 @@ L = \mathbf{e}'\mathbf{W}\mathbf{e} \quad \text{энд} \quad \mathbf{e} = \math
 <p>Үр дүн нь:</p>
 <pre class="text"><code>16.66655022336913</code></pre>
 <div class="book-figure">
-<p><img src="images/fig-18-code-loess.png" class="img-fluid"></p>
+<p><img src="images/fig-18-code-loess.png" loading="lazy" width="882" height="590"></p>
 </div>
 <p>Python-ийн <code>statsmodels</code> модуль <code>lowess</code> функцийг санал болгодгийг тэмдэглэе.</p>
 <p>Гөлгөршүүлэх хоёр түгээмэл аргыг танилцуулсны дараа асуултууд гарна. Аль нь хамгийн сайн бэ? Бид куб сплайн ба LOESS гөлгөршүүлэлтийн хооронд төстэй үр дүн тэмдэглэв. Бүхэл өгөгдлийн цувааг гөлгөршүүлэхийг авч үзвэл куб сплайн гөлгөршүүлэлт цөөн тооцоо шаарддаг. Нэг шугаман тэгшитгэлийн системийг бодож олон гишүүнтийн коэффициентийн олонлог гарган, дараа нь өгөгдлийн муж даяар олон таамаглалд хэрэглэнэ. LOESS гөлгөршүүлэлт нь жижиг хэмжээний нормаль тэгшитгэлийн системийг бодохыг шаарддаг ч орчим шилжих тусам интерполяцийн цэг бүрд эдгээр тэгшитгэлийг бодох ёстой. Интерполяцийн тоо цөөн үед LOESS сонирхол татна. Орчин үеийн компьютерийн хурдыг бодвол хоёр техникийн гүйцэтгэх хугацаанд мэдэгдэхүйц ялгаа ажиглагдахгүй байж болно.</p>

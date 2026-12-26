@@ -2011,7 +2011,7 @@ window.Quarto = {
 <span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>pylab.plot(Tplot,logVPplot,c<span class="op">=</span><span class="st">'k'</span>,ls<span class="op">=</span><span class="st">':'</span>,label<span class="op">=</span><span class="st">'model'</span>)</span>
 <span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>pylab.legend()</span></code></pre></div><button title="Кодыг хуулах" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="book-figure">
-<p><img src="images/fig-15-code-antoine-init.png" class="img-fluid"></p>
+<p><img src="images/fig-15-code-antoine-init.png" loading="lazy" width="1450" height="477"></p>
 </div>
 <p>Өгөгдлийг (таслалаар тусгаарласан, csv) текст файлаас уншиж байгааг анзаарна уу. Том өгөгдлийн олонлогтой ажиллахад энэ нь ердийн зүйл. Хүлээсэнчлэн загвар өгөгдлөөс зөрж байгааг харна. Уурын даралтын график дээр бага температурт ялгаа тодорхой биш боловч <span class="math inline">\(\log_{10}\)</span>-ын график «талбарыг тэгшилж» тод харуулна. Спортын өөр нэг зүйрлэл хэрэглэвэл бидний анхны таамаг загварыг «ойролцоо орчинд» байрлуулж байна. Анхны загварыг өгөгдөлд илүү ойртуулахын тулд эдгээр таамгийг цааш нь «тохируулж» болно. Параметрийн таамгийг эхлээд гараар «тааруулах» нь шугаман бус регресст түгээмэл. Одоо шугаман бус регресс ба холбогдох статистикуудын кодыг үзүүлье.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> SSE(params):</span>
@@ -2069,10 +2069,10 @@ window.Quarto = {
 R-squared =  0.9999931028379637
 Standard error of the estimate =  0.004450499116009375</code></pre>
 <div class="book-figure">
-<p><img src="images/fig-15-code-antoine-fit.png" class="img-fluid"></p>
+<p><img src="images/fig-15-code-antoine-fit.png" loading="lazy" width="1450" height="512"></p>
 </div>
 <div class="book-figure">
-<p><img src="images/fig-15-code-antoine-resid.png" class="img-fluid"></p>
+<p><img src="images/fig-15-code-antoine-resid.png" loading="lazy" width="1049" height="697"></p>
 </div>
 <p>Тааруулалт маш сайн болохыг харж байна. <span class="math inline">\(\log_{10}(P)\)</span> дахь үлдэгдэл маш бага бөгөөд үлдэгдэл–тааруулсан утгын график ямар ч хэв маяг харуулахгүй. Загвар тохиромжтой бололтой. Уурын даралтад температурын үзүүлэх нөлөөг загварчлахад Антуаны тэгшитгэлийг яагаад ашигладгийг энэ жишээ харуулна.</p>
 <p>Шугаман бус регрессийн талаар авч үзэх нэг асуудал үлдэж байна. Шугаман регресст бид алдааны дисперс <span class="math inline">\(s_e^2\)</span> ба <span class="math inline">\([\mathbf{X}'\mathbf{X}]^{-1}\)</span>-ийг ашиглан параметрийн үнэлгээний стандарт алдааг үнэлж чадсан. Шугаман бус регрессийн хувьд юу хийж болох вэ? Хоёр түгээмэл хандлага бий: <span class="math inline">\([\mathbf{X}'\mathbf{X}]^{-1}\)</span>-ийг гаргах шугаманчлалын ойролцоолол, санамсаргүй алдааны Монте-Карлогийн загварчлал. Энд эхнийхийг харуулна. Энэ жишээний Антуаны тэгшитгэлийн хувьд ойролцоо <span class="math inline">\(\mathbf{X}\)</span> матрицыг дараах байдлаар томьёолно:</p>

@@ -1881,7 +1881,7 @@ f(x) = \frac{1}{(x-0.3)^2 + 0.01} + \frac{1}{(x-0.9)^2 + 0.04} - 6
 \]</span></p>
 <p>гэж загварчилж болно. <span class="math inline">\(\theta(0) = 0\)</span>, <span class="math inline">\(\dot{\theta}(0) = 0.25\)</span> рад/с гэж авъя. Энэ бүлгийн аль нэг аргаар бодно уу. Өнцөг <span class="math inline">\(60°\)</span>-д хүрэхэд шийдийг зогсоо. Өнцөг (градусаар)–хугацааны графикийг зур. Санамж: дифференциал тэгшитгэлийг нэгдүгээр эрэмбийн хоёр тэгшитгэл болгон задал.</p>
 <div id="f23-p15" class="book-figure">
-<p><img src="images/fig-p23-15.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-15.png" loading="lazy" width="256" height="440"></p>
 <p><strong>Зураг P23.15.</strong> Нэг үзүүрээрээ бэхлэгдсэн, нөгөө үзүүртээ масстай саваа.</p>
 </div>
 <p><span id="b23-16"><strong>23.16</strong></span> Нэгдүгээр эрэмбийн дифференциал тэгшитгэл өгөгдсөн:</p>
@@ -1928,7 +1928,7 @@ f(x) = \frac{1}{(x-0.3)^2 + 0.01} + \frac{1}{(x-0.9)^2 + 0.04} - 6
 \]</span></p>
 <p>гэж бичиж болно, энд <span class="math inline">\(k\)</span>-үүд пүршний тогтмол, <span class="math inline">\(m\)</span>-үүд масс, <span class="math inline">\(L\)</span>-үүд пүршний сул урт, <span class="math inline">\(w\)</span>-үүд массуудын өргөн. Дараах параметрийн утгыг хэрэглэн массуудын байрлал <span class="math inline">\(x\)</span>-үүдийг хугацааны функцээр тооцоол: <span class="math inline">\(k_1 = k_2 = 5\)</span>, <span class="math inline">\(m_1 = m_2 = 2\)</span>, <span class="math inline">\(w_1 = w_2 = 5\)</span>, <span class="math inline">\(L_1 = L_2 = 2\)</span>. Загварчлалыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(20\)</span> хүртэл гүйцэтгэ. Анхны нөхцөлийг <span class="math inline">\(x_1 = L_1\)</span>, <span class="math inline">\(x_2 = L_1 + w_1 + L_2 + 6\)</span> гэж тавь. Анхны хурд тэг. Хоёр шилжилтийн (нэг график дээр) болон хоёр хурдны (мөн нэг график дээр) хугацааны цувааны графикуудыг байгуул. Мөн <span class="math inline">\(x_2\)</span>–<span class="math inline">\(x_1\)</span> фазын хавтгайн график үүсгэ.</p>
 <div id="f23-p19" class="book-figure">
-<p><img src="images/fig-p23-19.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-19.png" loading="lazy" width="810" height="490"></p>
 <p><strong>Зураг P23.19.</strong> Пүршээр хананд бэхлэгдсэн хоёр масс.</p>
 </div>
 <p><span id="b23-20"><strong>23.20</strong></span> <a href="#b23-19">23.19</a>-р бодлогод тайлбарласан тэгшитгэлүүдийг <code>solve_ivp</code> функцээр интегралчил. Босоо давхарласан хоёр дэд графиктай зураг үүсгэ. Дээд дэд график шилжилт–хугацааг, доод нь хурд–хугацааг харуулна. SciPy-ийн <code>fft</code> дэд модулийн <code>fft</code> функцээр эхний массын шилжилтийн дискрет Фурьегийн хувиргалт (DFT)-ыг тооцоол. Системийн резонансын давтамжийг тодорхойлохын тулд чадлын спектрийг үүсгэж зур.</p>
@@ -1949,7 +1949,7 @@ x_2 &amp;= x_1 + L_2\sin\theta_2 &amp; y_2 &amp;= y_1 - L_2\cos\theta_2
 \]</span></p>
 <p>хамаарлаар холбогдоно.</p>
 <div id="f23-p22" class="book-figure">
-<p><img src="images/fig-p23-22.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-22.png" loading="lazy" width="652" height="778"></p>
 <p><strong>Зураг P23.22.</strong> Давхар дүүжин.</p>
 </div>
 <p><code>solve_ivp</code>-ээр хоёр массын өнцөг, өнцөг хурдыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(10\)</span> с хүртэл хугацааны функцээр бод. Өнцөг–хугацааны графикийг (нэг график), <span class="math inline">\(\theta_2\)</span>–<span class="math inline">\(\theta_1\)</span> фазын графикийг (өөр график) үүсгэ. Графикуудад гөлгөр муруй гарахын тулд шийдэд хангалттай олон цэг хэрэглэ. Кодоо дараах хоёр тохиолдлоор туршиж үз:</p>
@@ -1983,7 +1983,7 @@ m = m_G + m_P
 <li><p><code>solve_ivp</code>-ээр өмнөх параметрүүд болон <span class="math inline">\(v(0) = 0\)</span> анхны нөхцөлтэйгөөр <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(60\)</span> с хүртэл бөмбөлгийн хурд, байрлалыг тооцоол. Үр дүнгийн графикуудыг үзүүл.</p></li>
 </ol>
 <div id="f23-p23" class="book-figure">
-<p><img src="images/fig-p23-23.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-23.png" loading="lazy" width="840" height="1052"></p>
 <p><strong>Зураг P23.23.</strong> Халуун агаарын бөмбөлөгт үйлчлэх хүчнүүд.</p>
 </div>
 <p><span id="b23-24"><strong>23.24</strong></span> <a href="#b23-23">23.23</a>-р бодлогод тайлбарласан халуун агаарын бөмбөлгийн хурд <span class="math inline">\(v\)</span>, байрлал <span class="math inline">\(z\)</span>-г тооцоолох <code>solve_ivp</code> хэрэглэсэн Python скрипт боловсруул. Тооцоог <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(60\)</span> с хүртэл гүйцэтгэ. <span class="math inline">\(z = 200\)</span> м дээр ачааны хэсгийг (хүнийг биш!) бөмбөлгөөс хаядаг гэж үз. Үр дүнгийн графикуудыг үзүүл.</p>
@@ -2096,7 +2096,7 @@ g = 9.806412 - 3.039734 \times 10^{-6}z
 </ol>
 <p><span id="b23-28"><strong>23.28</strong></span> <a href="#f23-p28">Зураг P23.28</a>-д дүрсэлсэнчлэн шүхэрчин газартай параллель шулуун нисэж буй онгоцноос үсэрнэ. (a) Хүчний тэнцвэрээр зай, хурдны <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> бүрдүүлэгчийн өөрчлөлтийн хурдны дөрвөн дифференциал тэгшитгэл гарга. [Санамж: <span class="math inline">\(\sin(\theta) = v_y/v\)</span>, <span class="math inline">\(\cos(\theta) = v_x/v\)</span> гэдгийг ухаар.] (b) <code>events</code> сонголттой <code>solve_ivp</code>-ээр <span class="math inline">\(t = 0\)</span>-ээс шүхэр нээгдээгүй бол шүхэрчин газар мөргөх хүртэлх шийдийг үүсгэ. (Тийм зүйл болохыг бид хүсэхгүй!) Эсэргүүцлийн коэффициент <span class="math inline">\(0.25\)</span> кг/м, масс <span class="math inline">\(80\)</span> кг, газар онгоцны эхний босоо байрлалаас <span class="math inline">\(2000\)</span> м доор. Анхны нөхцөл <span class="math inline">\(v_x = 135\)</span> м/с, <span class="math inline">\(v_y = x = y = 0\)</span>. Үр дүнгээ декартын <span class="math inline">\((x\text{–}y)\)</span> координатад график болгон үзүүл.</p>
 <div id="f23-p28" class="book-figure">
-<p><img src="images/fig-p23-28.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-28.png" loading="lazy" width="882" height="667"></p>
 <p><strong>Зураг P23.28.</strong> Онгоцноос үсэрсэн шүхэрчин.</p>
 </div>
 <p><span id="b23-29"><strong>23.29</strong></span> Консоль дам нурууны (<a href="#f23-p29">Зураг P23.29</a>) уян муруйн үндсэн дифференциал тэгшитгэлийг</p>
@@ -2108,7 +2108,7 @@ EI\frac{d^2y}{dx^2} = -P(L - x)
 y = -\frac{PLx^2}{2EI} + \frac{Px^3}{6EI}
 \]</span></p>
 <div id="f23-p29" class="book-figure">
-<p><img src="images/fig-p23-29.png" class="img-fluid"></p>
+<p><img src="images/fig-p23-29.png" loading="lazy" width="1106" height="454"></p>
 <p><strong>Зураг P23.29.</strong> Үзүүртээ хүчтэй консоль дам нуруу.</p>
 </div>
 <p><span id="b23-30"><strong>23.30</strong></span> Зэрэг явагдах гурван химийн урвалыг дараах химийн тэгшитгэлээр загварчилсан:</p>
