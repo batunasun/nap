@@ -300,6 +300,10 @@ book:
 
 bibliography: references.bib
 
+# Зургийг уншигч ойртоход нь ачаална
+filters:
+  - lazy-images.lua
+
 format:
   html:
     toc-title: "Дэд гарчиг"

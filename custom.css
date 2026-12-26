@@ -196,3 +196,7 @@ main a.uri { overflow-wrap: anywhere; }
 
 /* Бичвэр доторх урт вэб хаягийг хуваана */
 main p, main li { overflow-wrap: break-word; }
+
+/* Урьдчилан бичсэн өндөр нь зургийн харьцааг гажуудуулахгүй (lazy-images.lua) */
+main img[height], .xref-preview img[height] { height: auto; }
+:where(main, .xref-preview) img { max-width: 100%; }
